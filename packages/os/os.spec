@@ -97,8 +97,8 @@ Source501: nvidia-branch-gate.conf.in
 Source502: nvidia-select-branch-ordering.conf
 
 BuildRequires: %{_cross_os}glibc-devel
-Requires: %{_cross_os}apiclient
-Requires: %{_cross_os}apiserver
+Requires: (%{_cross_os}apiclient-exec or %{_cross_os}apiclient-no-exec)
+Requires: (%{_cross_os}apiserver-exec or %{_cross_os}apiserver-no-exec)
 Requires: %{_cross_os}bloodhound
 Requires: %{_cross_os}bootstrap-commands
 Requires: %{_cross_os}corndog
@@ -137,14 +137,50 @@ Requires: (%{_cross_os}warm-pool-wait if %{_cross_os}variant-family(aws-k8s))
 
 %package -n %{_cross_os}apiserver
 Summary: Bottlerocket API server
+Requires: (%{_cross_os}apiserver-exec or %{_cross_os}apiserver-no-exec)
 Requires: %{_cross_os}settings-plugins
 %description -n %{_cross_os}apiserver
 %{summary}.
 
+%package -n %{_cross_os}apiserver-exec
+Summary: Bottlerocket API server with exec
+RemovePathPostfixes: .exec
+Requires: %{_cross_os}apiserver
+Conflicts: (%{_cross_os}image-feature(uki-image) or %{_cross_os}apiserver-no-exec)
+%description -n %{_cross_os}apiserver-exec
+%{summary}.
+
+%package -n %{_cross_os}apiserver-no-exec
+Summary: Bottlerocket API server without exec
+RemovePathPostfixes: .no-exec
+Requires: (%{_cross_os}image-feature(uki-image) and %{_cross_os}apiserver)
+Conflicts: %{_cross_os}apiserver-exec
+%description -n %{_cross_os}apiserver-no-exec
+%{summary}.
+
 %package -n %{_cross_os}apiclient
 Summary: Bottlerocket API client
-Provides: %{_cross_os}apiclient(binaries)
+Requires: %{_cross_os}apiclient(binaries)
 %description -n %{_cross_os}apiclient
+%{summary}.
+
+%package -n %{_cross_os}apiclient-exec
+Summary: Bottlerocket API client with exec
+RemovePathPostfixes: .exec
+Provides: %{_cross_os}apiclient(binaries)
+Requires: %{_cross_os}apiclient
+Conflicts: (%{_cross_os}image-feature(uki-image) or %{_cross_os}apiclient-no-exec)
+%description -n %{_cross_os}apiclient-exec
+%{summary}.
+
+%package -n %{_cross_os}apiclient-no-exec
+Summary: Bottlerocket API client without exec
+RemovePathPostfixes: .no-exec
+Provides: %{_cross_os}apiclient(binaries)
+Requires: %{_cross_os}apiclient
+Requires: %{_cross_os}image-feature(uki-image)
+Conflicts: %{_cross_os}apiclient-exec
+%description -n %{_cross_os}apiclient-no-exec
 %{summary}.
 
 %package -n %{_cross_os}sundog
@@ -399,9 +435,17 @@ exec 3>&1 4>&2
 static_output="$(mktemp)"
 exec 1>"${static_output}" 2>&1
 # Build static binaries in the background.
-%cargo_build_static --manifest-path %{_builddir}/sources/Cargo.toml \
+(
+  %cargo_build_static --manifest-path %{_builddir}/sources/Cargo.toml \
     -p apiclient \
-    &
+    %{nil}
+  cp -p %{__cargo_outdir_static}/apiclient bin/apiclient.exec
+  %cargo_build_static --manifest-path %{_builddir}/sources/Cargo.toml \
+    -p apiclient \
+    --no-default-features --features tls \
+    %{nil}
+  cp -p %{__cargo_outdir_static}/apiclient bin/apiclient.no-exec
+) &
 # Save the PID so we can wait for it later.
 static_pid="$!"
 exec 1>&3 2>&4
@@ -456,6 +500,12 @@ echo "** Output from non-static builds:"
     -p image-verifiers \
     %{nil}
 
+cp -p %{__cargo_outdir}/apiserver bin/apiserver.exec
+%cargo_build --manifest-path %{_builddir}/sources/Cargo.toml \
+    -p apiserver \
+    --no-default-features \
+    %{nil}
+cp -p %{__cargo_outdir}/apiserver bin/apiserver.no-exec
 
 # Wait for static builds from the background, if they're not already done.
 set +e; wait "${static_pid}"; static_rc="${?}"; set -e
@@ -481,7 +531,6 @@ fi
 %install
 install -d %{buildroot}%{_cross_bindir}
 for p in \
-  apiserver \
   sundog schnauzer bork \
   corndog thar-be-settings thar-be-updates host-containers \
   thar-be-registries \
@@ -561,8 +610,9 @@ done
 install -m 0644 %{S:13} %{buildroot}%{_cross_libexecdir}/cis-checks/kubernetes/metadata.json
 install -m 0644 %{S:24} %{buildroot}%{_cross_libexecdir}/cis-checks/kubernetes/k8s04021000.json
 
-for p in apiclient ; do
-  install -p -m 0755 %{__cargo_outdir_static}/${p} %{buildroot}%{_cross_bindir}
+for edition in exec no-exec ; do
+  install -p -m 0755 bin/apiclient.${edition} %{buildroot}%{_cross_bindir}/apiclient.${edition}
+  install -p -m 0755 bin/apiserver.${edition} %{buildroot}%{_cross_bindir}/apiserver.${edition}
 done
 
 install -d %{buildroot}%{_cross_datadir}/bottlerocket
@@ -662,13 +712,23 @@ install -p -m 0644 %{S:400} %{S:401} %{S:402} %{buildroot}%{_cross_licensedir}
 %{_cross_licensedir}/LICENSE-APACHE
 
 %files -n %{_cross_os}apiserver
-%{_cross_bindir}/apiserver
 %{_cross_unitdir}/apiserver.service
 %{_cross_sysusersdir}/api.conf
 %dir %{_cross_libdir}/bottlerocket/ephemeral-storage.d
 
+%files -n %{_cross_os}apiserver-exec
+%{_cross_bindir}/apiserver.exec
+
+%files -n %{_cross_os}apiserver-no-exec
+%{_cross_bindir}/apiserver.no-exec
+
 %files -n %{_cross_os}apiclient
-%{_cross_bindir}/apiclient
+
+%files -n %{_cross_os}apiclient-exec
+%{_cross_bindir}/apiclient.exec
+
+%files -n %{_cross_os}apiclient-no-exec
+%{_cross_bindir}/apiclient.no-exec
 
 %files -n %{_cross_os}corndog
 %{_cross_bindir}/corndog
