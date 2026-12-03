@@ -208,9 +208,13 @@ Requires: %{_cross_os}chrony
 Requires: %{_cross_os}early-boot-config
 Requires: %{_cross_os}ethtool
 # For newer versions of twoliter that support UKIs, explicitly request the bootloader(efi) capability
-Requires: (%{_cross_os}bootloader(efi) if (%{_cross_os}image-feature(uki-image) or %{_cross_os}image-feature(no-uki-image)))
+Requires: ((%{_cross_os}bootloader(efi) or %{_cross_os}image-feature(rust-bootloader)) if (%{_cross_os}image-feature(uki-image) or %{_cross_os}image-feature(no-uki-image)))
+Requires: (%{_cross_os}bootloader(rust-efi) if %{_cross_os}image-feature(rust-bootloader))
 # Older versions of twoliter that don't support UKIs always get GRUB
 Requires: (%{_cross_os}grub or %{_cross_os}image-feature(uki-image) or %{_cross_os}image-feature(no-uki-image))
+%if "%{_cross_arch}" == "x86_64"
+Requires: (%{_cross_os}grub if %{_cross_os}image-feature(rust-bootloader))
+%endif
 Requires: %{_cross_os}kexec-tools
 Requires: %{_cross_os}makedumpfile
 Requires: %{_cross_os}mdadm
@@ -218,7 +222,7 @@ Requires: %{_cross_os}netdog
 Requires: %{_cross_os}os
 Requires: %{_cross_os}pciutils
 Requires: (%{_cross_os}rdma-core if %{_cross_os}variant-platform(aws))
-Requires: (%{_cross_os}shim or %{_cross_os}image-feature(uki-image))
+Requires: (%{_cross_os}shim or %{_cross_os}image-feature(uki-image) or %{_cross_os}image-feature(rust-bootloader))
 Requires: (%{name}-crypt if %{_cross_os}image-feature(encrypted-storage))
 Requires: ((%{name}-crypt-luks or %{_cross_os}image-feature(ephemeral-encryption-keys)) if %{_cross_os}image-feature(encrypted-storage))
 Requires: (%{name}-ephemeral-crypt if %{_cross_os}image-feature(ephemeral-encryption-keys))
