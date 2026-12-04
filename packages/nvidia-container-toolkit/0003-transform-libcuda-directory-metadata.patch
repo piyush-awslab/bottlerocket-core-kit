@@ -1,0 +1,90 @@
+From d099c823a9847271879c2293f8d324048aace217 Mon Sep 17 00:00:00 2001
+From: Piyush Jena <jepiyush@amazon.com>
+Date: Fri, 4 Dec 2026 12:03:45 +0000
+Subject: [PATCH] Transform libcuda directory metadata with container paths
+
+NVIDIA_CTK_LIBCUDA_DIR contains container library directories. Transform
+its path list with the mount destinations so cross-sysroot discovery
+leaves valid paths in the container. Keep other environment variables
+and host paths unchanged.
+
+Signed-off-by: Piyush Jena <jepiyush@amazon.com>
+---
+ pkg/nvcdi/transform/root/container-root.go    | 13 ++++++++
+ .../transform/root/container-root_test.go     | 32 +++++++++++++++++++
+ 2 files changed, 45 insertions(+)
+
+diff --git a/pkg/nvcdi/transform/root/container-root.go b/pkg/nvcdi/transform/root/container-root.go
+index b8d76f9..77be1af 100644
+--- a/pkg/nvcdi/transform/root/container-root.go
++++ b/pkg/nvcdi/transform/root/container-root.go
+@@ -18,6 +18,7 @@ package root
+ 
+ import (
+ 	"fmt"
++	"path/filepath"
+ 	"strings"
+ 
+ 	"tags.cncf.io/container-device-interface/specs-go"
+@@ -51,6 +52,18 @@ func (t containerRootTransformer) Transform(spec *specs.Spec) error {
+ }
+ 
+ func (t containerRootTransformer) applyToEdits(edits *specs.ContainerEdits) error {
++	for i, env := range edits.Env {
++		value, ok := strings.CutPrefix(env, "NVIDIA_CTK_LIBCUDA_DIR=")
++		if !ok {
++			continue
++		}
++		dirs := filepath.SplitList(value)
++		for j, dir := range dirs {
++			dirs[j] = t.transformPath(dir)
++		}
++		edits.Env[i] = "NVIDIA_CTK_LIBCUDA_DIR=" + strings.Join(dirs, string(filepath.ListSeparator))
++	}
++
+ 	for i, dn := range edits.DeviceNodes {
+ 		edits.DeviceNodes[i] = t.transformDeviceNode(dn)
+ 	}
+diff --git a/pkg/nvcdi/transform/root/container-root_test.go b/pkg/nvcdi/transform/root/container-root_test.go
+index 1a420cf..a0a5c62 100644
+--- a/pkg/nvcdi/transform/root/container-root_test.go
++++ b/pkg/nvcdi/transform/root/container-root_test.go
+@@ -340,3 +340,35 @@ func TestContainerRootTransformer(t *testing.T) {
+ 		})
+ 	}
+ }
++
++func TestContainerRootLibraryMetadata(t *testing.T) {
++	const sysroot = "/x86_64-bottlerocket-linux-gnu/sys-root"
++	driverDir := sysroot + "/usr/lib/nvidia/current/lib64"
++	containerDir := "/usr/lib/nvidia/current/lib64"
++	for _, device := range []bool{false, true} {
++		spec := &specs.Spec{}
++		edits := &spec.ContainerEdits
++		if device {
++			spec.Devices = []specs.Device{{Name: "gpu"}}
++			edits = &spec.Devices[0].ContainerEdits
++		}
++		edits.Env = []string{
++			"NVIDIA_CTK_LIBCUDA_DIR=" + driverDir + ":/usr/lib/other:" + sysroot + "/usr/lib32",
++			"OTHER_PATH=" + driverDir,
++			"NVIDIA_CTK_LIBCUDA_DIR_EXTRA=" + driverDir,
++		}
++		edits.Mounts = []*specs.Mount{{HostPath: driverDir + "/libcuda.so.580.159.03", ContainerPath: driverDir + "/libcuda.so.580.159.03"}}
++		edits.Hooks = []*specs.Hook{{HookName: "createContainer", Path: sysroot + "/usr/bin/nvidia-cdi-hook", Args: []string{"nvidia-cdi-hook", "update-ldcache", "--folder", driverDir}}}
++		err := New(WithRoot(sysroot), WithTargetRoot("/"), WithRelativeTo("container")).Transform(spec)
++		require.NoError(t, err)
++		require.Equal(t, []string{
++			"NVIDIA_CTK_LIBCUDA_DIR=" + containerDir + ":/usr/lib/other:/usr/lib32",
++			"OTHER_PATH=" + driverDir,
++			"NVIDIA_CTK_LIBCUDA_DIR_EXTRA=" + driverDir,
++		}, edits.Env)
++		require.Equal(t, driverDir+"/libcuda.so.580.159.03", edits.Mounts[0].HostPath)
++		require.Equal(t, containerDir+"/libcuda.so.580.159.03", edits.Mounts[0].ContainerPath)
++		require.Equal(t, sysroot+"/usr/bin/nvidia-cdi-hook", edits.Hooks[0].Path)
++		require.Equal(t, containerDir, edits.Hooks[0].Args[3])
++	}
++}
+-- 
+2.56.1
+

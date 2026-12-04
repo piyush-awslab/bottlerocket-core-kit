@@ -2,7 +2,7 @@
 %global gorepo k8s-device-plugin
 %global goimport %{goproject}/%{gorepo}
 
-%global gover 0.19.3
+%global gover 0.20.2
 %global rpmver %{gover}
 
 Name: %{_cross_os}nvidia-k8s-device-plugin
@@ -31,6 +31,9 @@ Patch1001: 1001-Ensure-that-generated-CDI-specs-do-not-contain-enabl.patch
 Patch1002: 1002-Enable-library-path-compatibility-symlinks.patch
 Patch1003: 1003-vendor-add-CreateLibSymlinksHook.patch
 Patch1004: 1004-Normalize-container-paths-in-generated-CDI-specifica.patch
+Patch1005: 1005-transform-libcuda-directory-metadata.patch
+Patch1006: 1006-Revert-Add-void-volume-mount-device-in-CDI-spec.patch
+Patch1007: 1007-Ignore-volume-mounts-if-void-device-requested.patch
 
 BuildRequires: %{_cross_os}glibc-devel
 
@@ -46,7 +49,7 @@ BuildRequires: %{_cross_os}glibc-devel
 # We don't set `-Wl,-z,now`, because the binary uses lazy loading
 # to load the NVIDIA libraries in the host
 export CGO_LDFLAGS="-Wl,-z,relro -Wl,--export-dynamic"
-export GOLDFLAGS="-compressdwarf=false -linkmode=external -extldflags '${CGO_LDFLAGS}'"
+export GOLDFLAGS="-compressdwarf=false -linkmode=external -extldflags '${CGO_LDFLAGS}' -X %{goimport}/internal/info.version=%{gover}"
 
 go build -ldflags="${GOLDFLAGS}" -o nvidia-device-plugin ./cmd/nvidia-device-plugin/
 go build -ldflags="${GOLDFLAGS}" -o mps-control-daemon ./cmd/mps-control-daemon/
@@ -62,8 +65,6 @@ install -p -m 0644 %{S:5} %{buildroot}%{_cross_unitdir}
 install -d %{buildroot}%{_cross_unitdir}/nvidia-k8s-device-plugin.service.d
 install -d %{buildroot}%{_cross_unitdir}/nvidia-mps-control-daemon.service.d
 install -D -m 0644 %{S:2} %{buildroot}%{_cross_templatedir}/nvidia-k8s-device-plugin-conf
-# The plugin discovers the driver under / and reports library paths to a
-# container as /usr/lib/<library>. __PREFIX__ is the host root to strip.
 sed -e 's|__PREFIX__|%{_cross_rootdir}|g' %{S:3} > nvidia-k8s-device-plugin-exec-start-conf
 install -D -m 0644 nvidia-k8s-device-plugin-exec-start-conf %{buildroot}%{_cross_templatedir}/nvidia-k8s-device-plugin-exec-start-conf
 sed -e 's|__PREFIX__|%{_cross_rootdir}|g' %{S:7} > nvidia-k8s-device-plugin-exec-start-conf-compat

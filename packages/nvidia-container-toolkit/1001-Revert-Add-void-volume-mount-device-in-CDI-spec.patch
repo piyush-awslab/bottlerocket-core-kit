@@ -1,0 +1,328 @@
+From dda89d8c356c334c9ee1867d57dd2a2abee4ba2f Mon Sep 17 00:00:00 2001
+From: Christopher Desiniotis <cdesiniotis@nvidia.com>
+Date: Sun, 22 Nov 2026 13:27:28 -0800
+Subject: [PATCH] Revert "Add 'void' volume-mount device in CDI spec"
+
+This reverts commit 78f297067e4403ee5ba209c0931e723531f9b08b.
+
+Signed-off-by: Christopher Desiniotis <cdesiniotis@nvidia.com>
+(cherry picked from commit 03730e36ee210a957db69f9aba8f3f79cbc82852)
+
+Backport to v1.20.2. Remove the same void bind expectation from the
+disableHooksAll generator fixture, whose context differs on this branch.
+
+Source: https://github.com/NVIDIA/nvidia-container-toolkit/pull/2236
+---
+ .../toolkit/toolkit_test.go                   |  7 ----
+ cmd/nvidia-ctk/cdi/generate/generate_test.go  | 35 -------------------
+ internal/config/image/cuda_image.go           |  5 ---
+ internal/config/image/cuda_image_test.go      | 19 ----------
+ internal/modifier/csv_test.go                 |  1 -
+ pkg/nvcdi/lib-imex_test.go                    |  8 -----
+ pkg/nvcdi/lib_test.go                         | 16 +--------
+ pkg/nvcdi/wrapper.go                          | 11 ------
+ 8 files changed, 1 insertion(+), 101 deletions(-)
+
+diff --git a/cmd/nvidia-ctk-installer/toolkit/toolkit_test.go b/cmd/nvidia-ctk-installer/toolkit/toolkit_test.go
+index e138ab6..6af955c 100644
+--- a/cmd/nvidia-ctk-installer/toolkit/toolkit_test.go
++++ b/cmd/nvidia-ctk-installer/toolkit/toolkit_test.go
+@@ -137,13 +137,6 @@ containerEdits:
+             - nodev
+             - rbind
+             - rprivate
+-        - hostPath: /dev/null
+-          containerPath: /var/run/nvidia-container-devices/void
+-          options:
+-            - ro
+-            - nosuid
+-            - nodev
+-            - bind
+ `,
+ 		},
+ 	}
+diff --git a/cmd/nvidia-ctk/cdi/generate/generate_test.go b/cmd/nvidia-ctk/cdi/generate/generate_test.go
+index 451d798..6cac036 100644
+--- a/cmd/nvidia-ctk/cdi/generate/generate_test.go
++++ b/cmd/nvidia-ctk/cdi/generate/generate_test.go
+@@ -194,13 +194,6 @@ containerEdits:
+             - nodev
+             - rbind
+             - rprivate
+-        - hostPath: /dev/null
+-          containerPath: /var/run/nvidia-container-devices/void
+-          options:
+-            - ro
+-            - nosuid
+-            - nodev
+-            - bind
+ `,
+ 		},
+ 		{
+@@ -319,13 +312,6 @@ containerEdits:
+             - nodev
+             - rbind
+             - rprivate
+-        - hostPath: /dev/null
+-          containerPath: /var/run/nvidia-container-devices/void
+-          options:
+-            - ro
+-            - nosuid
+-            - nodev
+-            - bind
+ `,
+ 		},
+ 		{
+@@ -433,13 +419,6 @@ containerEdits:
+             - nodev
+             - rbind
+             - rprivate
+-        - hostPath: /dev/null
+-          containerPath: /var/run/nvidia-container-devices/void
+-          options:
+-            - ro
+-            - nosuid
+-            - nodev
+-            - bind
+ `,
+ 		},
+ 		{
+@@ -499,13 +478,6 @@ containerEdits:
+             - nodev
+             - rbind
+             - rprivate
+-        - hostPath: /dev/null
+-          containerPath: /var/run/nvidia-container-devices/void
+-          options:
+-            - ro
+-            - nosuid
+-            - nodev
+-            - bind
+ `,
+ 		},
+ 		{
+@@ -591,13 +563,6 @@ containerEdits:
+             - nodev
+             - rbind
+             - rprivate
+-        - hostPath: /dev/null
+-          containerPath: /var/run/nvidia-container-devices/void
+-          options:
+-            - ro
+-            - nosuid
+-            - nodev
+-            - bind
+ `,
+ 		},
+ 	}
+diff --git a/internal/config/image/cuda_image.go b/internal/config/image/cuda_image.go
+index 5272eac..a08968f 100644
+--- a/internal/config/image/cuda_image.go
++++ b/internal/config/image/cuda_image.go
+@@ -35,8 +35,6 @@ const (
+ 
+ 	volumeMountDevicePrefixCDI  = "cdi/"
+ 	volumeMountDevicePrefixImex = "imex/"
+-
+-	volumeMountDeviceVoid = "void"
+ )
+ 
+ // CUDA represents a CUDA image that can be used for GPU computing. This wraps
+@@ -333,13 +331,10 @@ func (i CUDA) visibleDevicesFromEnvVar() []string {
+ }
+ 
+ // visibleDevicesFromMounts returns the set of visible devices requested as mounts.
+-// If the void device is requested, no devices are returned.
+ func (i CUDA) visibleDevicesFromMounts() []string {
+ 	var devices []string
+ 	for _, device := range i.requestsFromMounts() {
+ 		switch {
+-		case device == volumeMountDeviceVoid:
+-			return nil
+ 		case strings.HasPrefix(device, volumeMountDevicePrefixImex):
+ 			continue
+ 		case strings.HasPrefix(device, volumeMountDevicePrefixCDI):
+diff --git a/internal/config/image/cuda_image_test.go b/internal/config/image/cuda_image_test.go
+index 8ee6d2f..5133cc3 100644
+--- a/internal/config/image/cuda_image_test.go
++++ b/internal/config/image/cuda_image_test.go
+@@ -496,11 +496,6 @@ func TestGetVisibleDevicesFromMounts(t *testing.T) {
+ 			mounts:          makeTestMounts("GPU0", "imex/0", "GPU1"),
+ 			expectedDevices: []string{"GPU0", "GPU1"},
+ 		},
+-		{
+-			description:     "void device results in no devices",
+-			mounts:          makeTestMounts("GPU0", "void", "GPU1"),
+-			expectedDevices: nil,
+-		},
+ 	}
+ 	for _, tc := range tests {
+ 		t.Run(tc.description, func(t *testing.T) {
+@@ -604,20 +599,6 @@ func TestVisibleDevices(t *testing.T) {
+ 			acceptMounts:       false,
+ 			expectedDevices:    nil,
+ 		},
+-		{
+-			description:     "Void mount device",
+-			mountDevices:    makeTestMounts("GPU0", "GPU1", "void"),
+-			acceptMounts:    true,
+-			expectedDevices: nil,
+-		},
+-		{
+-			description:        "Void mount device, unprivileged, accept unprivileged",
+-			mountDevices:       makeTestMounts("GPU0", "GPU1", "void"),
+-			envvarDevices:      "all",
+-			acceptUnprivileged: true,
+-			acceptMounts:       true,
+-			expectedDevices:    []string{"all"},
+-		},
+ 		// New test cases for visibleEnvVars functionality
+ 		{
+ 			description:                   "preferred env var set and present in env, privileged",
+diff --git a/internal/modifier/csv_test.go b/internal/modifier/csv_test.go
+index 5b009b1..994ceb6 100644
+--- a/internal/modifier/csv_test.go
++++ b/internal/modifier/csv_test.go
+@@ -72,7 +72,6 @@ func TestNewCSVModifier(t *testing.T) {
+ 					Env: []string{"NVIDIA_VISIBLE_DEVICES=void"},
+ 				},
+ 				Mounts: []specs.Mount{
+-					{Source: "/dev/null", Destination: "/var/run/nvidia-container-devices/void", Options: []string{"ro", "nosuid", "nodev", "bind"}},
+ 					{Source: "/usr/lib/aarch64-linux-gnu/nvidia/libcuda.so.1.1", Destination: "/usr/lib/aarch64-linux-gnu/nvidia/libcuda.so.1.1", Options: []string{"ro", "nosuid", "nodev", "rbind", "rprivate"}},
+ 					{Source: "/usr/lib/aarch64-linux-gnu/nvidia/libnvidia-ml.so.1", Destination: "/usr/lib/aarch64-linux-gnu/nvidia/libnvidia-ml.so.1", Options: []string{"ro", "nosuid", "nodev", "rbind", "rprivate"}},
+ 				},
+diff --git a/pkg/nvcdi/lib-imex_test.go b/pkg/nvcdi/lib-imex_test.go
+index 0cdf3f2..aebe717 100644
+--- a/pkg/nvcdi/lib-imex_test.go
++++ b/pkg/nvcdi/lib-imex_test.go
+@@ -60,14 +60,6 @@ devices:
+ containerEdits:
+     env:
+         - NVIDIA_VISIBLE_DEVICES=void
+-    mounts:
+-        - hostPath: /dev/null
+-          containerPath: /var/run/nvidia-container-devices/void
+-          options:
+-            - ro
+-            - nosuid
+-            - nodev
+-            - bind
+ `
+ 	expectedSpec = strings.ReplaceAll(expectedSpec, "{{ .hostRoot }}", hostRoot)
+ 
+diff --git a/pkg/nvcdi/lib_test.go b/pkg/nvcdi/lib_test.go
+index e08163f..69d711b 100644
+--- a/pkg/nvcdi/lib_test.go
++++ b/pkg/nvcdi/lib_test.go
+@@ -39,12 +39,6 @@ func TestNew(t *testing.T) {
+ 
+ 	lookupRoot := filepath.Join(moduleRoot, "testdata", "lookup")
+ 
+-	voidMount := &specs.Mount{
+-		HostPath:      "/dev/null",
+-		ContainerPath: "/var/run/nvidia-container-devices/void",
+-		Options:       []string{"ro", "nosuid", "nodev", "bind"},
+-	}
+-
+ 	testCases := []struct {
+ 		description       string
+ 		mode              string
+@@ -88,7 +82,6 @@ func TestNew(t *testing.T) {
+ 					Env: []string{
+ 						"NVIDIA_VISIBLE_DEVICES=void",
+ 					},
+-					Mounts: []*specs.Mount{voidMount},
+ 				},
+ 			},
+ 		},
+@@ -117,7 +110,6 @@ func TestNew(t *testing.T) {
+ 					Env: []string{
+ 						"NVIDIA_VISIBLE_DEVICES=void",
+ 					},
+-					Mounts: []*specs.Mount{voidMount},
+ 				},
+ 			},
+ 		},
+@@ -145,7 +137,6 @@ func TestNew(t *testing.T) {
+ 					Env: []string{
+ 						"NVIDIA_VISIBLE_DEVICES=void",
+ 					},
+-					Mounts: []*specs.Mount{voidMount},
+ 				},
+ 			},
+ 		},
+@@ -171,7 +162,6 @@ func TestNew(t *testing.T) {
+ 					Env: []string{
+ 						"NVIDIA_VISIBLE_DEVICES=void",
+ 					},
+-					Mounts: []*specs.Mount{voidMount},
+ 				},
+ 			},
+ 		},
+@@ -205,7 +195,6 @@ func TestNew(t *testing.T) {
+ 					Mounts: []*specs.Mount{
+ 						{ContainerPath: "/lib/x86_64-linux-gnu/libcuda.so.999.88.77", HostPath: "/lib/x86_64-linux-gnu/libcuda.so.999.88.77", Options: []string{"ro", "nosuid", "nodev", "rbind", "rprivate"}},
+ 						{ContainerPath: "/lib/x86_64-linux-gnu/vdpau/libvdpau_nvidia.so.999.88.77", HostPath: "/lib/x86_64-linux-gnu/vdpau/libvdpau_nvidia.so.999.88.77", Options: []string{"ro", "nosuid", "nodev", "rbind", "rprivate"}},
+-						voidMount,
+ 					},
+ 					Hooks: []*specs.Hook{
+ 						{
+@@ -261,7 +250,6 @@ func TestNew(t *testing.T) {
+ 					Mounts: []*specs.Mount{
+ 						{ContainerPath: "/lib/x86_64-linux-gnu/libcuda.so.999.88.77", HostPath: "/lib/x86_64-linux-gnu/libcuda.so.999.88.77", Options: []string{"ro", "nosuid", "nodev", "rbind", "rprivate"}},
+ 						{ContainerPath: "/lib/x86_64-linux-gnu/vdpau/libvdpau_nvidia.so.999.88.77", HostPath: "/lib/x86_64-linux-gnu/vdpau/libvdpau_nvidia.so.999.88.77", Options: []string{"ro", "nosuid", "nodev", "rbind", "rprivate"}},
+-						voidMount,
+ 					},
+ 					Hooks: []*specs.Hook{
+ 						{
+@@ -329,8 +317,7 @@ func TestNew(t *testing.T) {
+ 					},
+ 				},
+ 				ContainerEdits: specs.ContainerEdits{
+-					Env:    []string{"NVIDIA_VISIBLE_DEVICES=void"},
+-					Mounts: []*specs.Mount{voidMount},
++					Env: []string{"NVIDIA_VISIBLE_DEVICES=void"},
+ 				},
+ 			},
+ 		},
+@@ -360,7 +347,6 @@ func TestNew(t *testing.T) {
+ 				ContainerEdits: specs.ContainerEdits{
+ 					Env: []string{"NVIDIA_VISIBLE_DEVICES=void"},
+ 					Mounts: []*specs.Mount{
+-						voidMount,
+ 						{HostPath: "/usr/lib/aarch64-linux-gnu/nvidia/libcuda.so.1.1", ContainerPath: "/usr/lib/aarch64-linux-gnu/nvidia/libcuda.so.1.1", Options: []string{"ro", "nosuid", "nodev", "rbind", "rprivate"}},
+ 						{HostPath: "/usr/lib/aarch64-linux-gnu/nvidia/libnvidia-ml.so.1", ContainerPath: "/usr/lib/aarch64-linux-gnu/nvidia/libnvidia-ml.so.1", Options: []string{"ro", "nosuid", "nodev", "rbind", "rprivate"}},
+ 					},
+diff --git a/pkg/nvcdi/wrapper.go b/pkg/nvcdi/wrapper.go
+index 0698cc7..9d45207 100644
+--- a/pkg/nvcdi/wrapper.go
++++ b/pkg/nvcdi/wrapper.go
+@@ -18,7 +18,6 @@ package nvcdi
+ 
+ import (
+ 	"fmt"
+-	"path/filepath"
+ 
+ 	"tags.cncf.io/container-device-interface/pkg/cdi"
+ 	"tags.cncf.io/container-device-interface/specs-go"
+@@ -97,17 +96,7 @@ func (m *wrapper) GetCommonEdits() (*cdi.ContainerEdits, error) {
+ 	if err != nil {
+ 		return nil, err
+ 	}
+-	// Configure NVIDIA_VISIBLE_DEVICES=void to prevent duplicate device
+-	// injection from NVIDIA Container Runtime.
+ 	edits.Env = append(edits.Env, image.EnvVarNvidiaVisibleDevices+"=void")
+-	// Configure a void volume mount device to prevent duplicate device
+-	// injection from NVIDIA Container Runtime when the 'volume-mounts'
+-	// device strategy is enabled.
+-	edits.Mounts = append(edits.Mounts, &specs.Mount{
+-		HostPath:      "/dev/null",
+-		ContainerPath: filepath.Join(image.DeviceListAsVolumeMountsRoot, "void"),
+-		Options:       []string{"ro", "nosuid", "nodev", "bind"},
+-	})
+ 
+ 	return edits, nil
+ }
+-- 
+2.56.1
+
