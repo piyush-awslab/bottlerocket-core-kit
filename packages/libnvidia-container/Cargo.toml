@@ -11,10 +11,9 @@ path = "../packages.rs"
 [package.metadata.build-package]
 releases-url = "https://github.com/NVIDIA/libnvidia-container/releases"
 
-# Should match the version of the nvidia-container-toolkit package
 [[package.metadata.build-package.external-files]]
-url = "https://github.com/NVIDIA/libnvidia-container/archive/v1.19.1/libnvidia-container-1.19.1.tar.gz"
-sha512 = "06ef0fe55746fa7ff9c9a20212cd03eae20a2e60230fdbf8453690c5087bab27458153c0c6a6182d5a05aeafd7c6a7cfc561f72c0c1a5b96f132dac21ada8bda"
+url = "https://github.com/NVIDIA/libnvidia-container/archive/v1.20.2/libnvidia-container-1.20.2.tar.gz"
+sha512 = "7b07c032c359981a0f433f05f4bc1bb06feadff0de0a159da0bc53e8a656da571b53b76821b4c2d1c4edfe10ade52707f9a93a9db00c9010d52f17b561d94334"
 
 # Check https://github.com/NVIDIA/libnvidia-container/blob/<LIBNVIDIA_VERSION>/mk/nvidia-modprobe.mk to determine which modprobe version it builds
 [[package.metadata.build-package.external-files]]

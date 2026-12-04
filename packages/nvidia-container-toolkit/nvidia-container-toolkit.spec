@@ -2,7 +2,7 @@
 %global gorepo nvidia-container-toolkit
 %global goimport %{goproject}/%{gorepo}
 
-%global gover 1.19.1
+%global gover 1.20.2
 %global rpmver %{gover}
 
 Name: %{_cross_os}nvidia-container-toolkit
@@ -30,6 +30,9 @@ Source7: generate-cdi-specs.service
 Source8: generate-cdi-specs-exec-start-conf-compat
 Patch0001: 0001-discover-reduce-missing-resource-warnings-to-debug-l.patch
 Patch0002: 0002-add-additional-symlinks-flag.patch
+Patch0003: 0003-transform-libcuda-directory-metadata.patch
+Patch1001: 1001-Revert-Add-void-volume-mount-device-in-CDI-spec.patch
+Patch1002: 1002-Ignore-volume-mounts-if-void-device-requested.patch
 
 BuildRequires: %{_cross_os}glibc-devel
 Requires: %{_cross_os}libnvidia-container
@@ -65,7 +68,7 @@ Conflicts: %{name}-ecs
 # We don't set `-Wl,-z,now`, because the binary uses lazy loading
 # to load the NVIDIA libraries in the host
 export CGO_LDFLAGS="-Wl,-z,relro -Wl,--export-dynamic"
-export GOLDFLAGS="-compressdwarf=false -linkmode=external -extldflags '${CGO_LDFLAGS}'"
+export GOLDFLAGS="-compressdwarf=false -linkmode=external -extldflags '${CGO_LDFLAGS}' -X %{goimport}/internal/info.version=%{gover}"
 
 go build -ldflags="${GOLDFLAGS}" -o nvidia-container-runtime-hook ./cmd/nvidia-container-runtime-hook
 go build -ldflags="${GOLDFLAGS}" -o nvidia-ctk ./cmd/nvidia-ctk

@@ -1,0 +1,90 @@
+From 041a7b73a2e5bf63b3da2b8c89d481aa14dcd7be Mon Sep 17 00:00:00 2001
+From: Christopher Desiniotis <cdesiniotis@nvidia.com>
+Date: Sun, 22 Nov 2026 13:48:46 -0800
+Subject: [PATCH] Ignore volume mounts if void device requested through envvar
+
+Signed-off-by: Christopher Desiniotis <cdesiniotis@nvidia.com>
+(cherry picked from commit cbe4f6849538e91034b9e94c851cd45569c10a7c)
+
+Drop two redundant source comments for the local backport.
+
+Source: https://github.com/NVIDIA/nvidia-container-toolkit/pull/2236
+---
+ internal/config/image/cuda_image.go      | 19 +++++++++++++++++--
+ internal/config/image/cuda_image_test.go | 23 +++++++++++++++++++++++
+ 2 files changed, 40 insertions(+), 2 deletions(-)
+
+diff --git a/internal/config/image/cuda_image.go b/internal/config/image/cuda_image.go
+index a08968f..aa18849 100644
+--- a/internal/config/image/cuda_image.go
++++ b/internal/config/image/cuda_image.go
+@@ -260,8 +260,11 @@ func (i CUDA) VisibleDevices() []string {
+ 		return annotationDeviceRequests
+ 	}
+ 
+-	// If enabled, try and get the device list from volume mounts first
+-	if i.acceptDeviceListAsVolumeMounts {
++	// An explicit request for the void device means that no devices
++	// should be injected, including those requested through volume mounts.
++	// This is relied upon by generated CDI specs, which set
++	// NVIDIA_VISIBLE_DEVICES=void to avoid duplicate device injection.
++	if i.acceptDeviceListAsVolumeMounts && !i.voidRequestedByEnvVar() {
+ 		volumeMountDeviceRequests := i.visibleDevicesFromMounts()
+ 		if len(volumeMountDeviceRequests) > 0 {
+ 			return volumeMountDeviceRequests
+@@ -330,6 +333,18 @@ func (i CUDA) visibleDevicesFromEnvVar() []string {
+ 	return i.devicesFromEnvvars(envVars...)
+ }
+ 
++func (i CUDA) voidRequestedByEnvVar() bool {
++	for _, envVar := range i.visibleEnvVars() {
++		for d := range strings.SplitSeq(i.env[envVar], ",") {
++			d = strings.TrimSpace(d)
++			if d == "void" || d == "none" {
++				return true
++			}
++		}
++	}
++	return false
++}
++
+ // visibleDevicesFromMounts returns the set of visible devices requested as mounts.
+ func (i CUDA) visibleDevicesFromMounts() []string {
+ 	var devices []string
+diff --git a/internal/config/image/cuda_image_test.go b/internal/config/image/cuda_image_test.go
+index 5133cc3..c8433d4 100644
+--- a/internal/config/image/cuda_image_test.go
++++ b/internal/config/image/cuda_image_test.go
+@@ -599,6 +599,29 @@ func TestVisibleDevices(t *testing.T) {
+ 			acceptMounts:       false,
+ 			expectedDevices:    nil,
+ 		},
++		{
++			description:     "Void envvar overrides mount devices, unprivileged",
++			mountDevices:    makeTestMounts("GPU0", "GPU1"),
++			envvarDevices:   "void",
++			acceptMounts:    true,
++			expectedDevices: nil,
++		},
++		{
++			description:        "Void envvar overrides mount devices, privileged",
++			mountDevices:       makeTestMounts("GPU0", "GPU1"),
++			envvarDevices:      "void",
++			privileged:         true,
++			acceptUnprivileged: true,
++			acceptMounts:       true,
++			expectedDevices:    nil,
++		},
++		{
++			description:     "Void envvar ignored when mounts not accepted",
++			mountDevices:    makeTestMounts("GPU0", "GPU1"),
++			envvarDevices:   "void",
++			acceptMounts:    false,
++			expectedDevices: nil,
++		},
+ 		// New test cases for visibleEnvVars functionality
+ 		{
+ 			description:                   "preferred env var set and present in env, privileged",
+-- 
+2.56.1
+
