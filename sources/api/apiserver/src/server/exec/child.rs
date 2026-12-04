@@ -106,6 +106,7 @@ impl ChildHandles {
             command.arg("--tty");
         }
         // Pass the target container (task) and the requested command.
+        command.arg("--");
         command.arg(init.target);
         command.args(init.command);
 
