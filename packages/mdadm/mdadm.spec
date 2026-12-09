@@ -6,6 +6,7 @@ License: GPL-2.0-only
 URL: https://github.com/md-raid-utilities/mdadm/releases
 Source0: https://github.com/md-raid-utilities/mdadm/archive/mdadm-%{version}/mdadm-%{version}.tar.gz
 Source100: mdadm-tmpfiles.conf
+Source101: mdadm-shutdown.c
 Patch0001: 0001-report-monitor-output-to-syslog.patch
 
 BuildRequires: %{_cross_os}glibc-devel
@@ -26,6 +27,7 @@ CXFLAGS="%{_cross_cflags} -DNO_COROSYNC -DNO_DLM" \
 %build
 %set_env
 make LDFLAGS="%{_cross_ldflags}"
+${CC} %{_cross_cflags} %{_cross_ldflags} -o mdadm.shutdown %{S:101}
 
 %install
 %set_env
@@ -35,6 +37,7 @@ make install-systemd DESTDIR= SYSTEMD_DIR=%{buildroot}%{_cross_unitdir}
 
 install -d %{buildroot}%{_cross_tmpfilesdir}
 install -p -m 0644 %{S:100} %{buildroot}%{_cross_tmpfilesdir}/mdadm.conf
+install -p -m 0755 mdadm.shutdown %{buildroot}%{_cross_unitdir}-shutdown/mdadm.shutdown
 
 %files
 %license COPYING
