@@ -10,7 +10,7 @@
 %global gorepo kubernetes
 %global goimport %{goproject}/%{gorepo}
 
-%global releasever 5
+%global releasever 6
 %global gover 1.37.1
 %global rpmver %{gover}
 
