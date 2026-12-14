@@ -1,0 +1,20 @@
+{
+  "argv": [
+    "aws",
+    "eks",
+    "describe-access-entry",
+    "--cluster-name",
+    "construct-warm-1-33",
+    "--principal-arn",
+    "arn:aws:iam::858688938258:role/piyush-br-admin",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json"
+  ],
+  "started_at": "2026-12-14T21:00:54Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-14T21:00:55Z",
+  "stdout_sha256": "d7a5f5ea076a828ce6df8523e513a5b81fc182f9b38977b50f0a11fc08eb22f8",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

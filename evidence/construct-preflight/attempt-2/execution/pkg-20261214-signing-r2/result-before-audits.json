@@ -1,0 +1,34 @@
+{
+  "run_id": "pkg-20261214-signing-r2",
+  "run_directory": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/signing/runs/pkg-20261214-signing-r2",
+  "run_exit": 0,
+  "artifacts_sha256": "4aaf07cedd6dbad976d0be81058d8d2e15a9541e610bf1d4af4d61a1e2042481",
+  "verdict": "PASS",
+  "evidence_sha256": "06775c18ae88db9077e232ef1ec1ae5cfe65b998305b3b0e2ad7da1090d1b7cf",
+  "audits": {},
+  "reasons": [
+    "version: aws-iam-authenticator expected 0.7.25 observed 0.7.25",
+    "version: aws-signing-helper expected 1.8.7 observed 1.8.7"
+  ],
+  "target": {
+    "ami_id": "ami-0930930b38801c9b0",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "i-0f6d119820e79303d",
+        "kind": "Instance"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "i-0f6d119820e79303d",
+        "kind": "Instance"
+      }
+    ]
+  }
+}

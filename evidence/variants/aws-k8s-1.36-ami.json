@@ -1,0 +1,26 @@
+{
+  "command": [
+    "cargo",
+    "make",
+    "-e",
+    "BUILDSYS_VARIANT=aws-k8s-1.36",
+    "-e",
+    "BUILDSYS_ARCH=x86_64",
+    "-e",
+    "BUILDSYS_VERSION_BUILD=pkgupdates20261214",
+    "-e",
+    "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+    "-e",
+    "PUBLISH_REGIONS=us-west-2",
+    "-e",
+    "NO_PROGRESS=true",
+    "-e",
+    "PUBLISH_AMI_NAME=bottlerocket-aws-k8s-1.36-pkgupdates20261214-340c66df17f83896949b91f86d24d3850e3881549faa26b76dcc02c56d76084e",
+    "ami"
+  ],
+  "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.36",
+  "started": "2026-12-14T20:51:46.556341+00:00",
+  "finished": "2026-12-14T20:52:03.562191+00:00",
+  "exit_status": 0,
+  "log": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/variants/aws-k8s-1.36-ami.log"
+}

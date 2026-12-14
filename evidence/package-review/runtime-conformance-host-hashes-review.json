@@ -1,0 +1,246 @@
+{
+  "recorded_at": "2026-12-14T21:31:28.933932+00:00",
+  "scope": "Raw native events verify four expected binary hashes on primary n1 in all six conformance lanes. Final projected evidence, SSM receipt binding and cleanup review follow separately.",
+  "records": [
+    {
+      "minor": "1.32",
+      "run_id": "pkg-20261214-1-32-conformance-r2",
+      "check_id": "C033",
+      "node_id": "n1",
+      "context": "host",
+      "binary": "/usr/bin/kubelet",
+      "sha256": "bf6ebee436d275ab9f8a71b6e9c3ac2e2a59fdca6a3b1b982272668f1e4aba96",
+      "ended_at": "2026-12-14T21:27:17Z"
+    },
+    {
+      "minor": "1.32",
+      "run_id": "pkg-20261214-1-32-conformance-r2",
+      "check_id": "C034",
+      "node_id": "n1",
+      "context": "host",
+      "binary": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+      "sha256": "2b0bc3565bff9adb4172a438ce683c7ce8dd443acbfad1888d6c5a19b371741d",
+      "ended_at": "2026-12-14T21:27:25Z"
+    },
+    {
+      "minor": "1.32",
+      "run_id": "pkg-20261214-1-32-conformance-r2",
+      "check_id": "C035",
+      "node_id": "n1",
+      "context": "host",
+      "binary": "/usr/bin/aws_signing_helper",
+      "sha256": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+      "ended_at": "2026-12-14T21:27:33Z"
+    },
+    {
+      "minor": "1.32",
+      "run_id": "pkg-20261214-1-32-conformance-r2",
+      "check_id": "C036",
+      "node_id": "n1",
+      "context": "host",
+      "binary": "/usr/bin/aws-iam-authenticator",
+      "sha256": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b",
+      "ended_at": "2026-12-14T21:27:42Z"
+    },
+    {
+      "minor": "1.33",
+      "run_id": "pkg-20261214-1-33-conformance-r2",
+      "check_id": "C033",
+      "node_id": "n1",
+      "context": "host",
+      "binary": "/usr/bin/kubelet",
+      "sha256": "366d96ba9902fb5ab610f06ee05876d86c90cc58bd05c265f87f1855a0d087f3",
+      "ended_at": "2026-12-14T21:28:21Z"
+    },
+    {
+      "minor": "1.33",
+      "run_id": "pkg-20261214-1-33-conformance-r2",
+      "check_id": "C034",
+      "node_id": "n1",
+      "context": "host",
+      "binary": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+      "sha256": "6de93557feeea0a8bee8e46e69f2e00ab6ebb27ce598b16dcbc98e84c3b8d79a",
+      "ended_at": "2026-12-14T21:28:29Z"
+    },
+    {
+      "minor": "1.33",
+      "run_id": "pkg-20261214-1-33-conformance-r2",
+      "check_id": "C035",
+      "node_id": "n1",
+      "context": "host",
+      "binary": "/usr/bin/aws_signing_helper",
+      "sha256": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+      "ended_at": "2026-12-14T21:28:38Z"
+    },
+    {
+      "minor": "1.33",
+      "run_id": "pkg-20261214-1-33-conformance-r2",
+      "check_id": "C036",
+      "node_id": "n1",
+      "context": "host",
+      "binary": "/usr/bin/aws-iam-authenticator",
+      "sha256": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b",
+      "ended_at": "2026-12-14T21:28:45Z"
+    },
+    {
+      "minor": "1.34",
+      "run_id": "pkg-20261214-1-34-conformance-r2",
+      "check_id": "C032",
+      "node_id": "n1",
+      "context": "host",
+      "binary": "/usr/bin/kubelet",
+      "sha256": "5846b768d4330b3b73f96ab2383239b5b3629f9c6bb2aac7c0d15c8962ea6502",
+      "ended_at": "2026-12-14T21:25:18Z"
+    },
+    {
+      "minor": "1.34",
+      "run_id": "pkg-20261214-1-34-conformance-r2",
+      "check_id": "C033",
+      "node_id": "n1",
+      "context": "host",
+      "binary": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+      "sha256": "487a992ddf07574fb95818a1a7d28c8db2c82a558e1875f3084eb0593b7ffc74",
+      "ended_at": "2026-12-14T21:25:26Z"
+    },
+    {
+      "minor": "1.34",
+      "run_id": "pkg-20261214-1-34-conformance-r2",
+      "check_id": "C034",
+      "node_id": "n1",
+      "context": "host",
+      "binary": "/usr/bin/aws_signing_helper",
+      "sha256": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+      "ended_at": "2026-12-14T21:25:34Z"
+    },
+    {
+      "minor": "1.34",
+      "run_id": "pkg-20261214-1-34-conformance-r2",
+      "check_id": "C035",
+      "node_id": "n1",
+      "context": "host",
+      "binary": "/usr/bin/aws-iam-authenticator",
+      "sha256": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b",
+      "ended_at": "2026-12-14T21:25:43Z"
+    },
+    {
+      "minor": "1.35",
+      "run_id": "pkg-20261214-1-35-conformance-r2",
+      "check_id": "C033",
+      "node_id": "n1",
+      "context": "host",
+      "binary": "/usr/bin/kubelet",
+      "sha256": "4c4a5ac6d34a451ff9f831dea4e41b26015e74fb2d5ce5ed6915ff6e4b4cf926",
+      "ended_at": "2026-12-14T21:27:28Z"
+    },
+    {
+      "minor": "1.35",
+      "run_id": "pkg-20261214-1-35-conformance-r2",
+      "check_id": "C034",
+      "node_id": "n1",
+      "context": "host",
+      "binary": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+      "sha256": "b84507368481241af7cfab0ec679e9e19fdb0441f32b9cc91f6f1b3fda556eac",
+      "ended_at": "2026-12-14T21:27:37Z"
+    },
+    {
+      "minor": "1.35",
+      "run_id": "pkg-20261214-1-35-conformance-r2",
+      "check_id": "C035",
+      "node_id": "n1",
+      "context": "host",
+      "binary": "/usr/bin/aws_signing_helper",
+      "sha256": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+      "ended_at": "2026-12-14T21:27:46Z"
+    },
+    {
+      "minor": "1.35",
+      "run_id": "pkg-20261214-1-35-conformance-r2",
+      "check_id": "C036",
+      "node_id": "n1",
+      "context": "host",
+      "binary": "/usr/bin/aws-iam-authenticator",
+      "sha256": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b",
+      "ended_at": "2026-12-14T21:27:55Z"
+    },
+    {
+      "minor": "1.36",
+      "run_id": "pkg-20261214-1-36-conformance-r2",
+      "check_id": "C034",
+      "node_id": "n1",
+      "context": "host",
+      "binary": "/usr/bin/kubelet",
+      "sha256": "d94d7b2b66abc82058d2e8cb95f7a348e100a734035d31d5b842bfa1af2fa8c4",
+      "ended_at": "2026-12-14T21:28:19Z"
+    },
+    {
+      "minor": "1.36",
+      "run_id": "pkg-20261214-1-36-conformance-r2",
+      "check_id": "C035",
+      "node_id": "n1",
+      "context": "host",
+      "binary": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+      "sha256": "af88ba3d15d550c9a8b28b38bb318f375068932bdf872d64c18fbc171b11a4ab",
+      "ended_at": "2026-12-14T21:28:26Z"
+    },
+    {
+      "minor": "1.36",
+      "run_id": "pkg-20261214-1-36-conformance-r2",
+      "check_id": "C036",
+      "node_id": "n1",
+      "context": "host",
+      "binary": "/usr/bin/aws_signing_helper",
+      "sha256": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+      "ended_at": "2026-12-14T21:28:34Z"
+    },
+    {
+      "minor": "1.36",
+      "run_id": "pkg-20261214-1-36-conformance-r2",
+      "check_id": "C037",
+      "node_id": "n1",
+      "context": "host",
+      "binary": "/usr/bin/aws-iam-authenticator",
+      "sha256": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b",
+      "ended_at": "2026-12-14T21:28:43Z"
+    },
+    {
+      "minor": "1.37",
+      "run_id": "pkg-20261214-1-37-conformance-r2",
+      "check_id": "C035",
+      "node_id": "n1",
+      "context": "host",
+      "binary": "/usr/bin/kubelet",
+      "sha256": "c544626a373dd9053be64193bce0b2497f04ef14f1cba274a299b4fcb230d2e2",
+      "ended_at": "2026-12-14T21:29:25Z"
+    },
+    {
+      "minor": "1.37",
+      "run_id": "pkg-20261214-1-37-conformance-r2",
+      "check_id": "C036",
+      "node_id": "n1",
+      "context": "host",
+      "binary": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+      "sha256": "2216b00771078bf1fba368746eb510c1d462369817fb67a9775b7b8460f6af31",
+      "ended_at": "2026-12-14T21:29:33Z"
+    },
+    {
+      "minor": "1.37",
+      "run_id": "pkg-20261214-1-37-conformance-r2",
+      "check_id": "C037",
+      "node_id": "n1",
+      "context": "host",
+      "binary": "/usr/bin/aws_signing_helper",
+      "sha256": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+      "ended_at": "2026-12-14T21:29:41Z"
+    },
+    {
+      "minor": "1.37",
+      "run_id": "pkg-20261214-1-37-conformance-r2",
+      "check_id": "C038",
+      "node_id": "n1",
+      "context": "host",
+      "binary": "/usr/bin/aws-iam-authenticator",
+      "sha256": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b",
+      "ended_at": "2026-12-14T21:29:50Z"
+    }
+  ]
+}

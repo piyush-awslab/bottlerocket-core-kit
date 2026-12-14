@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/tools/kubectl-1.34",
+    "--kubeconfig",
+    "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/supplemental-cleanup/1.34/kubeconfig",
+    "--request-timeout=30s",
+    "get",
+    "nodes",
+    "-o",
+    "json"
+  ],
+  "started_at": "2026-12-14T21:00:57Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-14T21:00:58Z",
+  "stdout_sha256": "7a779468a2dde976a9b896541df1e4ef805e813093bd5edb40ef1a6eea588edf",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

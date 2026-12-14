@@ -1,0 +1,71 @@
+{
+  "recorded_at": "2026-12-14T21:39:14.471757+00:00",
+  "status": "PASS",
+  "scope": "Independent read-only review of retained fresh AWS/kubectl readbacks. AMI/snapshot and local registry cleanup remain parent-owned.",
+  "source": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/final-cleanup-readback/summary.json",
+  "source_sha256": "93fe6f917428dfccc10cb5bcbd88adf92b85d9e1ec8e2b4e43db40f535d0cb01",
+  "command_receipts_verified": 27,
+  "instances_verified_terminated": 25,
+  "all_instance_ids_and_amis_match_runtime": true,
+  "remaining_tagged_resources": {
+    "volumes": 0,
+    "network_interfaces": 0,
+    "security_groups": 0,
+    "vpcs": 0
+  },
+  "deleted_stacks": [
+    "play-pkg-20261214-1-32-conformance-r2",
+    "play-pkg-20261214-1-33-conformance-r2",
+    "play-pkg-20261214-1-34-conformance-r2",
+    "play-pkg-20261214-1-35-conformance-r2",
+    "play-pkg-20261214-1-36-conformance-r2",
+    "play-pkg-20261214-1-37-conformance-r2"
+  ],
+  "stack_resources_delete_complete": 78,
+  "deleted_cluster_access_entries": 12,
+  "cluster_roles_confirmed_absent": 6,
+  "temporary_warm_access_entries_confirmed_absent": [
+    "construct-warm-1-32",
+    "construct-warm-1-33",
+    "construct-warm-1-34",
+    "construct-warm-1-35"
+  ],
+  "warm_clusters_preserved": [
+    "construct-warm-1-32",
+    "construct-warm-1-33",
+    "construct-warm-1-34",
+    "construct-warm-1-35",
+    "construct-warm-1-36",
+    "construct-warm-1-37"
+  ],
+  "warm_1_36_and_1_37_owned_nodes_namespaces_absent": true,
+  "receipt_sha256": {
+    "eks-clusters": "a03d572e9888a9469f5b38988cb5970fc5a84fa27e04be6871a9ec5ef2cccbf1",
+    "deleted-stacks": "b870aaeb0bf4ec303dc6f142e648ce2cde1e3db630562982e9de1d4fe9e6ff19",
+    "vpcs": "9e0869f3110174ecb48dca7a2a5397774f4eadb824b1498a6faf55d886d0f305",
+    "security-groups": "96ad1b3aacea58a113f0a7c0c5ae0058c0ab7382ca5a35b29c742ef8137438c4",
+    "network-interfaces": "02003160a1d1fc51f453deae6dffd54aa20ae2b12fe1e147a0ce1385c9bb817c",
+    "volumes": "a84f2c8824cd15cc59632dfc2cc3e63f0948adae149da2929e217412d9bcd131",
+    "instances": "59e20a4da0377ea2efac0748c5a11687d84e1ec89727d03256c919aa2262e0b7",
+    "play-pkg-20261214-1-37-conformance-r2-resources": "706211cf007a5226333c1a974d1a2f98e4474c3160a384ac54883b43ccaef19c",
+    "play-pkg-20261214-1-34-conformance-r2-resources": "8e9e10d84d0366a0cd4c3d90f3ebcbf53ab5d952ecf462fde838ae24288c6f21",
+    "play-pkg-20261214-1-36-conformance-r2-resources": "941cf6dec7e780e1575be808b7ea492ce8337fa22e88b0f16b7321b66121667f",
+    "play-pkg-20261214-1-35-conformance-r2-resources": "10eb3e0538db375936c0bdc07ce5458f02f254cf2c17b4b3fc4f673593b9d682",
+    "play-pkg-20261214-1-32-conformance-r2-resources": "07aad71a44fa47b66b93170862c1dae5765b10697b6cde2ff6b362674fc619c4",
+    "play-pkg-20261214-1-33-conformance-r2-resources": "d7e98f1686bf32cd3c1020c18d5521461c2c3c5bbe747b5c93b55de73c847d85",
+    "play-pkg-20261214-1-34-conformance-r2-role-absent": "1df23d090e9a74d7e609f0923ecb285f000c6534e82afb7555ce2ea33b53822e",
+    "play-pkg-20261214-1-36-conformance-r2-role-absent": "8a75213d8d79c67f17392a8b47eb9aea55ce101d4191712a6a5b56a8ad07d2ff",
+    "play-pkg-20261214-1-37-conformance-r2-role-absent": "6235d7e1977f458cf32ef2d086a3b313115407313e85b33c869cea965e7715d8",
+    "play-pkg-20261214-1-35-conformance-r2-role-absent": "32867e3b7e7f99b4ae35ede1fa9a3a68602c431dc27c16514999ec8ef1e24562",
+    "play-pkg-20261214-1-33-conformance-r2-role-absent": "48021fbe47a70c42ae739e43e93ea323da6f92c6691e939e7fc0be40f1511739",
+    "play-pkg-20261214-1-32-conformance-r2-role-absent": "6a2f1cdedc8451b2d5551f549894f2192f4057fa66e6cb58a5732b3380ab3452",
+    "warm-1-34-temporary-entry-absent": "62f0c4c35bfeac007b9d5704d1dede3bbdd3019a5d424aa558ea2113a8251a87",
+    "warm-1-32-temporary-entry-absent": "eb17b050a922841fab01e1d76b88b7b8a2a6ccd4705470519a2560e74b36b735",
+    "warm-1-35-temporary-entry-absent": "7c1557e4e02aae0fe12b11abd665818bd526fc5486aa8913a88ded501918f5c0",
+    "warm-1-33-temporary-entry-absent": "08cd099c96a75e4ddfc8582e3fc903612c12e7da14ac800a8c3560eb5f742bdd",
+    "warm-1-36-nodes": "8a6052a218ff50e75229a260aaecd9a1c9502ecf39d2c4fbda399bccebe1130a",
+    "warm-1-37-nodes": "be2d0dc03529d0e4233f37d54658893e52acf1fd5e0eb4cd5772855d3d6c97ea",
+    "warm-1-36-namespaces": "ce5787b6567065bbe9577171f87d2ce0d0a4156290949a764292b1c95ebdb346",
+    "warm-1-37-namespaces": "c80095651a77622554603ee5f00ee11bed2a000d3919ed4759a93d6224fab37e"
+  }
+}

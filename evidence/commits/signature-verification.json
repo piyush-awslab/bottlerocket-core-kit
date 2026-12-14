@@ -1,0 +1,74 @@
+[
+  {
+    "package": "kubernetes-1.32",
+    "commit": "01c9717b099403386aab7c17b0b7452b71af880e",
+    "unsigned": true,
+    "signed_off": true
+  },
+  {
+    "package": "kubernetes-1.33",
+    "commit": "c492ce688643f20ff26599147e5403f61857aab7",
+    "unsigned": true,
+    "signed_off": true
+  },
+  {
+    "package": "kubernetes-1.34",
+    "commit": "6e7c62709197203074561d5b17da6f25e5d2501e",
+    "unsigned": true,
+    "signed_off": true
+  },
+  {
+    "package": "kubernetes-1.35",
+    "commit": "02dff9e31ff873889a43a45e235c3367b3613d8d",
+    "unsigned": true,
+    "signed_off": true
+  },
+  {
+    "package": "kubernetes-1.36",
+    "commit": "e88f74ad27b0d6639b3b9b762d4d4e3a536fab02",
+    "unsigned": true,
+    "signed_off": true
+  },
+  {
+    "package": "kubernetes-1.37",
+    "commit": "03aa2cd5edcc18ef680d5995ccb75cbf6bfda6a6",
+    "unsigned": true,
+    "signed_off": true
+  },
+  {
+    "package": "ecr-credential-provider-1.34",
+    "commit": "ff06d0a1f90e17316589ecce4dc87f1a0712e09c",
+    "unsigned": true,
+    "signed_off": true
+  },
+  {
+    "package": "ecr-credential-provider-1.35",
+    "commit": "60b9fc5c59353ab8797bfc0a3f0b8f749e673e7c",
+    "unsigned": true,
+    "signed_off": true
+  },
+  {
+    "package": "ecr-credential-provider-1.36",
+    "commit": "735345a33ebd7bb40d011d1263233340e57a3f6b",
+    "unsigned": true,
+    "signed_off": true
+  },
+  {
+    "package": "ecr-credential-provider-1.37",
+    "commit": "92ba2ab02599cdba07440b9a46b1f93725d25d43",
+    "unsigned": true,
+    "signed_off": true
+  },
+  {
+    "package": "aws-signing-helper",
+    "commit": "6f140f51f099344626e1ab746dcfa091d9051220",
+    "unsigned": true,
+    "signed_off": true
+  },
+  {
+    "package": "aws-iam-authenticator",
+    "commit": "48735873f601d5b9ad70f55d26c75f6ebfa68adf",
+    "unsigned": true,
+    "signed_off": true
+  }
+]

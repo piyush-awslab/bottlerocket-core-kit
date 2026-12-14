@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/signing",
+    "residue",
+    "--run-id",
+    "pkg-20261214-signing",
+    "--region",
+    "us-west-2"
+  ],
+  "started_at": "2026-12-14T20:58:11Z",
+  "exit_code": 7,
+  "finished_at": "2026-12-14T21:01:26Z",
+  "stdout_sha256": "968cdf3297d4e5aae7feccfa6871ee642d74b135e3b96f3eb09a882a5df3ddea",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

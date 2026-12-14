@@ -1,0 +1,9 @@
+{
+  "os": {
+    "arch": "x86_64",
+    "build_id": "pkgupdates20261214",
+    "pretty_name": "Bottlerocket OS 1.71.0 (aws-k8s-1.32)",
+    "variant_id": "aws-k8s-1.32",
+    "version_id": "1.71.0"
+  }
+}

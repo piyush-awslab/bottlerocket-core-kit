@@ -1,0 +1,320 @@
+[
+  {
+    "run_id": "pkg-20261214-1-32-conformance-r2",
+    "minor": "1.32",
+    "pod_uid": "2a930fb8-c8ec-44fa-8d41-1dcfa8eb194a",
+    "pod_name": "brtest-bd7d7422-e2e",
+    "namespace": "brtest-bd7d7422",
+    "identity_argv": [
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/tools/kubectl-1.32",
+      "--kubeconfig",
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.32-conformance/runs/pkg-20261214-1-32-conformance-r2/kubeconfig",
+      "--cache-dir",
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/conformance-full-logs/1.32/kube-cache",
+      "--request-timeout=60s",
+      "get",
+      "pod",
+      "brtest-bd7d7422-e2e",
+      "-n",
+      "brtest-bd7d7422",
+      "-o",
+      "json"
+    ],
+    "argv": [
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/tools/kubectl-1.32",
+      "--kubeconfig",
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.32-conformance/runs/pkg-20261214-1-32-conformance-r2/kubeconfig",
+      "--cache-dir",
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/conformance-full-logs/1.32/kube-cache",
+      "--request-timeout=0",
+      "logs",
+      "brtest-bd7d7422-e2e",
+      "-n",
+      "brtest-bd7d7422",
+      "--container=e2e",
+      "--follow",
+      "--tail=-1"
+    ],
+    "started_at": "2026-12-14T21:08:45.716204+00:00",
+    "scope": "Supplemental read-only full pod stdout; not a Construct verdict.",
+    "exit_code": 0,
+    "finished_at": "2026-12-14T21:26:38.469071+00:00",
+    "stdout.log": {
+      "bytes": 8279,
+      "sha256": "c11f2f1685e7fb2d5ce100b9539034aa5f9ba3ddd05c8fb9e5017a2523f834e4"
+    },
+    "stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "pod-before.json": {
+      "bytes": 7491,
+      "sha256": "229f488e0b85efd0830cf73844bbc52579b214a7090e7783dd1deb97d09e025e"
+    }
+  },
+  {
+    "run_id": "pkg-20261214-1-33-conformance-r2",
+    "minor": "1.33",
+    "pod_uid": "5dc84549-1c6a-4764-b10b-0af8a436f5ac",
+    "pod_name": "brtest-844280d3-e2e",
+    "namespace": "brtest-844280d3",
+    "identity_argv": [
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/tools/kubectl-1.33",
+      "--kubeconfig",
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.33-conformance/runs/pkg-20261214-1-33-conformance-r2/kubeconfig",
+      "--cache-dir",
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/conformance-full-logs/1.33/kube-cache",
+      "--request-timeout=60s",
+      "get",
+      "pod",
+      "brtest-844280d3-e2e",
+      "-n",
+      "brtest-844280d3",
+      "-o",
+      "json"
+    ],
+    "argv": [
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/tools/kubectl-1.33",
+      "--kubeconfig",
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.33-conformance/runs/pkg-20261214-1-33-conformance-r2/kubeconfig",
+      "--cache-dir",
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/conformance-full-logs/1.33/kube-cache",
+      "--request-timeout=0",
+      "logs",
+      "brtest-844280d3-e2e",
+      "-n",
+      "brtest-844280d3",
+      "--container=e2e",
+      "--follow",
+      "--tail=-1"
+    ],
+    "started_at": "2026-12-14T21:08:45.536614+00:00",
+    "scope": "Supplemental read-only full pod stdout; not a Construct verdict.",
+    "exit_code": 0,
+    "finished_at": "2026-12-14T21:27:30.856252+00:00",
+    "stdout.log": {
+      "bytes": 8415,
+      "sha256": "1e634d00ef76ceb8ce97059853855d019b643f0ca599452bdba26caff98eb123"
+    },
+    "stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "pod-before.json": {
+      "bytes": 7821,
+      "sha256": "e8071642a6bbcbb444c95e3c793731777f41ebf2de90ed0a46219af99bf809e2"
+    }
+  },
+  {
+    "run_id": "pkg-20261214-1-34-conformance-r2",
+    "minor": "1.34",
+    "pod_uid": "0d143cb9-6a0e-4382-b4df-cd3068f89520",
+    "pod_name": "brtest-66a32e81-e2e",
+    "namespace": "brtest-66a32e81",
+    "identity_argv": [
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/tools/kubectl-1.34",
+      "--kubeconfig",
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.34-conformance/runs/pkg-20261214-1-34-conformance-r2/kubeconfig",
+      "--cache-dir",
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/conformance-full-logs/1.34/kube-cache",
+      "--request-timeout=60s",
+      "get",
+      "pod",
+      "brtest-66a32e81-e2e",
+      "-n",
+      "brtest-66a32e81",
+      "-o",
+      "json"
+    ],
+    "argv": [
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/tools/kubectl-1.34",
+      "--kubeconfig",
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.34-conformance/runs/pkg-20261214-1-34-conformance-r2/kubeconfig",
+      "--cache-dir",
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/conformance-full-logs/1.34/kube-cache",
+      "--request-timeout=0",
+      "logs",
+      "brtest-66a32e81-e2e",
+      "-n",
+      "brtest-66a32e81",
+      "--container=e2e",
+      "--follow",
+      "--tail=-1"
+    ],
+    "started_at": "2026-12-14T21:08:45.562418+00:00",
+    "scope": "Supplemental read-only full pod stdout; not a Construct verdict.",
+    "exit_code": 0,
+    "finished_at": "2026-12-14T21:25:03.741863+00:00",
+    "stdout.log": {
+      "bytes": 8827,
+      "sha256": "bc4b6303469883cd6f690c0fe4bbf1ea595d63e70badedc8719d3e92f09d4a30"
+    },
+    "stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "pod-before.json": {
+      "bytes": 8052,
+      "sha256": "38aae837477154227ca7a7310e7adc2a1609a54bf9e0b2ed867df6fbeef58f1a"
+    }
+  },
+  {
+    "run_id": "pkg-20261214-1-35-conformance-r2",
+    "minor": "1.35",
+    "pod_uid": "31273732-d1d8-4d25-8705-d4a43bf709dc",
+    "pod_name": "brtest-a81024b2-e2e",
+    "namespace": "brtest-a81024b2",
+    "identity_argv": [
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/tools/kubectl-1.35",
+      "--kubeconfig",
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.35-conformance/runs/pkg-20261214-1-35-conformance-r2/kubeconfig",
+      "--cache-dir",
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/conformance-full-logs/1.35/kube-cache",
+      "--request-timeout=60s",
+      "get",
+      "pod",
+      "brtest-a81024b2-e2e",
+      "-n",
+      "brtest-a81024b2",
+      "-o",
+      "json"
+    ],
+    "argv": [
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/tools/kubectl-1.35",
+      "--kubeconfig",
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.35-conformance/runs/pkg-20261214-1-35-conformance-r2/kubeconfig",
+      "--cache-dir",
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/conformance-full-logs/1.35/kube-cache",
+      "--request-timeout=0",
+      "logs",
+      "brtest-a81024b2-e2e",
+      "-n",
+      "brtest-a81024b2",
+      "--container=e2e",
+      "--follow",
+      "--tail=-1"
+    ],
+    "started_at": "2026-12-14T21:08:45.574576+00:00",
+    "scope": "Supplemental read-only full pod stdout; not a Construct verdict.",
+    "exit_code": 0,
+    "finished_at": "2026-12-14T21:27:03.327521+00:00",
+    "stdout.log": {
+      "bytes": 9065,
+      "sha256": "9b12e2a2851dca4d5cb94db0aeda2428ea01ac31830afe4fa6db10b4f9472a39"
+    },
+    "stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "pod-before.json": {
+      "bytes": 8165,
+      "sha256": "505cdb061d1619a674f7b8070c2413fa8232160475d94602da42c952932ccbbf"
+    }
+  },
+  {
+    "run_id": "pkg-20261214-1-36-conformance-r2",
+    "minor": "1.36",
+    "pod_uid": "9327b615-ed95-4b64-b4da-482175ed4915",
+    "pod_name": "brtest-c5b9a9bc-e2e",
+    "namespace": "brtest-c5b9a9bc",
+    "identity_argv": [
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/tools/kubectl-1.36",
+      "--kubeconfig",
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.36-conformance/runs/pkg-20261214-1-36-conformance-r2/kubeconfig",
+      "--cache-dir",
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/conformance-full-logs/1.36/kube-cache",
+      "--request-timeout=60s",
+      "get",
+      "pod",
+      "brtest-c5b9a9bc-e2e",
+      "-n",
+      "brtest-c5b9a9bc",
+      "-o",
+      "json"
+    ],
+    "argv": [
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/tools/kubectl-1.36",
+      "--kubeconfig",
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.36-conformance/runs/pkg-20261214-1-36-conformance-r2/kubeconfig",
+      "--cache-dir",
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/conformance-full-logs/1.36/kube-cache",
+      "--request-timeout=0",
+      "logs",
+      "brtest-c5b9a9bc-e2e",
+      "-n",
+      "brtest-c5b9a9bc",
+      "--container=e2e",
+      "--follow",
+      "--tail=-1"
+    ],
+    "started_at": "2026-12-14T21:08:45.553152+00:00",
+    "scope": "Supplemental read-only full pod stdout; not a Construct verdict.",
+    "exit_code": 0,
+    "finished_at": "2026-12-14T21:27:46.703435+00:00",
+    "stdout.log": {
+      "bytes": 9300,
+      "sha256": "ddf54611bbbbc3df5faba96da4b7e0419f5fed4be087e9cb7720d4462664a8a3"
+    },
+    "stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "pod-before.json": {
+      "bytes": 8195,
+      "sha256": "2101f005e4f824cc182a0b5b25d1d000148378a882a095dc26a6a88b89a421c8"
+    }
+  },
+  {
+    "run_id": "pkg-20261214-1-37-conformance-r2",
+    "minor": "1.37",
+    "pod_uid": "367ea9fa-1eb7-4d8c-8a3b-234f3f525848",
+    "pod_name": "brtest-b016046f-e2e",
+    "namespace": "brtest-b016046f",
+    "identity_argv": [
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/tools/kubectl-1.37",
+      "--kubeconfig",
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.37-conformance/runs/pkg-20261214-1-37-conformance-r2/kubeconfig",
+      "--cache-dir",
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/conformance-full-logs/1.37/kube-cache",
+      "--request-timeout=60s",
+      "get",
+      "pod",
+      "brtest-b016046f-e2e",
+      "-n",
+      "brtest-b016046f",
+      "-o",
+      "json"
+    ],
+    "argv": [
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/tools/kubectl-1.37",
+      "--kubeconfig",
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.37-conformance/runs/pkg-20261214-1-37-conformance-r2/kubeconfig",
+      "--cache-dir",
+      "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/conformance-full-logs/1.37/kube-cache",
+      "--request-timeout=0",
+      "logs",
+      "brtest-b016046f-e2e",
+      "-n",
+      "brtest-b016046f",
+      "--container=e2e",
+      "--follow",
+      "--tail=-1"
+    ],
+    "started_at": "2026-12-14T21:08:45.552059+00:00",
+    "scope": "Supplemental read-only full pod stdout; not a Construct verdict.",
+    "exit_code": 0,
+    "finished_at": "2026-12-14T21:28:34.951302+00:00",
+    "stdout.log": {
+      "bytes": 4966,
+      "sha256": "2e5aefc578bac7aa3db2cae7415cab96a1f31edd9d92371bf87a00750ea5d11a"
+    },
+    "stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "pod-before.json": {
+      "bytes": 8194,
+      "sha256": "585180e4a44164d06daf81ea998fa03fc05b055b4de8996ff83063b234239851"
+    }
+  }
+]

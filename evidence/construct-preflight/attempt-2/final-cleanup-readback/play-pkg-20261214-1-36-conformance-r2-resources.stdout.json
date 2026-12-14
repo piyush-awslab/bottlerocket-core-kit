@@ -1,0 +1,134 @@
+{
+    "StackResourceSummaries": [
+        {
+            "LogicalResourceId": "CallerAccessEntry",
+            "PhysicalResourceId": "arn:aws:iam::858688938258:role/piyush-br-admin|play-pkg-20261214-1-36-conformance-r2",
+            "ResourceType": "AWS::EKS::AccessEntry",
+            "LastUpdatedTimestamp": "2026-12-14T21:31:25.581000+00:00",
+            "ResourceStatus": "DELETE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "LogicalResourceId": "Cluster",
+            "PhysicalResourceId": "play-pkg-20261214-1-36-conformance-r2",
+            "ResourceType": "AWS::EKS::Cluster",
+            "LastUpdatedTimestamp": "2026-12-14T21:35:29.308000+00:00",
+            "ResourceStatus": "DELETE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "LogicalResourceId": "ClusterRole",
+            "PhysicalResourceId": "play-pkg-20261214-1-36-conformance-r2-ClusterRole-SN6bfgOGVYEG",
+            "ResourceType": "AWS::IAM::Role",
+            "LastUpdatedTimestamp": "2026-12-14T21:35:40.435000+00:00",
+            "ResourceStatus": "DELETE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "LogicalResourceId": "DefaultRoute",
+            "PhysicalResourceId": "rtb-0860728e92918e1c7|0.0.0.0/0",
+            "ResourceType": "AWS::EC2::Route",
+            "LastUpdatedTimestamp": "2026-12-14T21:31:25.496000+00:00",
+            "ResourceStatus": "DELETE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "LogicalResourceId": "Igw",
+            "PhysicalResourceId": "igw-068c3c14897bc1a41",
+            "ResourceType": "AWS::EC2::InternetGateway",
+            "LastUpdatedTimestamp": "2026-12-14T21:31:28.209000+00:00",
+            "ResourceStatus": "DELETE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "LogicalResourceId": "IgwAttachment",
+            "PhysicalResourceId": "IGW|vpc-08d7b8a7e97e78d81",
+            "ResourceType": "AWS::EC2::VPCGatewayAttachment",
+            "LastUpdatedTimestamp": "2026-12-14T21:31:26.828000+00:00",
+            "ResourceStatus": "DELETE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "LogicalResourceId": "NodeAccessEntry",
+            "PhysicalResourceId": "arn:aws:iam::858688938258:role/construct-eks-1-37-NodeRole-rBLKNtTpuCyQ|play-pkg-20261214-1-36-conformance-r2",
+            "ResourceType": "AWS::EKS::AccessEntry",
+            "LastUpdatedTimestamp": "2026-12-14T21:31:25.870000+00:00",
+            "ResourceStatus": "DELETE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "LogicalResourceId": "RouteTable",
+            "PhysicalResourceId": "rtb-0860728e92918e1c7",
+            "ResourceType": "AWS::EC2::RouteTable",
+            "LastUpdatedTimestamp": "2026-12-14T21:31:42.072000+00:00",
+            "ResourceStatus": "DELETE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "LogicalResourceId": "SubnetA",
+            "PhysicalResourceId": "subnet-0bb7e851c82bbe801",
+            "ResourceType": "AWS::EC2::Subnet",
+            "LastUpdatedTimestamp": "2026-12-14T21:35:31.085000+00:00",
+            "ResourceStatus": "DELETE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "LogicalResourceId": "SubnetARouteAssoc",
+            "PhysicalResourceId": "rtbassoc-03ef56956af4eb23d",
+            "ResourceType": "AWS::EC2::SubnetRouteTableAssociation",
+            "LastUpdatedTimestamp": "2026-12-14T21:31:40.728000+00:00",
+            "ResourceStatus": "DELETE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "LogicalResourceId": "SubnetB",
+            "PhysicalResourceId": "subnet-0203deff1799f1cbd",
+            "ResourceType": "AWS::EC2::Subnet",
+            "LastUpdatedTimestamp": "2026-12-14T21:35:31.126000+00:00",
+            "ResourceStatus": "DELETE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "LogicalResourceId": "SubnetBRouteAssoc",
+            "PhysicalResourceId": "rtbassoc-03aadc0ff883a2b2f",
+            "ResourceType": "AWS::EC2::SubnetRouteTableAssociation",
+            "LastUpdatedTimestamp": "2026-12-14T21:31:40.601000+00:00",
+            "ResourceStatus": "DELETE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "LogicalResourceId": "Vpc",
+            "PhysicalResourceId": "vpc-08d7b8a7e97e78d81",
+            "ResourceType": "AWS::EC2::VPC",
+            "LastUpdatedTimestamp": "2026-12-14T21:35:32.870000+00:00",
+            "ResourceStatus": "DELETE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        }
+    ]
+}

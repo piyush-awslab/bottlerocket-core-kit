@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.36-smoke",
+    "cleanup",
+    "--run-id",
+    "pkg-20261214-1-36-smoke",
+    "--region",
+    "us-west-2",
+    "--runs-dir",
+    "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.36-smoke/runs"
+  ],
+  "started_at": "2026-12-14T20:55:19Z",
+  "exit_code": 7,
+  "finished_at": "2026-12-14T20:58:11Z",
+  "stdout_sha256": "49a196bb2c6c3fe1a2b9a77aec13013a6bd661353965e9e93f17226b5c718cdb",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

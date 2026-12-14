@@ -1,0 +1,4 @@
+2026-12-14T20:53:10.353138Z  INFO run started run=pkg-20261214-signing-r2 dir=~/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/signing/runs/pkg-20261214-signing-r2
+2026-12-14T20:53:11.554440Z  INFO launched instance=i-0f6d119820e79303d
+2026-12-14T20:53:11.554518Z  INFO waiting for SSM Online
+2026-12-14T20:56:22.143520Z  INFO deleting resource=Instance i-0f6d119820e79303d

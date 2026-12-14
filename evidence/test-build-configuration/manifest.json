@@ -1,0 +1,152 @@
+[
+  {
+    "source": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/Twoliter.toml",
+    "archive": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/test-build-configuration/repos/bottlerocket-core-kit/Twoliter.toml",
+    "sha256": "ac1bcdb897fdf6634937fc0df9f22f07a8a2e385b1c2d64ea65835acc490671f"
+  },
+  {
+    "source": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/Twoliter.lock",
+    "archive": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/test-build-configuration/repos/bottlerocket-core-kit/Twoliter.lock",
+    "sha256": "393f42c42bf21a3eeb29c9af8fe5091d05773f70f95889834aa5f0daf9f03fe4"
+  },
+  {
+    "source": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/Infra.toml",
+    "archive": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/test-build-configuration/repos/bottlerocket-core-kit/Infra.toml",
+    "sha256": "cded6c378cbc977968d91f6b36d5013bfb23c722473bb733b477729e87cc28ed"
+  },
+  {
+    "source": "/home/fedora/Repositories/runs/package-updates-20261214/kernel-artifact/Twoliter.toml",
+    "archive": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/test-build-configuration/kernel-artifact/Twoliter.toml",
+    "sha256": "c468bbe985c6c080f9cac9f06460e26cbe718a9dbbc80858b435229d51ccdb75"
+  },
+  {
+    "source": "/home/fedora/Repositories/runs/package-updates-20261214/kernel-artifact/Twoliter.lock",
+    "archive": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/test-build-configuration/kernel-artifact/Twoliter.lock",
+    "sha256": "393f42c42bf21a3eeb29c9af8fe5091d05773f70f95889834aa5f0daf9f03fe4"
+  },
+  {
+    "source": "/home/fedora/Repositories/runs/package-updates-20261214/kernel-artifact/Infra.toml",
+    "archive": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/test-build-configuration/kernel-artifact/Infra.toml",
+    "sha256": "cded6c378cbc977968d91f6b36d5013bfb23c722473bb733b477729e87cc28ed"
+  },
+  {
+    "source": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.32/Twoliter.toml",
+    "archive": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/test-build-configuration/variants/aws-k8s-1.32/Twoliter.toml",
+    "sha256": "b81b6a47673e6d61a3e02859d49f2668158fd1a525a49f5d111dcd264436f4ab"
+  },
+  {
+    "source": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.32/Twoliter.lock",
+    "archive": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/test-build-configuration/variants/aws-k8s-1.32/Twoliter.lock",
+    "sha256": "606db01bfb1f54f3b75b2b7b4ab5eb152f3790baf869e2f1168bc6bffedb1f26"
+  },
+  {
+    "source": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.32/Twoliter.override",
+    "archive": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/test-build-configuration/variants/aws-k8s-1.32/Twoliter.override",
+    "sha256": "b71e1f564a7f3730ec364e4b261dc2ddf856adb39d363f16aff6f0d87ff43d23"
+  },
+  {
+    "source": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.32/Infra.toml",
+    "archive": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/test-build-configuration/variants/aws-k8s-1.32/Infra.toml",
+    "sha256": "16fe3189a497e210a930b4ad9cc3ce98d0f94232a20bf34254d01ed7bcdb764e"
+  },
+  {
+    "source": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.33/Twoliter.toml",
+    "archive": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/test-build-configuration/variants/aws-k8s-1.33/Twoliter.toml",
+    "sha256": "b81b6a47673e6d61a3e02859d49f2668158fd1a525a49f5d111dcd264436f4ab"
+  },
+  {
+    "source": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.33/Twoliter.lock",
+    "archive": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/test-build-configuration/variants/aws-k8s-1.33/Twoliter.lock",
+    "sha256": "606db01bfb1f54f3b75b2b7b4ab5eb152f3790baf869e2f1168bc6bffedb1f26"
+  },
+  {
+    "source": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.33/Twoliter.override",
+    "archive": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/test-build-configuration/variants/aws-k8s-1.33/Twoliter.override",
+    "sha256": "b71e1f564a7f3730ec364e4b261dc2ddf856adb39d363f16aff6f0d87ff43d23"
+  },
+  {
+    "source": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.33/Infra.toml",
+    "archive": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/test-build-configuration/variants/aws-k8s-1.33/Infra.toml",
+    "sha256": "16fe3189a497e210a930b4ad9cc3ce98d0f94232a20bf34254d01ed7bcdb764e"
+  },
+  {
+    "source": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.34/Twoliter.toml",
+    "archive": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/test-build-configuration/variants/aws-k8s-1.34/Twoliter.toml",
+    "sha256": "b81b6a47673e6d61a3e02859d49f2668158fd1a525a49f5d111dcd264436f4ab"
+  },
+  {
+    "source": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.34/Twoliter.lock",
+    "archive": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/test-build-configuration/variants/aws-k8s-1.34/Twoliter.lock",
+    "sha256": "606db01bfb1f54f3b75b2b7b4ab5eb152f3790baf869e2f1168bc6bffedb1f26"
+  },
+  {
+    "source": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.34/Twoliter.override",
+    "archive": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/test-build-configuration/variants/aws-k8s-1.34/Twoliter.override",
+    "sha256": "b71e1f564a7f3730ec364e4b261dc2ddf856adb39d363f16aff6f0d87ff43d23"
+  },
+  {
+    "source": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.34/Infra.toml",
+    "archive": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/test-build-configuration/variants/aws-k8s-1.34/Infra.toml",
+    "sha256": "16fe3189a497e210a930b4ad9cc3ce98d0f94232a20bf34254d01ed7bcdb764e"
+  },
+  {
+    "source": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.35/Twoliter.toml",
+    "archive": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/test-build-configuration/variants/aws-k8s-1.35/Twoliter.toml",
+    "sha256": "b81b6a47673e6d61a3e02859d49f2668158fd1a525a49f5d111dcd264436f4ab"
+  },
+  {
+    "source": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.35/Twoliter.lock",
+    "archive": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/test-build-configuration/variants/aws-k8s-1.35/Twoliter.lock",
+    "sha256": "606db01bfb1f54f3b75b2b7b4ab5eb152f3790baf869e2f1168bc6bffedb1f26"
+  },
+  {
+    "source": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.35/Twoliter.override",
+    "archive": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/test-build-configuration/variants/aws-k8s-1.35/Twoliter.override",
+    "sha256": "b71e1f564a7f3730ec364e4b261dc2ddf856adb39d363f16aff6f0d87ff43d23"
+  },
+  {
+    "source": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.35/Infra.toml",
+    "archive": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/test-build-configuration/variants/aws-k8s-1.35/Infra.toml",
+    "sha256": "16fe3189a497e210a930b4ad9cc3ce98d0f94232a20bf34254d01ed7bcdb764e"
+  },
+  {
+    "source": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.36/Twoliter.toml",
+    "archive": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/test-build-configuration/variants/aws-k8s-1.36/Twoliter.toml",
+    "sha256": "b81b6a47673e6d61a3e02859d49f2668158fd1a525a49f5d111dcd264436f4ab"
+  },
+  {
+    "source": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.36/Twoliter.lock",
+    "archive": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/test-build-configuration/variants/aws-k8s-1.36/Twoliter.lock",
+    "sha256": "606db01bfb1f54f3b75b2b7b4ab5eb152f3790baf869e2f1168bc6bffedb1f26"
+  },
+  {
+    "source": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.36/Twoliter.override",
+    "archive": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/test-build-configuration/variants/aws-k8s-1.36/Twoliter.override",
+    "sha256": "b71e1f564a7f3730ec364e4b261dc2ddf856adb39d363f16aff6f0d87ff43d23"
+  },
+  {
+    "source": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.36/Infra.toml",
+    "archive": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/test-build-configuration/variants/aws-k8s-1.36/Infra.toml",
+    "sha256": "16fe3189a497e210a930b4ad9cc3ce98d0f94232a20bf34254d01ed7bcdb764e"
+  },
+  {
+    "source": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.37/Twoliter.toml",
+    "archive": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/test-build-configuration/variants/aws-k8s-1.37/Twoliter.toml",
+    "sha256": "b81b6a47673e6d61a3e02859d49f2668158fd1a525a49f5d111dcd264436f4ab"
+  },
+  {
+    "source": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.37/Twoliter.lock",
+    "archive": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/test-build-configuration/variants/aws-k8s-1.37/Twoliter.lock",
+    "sha256": "606db01bfb1f54f3b75b2b7b4ab5eb152f3790baf869e2f1168bc6bffedb1f26"
+  },
+  {
+    "source": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.37/Twoliter.override",
+    "archive": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/test-build-configuration/variants/aws-k8s-1.37/Twoliter.override",
+    "sha256": "b71e1f564a7f3730ec364e4b261dc2ddf856adb39d363f16aff6f0d87ff43d23"
+  },
+  {
+    "source": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.37/Infra.toml",
+    "archive": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/test-build-configuration/variants/aws-k8s-1.37/Infra.toml",
+    "sha256": "16fe3189a497e210a930b4ad9cc3ce98d0f94232a20bf34254d01ed7bcdb764e"
+  }
+]

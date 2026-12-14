@@ -1,0 +1,21 @@
+{
+  "argv": [
+    "aws",
+    "cloudformation",
+    "list-stacks",
+    "--stack-status-filter",
+    "DELETE_COMPLETE",
+    "--query",
+    "StackSummaries[?starts_with(StackName, 'play-pkg-20261214-') && ends_with(StackName, '-conformance-r2')]",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json"
+  ],
+  "started_at": "2026-12-14T21:38:07.047310+00:00",
+  "finished_at": "2026-12-14T21:38:07.724528+00:00",
+  "exit_code": 0,
+  "expected_error": null,
+  "stdout_sha256": "09150f80aeec6461f3876cf6eaa3b94e7c4faa8d95593f8aaa205bb566c433a1",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

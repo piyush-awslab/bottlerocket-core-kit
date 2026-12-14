@@ -1,0 +1,71 @@
+{
+  "completed_at": "2026-12-14T21:38:10.310177+00:00",
+  "all_checks_passed": true,
+  "run_owned_instances": 25,
+  "recorded_instance_deletions": 25,
+  "instances_still_in_ec2_history": 25,
+  "active_instances": 0,
+  "instances_aged_out_of_ec2_history": [],
+  "remaining_tagged_volumes": 0,
+  "remaining_tagged_network_interfaces": 0,
+  "remaining_tagged_security_groups": 0,
+  "remaining_tagged_vpcs": 0,
+  "remaining_test_eks_clusters": 0,
+  "deleted_stacks": [
+    {
+      "stack": "play-pkg-20261214-1-32-conformance-r2",
+      "all_resources_deleted": true,
+      "access_entries_deleted": 2,
+      "iam_role_absent": true
+    },
+    {
+      "stack": "play-pkg-20261214-1-35-conformance-r2",
+      "all_resources_deleted": true,
+      "access_entries_deleted": 2,
+      "iam_role_absent": true
+    },
+    {
+      "stack": "play-pkg-20261214-1-37-conformance-r2",
+      "all_resources_deleted": true,
+      "access_entries_deleted": 2,
+      "iam_role_absent": true
+    },
+    {
+      "stack": "play-pkg-20261214-1-34-conformance-r2",
+      "all_resources_deleted": true,
+      "access_entries_deleted": 2,
+      "iam_role_absent": true
+    },
+    {
+      "stack": "play-pkg-20261214-1-36-conformance-r2",
+      "all_resources_deleted": true,
+      "access_entries_deleted": 2,
+      "iam_role_absent": true
+    },
+    {
+      "stack": "play-pkg-20261214-1-33-conformance-r2",
+      "all_resources_deleted": true,
+      "access_entries_deleted": 2,
+      "iam_role_absent": true
+    }
+  ],
+  "temporary_warm_access_entries_absent": [
+    "construct-warm-1-32",
+    "construct-warm-1-33",
+    "construct-warm-1-34",
+    "construct-warm-1-35"
+  ],
+  "six_warm_clusters_preserved": true,
+  "scope": "Read-only test-resource audit. AMI/snapshot and registry cleanup remain with the parent.",
+  "warm_kubernetes_absence_proofs": [
+    {
+      "path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/supplemental-cleanup/summary.json",
+      "sha256": "dc767e0e81fbdb0224073ab9a48925e334f23b38b7874679139578a74be35b74"
+    },
+    {
+      "path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/final-cleanup-readback/warm-1-36-1-37-kubernetes-cleanup.json",
+      "sha256": "064088d5dc3a6aefb1aecfad454933298789f209ee354f76bac1c0b9e933c138"
+    }
+  ],
+  "all_six_run_nodes_and_namespaces_absent": true
+}

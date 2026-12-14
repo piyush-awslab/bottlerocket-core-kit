@@ -1,0 +1,3009 @@
+{
+  "contract_version": "test-capabilities/v1",
+  "selection": {
+    "status": "all"
+  },
+  "tests": [
+    {
+      "name": "ab-rollback",
+      "summary": "Downgrade from develop 1.70.0 to v1.68.1, then roll back to 1.70.0 using signpost.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "amazon-ecs-cni-plugins",
+      "summary": "ecs-bridge and ecs-ipam connect a scratch network namespace to a run-scoped bridge.",
+      "covers": [
+        "amazon-ecs-cni-plugins"
+      ],
+      "variants": [
+        "aws-ecs-4"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "amazon-vpc-cni-plugins",
+      "summary": "aws-appmesh and ecs-serviceconnect add and delete their redirect rules in a scratch network namespace.",
+      "covers": [
+        "amazon-vpc-cni-plugins"
+      ],
+      "variants": [
+        "aws-ecs-4"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "aws-otel-collector",
+      "summary": "The ADOT collector refuses a bad pipeline and starts its OTLP receiver on a good one.",
+      "covers": [
+        "aws-otel-collector"
+      ],
+      "variants": [
+        "aws-dev"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "aws-signer-notation-plugin",
+      "summary": "notation discovers the AWS Signer plugin and runs it to read its metadata.",
+      "covers": [
+        "aws-signer-notation-plugin"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "aws-signing-helper",
+      "summary": "The packaged helper loads a disposable RSA key/certificate and emits the SHA256 signature independently calculated and verified by OpenSSL.",
+      "covers": [
+        "aws-signing-helper"
+      ],
+      "variants": [
+        "aws-k8s-1.32",
+        "aws-k8s-1.33",
+        "aws-k8s-1.34",
+        "aws-k8s-1.35",
+        "aws-k8s-1.36",
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "bash",
+      "summary": "bash runs scripts that use arrays, arithmetic and pipefail, and is the host's sh.",
+      "covers": [
+        "bash"
+      ],
+      "variants": [
+        "aws-dev"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": false
+    },
+    {
+      "name": "boot-chain/ab-update",
+      "summary": "An A/B update from develop 1.70.0 to v1.68.1, then a rollback to 1.70.0, never rewrites the ESP (shim and grub), keeps Secure Boot on and the machine ID, and boots the expected bank and version each time.",
+      "covers": [
+        "grub",
+        "shim"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "boot-chain/ab-update-bios",
+      "summary": "An A/B update from develop 1.70.0 to v1.68.1, then a rollback to 1.70.0, on legacy-BIOS boot: the MBR and BIOS-BOOT partition are unchanged, the update boots the expected bank and version each time.",
+      "covers": [
+        "grub"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "boot-chain/bios",
+      "summary": "Legacy BIOS boot through grub's BIOS stage (core.img), with gptprio choosing the active bank.",
+      "covers": [
+        "grub"
+      ],
+      "variants": [
+        "aws-k8s-*"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": false
+    },
+    {
+      "name": "boot-chain/secure-boot",
+      "summary": "Secure Boot enforcement: UEFI firmware checks shim, shim checks grub, grub checks grub.cfg and the kernel.",
+      "covers": [
+        "grub",
+        "shim"
+      ],
+      "variants": [
+        "aws-k8s-*"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": false
+    },
+    {
+      "name": "boot-chain/secure-boot-refused",
+      "summary": "Firmware refuses to boot shim when the db does not hold the CA that signed it.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-*"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": false
+    },
+    {
+      "name": "boot-health",
+      "summary": "The host finishes booting with SELinux enforcing, its host containers running and a clean log.",
+      "covers": [
+        "release",
+        "early-boot-config",
+        "filesystem",
+        "host-ctr",
+        "libgcc",
+        "libstd-rust",
+        "netdog",
+        "os",
+        "selinux-policy",
+        {
+          "package": "static-pods",
+          "variants": [
+            "aws-k8s-*"
+          ],
+          "arches": null,
+          "inventory": null
+        },
+        {
+          "package": "rottweiler",
+          "variants": [
+            "aws-ecs-3*",
+            "aws-ecs-4*",
+            "aws-mantle-1*",
+            "aws-dev"
+          ],
+          "arches": null,
+          "inventory": null
+        },
+        {
+          "package": "login",
+          "variants": [
+            "aws-dev"
+          ],
+          "arches": null,
+          "inventory": null
+        }
+      ],
+      "variants": [
+        "aws-k8s-*",
+        "aws-ecs-*",
+        "aws-mantle-1*",
+        "aws-dev"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": false
+    },
+    {
+      "name": "chrony",
+      "summary": "chronyd runs and selects an NTP source on the booted host.",
+      "covers": [
+        "chrony"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": false
+    },
+    {
+      "name": "conntrack-tools",
+      "summary": "conntrack inserts, reads, counts and deletes a connection-tracking entry through netlink.",
+      "covers": [
+        "conntrack-tools"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "controls/absent-package",
+      "summary": "Negative control: a covered package that the host does not ship must FAIL the version check.",
+      "covers": [
+        "login"
+      ],
+      "variants": [
+        "aws-k8s-*"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": true
+    },
+    {
+      "name": "controls/applies-to",
+      "summary": "Positive control: a check that applies only to other variants is not applicable here, and the run must PASS.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-*"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": true
+    },
+    {
+      "name": "controls/applies-to-fail",
+      "summary": "Negative control: a failing check that applies to this variant must FAIL.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-*"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": true
+    },
+    {
+      "name": "controls/biosboot-changed",
+      "summary": "Control: if the BIOS-BOOT partition or the MBR boot code changes between the copy and the check, the biosboot-unchanged and mbr-unchanged checks fail.",
+      "covers": [
+        "grub"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": true
+    },
+    {
+      "name": "controls/boot-lost",
+      "summary": "Control: crash with kernel.panic=0 and no crashkernel should be UNKNOWN (never came back).",
+      "covers": [],
+      "variants": [
+        "aws-k8s-*"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": true
+    },
+    {
+      "name": "controls/booted-without-ssm",
+      "summary": "Control: a host that boots but never comes SSM Online gives UNKNOWN with the BootedWithoutSsm code.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": true
+    },
+    {
+      "name": "controls/dra-plugin-on",
+      "summary": "Negative control: with the NVIDIA device plugin left on, the DRA driver must stay off, so the DRA unit, slice and pod checks FAIL.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-1.37-nvidia"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2",
+        "eks-cluster"
+      ],
+      "host": "needs-user-data",
+      "control": true
+    },
+    {
+      "name": "controls/ecr-provider-off",
+      "summary": "Negative control: with ecr-credential-provider matching no private ECR registry, the probe Pod cannot pull its private image, so pod-runs and ecr-pull must FAIL.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2",
+        "eks-cluster"
+      ],
+      "host": "needs-user-data",
+      "control": true
+    },
+    {
+      "name": "controls/ecs-negative",
+      "summary": "Negative control: a task that exits 1, ECS Exec into a task started without it, and the awsvpc metadata probe in a bridge task must each FAIL their check.",
+      "covers": [],
+      "variants": [
+        "aws-ecs-4"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2",
+        "ecs-cluster"
+      ],
+      "host": "needs-user-data",
+      "control": true
+    },
+    {
+      "name": "controls/efa-no-device",
+      "summary": "Negative control: on an m5.large, which has no EFA device, kmod-6-18-efa's ibv-device check must FAIL.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": true
+    },
+    {
+      "name": "controls/ephemeral-one-disk",
+      "summary": "Control: ephemeral-storage on i7ie.large (one disk) should FAIL raid0 check.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-*"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "needs-user-data",
+      "control": true
+    },
+    {
+      "name": "controls/expect-rules",
+      "summary": "Negative control: each new expect rule, capture, var and the secret redaction must FAIL its check for the stated reason.",
+      "covers": [
+        "coreutils"
+      ],
+      "variants": [
+        "aws-k8s-*"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": true
+    },
+    {
+      "name": "controls/failed-unit",
+      "summary": "Negative control: a failed systemd unit must cause FAIL.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-*"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "needs-user-data",
+      "control": true
+    },
+    {
+      "name": "controls/gpu-absent",
+      "summary": "Negative control: on an instance with no GPU, the node advertises no nvidia.com/gpu and a Pod that asks for one never runs, so gpu-allocatable and gpu-pod must FAIL.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2",
+        "eks-cluster"
+      ],
+      "host": "needs-user-data",
+      "control": true
+    },
+    {
+      "name": "controls/inventory-alias",
+      "summary": "Negative control: a cover whose inventory alias the host does not ship must FAIL presence, and the reason must name the alias and the package.",
+      "covers": [
+        {
+          "package": "kubernetes-1.37",
+          "variants": null,
+          "arches": null,
+          "inventory": "kubelet-1.36"
+        }
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": true
+    },
+    {
+      "name": "controls/journal-error",
+      "summary": "Negative control: an unexplained error-level journal line must cause FAIL.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-*"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": true
+    },
+    {
+      "name": "controls/k8s-cluster-minor",
+      "summary": "Negative control: an AMI whose Kubernetes minor differs from the cluster's is not testable, and the run must stop before any launch.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-1.36"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2",
+        "eks-cluster"
+      ],
+      "host": "needs-user-data",
+      "control": true
+    },
+    {
+      "name": "controls/k8s-unsupported-minor",
+      "summary": "Negative control: an AMI of a Kubernetes minor EKS lists as UNSUPPORTED is not testable, and the run must stop before any launch.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-1.30"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2",
+        "eks-cluster"
+      ],
+      "host": "needs-user-data",
+      "control": true
+    },
+    {
+      "name": "controls/kdump-no-crashkernel",
+      "summary": "Control: boot without crashkernel parameter should FAIL kexec-crash-loaded and vmcore-size checks.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-*"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": true
+    },
+    {
+      "name": "controls/loop-setup",
+      "summary": "Negative control: a loop fixture whose backing file cannot be allocated must FAIL setup.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-*"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": true
+    },
+    {
+      "name": "controls/luks-no-volume",
+      "summary": "Control: with no volume attached, luks's format step finds no device at the path a declared xvdc volume would have, and FAILs format. It proves that luks's format needs the attached volume, not that the volume helper refuses.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": true
+    },
+    {
+      "name": "controls/luks-pbkdf2",
+      "summary": "Control: LUKS format with --pbkdf pbkdf2 should FAIL luks-dump check expecting argon2id.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": true
+    },
+    {
+      "name": "controls/microcode-newer-blob",
+      "summary": "Negative control: when every blob revision is 0xffffffff, revision-at-least-blob must FAIL.",
+      "covers": [],
+      "variants": [
+        "aws-ecs-*",
+        "aws-k8s-*"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": true
+    },
+    {
+      "name": "controls/microcode-no-blob",
+      "summary": "Negative control: a CPU with no blob in the logic-data must give not-testable INCONCLUSIVE.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-*"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": true
+    },
+    {
+      "name": "controls/mig-no-hw",
+      "summary": "Negative control: on a g5.xlarge, whose A10G has no MIG and which has no EFA, the MIG user data must leave the MIG and dranet checks FAILing.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-1.37-nvidia"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2",
+        "eks-cluster"
+      ],
+      "host": "needs-user-data",
+      "control": true
+    },
+    {
+      "name": "controls/mig-p5-wrong-profile",
+      "summary": "Negative control: on p5.48xlarge with 2g.20gb MIG profile, checks expecting p4d and 1g.10gb profile must fail.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-1.34-nvidia"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2",
+        "eks-cluster"
+      ],
+      "host": "read-only",
+      "control": true
+    },
+    {
+      "name": "controls/module-teardown",
+      "summary": "Negative control: a module teardown that cannot unload a module in use must FAIL.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-*"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": true
+    },
+    {
+      "name": "controls/net-teardown",
+      "summary": "Negative control: a net teardown that cannot delete its chain must FAIL.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-*"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": true
+    },
+    {
+      "name": "controls/not-provable",
+      "summary": "Control: a declared not-provable check must make an otherwise passing run PARTIAL.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-*"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": true
+    },
+    {
+      "name": "controls/nvidia-branch-lts",
+      "summary": "Without the pb pin, ghostdog loads r580 on a g5, so the r595 branch and version checks fail.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-1.37-nvidia",
+        "aws-k8s-1.37-nvidia-fips"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": true
+    },
+    {
+      "name": "controls/nvidia-branch-lts-arm",
+      "summary": "Without the pb pin, ghostdog loads r580 on a g5g, so the r595 branch and version checks fail.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-1.37-nvidia",
+        "aws-k8s-1.37-nvidia-fips"
+      ],
+      "arches": [
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": true
+    },
+    {
+      "name": "controls/right-version",
+      "summary": "Positive control: an expected version that matches the host must PASS.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-*"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": true
+    },
+    {
+      "name": "controls/same-version",
+      "summary": "Negative control: a same-version pair of two packages the host ships at different versions must FAIL, naming both versions.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": true
+    },
+    {
+      "name": "controls/scoped-cover",
+      "summary": "Positive control: a package covered only on other variants is not checked here, and the run must PASS.",
+      "covers": [
+        {
+          "package": "login",
+          "variants": [
+            "aws-dev"
+          ],
+          "arches": null,
+          "inventory": null
+        }
+      ],
+      "variants": [
+        "aws-k8s-*"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": true
+    },
+    {
+      "name": "controls/scratch-teardown",
+      "summary": "Negative control: a scratch teardown that cannot remove its directory must FAIL.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-*"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": true
+    },
+    {
+      "name": "controls/second-boot",
+      "summary": "Control: reboot with wrong expect-version should FAIL version check; logger -p err should fail clean-host.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-*"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": true
+    },
+    {
+      "name": "controls/soci-overlayfs",
+      "summary": "Control: with snapshotter = overlayfs, containerd loads no soci snapshotter, so soci's soci-snapshots check FAILs: ctr exits 1. It proves the check needs the soci snapshotter, not that soci pulled nothing.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-*"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2",
+        "eks-cluster"
+      ],
+      "host": "needs-user-data",
+      "control": true
+    },
+    {
+      "name": "controls/systemd-wrong-version",
+      "summary": "Negative control: a systemd 252 version line on aws-k8s-1.37, whose inventory has systemd-257, must FAIL the version comparison.",
+      "covers": [
+        "systemd-257"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": true
+    },
+    {
+      "name": "controls/wrong-os-version",
+      "summary": "Negative control: os.version_id that the host does not run must FAIL with the V5 os.* expect rule.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-*"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": true
+    },
+    {
+      "name": "controls/wrong-variant",
+      "summary": "Control: a run on a variant the test does not declare must be INCONCLUSIVE.",
+      "covers": [],
+      "variants": [
+        "aws-ecs-*"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": true
+    },
+    {
+      "name": "controls/wrong-version",
+      "summary": "Negative control: an expected version the host does not run must FAIL the version check.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-*"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": true
+    },
+    {
+      "name": "coreutils",
+      "summary": "coreutils hash, time-limit, label and size files on the host.",
+      "covers": [
+        "coreutils"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "cri-tools",
+      "summary": "crictl reaches containerd over the CRI socket and reports the runtime ready, on an aws-k8s-1.37 image built with cri-tools.",
+      "covers": [
+        "cri-tools"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": false
+    },
+    {
+      "name": "dbus-broker",
+      "summary": "dbus-broker answers method calls on the system bus.",
+      "covers": [
+        "dbus-broker"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": false
+    },
+    {
+      "name": "e2fsprogs",
+      "summary": "e2fsprogs makes, checks, mounts and grows an ext4 filesystem on a loop device.",
+      "covers": [
+        "e2fsprogs"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "ecr-credential-helper",
+      "summary": "docker-credential-ecr-login gets an ECR login for the instance's own registry with the instance profile.",
+      "covers": [
+        "ecr-credential-helper"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "ecs",
+      "summary": "A node from the AMI joins construct-ecs-warm, runs a bridge task, an ECS Exec session and an awsvpc task, and its docker runs a container under docker-init.",
+      "covers": [
+        "ecs-agent",
+        {
+          "package": "docker-cli-25",
+          "variants": [
+            "aws-ecs-2*"
+          ],
+          "arches": null,
+          "inventory": null
+        },
+        {
+          "package": "docker-engine-25",
+          "variants": [
+            "aws-ecs-2*"
+          ],
+          "arches": null,
+          "inventory": null
+        },
+        {
+          "package": "docker-cli-29",
+          "variants": [
+            "aws-ecs-3*",
+            "aws-ecs-4*"
+          ],
+          "arches": null,
+          "inventory": null
+        },
+        {
+          "package": "docker-engine-29",
+          "variants": [
+            "aws-ecs-3*",
+            "aws-ecs-4*"
+          ],
+          "arches": null,
+          "inventory": null
+        },
+        "docker-init",
+        {
+          "package": "amazon-ssm-agent",
+          "variants": null,
+          "arches": null,
+          "inventory": "amazon-ssm-agent-plugin"
+        },
+        "amazon-vpc-cni-plugins",
+        "amazon-ecs-cni-plugins"
+      ],
+      "variants": [
+        "aws-ecs-2",
+        "aws-ecs-3",
+        "aws-ecs-4"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2",
+        "ecs-cluster"
+      ],
+      "host": "needs-user-data",
+      "control": false
+    },
+    {
+      "name": "eks-node",
+      "summary": "A node from the AMI joins an EKS cluster and goes Ready.",
+      "covers": [
+        "aws-iam-authenticator"
+      ],
+      "variants": [
+        "aws-k8s-*"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2",
+        "eks-cluster"
+      ],
+      "host": "needs-user-data",
+      "control": false
+    },
+    {
+      "name": "ephemeral-storage",
+      "summary": "Two ephemeral disks are assembled as RAID0, formatted with xfs, and bound to containerd and kubelet.",
+      "covers": [
+        "mdadm",
+        "xfsprogs"
+      ],
+      "variants": [
+        "aws-k8s-*"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "needs-user-data",
+      "control": false
+    },
+    {
+      "name": "erofs-utils",
+      "summary": "erofs-utils builds, checks and dumps EROFS images, and the kernel mounts one.",
+      "covers": [
+        "erofs-utils"
+      ],
+      "variants": [
+        "aws-dev"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "ethtool",
+      "summary": "ethtool reads the driver, offload features and statistics of the ENA interface.",
+      "covers": [
+        "ethtool"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": false
+    },
+    {
+      "name": "findutils",
+      "summary": "find walks a scratch tree by name, type and depth, and xargs runs a command on NUL-separated input.",
+      "covers": [
+        "findutils"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "glibc",
+      "summary": "The C library resolves names, reports system limits, and loads programs from its own files.",
+      "covers": [
+        "glibc"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "grep",
+      "summary": "grep counts, extracts and finds matches in scratch files and on stdin.",
+      "covers": [
+        "grep"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "hwloc",
+      "summary": "hwloc discovers the host's CPU topology and counts its cores.",
+      "covers": [
+        "hwloc"
+      ],
+      "variants": [
+        "aws-dev"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": false
+    },
+    {
+      "name": "iproute",
+      "summary": "ip, ss and tc create and inspect a dummy link, an address and a network namespace.",
+      "covers": [
+        "iproute"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "iptables",
+      "summary": "iptables and ip6tables add, list, save and remove a rule in a scratch chain.",
+      "covers": [
+        "iptables"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "iputils",
+      "summary": "ping, tracepath and arping send and receive packets on the host.",
+      "covers": [
+        "iputils"
+      ],
+      "variants": [
+        "aws-dev"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": false
+    },
+    {
+      "name": "kdump",
+      "summary": "A crash kernel is loaded, a crash is triggered, and a vmcore dump is saved and verified. It needs the kdump image (docs/images/aws-dev-kdump.md): aws-dev's build-time crashkernel, with encrypted storage off so the crash kernel can mount /local; on develop aws-dev the capture never runs and the result is UNKNOWN.",
+      "covers": [
+        "kexec-tools",
+        "makedumpfile",
+        "libelf"
+      ],
+      "variants": [
+        "aws-dev"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "kernel-6-1",
+      "summary": "kernel-6.1 is the running kernel: uname -r reports its version, and its modules tree is in place.",
+      "covers": [
+        "kernel-6.1"
+      ],
+      "variants": [
+        "aws-ecs-2*",
+        "aws-k8s-1.31*",
+        "aws-k8s-1.32*",
+        "aws-k8s-1.33-fips"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": false
+    },
+    {
+      "name": "kernel-6-12",
+      "summary": "kernel-6.12 is the running kernel: uname -r reports its version, and its modules tree is in place.",
+      "covers": [
+        "kernel-6.12"
+      ],
+      "variants": [
+        "aws-ecs-3*",
+        "aws-k8s-1.33",
+        "aws-k8s-1.33-nvidia*",
+        "aws-k8s-1.34*",
+        "aws-k8s-1.35*",
+        "aws-k8s-1.36-fips",
+        "aws-k8s-1.36-nvidia-fips"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": false
+    },
+    {
+      "name": "kernel-6-18",
+      "summary": "kernel-6.18 is the running kernel: uname -r reports its version, and its modules tree is in place.",
+      "covers": [
+        "kernel-6.18"
+      ],
+      "variants": [
+        "aws-dev",
+        "aws-ecs-4*",
+        "aws-k8s-1.36",
+        "aws-k8s-1.36-nvidia",
+        "aws-k8s-1.37*",
+        "aws-mantle-1*"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": false
+    },
+    {
+      "name": "keyutils",
+      "summary": "keyctl adds, reads, finds and unlinks a user key in a throwaway session keyring.",
+      "covers": [
+        "keyutils"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "kmod",
+      "summary": "kmod loads, lists and describes the dummy kernel module.",
+      "covers": [
+        "kmod"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "kmod-6-1-efa",
+      "summary": "The kmod-6.1-efa module is loaded from its updates path, is bound to the EFA device, and reports its version.",
+      "covers": [
+        "kmod-6.1-efa"
+      ],
+      "variants": [
+        "aws-ecs-2*",
+        "aws-k8s-1.31*",
+        "aws-k8s-1.32*",
+        "aws-k8s-1.33-fips"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": false
+    },
+    {
+      "name": "kmod-6-12-efa",
+      "summary": "The kmod-6.12-efa module is loaded from its updates path, is bound to the EFA device, and reports its version.",
+      "covers": [
+        "kmod-6.12-efa"
+      ],
+      "variants": [
+        "aws-ecs-3*",
+        "aws-k8s-1.33",
+        "aws-k8s-1.33-nvidia*",
+        "aws-k8s-1.34*",
+        "aws-k8s-1.35*",
+        "aws-k8s-1.36-fips",
+        "aws-k8s-1.36-nvidia-fips"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": false
+    },
+    {
+      "name": "kmod-6-18-efa",
+      "summary": "The kmod-6.18-efa module is loaded from its updates path, is bound to the EFA device, and reports its version.",
+      "covers": [
+        "kmod-6.18-efa"
+      ],
+      "variants": [
+        "aws-dev",
+        "aws-ecs-4*",
+        "aws-k8s-1.36",
+        "aws-k8s-1.36-nvidia",
+        "aws-k8s-1.37*",
+        "aws-mantle-1*"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": false
+    },
+    {
+      "name": "kmod-6-18-nvidia-r595",
+      "summary": "With the branch pinned to pb, the kmod-6.18-nvidia-r595 driver is the one loaded, and it drives the GPU.",
+      "covers": [
+        "kmod-6.18-nvidia-r595"
+      ],
+      "variants": [
+        "aws-k8s-1.37-nvidia",
+        "aws-k8s-1.37-nvidia-fips"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "needs-user-data",
+      "control": false
+    },
+    {
+      "name": "kmod-6-18-nvidia-r595-arm",
+      "summary": "With the branch pinned to pb, the kmod-6.18-nvidia-r595 driver is the one loaded, and it drives the GPU.",
+      "covers": [
+        "kmod-6.18-nvidia-r595"
+      ],
+      "variants": [
+        "aws-k8s-1.37-nvidia",
+        "aws-k8s-1.37-nvidia-fips"
+      ],
+      "arches": [
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "needs-user-data",
+      "control": false
+    },
+    {
+      "name": "kubernetes",
+      "summary": "A node of each Kubernetes minor joins its warm cluster, runs a pod from a private ECR image through ecr-credential-provider, and reports the kubelet version its kubernetes package ships.",
+      "covers": [
+        {
+          "package": "kubernetes-1.31",
+          "variants": [
+            "aws-k8s-1.31"
+          ],
+          "arches": null,
+          "inventory": "kubelet-1.31"
+        },
+        {
+          "package": "kubernetes-1.32",
+          "variants": [
+            "aws-k8s-1.32"
+          ],
+          "arches": null,
+          "inventory": "kubelet-1.32"
+        },
+        {
+          "package": "kubernetes-1.33",
+          "variants": [
+            "aws-k8s-1.33"
+          ],
+          "arches": null,
+          "inventory": "kubelet-1.33"
+        },
+        {
+          "package": "kubernetes-1.34",
+          "variants": [
+            "aws-k8s-1.34"
+          ],
+          "arches": null,
+          "inventory": "kubelet-1.34"
+        },
+        {
+          "package": "kubernetes-1.35",
+          "variants": [
+            "aws-k8s-1.35"
+          ],
+          "arches": null,
+          "inventory": "kubelet-1.35"
+        },
+        {
+          "package": "kubernetes-1.36",
+          "variants": [
+            "aws-k8s-1.36"
+          ],
+          "arches": null,
+          "inventory": "kubelet-1.36"
+        },
+        {
+          "package": "kubernetes-1.37",
+          "variants": [
+            "aws-k8s-1.37"
+          ],
+          "arches": null,
+          "inventory": "kubelet-1.37"
+        },
+        {
+          "package": "ecr-credential-provider-1.31",
+          "variants": [
+            "aws-k8s-1.31"
+          ],
+          "arches": null,
+          "inventory": null
+        },
+        {
+          "package": "ecr-credential-provider-1.32",
+          "variants": [
+            "aws-k8s-1.32"
+          ],
+          "arches": null,
+          "inventory": null
+        },
+        {
+          "package": "ecr-credential-provider-1.33",
+          "variants": [
+            "aws-k8s-1.33"
+          ],
+          "arches": null,
+          "inventory": null
+        },
+        {
+          "package": "ecr-credential-provider-1.34",
+          "variants": [
+            "aws-k8s-1.34"
+          ],
+          "arches": null,
+          "inventory": null
+        },
+        {
+          "package": "ecr-credential-provider-1.35",
+          "variants": [
+            "aws-k8s-1.35"
+          ],
+          "arches": null,
+          "inventory": null
+        },
+        {
+          "package": "ecr-credential-provider-1.36",
+          "variants": [
+            "aws-k8s-1.36"
+          ],
+          "arches": null,
+          "inventory": null
+        },
+        {
+          "package": "ecr-credential-provider-1.37",
+          "variants": [
+            "aws-k8s-1.37"
+          ],
+          "arches": null,
+          "inventory": null
+        },
+        "containerd-2.3",
+        "runc",
+        "aws-signing-helper",
+        "aws-iam-authenticator",
+        {
+          "package": "pigz",
+          "variants": null,
+          "arches": [
+            "aarch64"
+          ],
+          "inventory": null
+        }
+      ],
+      "variants": [
+        "aws-k8s-1.31",
+        "aws-k8s-1.32",
+        "aws-k8s-1.33",
+        "aws-k8s-1.34",
+        "aws-k8s-1.35",
+        "aws-k8s-1.36",
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2",
+        "eks-cluster"
+      ],
+      "host": "needs-user-data",
+      "control": false
+    },
+    {
+      "name": "kubernetes/conformance",
+      "summary": "Three nodes from the AMI join a throwaway EKS cluster and pass the upstream Kubernetes conformance suite, run in-cluster from the conformance image of the node's kubelet version.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-1.32",
+        "aws-k8s-1.33",
+        "aws-k8s-1.34",
+        "aws-k8s-1.35",
+        "aws-k8s-1.36",
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2",
+        "eks-cluster"
+      ],
+      "host": "needs-user-data",
+      "control": false
+    },
+    {
+      "name": "libacl",
+      "summary": "systemd-tmpfiles sets a POSIX ACL through libacl, and cp -a carries it to a copy.",
+      "covers": [
+        "libacl"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "libattr",
+      "summary": "cp --preserve=xattr copies a file's extended attributes through libattr.",
+      "covers": [
+        "libattr"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "libaudit",
+      "summary": "auditctl reads the kernel audit status and rule list through libaudit.",
+      "covers": [
+        "libaudit"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "libcap",
+      "summary": "chronyd drops to exactly the capabilities it asked libcap for.",
+      "covers": [
+        "libcap"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "libcrypto",
+      "summary": "systemd-creds encrypts and decrypts a credential with AWS-LC, which runs its FIPS self-tests when it loads.",
+      "covers": [
+        "libcrypto"
+      ],
+      "variants": [
+        "aws-k8s-1.37",
+        "aws-k8s-1.37-fips"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "libffi",
+      "summary": "vmware-toolbox-cmd starts with libgobject's ffi symbols bound to the host's libffi.",
+      "covers": [
+        "libffi"
+      ],
+      "variants": [
+        "aws-dev"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "libglib",
+      "summary": "vmware-toolbox-cmd starts with its GLib symbols bound to the host's libglib.",
+      "covers": [
+        "libglib"
+      ],
+      "variants": [
+        "aws-dev"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "libinih",
+      "summary": "mkfs.xfs reads its config file through libinih: a good file changes the filesystem, a bad key is refused.",
+      "covers": [
+        "libinih"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "libisal",
+      "summary": "igzip compresses and decompresses a file with ISA-L's deflate, and the round trip is exact.",
+      "covers": [
+        "libisal"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "libjansson",
+      "summary": "nft reads a ruleset as JSON and prints it back as JSON through libjansson.",
+      "covers": [
+        "libjansson"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "libjson-c",
+      "summary": "nvme writes the EBS controller and device list as JSON through libjson-c.",
+      "covers": [
+        "libjson-c"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "libkcapi",
+      "summary": "libkcapi integrity: self-check of sha512hmac and its library, kernel HMAC verification.",
+      "covers": [
+        "libkcapi"
+      ],
+      "variants": [
+        "aws-k8s-1.37",
+        "aws-k8s-1.37-fips"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "libmnl",
+      "summary": "conntrack, ip, nft and iptables talk netlink to the kernel through libmnl.",
+      "covers": [
+        "libmnl"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "libncurses",
+      "summary": "irqtop draws its screen with ncurses from the vt100 terminfo entry, and nft loads libtinfo through readline.",
+      "covers": [
+        "libncurses"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "libnetfilter_conntrack",
+      "summary": "conntrack creates, reads and deletes a flow, and prints it as XML and extended text, through libnetfilter_conntrack.",
+      "covers": [
+        "libnetfilter_conntrack"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "libnfnetlink",
+      "summary": "conntrack queries the kernel's connection tracking subsystem over nfnetlink.",
+      "covers": [
+        "libnfnetlink"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "libnftnl",
+      "summary": "An iptables rule, built by xtables-nft-multi through libnftnl, reads back through nft.",
+      "covers": [
+        "libnftnl"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "libnl",
+      "summary": "libibverbs enumerates the EFA device over RDMA netlink through libnl.",
+      "covers": [
+        "libnl"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "libnvme",
+      "summary": "nvme identifies the EBS controller and namespace through libnvme's ioctl wrappers.",
+      "covers": [
+        "libnvme"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "libpcre",
+      "summary": "grep -P matches a Perl-style lookbehind with PCRE2 and reports the PCRE2 version it loaded.",
+      "covers": [
+        "libpcre"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "libseccomp",
+      "summary": "chronyd runs under the seccomp filter it loaded through libseccomp.",
+      "covers": [
+        "libseccomp"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "libselinux",
+      "summary": "id and ls read process and file security contexts through libselinux.",
+      "covers": [
+        "libselinux"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "libsemanage",
+      "summary": "semodule lists the modules of a copy of the host's SELinux policy store through libsemanage.",
+      "covers": [
+        "libsemanage"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "libsepol",
+      "summary": "setfiles validates the shipped file contexts against the loaded policy through libsepol.",
+      "covers": [
+        "libsepol"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "libtss2",
+      "summary": "tpm2-tools talks to the NitroTPM through the libtss2 libraries.",
+      "covers": [
+        "libtss2"
+      ],
+      "variants": [
+        "aws-mantle-1"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "liburcu",
+      "summary": "xfs_repair checks a fresh XFS filesystem with its multithreaded, RCU-backed scan.",
+      "covers": [
+        "liburcu"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "libxcrypt",
+      "summary": "newgrp starts with its crypt symbol bound to the shipped libcrypt.so.2.",
+      "covers": [
+        "libxcrypt"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "libz",
+      "summary": "modinfo decompresses a gzip-compressed module file and reads its .modinfo section; strip binds the shipped libz.",
+      "covers": [
+        "libz"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "libzstd",
+      "summary": "modinfo decompresses a zstd-compressed module file and reads its .modinfo section; kexec binds the shipped libzstd.",
+      "covers": [
+        "libzstd"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "luks",
+      "summary": "cryptsetup formats, opens, closes and reopens a LUKS2 volume with Argon2id PBKDF. It needs the cryptsetup image (docs/images/aws-k8s-1.37-cryptsetup.md), which reports aws-k8s-1.37; the plain image lacks libpopt and FAILs.",
+      "covers": [
+        "libcryptsetup",
+        "libdevmapper",
+        "libaio",
+        "libpopt"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "mdadm",
+      "summary": "mdadm creates, inspects, stops and reassembles a RAID1 array on two loop devices.",
+      "covers": [
+        "mdadm"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "microcode/amd",
+      "summary": "AMD microcode is loaded early on bare metal, and the running revision is at least the built-in blob.",
+      "covers": [
+        {
+          "package": "microcode",
+          "variants": null,
+          "arches": [
+            "x86_64"
+          ],
+          "inventory": null
+        }
+      ],
+      "variants": [
+        "aws-ecs-*",
+        "aws-k8s-*"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": false
+    },
+    {
+      "name": "microcode/intel",
+      "summary": "Intel microcode is loaded early on bare metal, and the running revision is at least the built-in blob.",
+      "covers": [
+        {
+          "package": "microcode",
+          "variants": null,
+          "arches": [
+            "x86_64"
+          ],
+          "inventory": null
+        }
+      ],
+      "variants": [
+        "aws-ecs-*",
+        "aws-k8s-*"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": false
+    },
+    {
+      "name": "migration",
+      "summary": "Upgrade from v1.68.1 to 1.70.0 runs the three v1.69.0 migrations forward; downgrade to v1.68.1 runs them back, and the eviction and zram keys are gone again. kubelet-dra-drivers is proven by its migrator line only.",
+      "covers": [],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "nftables",
+      "summary": "nft loads a table with a set and a chain from a script, lists it as JSON and deletes it.",
+      "covers": [
+        "nftables"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "notation",
+      "summary": "notation signs an OCI layout with a throwaway test key and verifies it against the test's own trust policy.",
+      "covers": [
+        "notation"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "nvidia/ecs",
+      "summary": "A GPU node from the AMI joins construct-ecs-warm, runs the ecs test's tasks and a GPU task, and reports its GPU, driver and NVIDIA container stack.",
+      "covers": [
+        "ecs-agent",
+        {
+          "package": "docker-cli-25",
+          "variants": [
+            "aws-ecs-2*"
+          ],
+          "arches": null,
+          "inventory": null
+        },
+        {
+          "package": "docker-engine-25",
+          "variants": [
+            "aws-ecs-2*"
+          ],
+          "arches": null,
+          "inventory": null
+        },
+        {
+          "package": "docker-cli-29",
+          "variants": [
+            "aws-ecs-3*",
+            "aws-ecs-4*"
+          ],
+          "arches": null,
+          "inventory": null
+        },
+        {
+          "package": "docker-engine-29",
+          "variants": [
+            "aws-ecs-3*",
+            "aws-ecs-4*"
+          ],
+          "arches": null,
+          "inventory": null
+        },
+        "docker-init",
+        {
+          "package": "amazon-ssm-agent",
+          "variants": null,
+          "arches": null,
+          "inventory": "amazon-ssm-agent-plugin"
+        },
+        "amazon-vpc-cni-plugins",
+        "amazon-ecs-cni-plugins",
+        "ecs-gpu-init",
+        "libnvidia-container",
+        "nvidia-container-toolkit",
+        "libtirpc",
+        {
+          "package": "kmod-6.1-nvidia-r580",
+          "variants": [
+            "aws-ecs-2-nvidia"
+          ],
+          "arches": null,
+          "inventory": null
+        },
+        {
+          "package": "kmod-6.12-nvidia-r580",
+          "variants": [
+            "aws-ecs-3-nvidia"
+          ],
+          "arches": null,
+          "inventory": null
+        },
+        {
+          "package": "kmod-6.18-nvidia-r580",
+          "variants": [
+            "aws-ecs-4-nvidia"
+          ],
+          "arches": null,
+          "inventory": null
+        }
+      ],
+      "variants": [
+        "aws-ecs-2-nvidia",
+        "aws-ecs-3-nvidia",
+        "aws-ecs-4-nvidia"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2",
+        "ecs-cluster"
+      ],
+      "host": "needs-user-data",
+      "control": false
+    },
+    {
+      "name": "nvidia/k8s",
+      "summary": "A GPU node from the AMI joins construct-warm-1-37, advertises its GPU through the device plugin, and runs a pod that sees GPU 0.",
+      "covers": [
+        "libnvidia-container",
+        "nvidia-container-toolkit",
+        "nvidia-k8s-device-plugin",
+        "binutils",
+        "libtirpc",
+        {
+          "package": "kmod-6.18-nvidia-r580",
+          "variants": [
+            "aws-k8s-1.37-nvidia"
+          ],
+          "arches": null,
+          "inventory": null
+        }
+      ],
+      "variants": [
+        "aws-k8s-1.37-nvidia"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2",
+        "eks-cluster"
+      ],
+      "host": "needs-user-data",
+      "control": false
+    },
+    {
+      "name": "nvidia/k8s-dra",
+      "summary": "With the device plugin off and the NVIDIA DRA driver on, a GPU node publishes its GPU as a ResourceSlice and a pod gets GPU 0 through a ResourceClaim.",
+      "covers": [
+        "nvidia-dra-driver-gpu",
+        "libnvidia-container",
+        "nvidia-container-toolkit"
+      ],
+      "variants": [
+        "aws-k8s-1.37-nvidia"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2",
+        "eks-cluster"
+      ],
+      "host": "needs-user-data",
+      "control": false
+    },
+    {
+      "name": "nvidia/mig",
+      "summary": "On an 8-GPU EFA node, nvidia-migmanager splits every GPU into 1g MIG slices, a pod runs on one slice, and dranet publishes the EFA device.",
+      "covers": [
+        "nvidia-migmanager",
+        "libnvidia-container",
+        "nvidia-container-toolkit",
+        "dranet",
+        {
+          "package": "kmod-6.18-nvidia-r580",
+          "variants": [
+            "aws-k8s-1.37-nvidia"
+          ],
+          "arches": null,
+          "inventory": null
+        }
+      ],
+      "variants": [
+        "aws-k8s-1.37-nvidia"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2",
+        "eks-cluster"
+      ],
+      "host": "needs-user-data",
+      "control": false
+    },
+    {
+      "name": "nvidia/mig-p5",
+      "summary": "On p5.48xlarge with 8 H100s, MIG partitions each GPU into 3 2g.20gb slices, and pods run on MIG devices.",
+      "covers": [
+        "nvidia-migmanager",
+        "nvidia-k8s-device-plugin",
+        "libnvidia-container",
+        "nvidia-container-toolkit",
+        {
+          "package": "kmod-6.12-nvidia-r580",
+          "variants": [
+            "aws-k8s-1.34-nvidia"
+          ],
+          "arches": null,
+          "inventory": null
+        }
+      ],
+      "variants": [
+        "aws-k8s-1.34-nvidia"
+      ],
+      "arches": [
+        "x86_64"
+      ],
+      "needs": [
+        "ec2",
+        "eks-cluster"
+      ],
+      "host": "read-only",
+      "control": false
+    },
+    {
+      "name": "nvme-cli",
+      "summary": "nvme-cli lists and identifies the EBS NVMe controller and namespace.",
+      "covers": [
+        "nvme-cli"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": false
+    },
+    {
+      "name": "open-vm-tools",
+      "summary": "open-vm-tools stays inactive off VMware, and its tools refuse to run outside a VMware VM.",
+      "covers": [
+        "open-vm-tools"
+      ],
+      "variants": [
+        "aws-dev"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": false
+    },
+    {
+      "name": "pciutils",
+      "summary": "lspci enumerates the Amazon PCI devices and names them from pci.ids.",
+      "covers": [
+        "pciutils"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": false
+    },
+    {
+      "name": "perf",
+      "summary": "perf counts a software event for a command.",
+      "covers": [
+        "perf"
+      ],
+      "variants": [
+        "aws-dev"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": false
+    },
+    {
+      "name": "policycoreutils",
+      "summary": "sestatus, setfiles and semodule read the loaded SELinux policy and a copy of its module store.",
+      "covers": [
+        "policycoreutils"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "procps",
+      "summary": "ps, pgrep, sysctl and free read process, kernel and memory state from /proc.",
+      "covers": [
+        "procps"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": false
+    },
+    {
+      "name": "rdma-core",
+      "summary": "libibverbs and the EFA provider enumerate and query the EFA device on an EFA instance.",
+      "covers": [
+        "rdma-core"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": false
+    },
+    {
+      "name": "readline",
+      "summary": "nft's interactive mode reads and echoes command lines through readline.",
+      "covers": [
+        "readline"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "soci",
+      "summary": "A pod's image is pulled and unpacked by the soci snapshotter in parallel-pull-unpack mode.",
+      "covers": [
+        "soci-snapshotter"
+      ],
+      "variants": [
+        "aws-k8s-*"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2",
+        "eks-cluster"
+      ],
+      "host": "needs-user-data",
+      "control": false
+    },
+    {
+      "name": "strace",
+      "summary": "strace traces the execve of a child process into a file.",
+      "covers": [
+        "strace"
+      ],
+      "variants": [
+        "aws-dev"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "systemd",
+      "summary": "systemd init system: boot order, targets, units, tmpfiles, sysusers, journal format.",
+      "covers": [
+        {
+          "package": "systemd-257",
+          "variants": [
+            "aws-k8s-1.37*"
+          ],
+          "arches": null,
+          "inventory": null
+        },
+        {
+          "package": "systemd-252",
+          "variants": [
+            "aws-ecs-2*"
+          ],
+          "arches": null,
+          "inventory": null
+        }
+      ],
+      "variants": [
+        "aws-k8s-1.37",
+        "aws-ecs-2"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": false
+    },
+    {
+      "name": "tpm2-tools",
+      "summary": "tpm2-tools reads random bytes, PCRs and a hash from the host's NitroTPM.",
+      "covers": [
+        "tpm2-tools"
+      ],
+      "variants": [
+        "aws-mantle-1"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "read-only",
+      "control": false
+    },
+    {
+      "name": "util-linux",
+      "summary": "util-linux lists loop and block devices, writes and wipes a swap signature, reads mounts and enters a namespace.",
+      "covers": [
+        "util-linux"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    },
+    {
+      "name": "xfsprogs",
+      "summary": "xfsprogs makes, mounts, writes, inspects and checks an XFS filesystem on a loop device.",
+      "covers": [
+        "xfsprogs"
+      ],
+      "variants": [
+        "aws-k8s-1.37"
+      ],
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ],
+      "needs": [
+        "ec2"
+      ],
+      "host": "changes-host",
+      "control": false
+    }
+  ]
+}

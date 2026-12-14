@@ -1,0 +1,15 @@
+{
+    "clusters": [
+        "bf-syq-20261127b-cluster",
+        "construct-karpenter",
+        "construct-warm-1-31",
+        "construct-warm-1-32",
+        "construct-warm-1-33",
+        "construct-warm-1-34",
+        "construct-warm-1-35",
+        "construct-warm-1-36",
+        "construct-warm-1-37",
+        "symphony-infra",
+        "symphony-sym-384who5t"
+    ]
+}

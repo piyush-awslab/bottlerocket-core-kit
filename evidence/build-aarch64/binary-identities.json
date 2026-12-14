@@ -1,0 +1,146 @@
+[
+  {
+    "package": "aws-signing-helper",
+    "installed_path": "/usr/bin/aws_signing_helper",
+    "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/aws-signing-helper/aarch64-bottlerocket-linux-gnu/sys-root/usr/bin/aws_signing_helper",
+    "sha256": "f510bb980484295f4c4f48fd8c171b6cdeb7d9711eabfcaddb9fdec076b4f4cd",
+    "elf_machine": "AArch64",
+    "go_version": "go1.27.5"
+  },
+  {
+    "package": "aws-iam-authenticator",
+    "installed_path": "/usr/bin/aws-iam-authenticator",
+    "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/aws-iam-authenticator/aarch64-bottlerocket-linux-gnu/sys-root/usr/bin/aws-iam-authenticator",
+    "sha256": "7665c46a1e43b748a8b63b1e765b66302590da9add05e21ee2178f8307b1c65f",
+    "elf_machine": "AArch64",
+    "go_version": "go1.27.5"
+  },
+  {
+    "package": "ecr-credential-provider-1.34",
+    "installed_path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+    "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/ecr-credential-provider-1.34/aarch64-bottlerocket-linux-gnu/sys-root/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+    "sha256": "f8281019ba8410b634691d958aa527c9a073719dd4c2f0d037375c87c0604ee8",
+    "elf_machine": "AArch64",
+    "go_version": "go1.26.12"
+  },
+  {
+    "package": "ecr-credential-provider-1.35",
+    "installed_path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+    "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/ecr-credential-provider-1.35/aarch64-bottlerocket-linux-gnu/sys-root/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+    "sha256": "233fcd1f89bc830a3029111104b2082367b5a59dbc17bf8954d77143c0109232",
+    "elf_machine": "AArch64",
+    "go_version": "go1.26.12"
+  },
+  {
+    "package": "ecr-credential-provider-1.36",
+    "installed_path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+    "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/ecr-credential-provider-1.36/aarch64-bottlerocket-linux-gnu/sys-root/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+    "sha256": "5c03bbf110b175cb6d11982b8d0a51d34dad77e74175e91940316d00a4f9e2a9",
+    "elf_machine": "AArch64",
+    "go_version": "go1.26.12"
+  },
+  {
+    "package": "ecr-credential-provider-1.37",
+    "installed_path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+    "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/ecr-credential-provider-1.37/aarch64-bottlerocket-linux-gnu/sys-root/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+    "sha256": "5f630d1fa2f3ef45e53d6513d497a086a06529e1ceab0fa77e9898ec522a1e23",
+    "elf_machine": "AArch64",
+    "go_version": "go1.26.12"
+  },
+  {
+    "package": "kubernetes-1.32",
+    "installed_path": "/usr/bin/kubelet",
+    "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/kubernetes-1.32/aarch64-bottlerocket-linux-gnu/sys-root/usr/bin/kubelet",
+    "sha256": "c5c84f50a257b72520a5708df1110f7efc8e73884891fef1b5cc173caa32c472",
+    "elf_machine": "AArch64",
+    "go_version": "go1.26.12"
+  },
+  {
+    "package": "kubernetes-1.32",
+    "installed_path": "/usr/bin/kube-proxy",
+    "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/kubernetes-1.32/aarch64-bottlerocket-linux-gnu/sys-root/usr/bin/kube-proxy",
+    "sha256": "330c7aaa32e0cfd5d46d0c20d5da40d4816b3c84c7811ab6f3de2d13f9ebb86b",
+    "elf_machine": "AArch64",
+    "go_version": "go1.26.12"
+  },
+  {
+    "package": "kubernetes-1.33",
+    "installed_path": "/usr/bin/kubelet",
+    "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/kubernetes-1.33/aarch64-bottlerocket-linux-gnu/sys-root/usr/bin/kubelet",
+    "sha256": "87c581edacc802fb9629ddf8acc9af96403d0e66c8ef06193d94c3dc246253ad",
+    "elf_machine": "AArch64",
+    "go_version": "go1.26.12"
+  },
+  {
+    "package": "kubernetes-1.33",
+    "installed_path": "/usr/bin/kube-proxy",
+    "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/kubernetes-1.33/aarch64-bottlerocket-linux-gnu/sys-root/usr/bin/kube-proxy",
+    "sha256": "1f4f0edbec99ee5628c9742c666c1d8a9999bf9aaa087e64b3551bcb0cb02163",
+    "elf_machine": "AArch64",
+    "go_version": "go1.26.12"
+  },
+  {
+    "package": "kubernetes-1.34",
+    "installed_path": "/usr/bin/kubelet",
+    "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/kubernetes-1.34/aarch64-bottlerocket-linux-gnu/sys-root/usr/bin/kubelet",
+    "sha256": "a44980a07f7e1b46d7e0cd121cecf7b78d38a35916b94e2ae4cccb37fee51f06",
+    "elf_machine": "AArch64",
+    "go_version": "go1.26.12"
+  },
+  {
+    "package": "kubernetes-1.34",
+    "installed_path": "/usr/bin/kube-proxy",
+    "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/kubernetes-1.34/aarch64-bottlerocket-linux-gnu/sys-root/usr/bin/kube-proxy",
+    "sha256": "f5efd5250b38f2819d1291f59d68d576ebc092af3f98b0a236ca5b26bc91c31d",
+    "elf_machine": "AArch64",
+    "go_version": "go1.26.12"
+  },
+  {
+    "package": "kubernetes-1.35",
+    "installed_path": "/usr/bin/kubelet",
+    "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/kubernetes-1.35/aarch64-bottlerocket-linux-gnu/sys-root/usr/bin/kubelet",
+    "sha256": "ed3d2db30c9b94069dbf7cad1ede73de6fa4875e2e0e4701af54a0415259f7e5",
+    "elf_machine": "AArch64",
+    "go_version": "go1.26.12"
+  },
+  {
+    "package": "kubernetes-1.35",
+    "installed_path": "/usr/bin/kube-proxy",
+    "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/kubernetes-1.35/aarch64-bottlerocket-linux-gnu/sys-root/usr/bin/kube-proxy",
+    "sha256": "414dae4bc990c4b22ca27923e25c88c64999d0ea60e8d872b602485c0555c5b5",
+    "elf_machine": "AArch64",
+    "go_version": "go1.26.12"
+  },
+  {
+    "package": "kubernetes-1.36",
+    "installed_path": "/usr/bin/kubelet",
+    "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/kubernetes-1.36/aarch64-bottlerocket-linux-gnu/sys-root/usr/bin/kubelet",
+    "sha256": "1b28e570fd3c0bc7ac0be08659c31b7c92cd6403a6b5308dbc89542960aa6109",
+    "elf_machine": "AArch64",
+    "go_version": "go1.26.12"
+  },
+  {
+    "package": "kubernetes-1.36",
+    "installed_path": "/usr/bin/kube-proxy",
+    "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/kubernetes-1.36/aarch64-bottlerocket-linux-gnu/sys-root/usr/bin/kube-proxy",
+    "sha256": "1c4d4f4b364414f60a19ab5d3cd36eb975e367ea3026efc0dba15ab30c11ed02",
+    "elf_machine": "AArch64",
+    "go_version": "go1.26.12"
+  },
+  {
+    "package": "kubernetes-1.37",
+    "installed_path": "/usr/bin/kubelet",
+    "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/kubernetes-1.37/aarch64-bottlerocket-linux-gnu/sys-root/usr/bin/kubelet",
+    "sha256": "bc3e799349980fb5e0183c3d3943dc09e2243b2e28c575ac37709ee633ce77c1",
+    "elf_machine": "AArch64",
+    "go_version": "go1.26.12"
+  },
+  {
+    "package": "kubernetes-1.37",
+    "installed_path": "/usr/bin/kube-proxy",
+    "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/kubernetes-1.37/aarch64-bottlerocket-linux-gnu/sys-root/usr/bin/kube-proxy",
+    "sha256": "15fa0aa2b523b70014d1d436af33b9910452a4dd26e1597c6e137202a3f1e201",
+    "elf_machine": "AArch64",
+    "go_version": "go1.26.12"
+  }
+]

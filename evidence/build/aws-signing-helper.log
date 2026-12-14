@@ -1,0 +1,45 @@
+Found Twoliter v0.28.0 installed.
+Skipping installation.
+[2026-12-14T19:46:50Z INFO  twoliter::project::lock] Resolving project references to check against lock file
+[2026-12-14T19:46:50Z INFO  twoliter::project::lock::image] Resolving dependency image dependency 'bottlerocket-sdk-0.84.0@public.ecr.aws/bottlerocket/bottlerocket-sdk:v0.84.0'.
+[2026-12-14T19:46:50Z INFO  twoliter::project::lock] Extracting kit dependencies. dependencies=[]
+[2026-12-14T19:46:50Z INFO  twoliter::project::lock] Finished fetching kit dependencies.
+[cargo-make] INFO - cargo make 0.37.24
+[cargo-make] INFO - 
+[cargo-make] INFO - Build File: /home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/tools/Makefile.toml
+[cargo-make] INFO - Task: build-package
+[cargo-make] INFO - Profile: development
+[cargo-make] INFO - Running Task: check-cargo-version
+[cargo-make] INFO - Running Task: setup
+[cargo-make] INFO - Running Task: setup-build
+[cargo-make] INFO - Running Task: fetch-sdk
+[cargo-make] INFO - Running Task: fetch-sources
+[cargo-make] INFO - Running Task: fetch-vendored
+go: downloading golang.org/x/sys v0.49.0
+go: downloading golang.org/x/mod v0.41.0
+go: downloading golang.org/x/sync v0.24.0
+go: downloading github.com/klauspost/compress v1.18.6
+go: downloading golang.org/x/net v0.61.0
+go: downloading golang.org/x/text v0.43.0
+[cargo-make] INFO - Running Task: publish-setup
+19:47:03 [INFO] No infra config at '/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/Infra.toml' - using local roles/keys
+19:47:03 [INFO] Didn't find root role or signing key in Infra.toml, generating...
+02db7c600c6c8ddfb3e3993acd57defa482d4814c678011e1865b482f2a0b4f2
+19:47:03 [WARN] Created a key at /home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/keys/default.pem - note that for production use, you should use a key stored in a trusted service like KMS or SSM
+19:47:03 [WARN] Created a root role at /home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/roles/default.root.json - note that for production use, you should create a role with a shorter expiration and higher thresholds
+[cargo-make] INFO - Running Task: cargo-metadata
+[cargo-make] INFO - Running Task: validate-kits
+[cargo-make] INFO - Running Task: build-package
+   Compiling glibc v0.1.0 (/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/packages/glibc)
+   Compiling aws-signing-helper v0.1.0 (/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/packages/aws-signing-helper)
+warning: unused dependency `glibc`
+  --> packages/aws-signing-helper/Cargo.toml:20:1
+   |
+20 | glibc = { path = "../glibc" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `glibc`
+warning: `aws-signing-helper` (manifest) generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 4m 53s
+[cargo-make] INFO - Build Done in 307.15 seconds.

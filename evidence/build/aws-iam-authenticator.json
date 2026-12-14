@@ -1,0 +1,15 @@
+{
+  "label": "aws-iam-authenticator",
+  "command": [
+    "make",
+    "twoliter",
+    "build-package",
+    "-e",
+    "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true"
+  ],
+  "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+  "started": "2026-12-14T19:52:06.184798+00:00",
+  "finished": "2026-12-14T19:53:25.606504+00:00",
+  "exit_status": 0,
+  "log": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build/aws-iam-authenticator.log"
+}

@@ -1,0 +1,103 @@
+{
+  "parent_checkout": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+  "arm_checkout": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit",
+  "all_files_match": true,
+  "files": [
+    {
+      "path": "packages/aws-signing-helper/Cargo.toml",
+      "sha256": "73c9234dfea5b7724845357d70009388e3ac5ac3adb996673a0f269989da74e1"
+    },
+    {
+      "path": "packages/aws-signing-helper/aws-signing-helper.spec",
+      "sha256": "eee7eaa678e7886c451b04ee8b1f15e2d6db85e81b6aa3f87b3fa166a71bb21b"
+    },
+    {
+      "path": "packages/ecr-credential-provider-1.34/Cargo.toml",
+      "sha256": "1287327667d2d09fe6eaec526f2e906c19c7fc16fa3e85f1b23a0ce15532615b"
+    },
+    {
+      "path": "packages/ecr-credential-provider-1.34/ecr-credential-provider-1.34.spec",
+      "sha256": "e4b35c970a54841d111f72b88d486c4b5f9839e60d53cd1ceef00b7b7e29d8e4"
+    },
+    {
+      "path": "packages/ecr-credential-provider-1.35/Cargo.toml",
+      "sha256": "44da919c9fd0e77821b44d1ae46298573fae6d88863af3522c7358e51f1ce665"
+    },
+    {
+      "path": "packages/ecr-credential-provider-1.35/ecr-credential-provider-1.35.spec",
+      "sha256": "d5d1e50f74dd9acab24f3c4b2efd3a148971d109788d9838e8440dd26dec9501"
+    },
+    {
+      "path": "packages/ecr-credential-provider-1.36/Cargo.toml",
+      "sha256": "cf2d53ef3c4ea5f8c2cb88e93ea5f4b66fcf082f7640e34f12474bff943ce971"
+    },
+    {
+      "path": "packages/ecr-credential-provider-1.36/ecr-credential-provider-1.36.spec",
+      "sha256": "5d4a681b26027d47fa5e886b0ae11552e0b6b685d2dadb77b9e9d05f8fcb108c"
+    },
+    {
+      "path": "packages/ecr-credential-provider-1.37/Cargo.toml",
+      "sha256": "4e8f476f00e7b04300b48ffcbaccc83c5a7957525e8461bdc08e2d853ba0e1bb"
+    },
+    {
+      "path": "packages/ecr-credential-provider-1.37/ecr-credential-provider-1.37.spec",
+      "sha256": "d92da766135d380cfe18d0187f047803c4616f79a840109b2f5cc9e1dce06202"
+    },
+    {
+      "path": "packages/kubernetes-1.32/Cargo.toml",
+      "sha256": "a2c53ba49e81eca5002f06423352f270e42e98befef22ad0238661aceae6252f"
+    },
+    {
+      "path": "packages/kubernetes-1.32/kubernetes-1.32.spec",
+      "sha256": "35366ac53bad349a8741a170fb4326119e2f3cc3d09602ee713f67c856e473ba"
+    },
+    {
+      "path": "packages/kubernetes-1.33/Cargo.toml",
+      "sha256": "4ffa651845f50b503ac6b92042f83ac9f2ef88d3ec09d1e7d192531f2ffac190"
+    },
+    {
+      "path": "packages/kubernetes-1.33/kubernetes-1.33.spec",
+      "sha256": "7b52819287900f148cd826d31b7d2f5f47d60f994106946cc6bb1073580f5026"
+    },
+    {
+      "path": "packages/kubernetes-1.34/Cargo.toml",
+      "sha256": "c74be808f0f0058d281a35f58491644fec61a9b448179e69e75563e3f059cfa9"
+    },
+    {
+      "path": "packages/kubernetes-1.34/kubernetes-1.34.spec",
+      "sha256": "52550b14086dee2ebf5e4280fbbb2bef1ef05ed7cd25558fdd50468c8f0d11c7"
+    },
+    {
+      "path": "packages/kubernetes-1.35/Cargo.toml",
+      "sha256": "153ef56048ef543b262386a90df7fa082b5b84db73caa0d61000afbc929756f3"
+    },
+    {
+      "path": "packages/kubernetes-1.35/kubernetes-1.35.spec",
+      "sha256": "a56fc6a1fb3cba31723af7b979cecd2b1aaf555dfa2d61af0e8d4b3da76cf395"
+    },
+    {
+      "path": "packages/kubernetes-1.36/Cargo.toml",
+      "sha256": "f925e681eb3e8009e8b4266da68a69d866a4d38251bb2e6afb5f1db3ced634bb"
+    },
+    {
+      "path": "packages/kubernetes-1.36/kubernetes-1.36.spec",
+      "sha256": "adcd654409576020de3b72f09667cb4912b7678ed7f5b15c2e641390d9dfcdc7"
+    },
+    {
+      "path": "packages/kubernetes-1.37/Cargo.toml",
+      "sha256": "c71f088177d91f6496a23799f57f18ba7a8581673dc976ce8322699239ea96e7"
+    },
+    {
+      "path": "packages/kubernetes-1.37/kubernetes-1.37.spec",
+      "sha256": "f4b2e5bbd5a18bdd39484be78840e7ba40fd39d0d1c50289fd19c4025e205b3d"
+    },
+    {
+      "path": "packages/aws-iam-authenticator/Cargo.toml",
+      "sha256": "858b2d6dc9d366965a2e8a865effe5051c870c1af8a9d87488675f9916a1cdee"
+    },
+    {
+      "path": "packages/aws-iam-authenticator/aws-iam-authenticator.spec",
+      "sha256": "186b30fce35f039e88ee9be35d7aedd00f09b560f1b08ed81aafcbd1344cc638"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/signing",
+    "run",
+    "aws-signing-helper",
+    "--ami",
+    "ami-0930930b38801c9b0",
+    "--region",
+    "us-west-2",
+    "--run-id",
+    "pkg-20261214-signing-r2",
+    "--instance-profile",
+    "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5",
+    "--subnet",
+    "subnet-033a56d3ca9afdb9e",
+    "--security-group",
+    "sg-03755718f8a561d50",
+    "--expect",
+    "aws-signing-helper=1.8.7",
+    "--expect",
+    "aws-iam-authenticator=0.7.25"
+  ],
+  "started_at": "2026-12-14T20:53:10Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-14T20:57:14Z",
+  "stdout_sha256": "ad4258689f502cb2b0403afa4a77b77809c930b72aaaca599e5627a7e7d11fac",
+  "stderr_sha256": "c6655bc17b1183c556e42f0d16d54ad734c25e47ac29e4402b918b0aed8ed1dc"
+}

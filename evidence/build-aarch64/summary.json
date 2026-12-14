@@ -1,0 +1,756 @@
+{
+  "completed": "2026-12-14T20:12:04.846268+00:00",
+  "architecture": "aarch64",
+  "passed": 12,
+  "failed": 0,
+  "rpm_count": 30,
+  "verified_binary_count": 18,
+  "all_sources_match_product_checkout": true,
+  "runtime_tested": false,
+  "package_results": [
+    {
+      "package": "aws-signing-helper",
+      "arch": "aarch64",
+      "command": [
+        "make",
+        "twoliter",
+        "build-package",
+        "-e",
+        "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+        "-e",
+        "BUILDSYS_JOBS=4"
+      ],
+      "environment": {
+        "ARCH": "aarch64",
+        "PACKAGE": "aws-signing-helper"
+      },
+      "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit",
+      "start": "2026-12-14T19:49:28.384005+00:00",
+      "end": "2026-12-14T19:52:45.218023+00:00",
+      "exit_code": 0,
+      "rpm_files": [
+        {
+          "package": "aws-signing-helper",
+          "path": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/aws-signing-helper/bottlerocket-aws-signing-helper-1.8.7-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+          "name": "bottlerocket-aws-signing-helper",
+          "version": "1.8.7",
+          "release": "1.1797277255.a86c2dc9.br1",
+          "architecture": "aarch64",
+          "sha256": "c681af700add4782238401841e64b28c4bab28678100597e2e7356c859978bc8",
+          "size": 4495711
+        },
+        {
+          "package": "aws-signing-helper",
+          "path": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/aws-signing-helper/bottlerocket-aws-signing-helper-sbom-1.8.7-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+          "name": "bottlerocket-aws-signing-helper-sbom",
+          "version": "1.8.7",
+          "release": "1.1797277255.a86c2dc9.br1",
+          "architecture": "aarch64",
+          "sha256": "c458053e5a6c78038c144bf757effa44197c474aca0d9df9a3d58077d52945ea",
+          "size": 21276
+        }
+      ],
+      "binaries": [
+        {
+          "package": "aws-signing-helper",
+          "installed_path": "/usr/bin/aws_signing_helper",
+          "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/aws-signing-helper/aarch64-bottlerocket-linux-gnu/sys-root/usr/bin/aws_signing_helper",
+          "sha256": "f510bb980484295f4c4f48fd8c171b6cdeb7d9711eabfcaddb9fdec076b4f4cd",
+          "elf_machine": "AArch64",
+          "go_version": "go1.27.5"
+        }
+      ]
+    },
+    {
+      "package": "aws-iam-authenticator",
+      "arch": "aarch64",
+      "command": [
+        "make",
+        "twoliter",
+        "build-package",
+        "-e",
+        "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+        "-e",
+        "BUILDSYS_JOBS=4"
+      ],
+      "environment": {
+        "ARCH": "aarch64",
+        "PACKAGE": "aws-iam-authenticator"
+      },
+      "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit",
+      "start": "2026-12-14T20:09:44.378051+00:00",
+      "end": "2026-12-14T20:11:42.321576+00:00",
+      "exit_code": 0,
+      "rpm_files": [
+        {
+          "package": "aws-iam-authenticator",
+          "path": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/aws-iam-authenticator/bottlerocket-aws-iam-authenticator-0.7.25-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+          "name": "bottlerocket-aws-iam-authenticator",
+          "version": "0.7.25",
+          "release": "1.1797277255.a86c2dc9.br1",
+          "architecture": "aarch64",
+          "sha256": "f51701ac85a02d1f12c48227b129cb2bb83d24af0c5289d6b6f3064ff54dd69c",
+          "size": 10649742
+        },
+        {
+          "package": "aws-iam-authenticator",
+          "path": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/aws-iam-authenticator/bottlerocket-aws-iam-authenticator-sbom-0.7.25-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+          "name": "bottlerocket-aws-iam-authenticator-sbom",
+          "version": "0.7.25",
+          "release": "1.1797277255.a86c2dc9.br1",
+          "architecture": "aarch64",
+          "sha256": "af7ca0e75efc4cb82d7ba6a6cf957f842350b80fd1070af908b8fcc0940821df",
+          "size": 46209
+        }
+      ],
+      "binaries": [
+        {
+          "package": "aws-iam-authenticator",
+          "installed_path": "/usr/bin/aws-iam-authenticator",
+          "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/aws-iam-authenticator/aarch64-bottlerocket-linux-gnu/sys-root/usr/bin/aws-iam-authenticator",
+          "sha256": "7665c46a1e43b748a8b63b1e765b66302590da9add05e21ee2178f8307b1c65f",
+          "elf_machine": "AArch64",
+          "go_version": "go1.27.5"
+        }
+      ]
+    },
+    {
+      "package": "ecr-credential-provider-1.34",
+      "arch": "aarch64",
+      "command": [
+        "make",
+        "twoliter",
+        "build-package",
+        "-e",
+        "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+        "-e",
+        "BUILDSYS_JOBS=4"
+      ],
+      "environment": {
+        "ARCH": "aarch64",
+        "PACKAGE": "ecr-credential-provider-1_34"
+      },
+      "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit",
+      "start": "2026-12-14T19:52:45.218485+00:00",
+      "end": "2026-12-14T19:53:43.408392+00:00",
+      "exit_code": 0,
+      "rpm_files": [
+        {
+          "package": "ecr-credential-provider-1.34",
+          "path": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/ecr-credential-provider-1.34/bottlerocket-ecr-credential-provider-1.34-1.34.4-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+          "name": "bottlerocket-ecr-credential-provider-1.34",
+          "version": "1.34.4",
+          "release": "1.1797277255.a86c2dc9.br1",
+          "architecture": "aarch64",
+          "sha256": "ea5db1f6e777d335b1df87163a45484c643c847b3eea685f03f5619c061cdb84",
+          "size": 7445479
+        },
+        {
+          "package": "ecr-credential-provider-1.34",
+          "path": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/ecr-credential-provider-1.34/bottlerocket-ecr-credential-provider-1.34-sbom-1.34.4-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+          "name": "bottlerocket-ecr-credential-provider-1.34-sbom",
+          "version": "1.34.4",
+          "release": "1.1797277255.a86c2dc9.br1",
+          "architecture": "aarch64",
+          "sha256": "a42012aa923dc3d618da4487c5d9327400c17d8e90af6290fbe7fd347e056ab8",
+          "size": 62660
+        }
+      ],
+      "binaries": [
+        {
+          "package": "ecr-credential-provider-1.34",
+          "installed_path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+          "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/ecr-credential-provider-1.34/aarch64-bottlerocket-linux-gnu/sys-root/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+          "sha256": "f8281019ba8410b634691d958aa527c9a073719dd4c2f0d037375c87c0604ee8",
+          "elf_machine": "AArch64",
+          "go_version": "go1.26.12"
+        }
+      ]
+    },
+    {
+      "package": "ecr-credential-provider-1.35",
+      "arch": "aarch64",
+      "command": [
+        "make",
+        "twoliter",
+        "build-package",
+        "-e",
+        "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+        "-e",
+        "BUILDSYS_JOBS=4"
+      ],
+      "environment": {
+        "ARCH": "aarch64",
+        "PACKAGE": "ecr-credential-provider-1_35"
+      },
+      "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit",
+      "start": "2026-12-14T19:53:43.408949+00:00",
+      "end": "2026-12-14T19:54:53.574486+00:00",
+      "exit_code": 0,
+      "rpm_files": [
+        {
+          "package": "ecr-credential-provider-1.35",
+          "path": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/ecr-credential-provider-1.35/bottlerocket-ecr-credential-provider-1.35-1.35.3-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+          "name": "bottlerocket-ecr-credential-provider-1.35",
+          "version": "1.35.3",
+          "release": "1.1797277255.a86c2dc9.br1",
+          "architecture": "aarch64",
+          "sha256": "0ae670fe50ff1f669cf5f0a174c33fe5d4508344b33228703c5b0715595a0b6e",
+          "size": 7222459
+        },
+        {
+          "package": "ecr-credential-provider-1.35",
+          "path": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/ecr-credential-provider-1.35/bottlerocket-ecr-credential-provider-1.35-sbom-1.35.3-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+          "name": "bottlerocket-ecr-credential-provider-1.35-sbom",
+          "version": "1.35.3",
+          "release": "1.1797277255.a86c2dc9.br1",
+          "architecture": "aarch64",
+          "sha256": "daf1a0ce2db47a9a22943e68f0854bed0eabd0002881f083980f0c9fd540b165",
+          "size": 61047
+        }
+      ],
+      "binaries": [
+        {
+          "package": "ecr-credential-provider-1.35",
+          "installed_path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+          "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/ecr-credential-provider-1.35/aarch64-bottlerocket-linux-gnu/sys-root/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+          "sha256": "233fcd1f89bc830a3029111104b2082367b5a59dbc17bf8954d77143c0109232",
+          "elf_machine": "AArch64",
+          "go_version": "go1.26.12"
+        }
+      ]
+    },
+    {
+      "package": "ecr-credential-provider-1.36",
+      "arch": "aarch64",
+      "command": [
+        "make",
+        "twoliter",
+        "build-package",
+        "-e",
+        "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+        "-e",
+        "BUILDSYS_JOBS=4"
+      ],
+      "environment": {
+        "ARCH": "aarch64",
+        "PACKAGE": "ecr-credential-provider-1_36"
+      },
+      "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit",
+      "start": "2026-12-14T19:54:53.575079+00:00",
+      "end": "2026-12-14T19:55:59.722464+00:00",
+      "exit_code": 0,
+      "rpm_files": [
+        {
+          "package": "ecr-credential-provider-1.36",
+          "path": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/ecr-credential-provider-1.36/bottlerocket-ecr-credential-provider-1.36-1.36.2-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+          "name": "bottlerocket-ecr-credential-provider-1.36",
+          "version": "1.36.2",
+          "release": "1.1797277255.a86c2dc9.br1",
+          "architecture": "aarch64",
+          "sha256": "0c64245473b85886bc07139e525958b6c28e7bc234d4ddfbbb35c32498c01e53",
+          "size": 5562385
+        },
+        {
+          "package": "ecr-credential-provider-1.36",
+          "path": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/ecr-credential-provider-1.36/bottlerocket-ecr-credential-provider-1.36-sbom-1.36.2-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+          "name": "bottlerocket-ecr-credential-provider-1.36-sbom",
+          "version": "1.36.2",
+          "release": "1.1797277255.a86c2dc9.br1",
+          "architecture": "aarch64",
+          "sha256": "81b470b0903c5537b0885475ed450bf4e5b71f04f4463f5573f83b76ff930ad2",
+          "size": 60720
+        }
+      ],
+      "binaries": [
+        {
+          "package": "ecr-credential-provider-1.36",
+          "installed_path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+          "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/ecr-credential-provider-1.36/aarch64-bottlerocket-linux-gnu/sys-root/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+          "sha256": "5c03bbf110b175cb6d11982b8d0a51d34dad77e74175e91940316d00a4f9e2a9",
+          "elf_machine": "AArch64",
+          "go_version": "go1.26.12"
+        }
+      ]
+    },
+    {
+      "package": "ecr-credential-provider-1.37",
+      "arch": "aarch64",
+      "command": [
+        "make",
+        "twoliter",
+        "build-package",
+        "-e",
+        "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+        "-e",
+        "BUILDSYS_JOBS=4"
+      ],
+      "environment": {
+        "ARCH": "aarch64",
+        "PACKAGE": "ecr-credential-provider-1_37"
+      },
+      "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit",
+      "start": "2026-12-14T19:55:59.723040+00:00",
+      "end": "2026-12-14T19:57:15.945793+00:00",
+      "exit_code": 0,
+      "rpm_files": [
+        {
+          "package": "ecr-credential-provider-1.37",
+          "path": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/ecr-credential-provider-1.37/bottlerocket-ecr-credential-provider-1.37-1.37.1-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+          "name": "bottlerocket-ecr-credential-provider-1.37",
+          "version": "1.37.1",
+          "release": "1.1797277255.a86c2dc9.br1",
+          "architecture": "aarch64",
+          "sha256": "49028283f420bad56a87d3913c79bdc53002770c0ae60b1ec7498c967a482bc1",
+          "size": 5576719
+        },
+        {
+          "package": "ecr-credential-provider-1.37",
+          "path": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/ecr-credential-provider-1.37/bottlerocket-ecr-credential-provider-1.37-sbom-1.37.1-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+          "name": "bottlerocket-ecr-credential-provider-1.37-sbom",
+          "version": "1.37.1",
+          "release": "1.1797277255.a86c2dc9.br1",
+          "architecture": "aarch64",
+          "sha256": "2f51f2ba95be3b67d500ab6cf5e49084b0afc76ec717711dc28f821b5ac7e8c4",
+          "size": 67215
+        }
+      ],
+      "binaries": [
+        {
+          "package": "ecr-credential-provider-1.37",
+          "installed_path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+          "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/ecr-credential-provider-1.37/aarch64-bottlerocket-linux-gnu/sys-root/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+          "sha256": "5f630d1fa2f3ef45e53d6513d497a086a06529e1ceab0fa77e9898ec522a1e23",
+          "elf_machine": "AArch64",
+          "go_version": "go1.26.12"
+        }
+      ]
+    },
+    {
+      "package": "kubernetes-1.32",
+      "arch": "aarch64",
+      "command": [
+        "make",
+        "twoliter",
+        "build-package",
+        "-e",
+        "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+        "-e",
+        "BUILDSYS_JOBS=4"
+      ],
+      "environment": {
+        "ARCH": "aarch64",
+        "PACKAGE": "kubernetes-1_32"
+      },
+      "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit",
+      "start": "2026-12-14T19:57:15.946326+00:00",
+      "end": "2026-12-14T19:59:27.508953+00:00",
+      "exit_code": 0,
+      "rpm_files": [
+        {
+          "package": "kubernetes-1.32",
+          "path": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/kubernetes-1.32/bottlerocket-kube-proxy-1.32-1.32.13-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+          "name": "bottlerocket-kube-proxy-1.32",
+          "version": "1.32.13",
+          "release": "1.1797277255.a86c2dc9.br1",
+          "architecture": "aarch64",
+          "sha256": "27942c4941468878686832502b169513f901d4520a69ce0b0e996cc589328322",
+          "size": 17421538
+        },
+        {
+          "package": "kubernetes-1.32",
+          "path": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/kubernetes-1.32/bottlerocket-kubelet-1.32-1.32.13-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+          "name": "bottlerocket-kubelet-1.32",
+          "version": "1.32.13",
+          "release": "1.1797277255.a86c2dc9.br1",
+          "architecture": "aarch64",
+          "sha256": "6e6283d404ea3e78236fa9c8cc1dc6110d9fa4b73246cf2ed718431558573492",
+          "size": 21155621
+        },
+        {
+          "package": "kubernetes-1.32",
+          "path": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/kubernetes-1.32/bottlerocket-kubernetes-sbom-1.32.13-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+          "name": "bottlerocket-kubernetes-sbom",
+          "version": "1.32.13",
+          "release": "1.1797277255.a86c2dc9.br1",
+          "architecture": "aarch64",
+          "sha256": "9820e096f94e59136b1173d06f4e0dbf6beae1bfa42df849862cf01c95da4646",
+          "size": 273983
+        }
+      ],
+      "binaries": [
+        {
+          "package": "kubernetes-1.32",
+          "installed_path": "/usr/bin/kubelet",
+          "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/kubernetes-1.32/aarch64-bottlerocket-linux-gnu/sys-root/usr/bin/kubelet",
+          "sha256": "c5c84f50a257b72520a5708df1110f7efc8e73884891fef1b5cc173caa32c472",
+          "elf_machine": "AArch64",
+          "go_version": "go1.26.12"
+        },
+        {
+          "package": "kubernetes-1.32",
+          "installed_path": "/usr/bin/kube-proxy",
+          "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/kubernetes-1.32/aarch64-bottlerocket-linux-gnu/sys-root/usr/bin/kube-proxy",
+          "sha256": "330c7aaa32e0cfd5d46d0c20d5da40d4816b3c84c7811ab6f3de2d13f9ebb86b",
+          "elf_machine": "AArch64",
+          "go_version": "go1.26.12"
+        }
+      ]
+    },
+    {
+      "package": "kubernetes-1.33",
+      "arch": "aarch64",
+      "command": [
+        "make",
+        "twoliter",
+        "build-package",
+        "-e",
+        "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+        "-e",
+        "BUILDSYS_JOBS=4"
+      ],
+      "environment": {
+        "ARCH": "aarch64",
+        "PACKAGE": "kubernetes-1_33"
+      },
+      "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit",
+      "start": "2026-12-14T19:59:27.509496+00:00",
+      "end": "2026-12-14T20:01:39.945364+00:00",
+      "exit_code": 0,
+      "rpm_files": [
+        {
+          "package": "kubernetes-1.33",
+          "path": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/kubernetes-1.33/bottlerocket-kube-proxy-1.33-1.33.13-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+          "name": "bottlerocket-kube-proxy-1.33",
+          "version": "1.33.13",
+          "release": "1.1797277255.a86c2dc9.br1",
+          "architecture": "aarch64",
+          "sha256": "63df204df487769805e40fbbae105ab7a1df1724acac0eff06ec3f3071a4ee06",
+          "size": 18104108
+        },
+        {
+          "package": "kubernetes-1.33",
+          "path": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/kubernetes-1.33/bottlerocket-kubelet-1.33-1.33.13-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+          "name": "bottlerocket-kubelet-1.33",
+          "version": "1.33.13",
+          "release": "1.1797277255.a86c2dc9.br1",
+          "architecture": "aarch64",
+          "sha256": "66a14cc4d95dc51b6652752ffe167c232d251ec7ce2490b74762559bf006aa95",
+          "size": 21931026
+        },
+        {
+          "package": "kubernetes-1.33",
+          "path": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/kubernetes-1.33/bottlerocket-kubernetes-sbom-1.33.13-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+          "name": "bottlerocket-kubernetes-sbom",
+          "version": "1.33.13",
+          "release": "1.1797277255.a86c2dc9.br1",
+          "architecture": "aarch64",
+          "sha256": "72a5c02b94264979091c81a5ff96e0e62fd31c977608f4998d951f660aabd4a7",
+          "size": 274778
+        }
+      ],
+      "binaries": [
+        {
+          "package": "kubernetes-1.33",
+          "installed_path": "/usr/bin/kubelet",
+          "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/kubernetes-1.33/aarch64-bottlerocket-linux-gnu/sys-root/usr/bin/kubelet",
+          "sha256": "87c581edacc802fb9629ddf8acc9af96403d0e66c8ef06193d94c3dc246253ad",
+          "elf_machine": "AArch64",
+          "go_version": "go1.26.12"
+        },
+        {
+          "package": "kubernetes-1.33",
+          "installed_path": "/usr/bin/kube-proxy",
+          "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/kubernetes-1.33/aarch64-bottlerocket-linux-gnu/sys-root/usr/bin/kube-proxy",
+          "sha256": "1f4f0edbec99ee5628c9742c666c1d8a9999bf9aaa087e64b3551bcb0cb02163",
+          "elf_machine": "AArch64",
+          "go_version": "go1.26.12"
+        }
+      ]
+    },
+    {
+      "package": "kubernetes-1.34",
+      "arch": "aarch64",
+      "command": [
+        "make",
+        "twoliter",
+        "build-package",
+        "-e",
+        "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+        "-e",
+        "BUILDSYS_JOBS=4"
+      ],
+      "environment": {
+        "ARCH": "aarch64",
+        "PACKAGE": "kubernetes-1_34"
+      },
+      "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit",
+      "start": "2026-12-14T20:01:39.945992+00:00",
+      "end": "2026-12-14T20:03:46.805864+00:00",
+      "exit_code": 0,
+      "rpm_files": [
+        {
+          "package": "kubernetes-1.34",
+          "path": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/kubernetes-1.34/bottlerocket-kube-proxy-1.34-1.34.12-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+          "name": "bottlerocket-kube-proxy-1.34",
+          "version": "1.34.12",
+          "release": "1.1797277255.a86c2dc9.br1",
+          "architecture": "aarch64",
+          "sha256": "6379183daad4e2f9a060e27fc1dc5fe7d7ba75d8de7051189077c8997be46575",
+          "size": 12910126
+        },
+        {
+          "package": "kubernetes-1.34",
+          "path": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/kubernetes-1.34/bottlerocket-kubelet-1.34-1.34.12-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+          "name": "bottlerocket-kubelet-1.34",
+          "version": "1.34.12",
+          "release": "1.1797277255.a86c2dc9.br1",
+          "architecture": "aarch64",
+          "sha256": "35a75f14781bb427f7afe2ede525cc6a04e4bf44341dadfbeadfc3627b2d557f",
+          "size": 17841625
+        },
+        {
+          "package": "kubernetes-1.34",
+          "path": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/kubernetes-1.34/bottlerocket-kubernetes-sbom-1.34.12-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+          "name": "bottlerocket-kubernetes-sbom",
+          "version": "1.34.12",
+          "release": "1.1797277255.a86c2dc9.br1",
+          "architecture": "aarch64",
+          "sha256": "c69aff260335d4cce321d481a5b9ecc8c80115946fb9d7bd2e28c20496f1051b",
+          "size": 286142
+        }
+      ],
+      "binaries": [
+        {
+          "package": "kubernetes-1.34",
+          "installed_path": "/usr/bin/kubelet",
+          "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/kubernetes-1.34/aarch64-bottlerocket-linux-gnu/sys-root/usr/bin/kubelet",
+          "sha256": "a44980a07f7e1b46d7e0cd121cecf7b78d38a35916b94e2ae4cccb37fee51f06",
+          "elf_machine": "AArch64",
+          "go_version": "go1.26.12"
+        },
+        {
+          "package": "kubernetes-1.34",
+          "installed_path": "/usr/bin/kube-proxy",
+          "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/kubernetes-1.34/aarch64-bottlerocket-linux-gnu/sys-root/usr/bin/kube-proxy",
+          "sha256": "f5efd5250b38f2819d1291f59d68d576ebc092af3f98b0a236ca5b26bc91c31d",
+          "elf_machine": "AArch64",
+          "go_version": "go1.26.12"
+        }
+      ]
+    },
+    {
+      "package": "kubernetes-1.35",
+      "arch": "aarch64",
+      "command": [
+        "make",
+        "twoliter",
+        "build-package",
+        "-e",
+        "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+        "-e",
+        "BUILDSYS_JOBS=4"
+      ],
+      "environment": {
+        "ARCH": "aarch64",
+        "PACKAGE": "kubernetes-1_35"
+      },
+      "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit",
+      "start": "2026-12-14T20:03:46.806591+00:00",
+      "end": "2026-12-14T20:05:50.483750+00:00",
+      "exit_code": 0,
+      "rpm_files": [
+        {
+          "package": "kubernetes-1.35",
+          "path": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/kubernetes-1.35/bottlerocket-kube-proxy-1.35-1.35.9-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+          "name": "bottlerocket-kube-proxy-1.35",
+          "version": "1.35.9",
+          "release": "1.1797277255.a86c2dc9.br1",
+          "architecture": "aarch64",
+          "sha256": "0c85b00a5216992301998dec53ff97a9aa58f2d62f0fbede689c759e5141f490",
+          "size": 12678890
+        },
+        {
+          "package": "kubernetes-1.35",
+          "path": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/kubernetes-1.35/bottlerocket-kubelet-1.35-1.35.9-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+          "name": "bottlerocket-kubelet-1.35",
+          "version": "1.35.9",
+          "release": "1.1797277255.a86c2dc9.br1",
+          "architecture": "aarch64",
+          "sha256": "e97071cf426ba674bd3513d54436eddbb86cbe43882e3364aff22ceb5a8d63e8",
+          "size": 17695755
+        },
+        {
+          "package": "kubernetes-1.35",
+          "path": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/kubernetes-1.35/bottlerocket-kubernetes-sbom-1.35.9-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+          "name": "bottlerocket-kubernetes-sbom",
+          "version": "1.35.9",
+          "release": "1.1797277255.a86c2dc9.br1",
+          "architecture": "aarch64",
+          "sha256": "777583d81f5dbd28ca8ac10974f8759c4a8214e7f114d0dbbaf0accac1e54e56",
+          "size": 289840
+        }
+      ],
+      "binaries": [
+        {
+          "package": "kubernetes-1.35",
+          "installed_path": "/usr/bin/kubelet",
+          "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/kubernetes-1.35/aarch64-bottlerocket-linux-gnu/sys-root/usr/bin/kubelet",
+          "sha256": "ed3d2db30c9b94069dbf7cad1ede73de6fa4875e2e0e4701af54a0415259f7e5",
+          "elf_machine": "AArch64",
+          "go_version": "go1.26.12"
+        },
+        {
+          "package": "kubernetes-1.35",
+          "installed_path": "/usr/bin/kube-proxy",
+          "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/kubernetes-1.35/aarch64-bottlerocket-linux-gnu/sys-root/usr/bin/kube-proxy",
+          "sha256": "414dae4bc990c4b22ca27923e25c88c64999d0ea60e8d872b602485c0555c5b5",
+          "elf_machine": "AArch64",
+          "go_version": "go1.26.12"
+        }
+      ]
+    },
+    {
+      "package": "kubernetes-1.36",
+      "arch": "aarch64",
+      "command": [
+        "make",
+        "twoliter",
+        "build-package",
+        "-e",
+        "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+        "-e",
+        "BUILDSYS_JOBS=4"
+      ],
+      "environment": {
+        "ARCH": "aarch64",
+        "PACKAGE": "kubernetes-1_36"
+      },
+      "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit",
+      "start": "2026-12-14T20:05:50.484398+00:00",
+      "end": "2026-12-14T20:07:43.351399+00:00",
+      "exit_code": 0,
+      "rpm_files": [
+        {
+          "package": "kubernetes-1.36",
+          "path": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/kubernetes-1.36/bottlerocket-kube-proxy-1.36-1.36.5-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+          "name": "bottlerocket-kube-proxy-1.36",
+          "version": "1.36.5",
+          "release": "1.1797277255.a86c2dc9.br1",
+          "architecture": "aarch64",
+          "sha256": "18f21e1020f9e7eb2633cc2f9822c7d0b7a3f42b03ba0a4ef9179a4c05712ec5",
+          "size": 12751981
+        },
+        {
+          "package": "kubernetes-1.36",
+          "path": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/kubernetes-1.36/bottlerocket-kubelet-1.36-1.36.5-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+          "name": "bottlerocket-kubelet-1.36",
+          "version": "1.36.5",
+          "release": "1.1797277255.a86c2dc9.br1",
+          "architecture": "aarch64",
+          "sha256": "ff6256c2b60937921d5d6a332d146dc81f3988c1b445ba96f6d3a1d2b436768f",
+          "size": 18048030
+        },
+        {
+          "package": "kubernetes-1.36",
+          "path": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/kubernetes-1.36/bottlerocket-kubernetes-sbom-1.36.5-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+          "name": "bottlerocket-kubernetes-sbom",
+          "version": "1.36.5",
+          "release": "1.1797277255.a86c2dc9.br1",
+          "architecture": "aarch64",
+          "sha256": "357a4068e888f7ca372da15e7128e2ee9aa6efb17bf408e35d5f81c2d0f146b5",
+          "size": 286845
+        }
+      ],
+      "binaries": [
+        {
+          "package": "kubernetes-1.36",
+          "installed_path": "/usr/bin/kubelet",
+          "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/kubernetes-1.36/aarch64-bottlerocket-linux-gnu/sys-root/usr/bin/kubelet",
+          "sha256": "1b28e570fd3c0bc7ac0be08659c31b7c92cd6403a6b5308dbc89542960aa6109",
+          "elf_machine": "AArch64",
+          "go_version": "go1.26.12"
+        },
+        {
+          "package": "kubernetes-1.36",
+          "installed_path": "/usr/bin/kube-proxy",
+          "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/kubernetes-1.36/aarch64-bottlerocket-linux-gnu/sys-root/usr/bin/kube-proxy",
+          "sha256": "1c4d4f4b364414f60a19ab5d3cd36eb975e367ea3026efc0dba15ab30c11ed02",
+          "elf_machine": "AArch64",
+          "go_version": "go1.26.12"
+        }
+      ]
+    },
+    {
+      "package": "kubernetes-1.37",
+      "arch": "aarch64",
+      "command": [
+        "make",
+        "twoliter",
+        "build-package",
+        "-e",
+        "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+        "-e",
+        "BUILDSYS_JOBS=4"
+      ],
+      "environment": {
+        "ARCH": "aarch64",
+        "PACKAGE": "kubernetes-1_37"
+      },
+      "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit",
+      "start": "2026-12-14T20:07:43.352152+00:00",
+      "end": "2026-12-14T20:09:43.892429+00:00",
+      "exit_code": 0,
+      "rpm_files": [
+        {
+          "package": "kubernetes-1.37",
+          "path": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/kubernetes-1.37/bottlerocket-kube-proxy-1.37-1.37.1-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+          "name": "bottlerocket-kube-proxy-1.37",
+          "version": "1.37.1",
+          "release": "1.1797277255.a86c2dc9.br1",
+          "architecture": "aarch64",
+          "sha256": "a4fbc4e727aa64fc6f1a80ac5d4dc2706cfa6a53a9acb697242fdb37e654d76d",
+          "size": 12901797
+        },
+        {
+          "package": "kubernetes-1.37",
+          "path": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/kubernetes-1.37/bottlerocket-kubelet-1.37-1.37.1-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+          "name": "bottlerocket-kubelet-1.37",
+          "version": "1.37.1",
+          "release": "1.1797277255.a86c2dc9.br1",
+          "architecture": "aarch64",
+          "sha256": "2be57c5b9b5871e0a8827f633cdb5e038b5e44d88c9797bbf55332e77f9d5e6a",
+          "size": 18151268
+        },
+        {
+          "package": "kubernetes-1.37",
+          "path": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/kubernetes-1.37/bottlerocket-kubernetes-sbom-1.37.1-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+          "name": "bottlerocket-kubernetes-sbom",
+          "version": "1.37.1",
+          "release": "1.1797277255.a86c2dc9.br1",
+          "architecture": "aarch64",
+          "sha256": "d8143922029f90729dc9a66a796fbbe7bb61cd4eb20c5d8f8c462d4fe37519f3",
+          "size": 303476
+        }
+      ],
+      "binaries": [
+        {
+          "package": "kubernetes-1.37",
+          "installed_path": "/usr/bin/kubelet",
+          "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/kubernetes-1.37/aarch64-bottlerocket-linux-gnu/sys-root/usr/bin/kubelet",
+          "sha256": "bc3e799349980fb5e0183c3d3943dc09e2243b2e28c575ac37709ee633ce77c1",
+          "elf_machine": "AArch64",
+          "go_version": "go1.26.12"
+        },
+        {
+          "package": "kubernetes-1.37",
+          "installed_path": "/usr/bin/kube-proxy",
+          "extracted_path": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build-aarch64/binaries/kubernetes-1.37/aarch64-bottlerocket-linux-gnu/sys-root/usr/bin/kube-proxy",
+          "sha256": "15fa0aa2b523b70014d1d436af33b9910452a4dd26e1597c6e137202a3f1e201",
+          "elf_machine": "AArch64",
+          "go_version": "go1.26.12"
+        }
+      ]
+    }
+  ]
+}

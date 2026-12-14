@@ -1,0 +1,12 @@
+Recorded 30 RPM identities across 12 packages.
+Verified 18 AArch64 Go binaries.
+{
+  "completed": "2026-12-14T20:12:04.846268+00:00",
+  "architecture": "aarch64",
+  "passed": 12,
+  "failed": 0,
+  "rpm_count": 30,
+  "verified_binary_count": 18,
+  "all_sources_match_product_checkout": true,
+  "runtime_tested": false
+}

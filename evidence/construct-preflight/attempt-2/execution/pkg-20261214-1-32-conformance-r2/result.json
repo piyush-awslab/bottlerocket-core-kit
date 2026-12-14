@@ -1,0 +1,184 @@
+{
+  "run_id": "pkg-20261214-1-32-conformance-r2",
+  "run_directory": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.32-conformance/runs/pkg-20261214-1-32-conformance-r2",
+  "run_exit": 0,
+  "artifacts_sha256": "4aaf07cedd6dbad976d0be81058d8d2e15a9541e610bf1d4af4d61a1e2042481",
+  "verdict": "PASS",
+  "evidence_sha256": "9270fa881a2ea987feb8f12f5b93e4d39779e17b71814418fd7c96e40e797a6b",
+  "audits": {
+    "validate": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.32-conformance",
+        "validate",
+        "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.32-conformance/runs/pkg-20261214-1-32-conformance-r2/evidence.json"
+      ],
+      "started_at": "2026-12-14T21:34:54Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-14T21:34:54Z",
+      "stdout_sha256": "b5e4d8933d433372d5665b88cde7b8d85f35d933b48b5c28f0abcfa58453e10b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "judge-verify": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.32-conformance",
+        "judge",
+        "--verify",
+        "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.32-conformance/runs/pkg-20261214-1-32-conformance-r2/evidence.json"
+      ],
+      "started_at": "2026-12-14T21:34:54Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-14T21:34:54Z",
+      "stdout_sha256": "c77e1f11baaa168ed782ab688a783c01647305fc6cc859bc9f352d4fa6479201",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "residue-before": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.32-conformance",
+        "residue",
+        "--run-id",
+        "pkg-20261214-1-32-conformance-r2",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-14T21:34:54Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-14T21:35:12Z",
+      "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "cleanup": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.32-conformance",
+        "cleanup",
+        "--run-id",
+        "pkg-20261214-1-32-conformance-r2",
+        "--region",
+        "us-west-2",
+        "--runs-dir",
+        "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.32-conformance/runs"
+      ],
+      "started_at": "2026-12-14T21:35:12Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-14T21:35:29Z",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "residue-after": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.32-conformance",
+        "residue",
+        "--run-id",
+        "pkg-20261214-1-32-conformance-r2",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-14T21:35:29Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-14T21:35:47Z",
+      "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "reasons": [
+    "version: aws-iam-authenticator expected 0.7.25 observed 0.7.25",
+    "version: aws-signing-helper expected 1.8.7 observed 1.8.7",
+    "version: ecr-credential-provider-1.32 expected 1.32.8 observed 1.32.8",
+    "version: kubelet-1.32 expected 1.32.13 observed 1.32.13"
+  ],
+  "target": {
+    "ami_id": "ami-0d4e565c63d9ef551",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "play-pkg-20261214-1-32-conformance-r2",
+        "kind": "Stack"
+      },
+      {
+        "id": "sg-0afbca64f12d21a93",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-071692ba5b8cf84e2",
+        "kind": "Instance"
+      },
+      {
+        "id": "i-0b371bfee170f9ac4",
+        "kind": "Instance"
+      },
+      {
+        "id": "i-098a888550436d67f",
+        "kind": "Instance"
+      },
+      {
+        "id": "play-pkg-20261214-1-32-conformance-r2/-/namespace/brtest-bd7d7422",
+        "kind": "KubeObject"
+      },
+      {
+        "id": "play-pkg-20261214-1-32-conformance-r2/brtest-bd7d7422/serviceaccount/brtest-bd7d7422-e2e",
+        "kind": "KubeObject"
+      },
+      {
+        "id": "play-pkg-20261214-1-32-conformance-r2/-/clusterrolebinding.rbac.authorization.k8s.io/brtest-bd7d7422-e2e",
+        "kind": "KubeObject"
+      },
+      {
+        "id": "play-pkg-20261214-1-32-conformance-r2/brtest-bd7d7422/pod/brtest-bd7d7422-e2e",
+        "kind": "KubeObject"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "play-pkg-20261214-1-32-conformance-r2/brtest-bd7d7422/pod/brtest-bd7d7422-e2e",
+        "kind": "KubeObject"
+      },
+      {
+        "id": "play-pkg-20261214-1-32-conformance-r2/-/clusterrolebinding.rbac.authorization.k8s.io/brtest-bd7d7422-e2e",
+        "kind": "KubeObject"
+      },
+      {
+        "id": "play-pkg-20261214-1-32-conformance-r2/brtest-bd7d7422/serviceaccount/brtest-bd7d7422-e2e",
+        "kind": "KubeObject"
+      },
+      {
+        "id": "play-pkg-20261214-1-32-conformance-r2/-/namespace/brtest-bd7d7422",
+        "kind": "KubeObject"
+      },
+      {
+        "id": "i-071692ba5b8cf84e2",
+        "kind": "Instance"
+      },
+      {
+        "id": "i-0b371bfee170f9ac4",
+        "kind": "Instance"
+      },
+      {
+        "id": "i-098a888550436d67f",
+        "kind": "Instance"
+      },
+      {
+        "id": "sg-0afbca64f12d21a93",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "play-pkg-20261214-1-32-conformance-r2",
+        "kind": "Stack"
+      }
+    ]
+  },
+  "finished_at": "2026-12-14T21:35:47Z"
+}

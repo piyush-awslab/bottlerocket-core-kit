@@ -1,0 +1,20 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/tools/kubectl-1.37",
+    "--kubeconfig",
+    "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.37-smoke/runs/pkg-20261214-1-37-smoke-r2/kubeconfig",
+    "--cache-dir",
+    "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/final-cleanup-readback/warm-1-37-kube-cache",
+    "--request-timeout=60s",
+    "get",
+    "namespaces",
+    "-l",
+    "play-run=pkg-20261214-1-37-smoke-r2",
+    "-o",
+    "json"
+  ],
+  "started_at": "2026-12-14T21:38:33.782156+00:00",
+  "exit_code": 0,
+  "stdout_sha256": "7a779468a2dde976a9b896541df1e4ef805e813093bd5edb40ef1a6eea588edf",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

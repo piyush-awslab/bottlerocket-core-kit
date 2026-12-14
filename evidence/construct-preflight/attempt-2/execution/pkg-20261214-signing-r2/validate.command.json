@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/signing",
+    "validate",
+    "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/signing/runs/pkg-20261214-signing-r2/evidence.json"
+  ],
+  "started_at": "2026-12-14T20:57:14Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-14T20:57:14Z",
+  "stdout_sha256": "87e1ee7c4131bb5635fafdb43720afb6fd0d0e279b5cd0a6726caddb4b867486",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

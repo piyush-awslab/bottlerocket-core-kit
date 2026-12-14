@@ -1,0 +1,15 @@
+{
+  "label": "kubernetes-1.36",
+  "command": [
+    "make",
+    "twoliter",
+    "build-package",
+    "-e",
+    "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true"
+  ],
+  "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+  "started": "2026-12-14T20:01:40.167454+00:00",
+  "finished": "2026-12-14T20:03:46.585074+00:00",
+  "exit_status": 0,
+  "log": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build/kubernetes-1.36.log"
+}

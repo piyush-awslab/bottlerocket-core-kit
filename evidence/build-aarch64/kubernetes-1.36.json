@@ -1,0 +1,22 @@
+{
+  "package": "kubernetes-1.36",
+  "arch": "aarch64",
+  "command": [
+    "make",
+    "twoliter",
+    "build-package",
+    "-e",
+    "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+    "-e",
+    "BUILDSYS_JOBS=4"
+  ],
+  "environment": {
+    "ARCH": "aarch64",
+    "PACKAGE": "kubernetes-1_36"
+  },
+  "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit",
+  "start": "2026-12-14T20:05:50.484398+00:00",
+  "end": "2026-12-14T20:07:43.351399+00:00",
+  "exit_code": 0,
+  "rpm_files": []
+}

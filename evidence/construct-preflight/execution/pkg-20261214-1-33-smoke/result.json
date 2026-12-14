@@ -1,0 +1,64 @@
+{
+  "run_id": "pkg-20261214-1-33-smoke",
+  "run_directory": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.33-smoke/runs/pkg-20261214-1-33-smoke",
+  "run_exit": 6,
+  "artifacts_sha256": "4aaf07cedd6dbad976d0be81058d8d2e15a9541e610bf1d4af4d61a1e2042481",
+  "verdict": null,
+  "evidence_sha256": null,
+  "audits": {
+    "residue-before": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.33-smoke",
+        "residue",
+        "--run-id",
+        "pkg-20261214-1-33-smoke",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-14T20:52:21Z",
+      "exit_code": 7,
+      "finished_at": "2026-12-14T20:55:20Z",
+      "stdout_sha256": "e3c97c4519a608a9bbcadae226d57ab09202fe2e502fbab2d13b9f4d996ae2e9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "cleanup": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.33-smoke",
+        "cleanup",
+        "--run-id",
+        "pkg-20261214-1-33-smoke",
+        "--region",
+        "us-west-2",
+        "--runs-dir",
+        "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.33-smoke/runs"
+      ],
+      "started_at": "2026-12-14T20:55:20Z",
+      "exit_code": 7,
+      "finished_at": "2026-12-14T20:58:12Z",
+      "stdout_sha256": "e8315706494462a5a2d5fb9caafe0388ce781869011c13612397ef90219231e8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "residue-after": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.33-smoke",
+        "residue",
+        "--run-id",
+        "pkg-20261214-1-33-smoke",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-14T20:58:12Z",
+      "exit_code": 7,
+      "finished_at": "2026-12-14T21:01:28Z",
+      "stdout_sha256": "877a22794baa131ec1ce7e57200277b63f385d8fc91b8f3d12dab15c6708d5c0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "finished_at": "2026-12-14T21:01:28Z"
+}

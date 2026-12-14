@@ -1,0 +1,11 @@
+{
+  "command": [
+    "./tools/twoliter/twoliter",
+    "update"
+  ],
+  "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.37",
+  "started": "2026-12-14T20:34:43.741546+00:00",
+  "finished": "2026-12-14T20:34:44.194112+00:00",
+  "exit_status": 0,
+  "log": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/variants/aws-k8s-1.37-update.log"
+}

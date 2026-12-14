@@ -1,0 +1,214 @@
+{
+  "scope": "Six AWS x86_64 variants; kube-proxy has build evidence only. Signing verifies local RSA-SHA256, not Roles Anywhere credential exchange.",
+  "artifacts_sha256": "4aaf07cedd6dbad976d0be81058d8d2e15a9541e610bf1d4af4d61a1e2042481",
+  "lanes": [
+    {
+      "run_id": "pkg-20261214-1-32-smoke",
+      "phase": "complete",
+      "ami": "ami-0d4e565c63d9ef551",
+      "verdict": "REFUSED / NOT RUN",
+      "run_exit": 6,
+      "reasons": [],
+      "audit_exits": {
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      },
+      "binary_hash_checks": [],
+      "refusal": "brtest: refused: allowlist '/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.32-smoke/allowlist.toml' is invalid: allowlist entry 'kubelet-unjoined': link 'docs/noise/kubelet-unjoined.md' does not exist\n",
+      "refusal_stderr_sha256": "602222758884423c2993d5d7bb166eb2c51d4d8743b685786eabb8a4c47a1199"
+    },
+    {
+      "run_id": "pkg-20261214-1-32-conformance",
+      "phase": "complete",
+      "ami": "ami-0d4e565c63d9ef551",
+      "verdict": "REFUSED / NOT RUN",
+      "run_exit": 6,
+      "reasons": [],
+      "audit_exits": {
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      },
+      "binary_hash_checks": [],
+      "refusal": "brtest: refused: allowlist '/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.32-conformance/allowlist.toml' is invalid: allowlist entry 'kubelet-unjoined': link 'docs/noise/kubelet-unjoined.md' does not exist\n",
+      "refusal_stderr_sha256": "e98a7c4297d0a606bf453cf5a6182cfd0ce941550d29edc4f42780149a43f8d1"
+    },
+    {
+      "run_id": "pkg-20261214-1-33-smoke",
+      "phase": "complete",
+      "ami": "ami-0e20ae3a40a17db44",
+      "verdict": "REFUSED / NOT RUN",
+      "run_exit": 6,
+      "reasons": [],
+      "audit_exits": {
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      },
+      "binary_hash_checks": [],
+      "refusal": "brtest: refused: allowlist '/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.33-smoke/allowlist.toml' is invalid: allowlist entry 'kubelet-unjoined': link 'docs/noise/kubelet-unjoined.md' does not exist\n",
+      "refusal_stderr_sha256": "a6779a838658ad2ecffba31a1b207ad0083f79f832c262d662b80543fc26c5c1"
+    },
+    {
+      "run_id": "pkg-20261214-1-33-conformance",
+      "phase": "complete",
+      "ami": "ami-0e20ae3a40a17db44",
+      "verdict": "REFUSED / NOT RUN",
+      "run_exit": 6,
+      "reasons": [],
+      "audit_exits": {
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      },
+      "binary_hash_checks": [],
+      "refusal": "brtest: refused: allowlist '/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.33-conformance/allowlist.toml' is invalid: allowlist entry 'kubelet-unjoined': link 'docs/noise/kubelet-unjoined.md' does not exist\n",
+      "refusal_stderr_sha256": "c4b868c9d78039840b0e210c74aecf86ae2335dfbc287b052e14363960bbf70f"
+    },
+    {
+      "run_id": "pkg-20261214-1-34-smoke",
+      "phase": "complete",
+      "ami": "ami-0b3b78284ae3153b6",
+      "verdict": "REFUSED / NOT RUN",
+      "run_exit": 6,
+      "reasons": [],
+      "audit_exits": {
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      },
+      "binary_hash_checks": [],
+      "refusal": "brtest: refused: allowlist '/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.34-smoke/allowlist.toml' is invalid: allowlist entry 'kubelet-unjoined': link 'docs/noise/kubelet-unjoined.md' does not exist\n",
+      "refusal_stderr_sha256": "f91ca93e9ca0154000a8954e6489a47c418ffb29e5445a27f7f2051cc56f9859"
+    },
+    {
+      "run_id": "pkg-20261214-1-34-conformance",
+      "phase": "complete",
+      "ami": "ami-0b3b78284ae3153b6",
+      "verdict": "REFUSED / NOT RUN",
+      "run_exit": 6,
+      "reasons": [],
+      "audit_exits": {
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      },
+      "binary_hash_checks": [],
+      "refusal": "brtest: refused: allowlist '/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.34-conformance/allowlist.toml' is invalid: allowlist entry 'kubelet-unjoined': link 'docs/noise/kubelet-unjoined.md' does not exist\n",
+      "refusal_stderr_sha256": "14781ae9e5ee5fa08ecc9f02bc92afad719e427f0e152d9dd37044fbc1540f32"
+    },
+    {
+      "run_id": "pkg-20261214-1-35-smoke",
+      "phase": "complete",
+      "ami": "ami-00defbe1c5cd8f600",
+      "verdict": "REFUSED / NOT RUN",
+      "run_exit": 6,
+      "reasons": [],
+      "audit_exits": {
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      },
+      "binary_hash_checks": [],
+      "refusal": "brtest: refused: allowlist '/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.35-smoke/allowlist.toml' is invalid: allowlist entry 'kubelet-unjoined': link 'docs/noise/kubelet-unjoined.md' does not exist\n",
+      "refusal_stderr_sha256": "a63444c05a839f25c1784ae3fe70dc39e1866048186bfe4eb05edebcf6fb0ed2"
+    },
+    {
+      "run_id": "pkg-20261214-1-35-conformance",
+      "phase": "complete",
+      "ami": "ami-00defbe1c5cd8f600",
+      "verdict": "REFUSED / NOT RUN",
+      "run_exit": 6,
+      "reasons": [],
+      "audit_exits": {
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      },
+      "binary_hash_checks": [],
+      "refusal": "brtest: refused: allowlist '/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.35-conformance/allowlist.toml' is invalid: allowlist entry 'kubelet-unjoined': link 'docs/noise/kubelet-unjoined.md' does not exist\n",
+      "refusal_stderr_sha256": "263d46d4aaf4d7f432bc6929fd495db8562a562bef8af4d62985f86b705f7dd7"
+    },
+    {
+      "run_id": "pkg-20261214-1-36-smoke",
+      "phase": "complete",
+      "ami": "ami-0dfe40343a72ed6e3",
+      "verdict": "REFUSED / NOT RUN",
+      "run_exit": 6,
+      "reasons": [],
+      "audit_exits": {
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      },
+      "binary_hash_checks": [],
+      "refusal": "brtest: refused: allowlist '/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.36-smoke/allowlist.toml' is invalid: allowlist entry 'kubelet-unjoined': link 'docs/noise/kubelet-unjoined.md' does not exist\n",
+      "refusal_stderr_sha256": "a70294edc24a924211a2cdd024e64bf01ff8f4d289e23f9c8010bb08a037f9d0"
+    },
+    {
+      "run_id": "pkg-20261214-1-36-conformance",
+      "phase": "complete",
+      "ami": "ami-0dfe40343a72ed6e3",
+      "verdict": "REFUSED / NOT RUN",
+      "run_exit": 6,
+      "reasons": [],
+      "audit_exits": {
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      },
+      "binary_hash_checks": [],
+      "refusal": "brtest: refused: allowlist '/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.36-conformance/allowlist.toml' is invalid: allowlist entry 'kubelet-unjoined': link 'docs/noise/kubelet-unjoined.md' does not exist\n",
+      "refusal_stderr_sha256": "aefdca7beee940f68bb0615b2f4a82ad8fb12f15ede47cca8f27776328321392"
+    },
+    {
+      "run_id": "pkg-20261214-1-37-smoke",
+      "phase": "complete",
+      "ami": "ami-0930930b38801c9b0",
+      "verdict": "REFUSED / NOT RUN",
+      "run_exit": 6,
+      "reasons": [],
+      "audit_exits": {
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      },
+      "binary_hash_checks": [],
+      "refusal": "brtest: refused: allowlist '/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.37-smoke/allowlist.toml' is invalid: allowlist entry 'kubelet-unjoined': link 'docs/noise/kubelet-unjoined.md' does not exist\n",
+      "refusal_stderr_sha256": "29ecd82fb7efc37e213903961b3049a364dba26bf2084807d4e9d29c1dd6c041"
+    },
+    {
+      "run_id": "pkg-20261214-1-37-conformance",
+      "phase": "complete",
+      "ami": "ami-0930930b38801c9b0",
+      "verdict": "REFUSED / NOT RUN",
+      "run_exit": 6,
+      "reasons": [],
+      "audit_exits": {
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      },
+      "binary_hash_checks": [],
+      "refusal": "brtest: refused: allowlist '/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.37-conformance/allowlist.toml' is invalid: allowlist entry 'kubelet-unjoined': link 'docs/noise/kubelet-unjoined.md' does not exist\n",
+      "refusal_stderr_sha256": "2ed92500baf5d49d4a747681e076bf4658ccb80e7258bcfc2499887eaa3361b3"
+    },
+    {
+      "run_id": "pkg-20261214-signing",
+      "phase": "complete",
+      "ami": "ami-0930930b38801c9b0",
+      "verdict": "REFUSED / NOT RUN",
+      "run_exit": 6,
+      "reasons": [],
+      "audit_exits": {
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      },
+      "binary_hash_checks": [],
+      "refusal": "brtest: refused: allowlist '/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/signing/allowlist.toml' is invalid: allowlist entry 'kubelet-unjoined': link 'docs/noise/kubelet-unjoined.md' does not exist\n",
+      "refusal_stderr_sha256": "c9aef4665b1bc865651348227815f99d22e6e4b8bc8132c9b086e28668595bcb"
+    }
+  ]
+}

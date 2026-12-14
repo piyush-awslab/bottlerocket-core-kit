@@ -1,0 +1,10 @@
+{
+  "package": "kubernetes-1.37",
+  "sha512_verified": true,
+  "version": "1.37.1",
+  "go_requirement": "1.26.0",
+  "epoch_unchanged": true,
+  "release_correct": true,
+  "spec_only_versions_changed": true,
+  "patches": []
+}

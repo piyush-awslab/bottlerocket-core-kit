@@ -1,0 +1,212 @@
+{
+  "checked_at": "2026-12-14T21:08:26.799991+00:00",
+  "built_rpms_and_extracted_binaries": [
+    {
+      "package": "aws-signing-helper",
+      "host_path": "/usr/bin/aws_signing_helper",
+      "rpm_sha256": "d68710a8c89e98f64778f6a6c16709100dac11631b63862179223dfbebe287fc",
+      "binary_sha256": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641"
+    },
+    {
+      "package": "aws-iam-authenticator",
+      "host_path": "/usr/bin/aws-iam-authenticator",
+      "rpm_sha256": "418d771c6ec270256c8156003f6d8984dc43eaf64f28e69df5f6bf398a0c6e4f",
+      "binary_sha256": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b"
+    },
+    {
+      "package": "kubernetes-1.32",
+      "host_path": "/usr/bin/kubelet",
+      "rpm_sha256": "652278e30d2b934f3050b5100d1255553ceb63489fbdb6426466803a8e412025",
+      "binary_sha256": "bf6ebee436d275ab9f8a71b6e9c3ac2e2a59fdca6a3b1b982272668f1e4aba96"
+    },
+    {
+      "package": "ecr-credential-provider-1.32",
+      "host_path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+      "rpm_sha256": "c52c7326c1b3d9630f4fb67ce25bde9e6115014d0cd12f5b9245bce589eab3a9",
+      "binary_sha256": "2b0bc3565bff9adb4172a438ce683c7ce8dd443acbfad1888d6c5a19b371741d"
+    },
+    {
+      "package": "kubernetes-1.33",
+      "host_path": "/usr/bin/kubelet",
+      "rpm_sha256": "f5de3fd2e2e73947f2323257e6f6e1c78ce85888a2825edd9dc5c9af364a4c6e",
+      "binary_sha256": "366d96ba9902fb5ab610f06ee05876d86c90cc58bd05c265f87f1855a0d087f3"
+    },
+    {
+      "package": "ecr-credential-provider-1.33",
+      "host_path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+      "rpm_sha256": "77f2a86402a160948d20adc571886bd821a513e81fb26da14033791db8832bdd",
+      "binary_sha256": "6de93557feeea0a8bee8e46e69f2e00ab6ebb27ce598b16dcbc98e84c3b8d79a"
+    },
+    {
+      "package": "kubernetes-1.34",
+      "host_path": "/usr/bin/kubelet",
+      "rpm_sha256": "22f5cbfa65a95d24de42735d54df11083f5fe9963e081c98d96113fed29c19d3",
+      "binary_sha256": "5846b768d4330b3b73f96ab2383239b5b3629f9c6bb2aac7c0d15c8962ea6502"
+    },
+    {
+      "package": "ecr-credential-provider-1.34",
+      "host_path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+      "rpm_sha256": "f876dc83b545bd1d53601292bcfe6784853955a655807f69c6e97cae4466c2af",
+      "binary_sha256": "487a992ddf07574fb95818a1a7d28c8db2c82a558e1875f3084eb0593b7ffc74"
+    },
+    {
+      "package": "kubernetes-1.35",
+      "host_path": "/usr/bin/kubelet",
+      "rpm_sha256": "689889233aeab0f3a9fa7b36ad2cd32cf41ffb67cba14f091247711690bc165e",
+      "binary_sha256": "4c4a5ac6d34a451ff9f831dea4e41b26015e74fb2d5ce5ed6915ff6e4b4cf926"
+    },
+    {
+      "package": "ecr-credential-provider-1.35",
+      "host_path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+      "rpm_sha256": "e96704c180edb669599fc7015577e1898abbfef44c44383fc05540f74064e1cb",
+      "binary_sha256": "b84507368481241af7cfab0ec679e9e19fdb0441f32b9cc91f6f1b3fda556eac"
+    },
+    {
+      "package": "kubernetes-1.36",
+      "host_path": "/usr/bin/kubelet",
+      "rpm_sha256": "0185b4e308317ed654c8e357688c554eae18f05287f92276c4216dd45cb7a934",
+      "binary_sha256": "d94d7b2b66abc82058d2e8cb95f7a348e100a734035d31d5b842bfa1af2fa8c4"
+    },
+    {
+      "package": "ecr-credential-provider-1.36",
+      "host_path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+      "rpm_sha256": "86520110f8a1563d4748d474c73ed3b7138f37477e9ce2cf2e6a21d044b4fb5d",
+      "binary_sha256": "af88ba3d15d550c9a8b28b38bb318f375068932bdf872d64c18fbc171b11a4ab"
+    },
+    {
+      "package": "kubernetes-1.37",
+      "host_path": "/usr/bin/kubelet",
+      "rpm_sha256": "fbb445584eeb6fc705ff0bd65d1d0146d5670b26ed57dccc6170880b0f2e0b0c",
+      "binary_sha256": "c544626a373dd9053be64193bce0b2497f04ef14f1cba274a299b4fcb230d2e2"
+    },
+    {
+      "package": "ecr-credential-provider-1.37",
+      "host_path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+      "rpm_sha256": "54a48dfce26fc0933d4c71dc4bf75b353defb253975f30af883f617cc0a356d8",
+      "binary_sha256": "2216b00771078bf1fba368746eb510c1d462369817fb67a9775b7b8460f6af31"
+    }
+  ],
+  "imported_rpms": [
+    {
+      "minor": "1.32",
+      "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.32/build/external-kits/bottlerocket/bottlerocket-core-kit/x86_64/Packages/aws-signing-helper/bottlerocket-aws-signing-helper-1.8.7-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+      "sha256": "d68710a8c89e98f64778f6a6c16709100dac11631b63862179223dfbebe287fc"
+    },
+    {
+      "minor": "1.32",
+      "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.32/build/external-kits/bottlerocket/bottlerocket-core-kit/x86_64/Packages/aws-iam-authenticator/bottlerocket-aws-iam-authenticator-0.7.25-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+      "sha256": "418d771c6ec270256c8156003f6d8984dc43eaf64f28e69df5f6bf398a0c6e4f"
+    },
+    {
+      "minor": "1.32",
+      "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.32/build/external-kits/bottlerocket/bottlerocket-core-kit/x86_64/Packages/kubernetes-1.32/bottlerocket-kubelet-1.32-1.32.13-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+      "sha256": "652278e30d2b934f3050b5100d1255553ceb63489fbdb6426466803a8e412025"
+    },
+    {
+      "minor": "1.32",
+      "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.32/build/external-kits/bottlerocket/bottlerocket-core-kit/x86_64/Packages/ecr-credential-provider-1.32/bottlerocket-ecr-credential-provider-1.32-1.32.8-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+      "sha256": "c52c7326c1b3d9630f4fb67ce25bde9e6115014d0cd12f5b9245bce589eab3a9"
+    },
+    {
+      "minor": "1.33",
+      "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.33/build/external-kits/bottlerocket/bottlerocket-core-kit/x86_64/Packages/aws-signing-helper/bottlerocket-aws-signing-helper-1.8.7-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+      "sha256": "d68710a8c89e98f64778f6a6c16709100dac11631b63862179223dfbebe287fc"
+    },
+    {
+      "minor": "1.33",
+      "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.33/build/external-kits/bottlerocket/bottlerocket-core-kit/x86_64/Packages/aws-iam-authenticator/bottlerocket-aws-iam-authenticator-0.7.25-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+      "sha256": "418d771c6ec270256c8156003f6d8984dc43eaf64f28e69df5f6bf398a0c6e4f"
+    },
+    {
+      "minor": "1.33",
+      "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.33/build/external-kits/bottlerocket/bottlerocket-core-kit/x86_64/Packages/kubernetes-1.33/bottlerocket-kubelet-1.33-1.33.13-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+      "sha256": "f5de3fd2e2e73947f2323257e6f6e1c78ce85888a2825edd9dc5c9af364a4c6e"
+    },
+    {
+      "minor": "1.33",
+      "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.33/build/external-kits/bottlerocket/bottlerocket-core-kit/x86_64/Packages/ecr-credential-provider-1.33/bottlerocket-ecr-credential-provider-1.33-1.33.4-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+      "sha256": "77f2a86402a160948d20adc571886bd821a513e81fb26da14033791db8832bdd"
+    },
+    {
+      "minor": "1.34",
+      "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.34/build/external-kits/bottlerocket/bottlerocket-core-kit/x86_64/Packages/aws-signing-helper/bottlerocket-aws-signing-helper-1.8.7-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+      "sha256": "d68710a8c89e98f64778f6a6c16709100dac11631b63862179223dfbebe287fc"
+    },
+    {
+      "minor": "1.34",
+      "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.34/build/external-kits/bottlerocket/bottlerocket-core-kit/x86_64/Packages/aws-iam-authenticator/bottlerocket-aws-iam-authenticator-0.7.25-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+      "sha256": "418d771c6ec270256c8156003f6d8984dc43eaf64f28e69df5f6bf398a0c6e4f"
+    },
+    {
+      "minor": "1.34",
+      "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.34/build/external-kits/bottlerocket/bottlerocket-core-kit/x86_64/Packages/kubernetes-1.34/bottlerocket-kubelet-1.34-1.34.12-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+      "sha256": "22f5cbfa65a95d24de42735d54df11083f5fe9963e081c98d96113fed29c19d3"
+    },
+    {
+      "minor": "1.34",
+      "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.34/build/external-kits/bottlerocket/bottlerocket-core-kit/x86_64/Packages/ecr-credential-provider-1.34/bottlerocket-ecr-credential-provider-1.34-1.34.4-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+      "sha256": "f876dc83b545bd1d53601292bcfe6784853955a655807f69c6e97cae4466c2af"
+    },
+    {
+      "minor": "1.35",
+      "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.35/build/external-kits/bottlerocket/bottlerocket-core-kit/x86_64/Packages/aws-signing-helper/bottlerocket-aws-signing-helper-1.8.7-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+      "sha256": "d68710a8c89e98f64778f6a6c16709100dac11631b63862179223dfbebe287fc"
+    },
+    {
+      "minor": "1.35",
+      "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.35/build/external-kits/bottlerocket/bottlerocket-core-kit/x86_64/Packages/aws-iam-authenticator/bottlerocket-aws-iam-authenticator-0.7.25-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+      "sha256": "418d771c6ec270256c8156003f6d8984dc43eaf64f28e69df5f6bf398a0c6e4f"
+    },
+    {
+      "minor": "1.35",
+      "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.35/build/external-kits/bottlerocket/bottlerocket-core-kit/x86_64/Packages/kubernetes-1.35/bottlerocket-kubelet-1.35-1.35.9-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+      "sha256": "689889233aeab0f3a9fa7b36ad2cd32cf41ffb67cba14f091247711690bc165e"
+    },
+    {
+      "minor": "1.35",
+      "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.35/build/external-kits/bottlerocket/bottlerocket-core-kit/x86_64/Packages/ecr-credential-provider-1.35/bottlerocket-ecr-credential-provider-1.35-1.35.3-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+      "sha256": "e96704c180edb669599fc7015577e1898abbfef44c44383fc05540f74064e1cb"
+    },
+    {
+      "minor": "1.36",
+      "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.36/build/external-kits/bottlerocket/bottlerocket-core-kit/x86_64/Packages/aws-signing-helper/bottlerocket-aws-signing-helper-1.8.7-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+      "sha256": "d68710a8c89e98f64778f6a6c16709100dac11631b63862179223dfbebe287fc"
+    },
+    {
+      "minor": "1.36",
+      "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.36/build/external-kits/bottlerocket/bottlerocket-core-kit/x86_64/Packages/aws-iam-authenticator/bottlerocket-aws-iam-authenticator-0.7.25-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+      "sha256": "418d771c6ec270256c8156003f6d8984dc43eaf64f28e69df5f6bf398a0c6e4f"
+    },
+    {
+      "minor": "1.36",
+      "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.36/build/external-kits/bottlerocket/bottlerocket-core-kit/x86_64/Packages/kubernetes-1.36/bottlerocket-kubelet-1.36-1.36.5-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+      "sha256": "0185b4e308317ed654c8e357688c554eae18f05287f92276c4216dd45cb7a934"
+    },
+    {
+      "minor": "1.36",
+      "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.36/build/external-kits/bottlerocket/bottlerocket-core-kit/x86_64/Packages/ecr-credential-provider-1.36/bottlerocket-ecr-credential-provider-1.36-1.36.2-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+      "sha256": "86520110f8a1563d4748d474c73ed3b7138f37477e9ce2cf2e6a21d044b4fb5d"
+    },
+    {
+      "minor": "1.37",
+      "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.37/build/external-kits/bottlerocket/bottlerocket-core-kit/x86_64/Packages/aws-signing-helper/bottlerocket-aws-signing-helper-1.8.7-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+      "sha256": "d68710a8c89e98f64778f6a6c16709100dac11631b63862179223dfbebe287fc"
+    },
+    {
+      "minor": "1.37",
+      "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.37/build/external-kits/bottlerocket/bottlerocket-core-kit/x86_64/Packages/aws-iam-authenticator/bottlerocket-aws-iam-authenticator-0.7.25-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+      "sha256": "418d771c6ec270256c8156003f6d8984dc43eaf64f28e69df5f6bf398a0c6e4f"
+    },
+    {
+      "minor": "1.37",
+      "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.37/build/external-kits/bottlerocket/bottlerocket-core-kit/x86_64/Packages/kubernetes-1.37/bottlerocket-kubelet-1.37-1.37.1-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+      "sha256": "fbb445584eeb6fc705ff0bd65d1d0146d5670b26ed57dccc6170880b0f2e0b0c"
+    },
+    {
+      "minor": "1.37",
+      "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.37/build/external-kits/bottlerocket/bottlerocket-core-kit/x86_64/Packages/ecr-credential-provider-1.37/bottlerocket-ecr-credential-provider-1.37-1.37.1-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+      "sha256": "54a48dfce26fc0933d4c71dc4bf75b353defb253975f30af883f617cc0a356d8"
+    }
+  ],
+  "scope": "Independent recomputation of actual retained bytes; runtime-review.json verifies their corresponding live host hash and inventory PackageId observations."
+}

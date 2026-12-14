@@ -1,0 +1,9 @@
+2026-12-14T20:53:10.355152Z  INFO run started run=pkg-20261214-1-34-smoke-r2 dir=~/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.34-smoke/runs/pkg-20261214-1-34-smoke-r2
+2026-12-14T20:53:13.305315Z  INFO kubectl kubectl="kubectl-1.34" cluster=construct-warm-1-34
+2026-12-14T20:53:14.968276Z  INFO launched instance=i-069795a2524cc2cbf
+2026-12-14T20:53:14.968333Z  INFO waiting for SSM Online
+2026-12-14T20:57:00.105757Z  INFO deleting resource=KubeObject construct-warm-1-34/brtest-e9437d11/pod/brtest-e9437d11-probe
+2026-12-14T20:57:02.324592Z  INFO deleting resource=KubeObject construct-warm-1-34/-/namespace/brtest-e9437d11
+2026-12-14T20:57:11.337913Z  INFO deleting resource=Instance i-069795a2524cc2cbf
+2026-12-14T20:57:37.965817Z  INFO deleting resource=AccessEntry construct-warm-1-34/arn:aws:iam::858688938258:role/piyush-br-admin
+2026-12-14T20:57:38.706457Z  INFO deleting resource=SecurityGroup sg-0ed2665797a96da80

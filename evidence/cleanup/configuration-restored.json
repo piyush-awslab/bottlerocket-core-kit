@@ -1,0 +1,33 @@
+{
+  "restored": [
+    "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.32/Twoliter.toml",
+    "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.32/Twoliter.lock",
+    "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.33/Twoliter.toml",
+    "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.33/Twoliter.lock",
+    "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.34/Twoliter.toml",
+    "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.34/Twoliter.lock",
+    "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.35/Twoliter.toml",
+    "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.35/Twoliter.lock",
+    "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.36/Twoliter.toml",
+    "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.36/Twoliter.lock",
+    "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.37/Twoliter.toml",
+    "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.37/Twoliter.lock"
+  ],
+  "removed": [
+    "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.32/Twoliter.override",
+    "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.32/Infra.toml",
+    "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.33/Twoliter.override",
+    "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.33/Infra.toml",
+    "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.34/Twoliter.override",
+    "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.34/Infra.toml",
+    "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.35/Twoliter.override",
+    "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.35/Infra.toml",
+    "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.36/Twoliter.override",
+    "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.36/Infra.toml",
+    "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.37/Twoliter.override",
+    "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.37/Infra.toml",
+    "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/Infra.toml",
+    "/home/fedora/Repositories/runs/package-updates-20261214/kernel-artifact/Infra.toml"
+  ],
+  "archived_manifest": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/test-build-configuration/manifest.json"
+}

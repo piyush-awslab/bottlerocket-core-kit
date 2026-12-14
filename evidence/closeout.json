@@ -1,0 +1,20 @@
+{
+  "completed_at": "2026-12-14T21:39:30.882444+00:00",
+  "status": "complete",
+  "repositories_synced": 10,
+  "packages_updated_and_unsigned_commits": 12,
+  "x86_64_package_builds_passed": 12,
+  "aarch64_package_builds_passed": 12,
+  "ami_builds_passed": 6,
+  "construct_runs_passed": 13,
+  "conformance_specs_passed": 2363,
+  "conformance_specs_failed": 0,
+  "runtime_review_complete": true,
+  "runtime_resources_cleaned": true,
+  "test_amis_removed": 6,
+  "test_snapshots_removed": 12,
+  "local_registry_removed": true,
+  "test_configuration_restored": true,
+  "product_working_tree_clean": true,
+  "report": "/home/fedora/Repositories/runs/package-updates-20261214/report.md"
+}

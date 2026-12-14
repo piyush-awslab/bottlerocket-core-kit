@@ -1,0 +1,233 @@
+{
+  "artifacts_sha256": "4aaf07cedd6dbad976d0be81058d8d2e15a9541e610bf1d4af4d61a1e2042481",
+  "matrix_sha256": "60addb56dc03a793bde9dc7b18ac740f6e2e8bc06f3ef4206025f731590120aa",
+  "construct_binary": "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+  "construct_binary_sha256": "dd551e196de075265c5962d48723e8357228fa72f90c712c1397719282f2670b",
+  "construct_build_receipt": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/construct-build/receipt.json",
+  "construct_build_receipt_sha256": "03c8da325bf2516ade87ec906a768592d340526c77a27fe5b8f00b575a24aac1",
+  "construct_source_head": "4ed89947671803413b24ba98b0d4093cd5a6d849",
+  "construct_source_tree": "4e713a92f1c74d42679c7a432d8ed1d03a3ea033",
+  "lanes": {
+    "pkg-20261214-1-32-smoke-r2": {
+      "image": {
+        "ami": "ami-0d4e565c63d9ef551",
+        "variant": "aws-k8s-1.32",
+        "kubelet_version": "1.32.13",
+        "eks_release": 46,
+        "ecr_version": "1.32.8",
+        "iam_version": "0.7.25",
+        "binary_sha256": {
+          "/usr/bin/kubelet": "bf6ebee436d275ab9f8a71b6e9c3ac2e2a59fdca6a3b1b982272668f1e4aba96",
+          "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider": "2b0bc3565bff9adb4172a438ce683c7ce8dd443acbfad1888d6c5a19b371741d",
+          "/usr/bin/aws_signing_helper": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+          "/usr/bin/aws-iam-authenticator": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b"
+        }
+      },
+      "test_definition_sha256": "487cfa8166ddfdce76f4f134ce88a88d18dc77b229bdf989d6d86b21d9a735b6"
+    },
+    "pkg-20261214-1-32-conformance-r2": {
+      "image": {
+        "ami": "ami-0d4e565c63d9ef551",
+        "variant": "aws-k8s-1.32",
+        "kubelet_version": "1.32.13",
+        "eks_release": 46,
+        "ecr_version": "1.32.8",
+        "iam_version": "0.7.25",
+        "binary_sha256": {
+          "/usr/bin/kubelet": "bf6ebee436d275ab9f8a71b6e9c3ac2e2a59fdca6a3b1b982272668f1e4aba96",
+          "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider": "2b0bc3565bff9adb4172a438ce683c7ce8dd443acbfad1888d6c5a19b371741d",
+          "/usr/bin/aws_signing_helper": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+          "/usr/bin/aws-iam-authenticator": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b"
+        }
+      },
+      "test_definition_sha256": "928a66c5e44b4c826d47fbcf9308259a42271efceed1d84ef5d4770668fe8cea"
+    },
+    "pkg-20261214-1-33-smoke-r2": {
+      "image": {
+        "ami": "ami-0e20ae3a40a17db44",
+        "variant": "aws-k8s-1.33",
+        "kubelet_version": "1.33.13",
+        "eks_release": 36,
+        "ecr_version": "1.33.4",
+        "iam_version": "0.7.25",
+        "binary_sha256": {
+          "/usr/bin/kubelet": "366d96ba9902fb5ab610f06ee05876d86c90cc58bd05c265f87f1855a0d087f3",
+          "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider": "6de93557feeea0a8bee8e46e69f2e00ab6ebb27ce598b16dcbc98e84c3b8d79a",
+          "/usr/bin/aws_signing_helper": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+          "/usr/bin/aws-iam-authenticator": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b"
+        }
+      },
+      "test_definition_sha256": "3ac1771a03bf4ca4af21733706b190fd442b4971463bd9f0aecca7fd264b3a24"
+    },
+    "pkg-20261214-1-33-conformance-r2": {
+      "image": {
+        "ami": "ami-0e20ae3a40a17db44",
+        "variant": "aws-k8s-1.33",
+        "kubelet_version": "1.33.13",
+        "eks_release": 36,
+        "ecr_version": "1.33.4",
+        "iam_version": "0.7.25",
+        "binary_sha256": {
+          "/usr/bin/kubelet": "366d96ba9902fb5ab610f06ee05876d86c90cc58bd05c265f87f1855a0d087f3",
+          "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider": "6de93557feeea0a8bee8e46e69f2e00ab6ebb27ce598b16dcbc98e84c3b8d79a",
+          "/usr/bin/aws_signing_helper": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+          "/usr/bin/aws-iam-authenticator": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b"
+        }
+      },
+      "test_definition_sha256": "ab882dc7a294a5b80b95e5dd84f50fa16807d5abe01e7f119e7ca7632e528cb3"
+    },
+    "pkg-20261214-1-34-smoke-r2": {
+      "image": {
+        "ami": "ami-0b3b78284ae3153b6",
+        "variant": "aws-k8s-1.34",
+        "kubelet_version": "1.34.12",
+        "eks_release": 27,
+        "ecr_version": "1.34.4",
+        "iam_version": "0.7.25",
+        "binary_sha256": {
+          "/usr/bin/kubelet": "5846b768d4330b3b73f96ab2383239b5b3629f9c6bb2aac7c0d15c8962ea6502",
+          "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider": "487a992ddf07574fb95818a1a7d28c8db2c82a558e1875f3084eb0593b7ffc74",
+          "/usr/bin/aws_signing_helper": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+          "/usr/bin/aws-iam-authenticator": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b"
+        }
+      },
+      "test_definition_sha256": "7f89e997fc4146160c866244d372922ce8c053a698936794ab43dc0aff7bbe50"
+    },
+    "pkg-20261214-1-34-conformance-r2": {
+      "image": {
+        "ami": "ami-0b3b78284ae3153b6",
+        "variant": "aws-k8s-1.34",
+        "kubelet_version": "1.34.12",
+        "eks_release": 27,
+        "ecr_version": "1.34.4",
+        "iam_version": "0.7.25",
+        "binary_sha256": {
+          "/usr/bin/kubelet": "5846b768d4330b3b73f96ab2383239b5b3629f9c6bb2aac7c0d15c8962ea6502",
+          "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider": "487a992ddf07574fb95818a1a7d28c8db2c82a558e1875f3084eb0593b7ffc74",
+          "/usr/bin/aws_signing_helper": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+          "/usr/bin/aws-iam-authenticator": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b"
+        }
+      },
+      "test_definition_sha256": "67f823b5165babccca95880595328c10e53bfede7a1a4a67494194c9f54b4f00"
+    },
+    "pkg-20261214-1-35-smoke-r2": {
+      "image": {
+        "ami": "ami-00defbe1c5cd8f600",
+        "variant": "aws-k8s-1.35",
+        "kubelet_version": "1.35.9",
+        "eks_release": 18,
+        "ecr_version": "1.35.3",
+        "iam_version": "0.7.25",
+        "binary_sha256": {
+          "/usr/bin/kubelet": "4c4a5ac6d34a451ff9f831dea4e41b26015e74fb2d5ce5ed6915ff6e4b4cf926",
+          "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider": "b84507368481241af7cfab0ec679e9e19fdb0441f32b9cc91f6f1b3fda556eac",
+          "/usr/bin/aws_signing_helper": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+          "/usr/bin/aws-iam-authenticator": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b"
+        }
+      },
+      "test_definition_sha256": "fd213b75198abbad182b29a12266f25076d12fc0c4d577c85d3ef1022d46e1de"
+    },
+    "pkg-20261214-1-35-conformance-r2": {
+      "image": {
+        "ami": "ami-00defbe1c5cd8f600",
+        "variant": "aws-k8s-1.35",
+        "kubelet_version": "1.35.9",
+        "eks_release": 18,
+        "ecr_version": "1.35.3",
+        "iam_version": "0.7.25",
+        "binary_sha256": {
+          "/usr/bin/kubelet": "4c4a5ac6d34a451ff9f831dea4e41b26015e74fb2d5ce5ed6915ff6e4b4cf926",
+          "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider": "b84507368481241af7cfab0ec679e9e19fdb0441f32b9cc91f6f1b3fda556eac",
+          "/usr/bin/aws_signing_helper": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+          "/usr/bin/aws-iam-authenticator": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b"
+        }
+      },
+      "test_definition_sha256": "24b4daac6f804b16d6f36745db743570c787c42edf43ed9b1bacd2151a870366"
+    },
+    "pkg-20261214-1-36-smoke-r2": {
+      "image": {
+        "ami": "ami-0dfe40343a72ed6e3",
+        "variant": "aws-k8s-1.36",
+        "kubelet_version": "1.36.5",
+        "eks_release": 12,
+        "ecr_version": "1.36.2",
+        "iam_version": "0.7.25",
+        "binary_sha256": {
+          "/usr/bin/kubelet": "d94d7b2b66abc82058d2e8cb95f7a348e100a734035d31d5b842bfa1af2fa8c4",
+          "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider": "af88ba3d15d550c9a8b28b38bb318f375068932bdf872d64c18fbc171b11a4ab",
+          "/usr/bin/aws_signing_helper": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+          "/usr/bin/aws-iam-authenticator": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b"
+        }
+      },
+      "test_definition_sha256": "380cffba0cb6beaacea5d7dc84cc4ad513acbfd381f087d4fcb483703719f304"
+    },
+    "pkg-20261214-1-36-conformance-r2": {
+      "image": {
+        "ami": "ami-0dfe40343a72ed6e3",
+        "variant": "aws-k8s-1.36",
+        "kubelet_version": "1.36.5",
+        "eks_release": 12,
+        "ecr_version": "1.36.2",
+        "iam_version": "0.7.25",
+        "binary_sha256": {
+          "/usr/bin/kubelet": "d94d7b2b66abc82058d2e8cb95f7a348e100a734035d31d5b842bfa1af2fa8c4",
+          "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider": "af88ba3d15d550c9a8b28b38bb318f375068932bdf872d64c18fbc171b11a4ab",
+          "/usr/bin/aws_signing_helper": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+          "/usr/bin/aws-iam-authenticator": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b"
+        }
+      },
+      "test_definition_sha256": "db824842b3c8e92eb090d298c6c4ff712446f440af1822e489937a1fcf565011"
+    },
+    "pkg-20261214-1-37-smoke-r2": {
+      "image": {
+        "ami": "ami-0930930b38801c9b0",
+        "variant": "aws-k8s-1.37",
+        "kubelet_version": "1.37.1",
+        "eks_release": 6,
+        "ecr_version": "1.37.1",
+        "iam_version": "0.7.25",
+        "binary_sha256": {
+          "/usr/bin/kubelet": "c544626a373dd9053be64193bce0b2497f04ef14f1cba274a299b4fcb230d2e2",
+          "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider": "2216b00771078bf1fba368746eb510c1d462369817fb67a9775b7b8460f6af31",
+          "/usr/bin/aws_signing_helper": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+          "/usr/bin/aws-iam-authenticator": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b"
+        }
+      },
+      "test_definition_sha256": "61ed4b9c19ea97b6bda5c46500709038bdc195e90436c4e8e1df1bb67d83f7fe"
+    },
+    "pkg-20261214-1-37-conformance-r2": {
+      "image": {
+        "ami": "ami-0930930b38801c9b0",
+        "variant": "aws-k8s-1.37",
+        "kubelet_version": "1.37.1",
+        "eks_release": 6,
+        "ecr_version": "1.37.1",
+        "iam_version": "0.7.25",
+        "binary_sha256": {
+          "/usr/bin/kubelet": "c544626a373dd9053be64193bce0b2497f04ef14f1cba274a299b4fcb230d2e2",
+          "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider": "2216b00771078bf1fba368746eb510c1d462369817fb67a9775b7b8460f6af31",
+          "/usr/bin/aws_signing_helper": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+          "/usr/bin/aws-iam-authenticator": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b"
+        }
+      },
+      "test_definition_sha256": "245f2bea47759807bf79aa5ed46012ccaa8ca97f38de7a78aeeeb37c4efa0775"
+    },
+    "pkg-20261214-signing-r2": {
+      "image": {
+        "ami": "ami-0930930b38801c9b0",
+        "variant": "aws-k8s-1.37",
+        "kubelet_version": "1.37.1",
+        "eks_release": 6,
+        "ecr_version": "1.37.1",
+        "iam_version": "0.7.25",
+        "binary_sha256": {
+          "/usr/bin/kubelet": "c544626a373dd9053be64193bce0b2497f04ef14f1cba274a299b4fcb230d2e2",
+          "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider": "2216b00771078bf1fba368746eb510c1d462369817fb67a9775b7b8460f6af31",
+          "/usr/bin/aws_signing_helper": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+          "/usr/bin/aws-iam-authenticator": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b"
+        }
+      },
+      "test_definition_sha256": "d362b2da7afcf7c19c0e9e2488c3c41ee8bd730e0fba92f538d0ecef0a3033de"
+    }
+  }
+}

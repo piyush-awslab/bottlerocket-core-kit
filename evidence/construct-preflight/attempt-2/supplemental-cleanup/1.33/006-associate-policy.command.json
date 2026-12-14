@@ -1,0 +1,24 @@
+{
+  "argv": [
+    "aws",
+    "eks",
+    "associate-access-policy",
+    "--cluster-name",
+    "construct-warm-1-33",
+    "--principal-arn",
+    "arn:aws:iam::858688938258:role/piyush-br-admin",
+    "--policy-arn",
+    "arn:aws:eks::aws:cluster-access-policy/AmazonEKSClusterAdminPolicy",
+    "--access-scope",
+    "type=cluster",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json"
+  ],
+  "started_at": "2026-12-14T21:00:55Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-14T21:00:56Z",
+  "stdout_sha256": "dec2c699c33c5c786735cb76f1110d236d859df5e0327b983a31f8e3fff32977",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

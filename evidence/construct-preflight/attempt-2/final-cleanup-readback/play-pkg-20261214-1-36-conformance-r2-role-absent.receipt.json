@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "aws",
+    "iam",
+    "get-role",
+    "--role-name",
+    "play-pkg-20261214-1-36-conformance-r2-ClusterRole-SN6bfgOGVYEG",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json"
+  ],
+  "started_at": "2026-12-14T21:38:08.688742+00:00",
+  "finished_at": "2026-12-14T21:38:09.478968+00:00",
+  "exit_code": 254,
+  "expected_error": "NoSuchEntity",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_sha256": "f6a705941dde74f943e545908ec3c64a82593055d328321fc1859cee0d0d7462"
+}

@@ -1,0 +1,19 @@
+{
+  "package": "aws-iam-authenticator",
+  "arch": "aarch64",
+  "command": [
+    "make",
+    "twoliter",
+    "build-package",
+    "-e",
+    "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+    "-e",
+    "BUILDSYS_JOBS=4"
+  ],
+  "environment": {
+    "ARCH": "aarch64",
+    "PACKAGE": "aws-iam-authenticator"
+  },
+  "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit",
+  "start": "2026-12-14T20:09:44.378051+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "label": "core-publish",
+  "command": [
+    "make",
+    "publish",
+    "VENDOR=local"
+  ],
+  "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+  "started": "2026-12-14T20:34:15.764205+00:00",
+  "finished": "2026-12-14T20:34:24.950888+00:00",
+  "exit_status": 0,
+  "log": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/build/core-publish.log"
+}

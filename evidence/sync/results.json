@@ -1,0 +1,92 @@
+[
+  {
+    "repo": "bottlerocket",
+    "path": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket",
+    "branch": "develop",
+    "upstream_sha": "4a8819bd93db8059bdd78dec093c303fad9a3ff2",
+    "fork_ahead_behind": "0\t2",
+    "status": "synced local",
+    "fork_status": "synced verified"
+  },
+  {
+    "repo": "bottlerocket-core-kit",
+    "path": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "branch": "develop",
+    "upstream_sha": "a86c2dc988f5c3c4ee6e4a264a3cf0918e8dd022",
+    "fork_ahead_behind": "0\t25",
+    "status": "synced local",
+    "fork_status": "synced verified"
+  },
+  {
+    "repo": "bottlerocket-kernel-kit",
+    "path": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-kernel-kit",
+    "branch": "develop",
+    "upstream_sha": "07ca62b93206cb7a83d22c9ae44ac72bbb30c214",
+    "fork_ahead_behind": "0\t2",
+    "status": "synced local",
+    "fork_status": "synced verified"
+  },
+  {
+    "repo": "twoliter",
+    "path": "/home/fedora/Repositories/runs/package-updates-20261214/repos/twoliter",
+    "branch": "develop",
+    "upstream_sha": "0ccc6ccaa9428aa7e0eab9a6261c0d0da5bac4c3",
+    "fork_ahead_behind": "0\t0",
+    "status": "synced local",
+    "fork_status": "synced verified"
+  },
+  {
+    "repo": "bottlerocket-sdk",
+    "path": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-sdk",
+    "branch": "develop",
+    "upstream_sha": "e60c0e4fecb3893dd175aa175d919244f587de56",
+    "fork_ahead_behind": "0\t0",
+    "status": "synced local",
+    "fork_status": "synced verified"
+  },
+  {
+    "repo": "bottlerocket-admin-container",
+    "path": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-admin-container",
+    "branch": "develop",
+    "upstream_sha": "b27acedafba51d1ec2387df324e5128cbacc743a",
+    "fork_ahead_behind": "0\t2",
+    "status": "synced local",
+    "fork_status": "synced verified"
+  },
+  {
+    "repo": "bottlerocket-control-container",
+    "path": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-control-container",
+    "branch": "develop",
+    "upstream_sha": "26940215077ef65e61522a2073295f55fe3e3354",
+    "fork_ahead_behind": "0\t5",
+    "status": "synced local",
+    "fork_status": "synced verified"
+  },
+  {
+    "repo": "bottlerocket-settings-sdk",
+    "path": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-settings-sdk",
+    "branch": "develop",
+    "upstream_sha": "f18bfaf6fe7a231f5ad331f4cce52b39ed58ada3",
+    "fork_ahead_behind": "0\t0",
+    "status": "synced local",
+    "fork_status": "synced verified"
+  },
+  {
+    "repo": "bottlerocket-project-website",
+    "path": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-project-website",
+    "branch": "main",
+    "upstream_sha": "28f1c2c26eb56fc429421398354ab7a2cd7adf00",
+    "fork_ahead_behind": "0\t0",
+    "status": "synced local",
+    "fork_status": "synced verified"
+  },
+  {
+    "repo": "bottlerocket-test-system",
+    "path": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-test-system",
+    "branch": "develop",
+    "upstream_sha": "970a2910792bddb2b6b18bd324dae1669833c258",
+    "fork_ahead_behind": "0\t0",
+    "status": "synced local",
+    "fork_status": "synced verified"
+  }
+]

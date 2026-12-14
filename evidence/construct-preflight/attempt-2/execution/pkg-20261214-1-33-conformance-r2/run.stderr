@@ -1,0 +1,13 @@
+2026-12-14T20:53:10.395261Z  INFO run started run=pkg-20261214-1-33-conformance-r2 dir=~/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.33-conformance/runs/pkg-20261214-1-33-conformance-r2
+2026-12-14T21:05:53.608876Z  INFO kubectl kubectl="kubectl-1.33" cluster=play-pkg-20261214-1-33-conformance-r2
+2026-12-14T21:05:55.132643Z  INFO launched instance=i-0a36ecda907af8e0f
+2026-12-14T21:05:55.132791Z  INFO waiting for SSM Online
+2026-12-14T21:29:20.453552Z  INFO deleting resource=KubeObject play-pkg-20261214-1-33-conformance-r2/brtest-844280d3/pod/brtest-844280d3-e2e
+2026-12-14T21:29:22.409007Z  INFO deleting resource=KubeObject play-pkg-20261214-1-33-conformance-r2/-/clusterrolebinding.rbac.authorization.k8s.io/brtest-844280d3-e2e
+2026-12-14T21:29:24.351450Z  INFO deleting resource=KubeObject play-pkg-20261214-1-33-conformance-r2/brtest-844280d3/serviceaccount/brtest-844280d3-e2e
+2026-12-14T21:29:26.270541Z  INFO deleting resource=KubeObject play-pkg-20261214-1-33-conformance-r2/-/namespace/brtest-844280d3
+2026-12-14T21:29:35.268880Z  INFO deleting resource=Instance i-0a36ecda907af8e0f
+2026-12-14T21:30:01.294697Z  INFO deleting resource=Instance i-0e9caf7a7628a11de
+2026-12-14T21:30:32.359509Z  INFO deleting resource=Instance i-08bc57ece500eafdb
+2026-12-14T21:30:59.056613Z  INFO deleting resource=SecurityGroup sg-01ddbb6d819c8bd13
+2026-12-14T21:30:59.581952Z  INFO deleting resource=Stack play-pkg-20261214-1-33-conformance-r2

@@ -1,0 +1,26 @@
+{
+  "argv": [
+    "aws",
+    "eks",
+    "create-access-entry",
+    "--cluster-name",
+    "construct-warm-1-35",
+    "--principal-arn",
+    "arn:aws:iam::858688938258:role/piyush-br-admin",
+    "--type",
+    "STANDARD",
+    "--tags",
+    "{\"Name\": \"pkg-20261214-1-35-audit-r2\", \"play-run\": \"pkg-20261214-1-35-audit-r2\", \"brtest\": \"1\", \"play-expires-at\": \"2026-12-14T22:00:53Z\"}",
+    "--client-request-token",
+    "d10d9f431659527e61c0b456cb586e44e96d4c47468da5d04cdc9ec0e9d0037e",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json"
+  ],
+  "started_at": "2026-12-14T21:00:53Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-14T21:00:54Z",
+  "stdout_sha256": "527e0e6f631ec7ac149bcb21e9db442795e315877d825c7dc7d97335e92149b4",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

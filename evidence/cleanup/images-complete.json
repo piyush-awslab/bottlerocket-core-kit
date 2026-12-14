@@ -1,0 +1,27 @@
+{
+  "finished_at": "2026-12-14T21:38:37.303879+00:00",
+  "images": [
+    "ami-00defbe1c5cd8f600",
+    "ami-0930930b38801c9b0",
+    "ami-0b3b78284ae3153b6",
+    "ami-0d4e565c63d9ef551",
+    "ami-0dfe40343a72ed6e3",
+    "ami-0e20ae3a40a17db44"
+  ],
+  "snapshots": [
+    "snap-042b7044d1d7d3503",
+    "snap-0454585a62e5ea3c2",
+    "snap-04816bc5ed546f88d",
+    "snap-04956d62856c37167",
+    "snap-054b7b272b21d03bf",
+    "snap-0a1dfba30a3e54c0e",
+    "snap-0cb1a8281319a1e74",
+    "snap-0cd3c2ca0f0d97ac3",
+    "snap-0e9d2db36613c0755",
+    "snap-0f233ccf8599a6e8f",
+    "snap-0f7457a997ae4e240",
+    "snap-0f9406764078ce843"
+  ],
+  "remaining_images": 0,
+  "remaining_snapshots": 0
+}

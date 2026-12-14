@@ -1,0 +1,44 @@
+[
+  {
+    "image": "ami-0dfe40343a72ed6e3",
+    "response": {
+      "Return": true,
+      "DeleteSnapshotResults": []
+    }
+  },
+  {
+    "image": "ami-0d4e565c63d9ef551",
+    "response": {
+      "Return": true,
+      "DeleteSnapshotResults": []
+    }
+  },
+  {
+    "image": "ami-00defbe1c5cd8f600",
+    "response": {
+      "Return": true,
+      "DeleteSnapshotResults": []
+    }
+  },
+  {
+    "image": "ami-0b3b78284ae3153b6",
+    "response": {
+      "Return": true,
+      "DeleteSnapshotResults": []
+    }
+  },
+  {
+    "image": "ami-0e20ae3a40a17db44",
+    "response": {
+      "Return": true,
+      "DeleteSnapshotResults": []
+    }
+  },
+  {
+    "image": "ami-0930930b38801c9b0",
+    "response": {
+      "Return": true,
+      "DeleteSnapshotResults": []
+    }
+  }
+]

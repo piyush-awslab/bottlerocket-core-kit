@@ -1,0 +1,47 @@
+{
+  "settings": {
+    "kubernetes": {
+      "api-server": "https://B94E8C66201386DECEC03D57B1F256B2.gr7.us-west-2.eks.amazonaws.com",
+      "authentication-mode": "aws",
+      "cloud-provider": "external",
+      "cluster-certificate": "<redacted:cluster-certificate>",
+      "cluster-dns-ip": "172.20.0.10",
+      "cluster-domain": "cluster.local",
+      "cluster-name": "play-pkg-20261214-1-33-conformance-r2",
+      "credential-providers": {
+        "ecr-credential-provider": {
+          "cache-duration": "12h",
+          "enabled": true,
+          "image-patterns": [
+            "*.dkr.ecr.*.amazonaws.com",
+            "*.dkr.ecr.*.amazonaws.com.cn",
+            "*.dkr.ecr.*.amazonaws.eu",
+            "*.dkr-ecr.*.on.aws",
+            "*.dkr-ecr.*.on.amazonwebservices.com.cn",
+            "*.dkr.ecr-fips.*.amazonaws.com",
+            "*.dkr.ecr-fips.*.amazonaws.eu",
+            "*.dkr.ecr.*.cloud.adc-e.uk",
+            "*.dkr.ecr-fips.*.cloud.adc-e.uk",
+            "*.dkr.ecr.*.c2s.ic.gov",
+            "*.dkr.ecr-fips.*.c2s.ic.gov",
+            "*.dkr.ecr.*.sc2s.sgov.gov",
+            "*.dkr.ecr-fips.*.sc2s.sgov.gov",
+            "*.dkr.ecr.*.csp.hci.ic.gov",
+            "*.dkr.ecr-fips.*.csp.hci.ic.gov",
+            "public.ecr.aws",
+            "ecr-public.aws.com"
+          ]
+        }
+      },
+      "device-ownership-from-security-context": true,
+      "hostname-override": "ip-10-1-14-11.us-west-2.compute.internal",
+      "hostname-override-source": "private-dns-name",
+      "max-pods": 58,
+      "node-ip": "10.1.14.11",
+      "provider-id": "aws:///us-west-2a/i-0a36ecda907af8e0f",
+      "seccomp-default": true,
+      "server-tls-bootstrap": true,
+      "standalone-mode": false
+    }
+  }
+}

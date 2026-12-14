@@ -1,0 +1,12 @@
+2026/12/14 21:06:45 Running command:
+Command env: []
+Run from directory: 
+Executable path: /usr/local/bin/ginkgo
+Args (comma-delimited): /usr/local/bin/ginkgo,--p,--focus=\[Conformance\],--skip=\[Serial\]|\[Disruptive\]|\[Slow\]|Garbage.collector,--no-color=true,--flake-attempts=3,--timeout=24h,/usr/local/bin/e2e.test,--,--disable-log-dump,--repo-root=/kubernetes,--provider=skeleton,--report-dir=/tmp/results,--kubeconfig=
+2026/12/14 21:06:45 Now listening for interrupts
+Running Suite: Kubernetes e2e suite - /usr/local/bin
+====================================================
+Random Seed: 1797282405 - will randomize all specs
+
+Will run 404 of 7579 specs
+Running in parallel across 4 processes

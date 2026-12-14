@@ -1,0 +1,23 @@
+{
+  "recorded_at": "2026-12-14T21:39:26.663964+00:00",
+  "status": "PASS",
+  "unresolved_findings": [],
+  "runs_verified": 13,
+  "conformance_passed": 2363,
+  "conformance_failed": 0,
+  "conformance_pending": 0,
+  "conformance_skipped": 36286,
+  "flaked_count": "not reported",
+  "junit_exported": false,
+  "conformance_ami_identities_verified": 18,
+  "conformance_binary_hash_scope": "Four binaries on primary n1 only in each lane.",
+  "review_files": {
+    "runtime-review.json": "5fd128ab2f5f9aac6c71db17464b07c7c28a8f72d1599664beaf822a076e9d89",
+    "runtime-built-rpm-chain.json": "da90b857cd1f1591ee76c978dcf1f7f5b635d79f342c622596474a97add41870",
+    "runtime-conformance-instance-review.json": "9b6206c737ebbf7b3a9f37d58c49e3bfecfeb997e9bfb075ba0c469484dfaa3b",
+    "runtime-conformance-capture-review.json": "1ed01a59be3fac7a0e020831970e4050fccdab4e48af947b13c54cac08857272",
+    "runtime-supplemental-cleanup-review.json": "e6c3ee561c382ce6ce2cc9b11659e301eeb9052f862fe9d4f56e9bc644388a88",
+    "runtime-final-cleanup-review.json": "b8882e0e089e7f6317a1995faea1efbea40878e422629328ce3b15560a5efceb",
+    "runtime-review.md": "40bf8930aab7bf15282e66b5e37b59e36925bc1a4dddd08c243e08d188751cb5"
+  }
+}

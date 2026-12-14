@@ -1,0 +1,32 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.32-conformance",
+    "run",
+    "kubernetes/conformance",
+    "--ami",
+    "ami-0d4e565c63d9ef551",
+    "--region",
+    "us-west-2",
+    "--run-id",
+    "pkg-20261214-1-32-conformance-r2",
+    "--expect",
+    "kubelet-1.32=1.32.13",
+    "--expect",
+    "aws-signing-helper=1.8.7",
+    "--expect",
+    "aws-iam-authenticator=0.7.25",
+    "--expect",
+    "ecr-credential-provider-1.32=1.32.8",
+    "--instance-profile",
+    "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5",
+    "--create-cluster",
+    "--conformance"
+  ],
+  "started_at": "2026-12-14T20:53:10Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-14T21:34:54Z",
+  "stdout_sha256": "7f8f20c1ecefc0d271c45a12cc2d57f033fac5053f12001c1c6604bcc073fcbf",
+  "stderr_sha256": "9a96d9fd12979fc4e66299bca13a47e1ea76ca90db838ff3429b5407e22fbda5"
+}

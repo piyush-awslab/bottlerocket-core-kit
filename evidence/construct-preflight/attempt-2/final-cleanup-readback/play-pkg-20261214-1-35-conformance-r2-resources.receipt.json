@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "aws",
+    "cloudformation",
+    "list-stack-resources",
+    "--stack-name",
+    "arn:aws:cloudformation:us-west-2:858688938258:stack/play-pkg-20261214-1-35-conformance-r2/5f87f4b0-f800-11f1-abf7-024c8b2dc7df",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json"
+  ],
+  "started_at": "2026-12-14T21:38:07.965945+00:00",
+  "finished_at": "2026-12-14T21:38:08.703538+00:00",
+  "exit_code": 0,
+  "expected_error": null,
+  "stdout_sha256": "b6fdc400e75e9dc22c9a879efee1a7d8432312d25d3ca5d07d796a44eb1e1176",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

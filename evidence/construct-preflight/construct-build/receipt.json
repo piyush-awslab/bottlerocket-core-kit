@@ -1,0 +1,28 @@
+{
+  "started_at": "2026-12-14T20:02:51Z",
+  "source_path": "/home/fedora/Repositories/bottlerocket-construct",
+  "source_head": "4ed89947671803413b24ba98b0d4093cd5a6d849",
+  "source_tree": "4e713a92f1c74d42679c7a432d8ed1d03a3ea033",
+  "status_before": "",
+  "cargo_lock_sha256": "1cc8af8dd69b36cfac8563004e5857844f0af804bdb69523028b973fa1ddb360",
+  "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)\nbinary: rustc\ncommit-hash: 0ef1bc386059596dada8fb65b50425aab2ea637a\ncommit-date: 2026-11-09\nhost: x86_64-unknown-linux-gnu\nrelease: 1.100.0\nLLVM version: 23.1.5",
+  "cargo": "cargo 1.100.0 (3acc79c0c 2026-11-05)",
+  "binary_before_sha256": "dd551e196de075265c5962d48723e8357228fa72f90c712c1397719282f2670b",
+  "argv": [
+    "cargo",
+    "build",
+    "--release",
+    "--locked",
+    "-p",
+    "brtest",
+    "--bin",
+    "brtest",
+    "-j",
+    "8"
+  ],
+  "exit_code": 0,
+  "finished_at": "2026-12-14T20:02:53Z",
+  "status_after": "",
+  "source_head_after": "4ed89947671803413b24ba98b0d4093cd5a6d849",
+  "binary_after_sha256": "dd551e196de075265c5962d48723e8357228fa72f90c712c1397719282f2670b"
+}

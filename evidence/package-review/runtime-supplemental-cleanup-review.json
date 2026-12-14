@@ -1,0 +1,84 @@
+{
+  "recorded_at": "2026-12-14T21:01:46.210466+00:00",
+  "source": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/supplemental-cleanup/summary.json",
+  "source_sha256": "dc767e0e81fbdb0224073ab9a48925e334f23b38b7874679139578a74be35b74",
+  "clusters": [
+    {
+      "cluster": "construct-warm-1-32",
+      "run_id": "pkg-20261214-1-32-smoke-r2",
+      "original_audit_exits": {
+        "validate": 0,
+        "judge-verify": 0,
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      },
+      "verified_command_receipts": 15,
+      "instance_terminated": true,
+      "node_lists_empty": true,
+      "owned_namespaces_absent": true,
+      "supplemental_residue_exit": 0,
+      "baseline_access_entries_preserved": true,
+      "temporary_access_entry_removed": true,
+      "nodes_deleted_by_supplement": 0
+    },
+    {
+      "cluster": "construct-warm-1-33",
+      "run_id": "pkg-20261214-1-33-smoke-r2",
+      "original_audit_exits": {
+        "validate": 0,
+        "judge-verify": 0,
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      },
+      "verified_command_receipts": 15,
+      "instance_terminated": true,
+      "node_lists_empty": true,
+      "owned_namespaces_absent": true,
+      "supplemental_residue_exit": 0,
+      "baseline_access_entries_preserved": true,
+      "temporary_access_entry_removed": true,
+      "nodes_deleted_by_supplement": 0
+    },
+    {
+      "cluster": "construct-warm-1-34",
+      "run_id": "pkg-20261214-1-34-smoke-r2",
+      "original_audit_exits": {
+        "validate": 0,
+        "judge-verify": 0,
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      },
+      "verified_command_receipts": 15,
+      "instance_terminated": true,
+      "node_lists_empty": true,
+      "owned_namespaces_absent": true,
+      "supplemental_residue_exit": 0,
+      "baseline_access_entries_preserved": true,
+      "temporary_access_entry_removed": true,
+      "nodes_deleted_by_supplement": 0
+    },
+    {
+      "cluster": "construct-warm-1-35",
+      "run_id": "pkg-20261214-1-35-smoke-r2",
+      "original_audit_exits": {
+        "validate": 0,
+        "judge-verify": 0,
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      },
+      "verified_command_receipts": 15,
+      "instance_terminated": true,
+      "node_lists_empty": true,
+      "owned_namespaces_absent": true,
+      "supplemental_residue_exit": 0,
+      "baseline_access_entries_preserved": true,
+      "temporary_access_entry_removed": true,
+      "nodes_deleted_by_supplement": 0
+    }
+  ],
+  "scope": "Independent local review of retained AWS/kubectl command results and their output hashes. No additional cloud calls. Original exit-7 cleanup audits remain failures; supplemental readbacks establish subsequent cleanup."
+}

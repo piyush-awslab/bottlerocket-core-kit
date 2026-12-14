@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.35-conformance",
+    "judge",
+    "--verify",
+    "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.35-conformance/runs/pkg-20261214-1-35-conformance-r2/evidence.json"
+  ],
+  "started_at": "2026-12-14T21:36:10Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-14T21:36:10Z",
+  "stdout_sha256": "8b5fcf3bca26c6547058ad522be972595a589437e703d7b89b20f233e3356aa8",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

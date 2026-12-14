@@ -1,0 +1,36 @@
+{
+  "base_commit": "a86c2dc988f5c3c4ee6e4a264a3cf0918e8dd022",
+  "twoliter_version": "twoliter 0.28.0",
+  "twoliter_binary_sha256": "bba557e62a453c3f1548a86a6c8d2ac145969fd341c934076131b35459fb46c5",
+  "sdk_image_id": "sha256:710c087925abb0c79bb9688c9ccad7063eb4136fb7bde14599b422ee3077ed26",
+  "sdk_repo_digests": [
+    "public.ecr.aws/bottlerocket/bottlerocket-sdk@sha256:710c087925abb0c79bb9688c9ccad7063eb4136fb7bde14599b422ee3077ed26"
+  ],
+  "project": {
+    "schema-version": 2,
+    "release-version": "18.1.1",
+    "project-vendor": "Bottlerocket",
+    "vendor": {
+      "bottlerocket": {
+        "registry": "public.ecr.aws/bottlerocket"
+      }
+    },
+    "sdk": {
+      "name": "bottlerocket-sdk",
+      "version": "0.84.0",
+      "vendor": "bottlerocket"
+    }
+  },
+  "lock": {
+    "schema-version": 2,
+    "kit": [],
+    "project-vendor": "Bottlerocket",
+    "sdk": {
+      "name": "bottlerocket-sdk",
+      "version": "0.84.0",
+      "vendor": "bottlerocket",
+      "source": "public.ecr.aws/bottlerocket/bottlerocket-sdk:v0.84.0",
+      "digest": "mFq89dWYubRpr5NW121skRzKVqikUXOEjdd2I3aPTyk="
+    }
+  }
+}

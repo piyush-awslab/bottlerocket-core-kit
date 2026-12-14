@@ -1,0 +1,9 @@
+{
+  "variant": "aws-k8s-1.34",
+  "disks": {
+    "bottlerocket-aws-k8s-1.34-x86_64-1.71.0-pkgupdates20261214.img.lz4": "7f4e30934c6f73344cee217a32bf791f3e58ef029569705c8a1ac2175199c7af",
+    "bottlerocket-aws-k8s-1.34-x86_64-1.71.0-pkgupdates20261214-data.img.lz4": "657d2eda6d438b1c115e486b167c5c8df8a0f39e85d38404d801d976b4a89652"
+  },
+  "combined_sha256": "6a72b5be8213c9d0df6b96d5c56a004f5e43e2010c8f8e0b121750533d776c99",
+  "ami_name": "bottlerocket-aws-k8s-1.34-pkgupdates20261214-6a72b5be8213c9d0df6b96d5c56a004f5e43e2010c8f8e0b121750533d776c99"
+}

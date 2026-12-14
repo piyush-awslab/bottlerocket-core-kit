@@ -1,0 +1,70 @@
+[
+  {
+    "inventory": {
+      "Name": "aws-signing-helper",
+      "Publisher": "bottlerocket-core-kit",
+      "Version": "1.8.7",
+      "Release": "1.1797277255.a86c2dc9.br1",
+      "Epoch": "1",
+      "InstalledTime": "2026-12-14T19:33:51Z",
+      "ApplicationType": "Unspecified",
+      "Architecture": "x86_64",
+      "Url": "https://github.com/aws/rolesanywhere-credential-helper",
+      "Summary": "AWS signing helper for IAM Roles Anywhere support",
+      "PackageId": "bottlerocket-aws-signing-helper-1.8.7-1.1797277255.a86c2dc9.br1.x86_64.rpm@sha256:d68710a8c89e98f64778f6a6c16709100dac11631b63862179223dfbebe287fc"
+    },
+    "imported_rpm": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.35/build/external-kits/bottlerocket/bottlerocket-core-kit/x86_64/Packages/aws-signing-helper/bottlerocket-aws-signing-helper-1.8.7-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+    "sha256": "d68710a8c89e98f64778f6a6c16709100dac11631b63862179223dfbebe287fc"
+  },
+  {
+    "inventory": {
+      "Name": "aws-iam-authenticator",
+      "Publisher": "bottlerocket-core-kit",
+      "Version": "0.7.25",
+      "Release": "1.1797277255.a86c2dc9.br1",
+      "Epoch": "1",
+      "InstalledTime": "2026-12-14T19:33:51Z",
+      "ApplicationType": "Unspecified",
+      "Architecture": "x86_64",
+      "Url": "https://github.com/kubernetes-sigs/aws-iam-authenticator",
+      "Summary": "AWS IAM authenticator",
+      "PackageId": "bottlerocket-aws-iam-authenticator-0.7.25-1.1797277255.a86c2dc9.br1.x86_64.rpm@sha256:418d771c6ec270256c8156003f6d8984dc43eaf64f28e69df5f6bf398a0c6e4f"
+    },
+    "imported_rpm": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.35/build/external-kits/bottlerocket/bottlerocket-core-kit/x86_64/Packages/aws-iam-authenticator/bottlerocket-aws-iam-authenticator-0.7.25-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+    "sha256": "418d771c6ec270256c8156003f6d8984dc43eaf64f28e69df5f6bf398a0c6e4f"
+  },
+  {
+    "inventory": {
+      "Name": "kubelet-1.35",
+      "Publisher": "bottlerocket-core-kit",
+      "Version": "1.35.9",
+      "Release": "1.1797277255.a86c2dc9.br1",
+      "Epoch": "0",
+      "InstalledTime": "2026-12-14T19:33:51Z",
+      "ApplicationType": "Unspecified",
+      "Architecture": "x86_64",
+      "Url": "https://github.com/kubernetes/kubernetes",
+      "Summary": "Container cluster node agent",
+      "PackageId": "bottlerocket-kubelet-1.35-1.35.9-1.1797277255.a86c2dc9.br1.x86_64.rpm@sha256:689889233aeab0f3a9fa7b36ad2cd32cf41ffb67cba14f091247711690bc165e"
+    },
+    "imported_rpm": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.35/build/external-kits/bottlerocket/bottlerocket-core-kit/x86_64/Packages/kubernetes-1.35/bottlerocket-kubelet-1.35-1.35.9-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+    "sha256": "689889233aeab0f3a9fa7b36ad2cd32cf41ffb67cba14f091247711690bc165e"
+  },
+  {
+    "inventory": {
+      "Name": "ecr-credential-provider-1.35",
+      "Publisher": "bottlerocket-core-kit",
+      "Version": "1.35.3",
+      "Release": "1.1797277255.a86c2dc9.br1",
+      "Epoch": "0",
+      "InstalledTime": "2026-12-14T19:33:51Z",
+      "ApplicationType": "Unspecified",
+      "Architecture": "x86_64",
+      "Url": "https://github.com/kubernetes/cloud-provider-aws",
+      "Summary": "Amazon ECR credential provider",
+      "PackageId": "bottlerocket-ecr-credential-provider-1.35-1.35.3-1.1797277255.a86c2dc9.br1.x86_64.rpm@sha256:e96704c180edb669599fc7015577e1898abbfef44c44383fc05540f74064e1cb"
+    },
+    "imported_rpm": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.35/build/external-kits/bottlerocket/bottlerocket-core-kit/x86_64/Packages/ecr-credential-provider-1.35/bottlerocket-ecr-credential-provider-1.35-1.35.3-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+    "sha256": "e96704c180edb669599fc7015577e1898abbfef44c44383fc05540f74064e1cb"
+  }
+]

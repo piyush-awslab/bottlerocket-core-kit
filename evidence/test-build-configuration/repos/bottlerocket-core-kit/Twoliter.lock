@@ -1,0 +1,10 @@
+schema-version = 2
+kit = []
+project-vendor = "Bottlerocket"
+
+[sdk]
+name = "bottlerocket-sdk"
+version = "0.84.0"
+vendor = "bottlerocket"
+source = "public.ecr.aws/bottlerocket/bottlerocket-sdk:v0.84.0"
+digest = "mFq89dWYubRpr5NW121skRzKVqikUXOEjdd2I3aPTyk="

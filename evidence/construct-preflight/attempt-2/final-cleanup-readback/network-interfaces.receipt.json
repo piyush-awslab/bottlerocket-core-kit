@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "aws",
+    "ec2",
+    "describe-network-interfaces",
+    "--filters",
+    "Name=tag:play-run,Values=pkg-20261214-1-32-smoke-r2,pkg-20261214-1-32-conformance-r2,pkg-20261214-1-33-smoke-r2,pkg-20261214-1-33-conformance-r2,pkg-20261214-1-34-smoke-r2,pkg-20261214-1-34-conformance-r2,pkg-20261214-1-35-smoke-r2,pkg-20261214-1-35-conformance-r2,pkg-20261214-1-36-smoke-r2,pkg-20261214-1-36-conformance-r2,pkg-20261214-1-37-smoke-r2,pkg-20261214-1-37-conformance-r2,pkg-20261214-signing-r2",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json"
+  ],
+  "started_at": "2026-12-14T21:38:07.045048+00:00",
+  "finished_at": "2026-12-14T21:38:07.870872+00:00",
+  "exit_code": 0,
+  "expected_error": null,
+  "stdout_sha256": "3b2abca1da4b763385fa179c0f158d05a7e4a61dbe242f82aa23ace4c9c475bf",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

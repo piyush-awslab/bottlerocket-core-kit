@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.33-conformance",
+    "residue",
+    "--run-id",
+    "pkg-20261214-1-33-conformance",
+    "--region",
+    "us-west-2"
+  ],
+  "started_at": "2026-12-14T20:52:21Z",
+  "exit_code": 7,
+  "finished_at": "2026-12-14T20:55:19Z",
+  "stdout_sha256": "5d13cdd8c5ff4fe75e25060d591f91c74bf17bab036c447ad361c18edd6239b6",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

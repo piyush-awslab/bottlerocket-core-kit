@@ -1,0 +1,277 @@
+[
+  {
+    "PlatformDetails": "Linux/UNIX",
+    "UsageOperation": "RunInstances",
+    "BlockDeviceMappings": [
+      {
+        "Ebs": {
+          "DeleteOnTermination": true,
+          "SnapshotId": "snap-0f7457a997ae4e240",
+          "VolumeSize": 2,
+          "VolumeType": "gp2",
+          "Encrypted": false
+        },
+        "DeviceName": "/dev/xvda"
+      },
+      {
+        "Ebs": {
+          "DeleteOnTermination": true,
+          "SnapshotId": "snap-054b7b272b21d03bf",
+          "VolumeSize": 20,
+          "VolumeType": "gp2",
+          "Encrypted": false
+        },
+        "DeviceName": "/dev/xvdb"
+      }
+    ],
+    "Description": "bottlerocket-aws-k8s-1.32-pkgupdates20261214-e9a71a8ca2f3008554e88118f19ce7621a92453e7ad6ab2d25d2aaab2f4fcf28",
+    "EnaSupport": true,
+    "Hypervisor": "xen",
+    "Name": "bottlerocket-aws-k8s-1.32-pkgupdates20261214-e9a71a8ca2f3008554e88118f19ce7621a92453e7ad6ab2d25d2aaab2f4fcf28",
+    "RootDeviceName": "/dev/xvda",
+    "RootDeviceType": "ebs",
+    "SriovNetSupport": "simple",
+    "VirtualizationType": "hvm",
+    "BootMode": "uefi-preferred",
+    "DeregistrationProtection": "disabled",
+    "FreeTierEligible": true,
+    "ImageId": "ami-0d4e565c63d9ef551",
+    "ImageLocation": "858688938258/bottlerocket-aws-k8s-1.32-pkgupdates20261214-e9a71a8ca2f3008554e88118f19ce7621a92453e7ad6ab2d25d2aaab2f4fcf28",
+    "State": "available",
+    "OwnerId": "858688938258",
+    "CreationDate": "2026-12-14T20:52:05.000Z",
+    "Public": false,
+    "Architecture": "x86_64",
+    "ImageType": "machine"
+  },
+  {
+    "PlatformDetails": "Linux/UNIX",
+    "UsageOperation": "RunInstances",
+    "BlockDeviceMappings": [
+      {
+        "Ebs": {
+          "DeleteOnTermination": true,
+          "SnapshotId": "snap-042b7044d1d7d3503",
+          "VolumeSize": 2,
+          "VolumeType": "gp3",
+          "Encrypted": false
+        },
+        "DeviceName": "/dev/xvda"
+      },
+      {
+        "Ebs": {
+          "DeleteOnTermination": true,
+          "SnapshotId": "snap-0cb1a8281319a1e74",
+          "VolumeSize": 20,
+          "VolumeType": "gp3",
+          "Encrypted": false
+        },
+        "DeviceName": "/dev/xvdb"
+      }
+    ],
+    "Description": "bottlerocket-aws-k8s-1.33-pkgupdates20261214-755e34d8a0366617fba5b673325ef5eece3d38340f4509daceaf4f345e04bc9d",
+    "EnaSupport": true,
+    "Hypervisor": "xen",
+    "Name": "bottlerocket-aws-k8s-1.33-pkgupdates20261214-755e34d8a0366617fba5b673325ef5eece3d38340f4509daceaf4f345e04bc9d",
+    "RootDeviceName": "/dev/xvda",
+    "RootDeviceType": "ebs",
+    "SriovNetSupport": "simple",
+    "VirtualizationType": "hvm",
+    "BootMode": "uefi-preferred",
+    "ImdsSupport": "v2.0",
+    "DeregistrationProtection": "disabled",
+    "FreeTierEligible": true,
+    "ImageId": "ami-0e20ae3a40a17db44",
+    "ImageLocation": "858688938258/bottlerocket-aws-k8s-1.33-pkgupdates20261214-755e34d8a0366617fba5b673325ef5eece3d38340f4509daceaf4f345e04bc9d",
+    "State": "available",
+    "OwnerId": "858688938258",
+    "CreationDate": "2026-12-14T20:52:05.000Z",
+    "Public": false,
+    "Architecture": "x86_64",
+    "ImageType": "machine"
+  },
+  {
+    "PlatformDetails": "Linux/UNIX",
+    "UsageOperation": "RunInstances",
+    "BlockDeviceMappings": [
+      {
+        "Ebs": {
+          "DeleteOnTermination": true,
+          "SnapshotId": "snap-0f9406764078ce843",
+          "VolumeSize": 2,
+          "VolumeType": "gp3",
+          "Encrypted": false
+        },
+        "DeviceName": "/dev/xvda"
+      },
+      {
+        "Ebs": {
+          "DeleteOnTermination": true,
+          "SnapshotId": "snap-0cd3c2ca0f0d97ac3",
+          "VolumeSize": 20,
+          "VolumeType": "gp3",
+          "Encrypted": false
+        },
+        "DeviceName": "/dev/xvdb"
+      }
+    ],
+    "Description": "bottlerocket-aws-k8s-1.34-pkgupdates20261214-6a72b5be8213c9d0df6b96d5c56a004f5e43e2010c8f8e0b121750533d776c99",
+    "EnaSupport": true,
+    "Hypervisor": "xen",
+    "Name": "bottlerocket-aws-k8s-1.34-pkgupdates20261214-6a72b5be8213c9d0df6b96d5c56a004f5e43e2010c8f8e0b121750533d776c99",
+    "RootDeviceName": "/dev/xvda",
+    "RootDeviceType": "ebs",
+    "SriovNetSupport": "simple",
+    "VirtualizationType": "hvm",
+    "BootMode": "uefi-preferred",
+    "ImdsSupport": "v2.0",
+    "DeregistrationProtection": "disabled",
+    "FreeTierEligible": true,
+    "ImageId": "ami-0b3b78284ae3153b6",
+    "ImageLocation": "858688938258/bottlerocket-aws-k8s-1.34-pkgupdates20261214-6a72b5be8213c9d0df6b96d5c56a004f5e43e2010c8f8e0b121750533d776c99",
+    "State": "available",
+    "OwnerId": "858688938258",
+    "CreationDate": "2026-12-14T20:52:02.000Z",
+    "Public": false,
+    "Architecture": "x86_64",
+    "ImageType": "machine"
+  },
+  {
+    "PlatformDetails": "Linux/UNIX",
+    "UsageOperation": "RunInstances",
+    "BlockDeviceMappings": [
+      {
+        "Ebs": {
+          "DeleteOnTermination": true,
+          "SnapshotId": "snap-04816bc5ed546f88d",
+          "VolumeSize": 2,
+          "VolumeType": "gp3",
+          "Encrypted": false
+        },
+        "DeviceName": "/dev/xvda"
+      },
+      {
+        "Ebs": {
+          "DeleteOnTermination": true,
+          "SnapshotId": "snap-0454585a62e5ea3c2",
+          "VolumeSize": 20,
+          "VolumeType": "gp3",
+          "Encrypted": false
+        },
+        "DeviceName": "/dev/xvdb"
+      }
+    ],
+    "Description": "bottlerocket-aws-k8s-1.35-pkgupdates20261214-f2a99bc987b6ffa8a8adbc446d3f8306bc9a6f3c0d9e6e2fd4d2df8210b807f3",
+    "EnaSupport": true,
+    "Hypervisor": "xen",
+    "Name": "bottlerocket-aws-k8s-1.35-pkgupdates20261214-f2a99bc987b6ffa8a8adbc446d3f8306bc9a6f3c0d9e6e2fd4d2df8210b807f3",
+    "RootDeviceName": "/dev/xvda",
+    "RootDeviceType": "ebs",
+    "SriovNetSupport": "simple",
+    "VirtualizationType": "hvm",
+    "BootMode": "uefi-preferred",
+    "ImdsSupport": "v2.0",
+    "DeregistrationProtection": "disabled",
+    "FreeTierEligible": true,
+    "ImageId": "ami-00defbe1c5cd8f600",
+    "ImageLocation": "858688938258/bottlerocket-aws-k8s-1.35-pkgupdates20261214-f2a99bc987b6ffa8a8adbc446d3f8306bc9a6f3c0d9e6e2fd4d2df8210b807f3",
+    "State": "available",
+    "OwnerId": "858688938258",
+    "CreationDate": "2026-12-14T20:52:05.000Z",
+    "Public": false,
+    "Architecture": "x86_64",
+    "ImageType": "machine"
+  },
+  {
+    "PlatformDetails": "Linux/UNIX",
+    "UsageOperation": "RunInstances",
+    "BlockDeviceMappings": [
+      {
+        "Ebs": {
+          "DeleteOnTermination": true,
+          "SnapshotId": "snap-0f233ccf8599a6e8f",
+          "VolumeSize": 2,
+          "VolumeType": "gp3",
+          "Encrypted": false
+        },
+        "DeviceName": "/dev/xvda"
+      },
+      {
+        "Ebs": {
+          "DeleteOnTermination": true,
+          "SnapshotId": "snap-0a1dfba30a3e54c0e",
+          "VolumeSize": 20,
+          "VolumeType": "gp3",
+          "Encrypted": false
+        },
+        "DeviceName": "/dev/xvdb"
+      }
+    ],
+    "Description": "bottlerocket-aws-k8s-1.36-pkgupdates20261214-340c66df17f83896949b91f86d24d3850e3881549faa26b76dcc02c56d76084e",
+    "EnaSupport": true,
+    "Hypervisor": "xen",
+    "Name": "bottlerocket-aws-k8s-1.36-pkgupdates20261214-340c66df17f83896949b91f86d24d3850e3881549faa26b76dcc02c56d76084e",
+    "RootDeviceName": "/dev/xvda",
+    "RootDeviceType": "ebs",
+    "SriovNetSupport": "simple",
+    "VirtualizationType": "hvm",
+    "BootMode": "uefi-preferred",
+    "ImdsSupport": "v2.0",
+    "DeregistrationProtection": "disabled",
+    "FreeTierEligible": true,
+    "ImageId": "ami-0dfe40343a72ed6e3",
+    "ImageLocation": "858688938258/bottlerocket-aws-k8s-1.36-pkgupdates20261214-340c66df17f83896949b91f86d24d3850e3881549faa26b76dcc02c56d76084e",
+    "State": "available",
+    "OwnerId": "858688938258",
+    "CreationDate": "2026-12-14T20:52:03.000Z",
+    "Public": false,
+    "Architecture": "x86_64",
+    "ImageType": "machine"
+  },
+  {
+    "PlatformDetails": "Linux/UNIX",
+    "UsageOperation": "RunInstances",
+    "BlockDeviceMappings": [
+      {
+        "Ebs": {
+          "DeleteOnTermination": true,
+          "SnapshotId": "snap-0e9d2db36613c0755",
+          "VolumeSize": 2,
+          "VolumeType": "gp3",
+          "Encrypted": false
+        },
+        "DeviceName": "/dev/xvda"
+      },
+      {
+        "Ebs": {
+          "DeleteOnTermination": true,
+          "SnapshotId": "snap-04956d62856c37167",
+          "VolumeSize": 20,
+          "VolumeType": "gp3",
+          "Encrypted": false
+        },
+        "DeviceName": "/dev/xvdb"
+      }
+    ],
+    "Description": "bottlerocket-aws-k8s-1.37-pkgupdates20261214-59cb3744e0fb9d2386752b793481f086530a638268b48b776dd898dff20cd70d",
+    "EnaSupport": true,
+    "Hypervisor": "xen",
+    "Name": "bottlerocket-aws-k8s-1.37-pkgupdates20261214-59cb3744e0fb9d2386752b793481f086530a638268b48b776dd898dff20cd70d",
+    "RootDeviceName": "/dev/xvda",
+    "RootDeviceType": "ebs",
+    "SriovNetSupport": "simple",
+    "VirtualizationType": "hvm",
+    "BootMode": "uefi-preferred",
+    "ImdsSupport": "v2.0",
+    "DeregistrationProtection": "disabled",
+    "FreeTierEligible": true,
+    "ImageId": "ami-0930930b38801c9b0",
+    "ImageLocation": "858688938258/bottlerocket-aws-k8s-1.37-pkgupdates20261214-59cb3744e0fb9d2386752b793481f086530a638268b48b776dd898dff20cd70d",
+    "State": "available",
+    "OwnerId": "858688938258",
+    "CreationDate": "2026-12-14T20:52:04.000Z",
+    "Public": false,
+    "Architecture": "x86_64",
+    "ImageType": "machine"
+  }
+]

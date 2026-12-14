@@ -1,0 +1,7 @@
+Found Twoliter v0.27.0 installed.
+Skipping installation.
+[2026-12-14T19:47:16Z INFO  twoliter::project::lock] Resolving project references to check against lock file
+[2026-12-14T19:47:16Z INFO  twoliter::project::lock::image] Resolving dependency image dependency 'bottlerocket-sdk-0.84.0@public.ecr.aws/bottlerocket/bottlerocket-sdk:v0.84.0'.
+[2026-12-14T19:47:16Z ERROR twoliter::project::lock] Locked dependencies do not match resolved dependencies current_lock=Lock { schema_version: 2, sdk: LockedImage { name: ValidIdentifier("bottlerocket-sdk"), version: Version { major: 0, minor: 83, patch: 0 }, vendor: ValidIdentifier("bottlerocket"), source: "public.ecr.aws/bottlerocket/bottlerocket-sdk:v0.83.0", digest: "DENc5RV1L1wweo7i+VvDzj7Z6UvbMLHbFZpqyBbELUY=" }, kit: [], project_vendor: "Bottlerocket" } resolved_lock=Lock { schema_version: 2, sdk: LockedImage { name: ValidIdentifier("bottlerocket-sdk"), version: Version { major: 0, minor: 84, patch: 0 }, vendor: ValidIdentifier("bottlerocket"), source: "public.ecr.aws/bottlerocket/bottlerocket-sdk:v0.84.0", digest: "mFq89dWYubRpr5NW121skRzKVqikUXOEjdd2I3aPTyk=" }, kit: [], project_vendor: "Bottlerocket" }
+Error: changes have occured to Twoliter.toml or the remote kit images that require an update to Twoliter.lock
+make: *** [Makefile:49: publish] Error 1

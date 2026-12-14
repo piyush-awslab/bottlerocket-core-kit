@@ -1,0 +1,64 @@
+{
+  "run_id": "pkg-20261214-1-37-conformance",
+  "run_directory": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.37-conformance/runs/pkg-20261214-1-37-conformance",
+  "run_exit": 6,
+  "artifacts_sha256": "4aaf07cedd6dbad976d0be81058d8d2e15a9541e610bf1d4af4d61a1e2042481",
+  "verdict": null,
+  "evidence_sha256": null,
+  "audits": {
+    "residue-before": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.37-conformance",
+        "residue",
+        "--run-id",
+        "pkg-20261214-1-37-conformance",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-14T20:52:21Z",
+      "exit_code": 7,
+      "finished_at": "2026-12-14T20:55:19Z",
+      "stdout_sha256": "277805b8c2bda26d540909e5a40c6c2f81d3ba0bd37ff4cd339bb5f94c040bf4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "cleanup": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.37-conformance",
+        "cleanup",
+        "--run-id",
+        "pkg-20261214-1-37-conformance",
+        "--region",
+        "us-west-2",
+        "--runs-dir",
+        "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.37-conformance/runs"
+      ],
+      "started_at": "2026-12-14T20:55:19Z",
+      "exit_code": 7,
+      "finished_at": "2026-12-14T20:58:11Z",
+      "stdout_sha256": "e5415a66ea3b8f6a65dae59d1b5e2f3155e61018ffe5676bc3da908955dd9ee3",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "residue-after": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.37-conformance",
+        "residue",
+        "--run-id",
+        "pkg-20261214-1-37-conformance",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-14T20:58:11Z",
+      "exit_code": 7,
+      "finished_at": "2026-12-14T21:01:28Z",
+      "stdout_sha256": "fe2fbf55d25f996ed5b9b17335194663029b8418b4135bd22e00dc536e4b6ca2",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "finished_at": "2026-12-14T21:01:28Z"
+}

@@ -1,0 +1,59 @@
+{
+  "reviewed_at": "2026-12-14T20:00:02.478476+00:00",
+  "scope": "Read-only independent static provenance audit. No builds or AWS mutations performed.",
+  "status": "No remaining concrete issue in reviewed scripts after listed corrections.",
+  "scripts": {
+    "verify-artifacts.py": {
+      "sha256": "fe4cc41349a1f1647f8f2ff03994e4a390512a1a67ada9969d98fae685fcdc14",
+      "syntax": "pass"
+    },
+    "build-variants.py": {
+      "sha256": "e8d685c502c1dfbe98167a0a9ea53566ec48311a15205b916a872c1b820e15fc",
+      "syntax": "pass"
+    },
+    "finish-artifacts.py": {
+      "sha256": "d14a9d6d757049a746cbf5594f90f6323c2ce05f69c6f93889a3b0718bd9ffa0",
+      "syntax": "pass"
+    },
+    "evidence/construct-preflight/prepare-matrix.py": {
+      "sha256": "d38dcf911b5791045d2e1a802ff2a61753d79db049b761f3e21d96cae720b6b6",
+      "syntax": "pass"
+    }
+  },
+  "variant_configs_checked": [
+    "aws-k8s-1.32",
+    "aws-k8s-1.33",
+    "aws-k8s-1.34",
+    "aws-k8s-1.35",
+    "aws-k8s-1.36",
+    "aws-k8s-1.37"
+  ],
+  "resolved_findings": [
+    {
+      "issue": "Existing extraction files survived cpio same-age/newer skip and could retain stale bytes.",
+      "correction": "Unlink target before extraction and require resulting binary file."
+    },
+    {
+      "issue": "Initial scripts did not aggregate AMI IDs or validate imported core kit index identity.",
+      "correction": "finish-artifacts checks all core locks against published canonical index, reads AWS metadata, fills artifacts.json, then atomically publishes readiness."
+    },
+    {
+      "issue": "Fixed AMI names caused pubsys to reuse an older AMI on a rebuild.",
+      "correction": "Name includes combined SHA256 derived from exact full compressed OS/data disks; returned name must match."
+    },
+    {
+      "issue": "AWS variants omit kube-proxy, so five installed binaries could never pass inventory/runtime checks.",
+      "correction": "Four installed binaries are checked; kube-proxy remains in package extraction evidence only."
+    }
+  ],
+  "source_evidence": {
+    "rpm_package_id": "repos/twoliter/twoliter/embedded/imghelper:1130-1177",
+    "ami_disk_inputs": "repos/twoliter/twoliter/embedded/Makefile.toml:1331-1354",
+    "ami_name_override": "repos/twoliter/twoliter/embedded/Makefile.toml:1363",
+    "ami_reuse_by_name": "repos/twoliter/tools/pubsys/src/aws/ami/mod.rs:174-218",
+    "lock_digest": "repos/twoliter/twoliter/src/project/lock/image.rs:215-226",
+    "canonical_index": "repos/twoliter/tools/oci-cli-wrapper/src/lib.rs:59-74",
+    "installed_packages": "repos/bottlerocket/variants/aws-k8s-1.{32..37}/Cargo.toml"
+  },
+  "limits": "This audit verifies script assumptions and corrections. Build success, AMI identity and runtime behavior require actual parent-run receipts."
+}

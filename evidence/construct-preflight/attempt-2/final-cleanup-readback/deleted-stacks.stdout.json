@@ -1,0 +1,104 @@
+[
+    {
+        "StackId": "arn:aws:cloudformation:us-west-2:858688938258:stack/play-pkg-20261214-1-32-conformance-r2/5f8adae0-f800-11f1-8475-06d8ca482b91",
+        "StackName": "play-pkg-20261214-1-32-conformance-r2",
+        "TemplateDescription": "brtest --create-cluster: a throwaway EKS control plane for one run. This is the construct-warm cluster shape without its node group, launch template and node role. The node launches separately with the run's input instance profile, and NodeAccessEntry lets that profile's role join. The stack's tags (play-run, play-expires-at, brtest) propagate to every resource, and the stack is deleted at teardown.\n",
+        "CreationTime": "2026-12-14T20:53:11.228000+00:00",
+        "DeletionTime": "2026-12-14T21:30:15.079000+00:00",
+        "StackStatus": "DELETE_COMPLETE",
+        "DriftInformation": {
+            "StackDriftStatus": "NOT_CHECKED"
+        },
+        "LastOperations": [
+            {
+                "OperationType": "DELETE_STACK",
+                "OperationId": "aed35740-cd79-4929-b378-e6916abd61f4"
+            }
+        ]
+    },
+    {
+        "StackId": "arn:aws:cloudformation:us-west-2:858688938258:stack/play-pkg-20261214-1-35-conformance-r2/5f87f4b0-f800-11f1-abf7-024c8b2dc7df",
+        "StackName": "play-pkg-20261214-1-35-conformance-r2",
+        "TemplateDescription": "brtest --create-cluster: a throwaway EKS control plane for one run. This is the construct-warm cluster shape without its node group, launch template and node role. The node launches separately with the run's input instance profile, and NodeAccessEntry lets that profile's role join. The stack's tags (play-run, play-expires-at, brtest) propagate to every resource, and the stack is deleted at teardown.\n",
+        "CreationTime": "2026-12-14T20:53:11.195000+00:00",
+        "DeletionTime": "2026-12-14T21:30:30.808000+00:00",
+        "StackStatus": "DELETE_COMPLETE",
+        "DriftInformation": {
+            "StackDriftStatus": "NOT_CHECKED"
+        },
+        "LastOperations": [
+            {
+                "OperationType": "DELETE_STACK",
+                "OperationId": "25333d6b-a200-42b6-afe6-61f3ce6c154e"
+            }
+        ]
+    },
+    {
+        "StackId": "arn:aws:cloudformation:us-west-2:858688938258:stack/play-pkg-20261214-1-37-conformance-r2/5f7927a0-f800-11f1-9f8c-0617171b4d29",
+        "StackName": "play-pkg-20261214-1-37-conformance-r2",
+        "TemplateDescription": "brtest --create-cluster: a throwaway EKS control plane for one run. This is the construct-warm cluster shape without its node group, launch template and node role. The node launches separately with the run's input instance profile, and NodeAccessEntry lets that profile's role join. The stack's tags (play-run, play-expires-at, brtest) propagate to every resource, and the stack is deleted at teardown.\n",
+        "CreationTime": "2026-12-14T20:53:11.113000+00:00",
+        "DeletionTime": "2026-12-14T21:32:32.226000+00:00",
+        "StackStatus": "DELETE_COMPLETE",
+        "DriftInformation": {
+            "StackDriftStatus": "NOT_CHECKED"
+        },
+        "LastOperations": [
+            {
+                "OperationType": "DELETE_STACK",
+                "OperationId": "2a70654f-014c-4d76-b41d-18ab54a99954"
+            }
+        ]
+    },
+    {
+        "StackId": "arn:aws:cloudformation:us-west-2:858688938258:stack/play-pkg-20261214-1-34-conformance-r2/5f7975c0-f800-11f1-a779-06ffe72593a9",
+        "StackName": "play-pkg-20261214-1-34-conformance-r2",
+        "TemplateDescription": "brtest --create-cluster: a throwaway EKS control plane for one run. This is the construct-warm cluster shape without its node group, launch template and node role. The node launches separately with the run's input instance profile, and NodeAccessEntry lets that profile's role join. The stack's tags (play-run, play-expires-at, brtest) propagate to every resource, and the stack is deleted at teardown.\n",
+        "CreationTime": "2026-12-14T20:53:11.110000+00:00",
+        "DeletionTime": "2026-12-14T21:28:24.520000+00:00",
+        "StackStatus": "DELETE_COMPLETE",
+        "DriftInformation": {
+            "StackDriftStatus": "NOT_CHECKED"
+        },
+        "LastOperations": [
+            {
+                "OperationType": "DELETE_STACK",
+                "OperationId": "af5212a6-23a6-4b96-8742-c4e2cd34607d"
+            }
+        ]
+    },
+    {
+        "StackId": "arn:aws:cloudformation:us-west-2:858688938258:stack/play-pkg-20261214-1-36-conformance-r2/5f79eaf0-f800-11f1-9fd6-0affe9a67171",
+        "StackName": "play-pkg-20261214-1-36-conformance-r2",
+        "TemplateDescription": "brtest --create-cluster: a throwaway EKS control plane for one run. This is the construct-warm cluster shape without its node group, launch template and node role. The node launches separately with the run's input instance profile, and NodeAccessEntry lets that profile's role join. The stack's tags (play-run, play-expires-at, brtest) propagate to every resource, and the stack is deleted at teardown.\n",
+        "CreationTime": "2026-12-14T20:53:11.109000+00:00",
+        "DeletionTime": "2026-12-14T21:31:22.315000+00:00",
+        "StackStatus": "DELETE_COMPLETE",
+        "DriftInformation": {
+            "StackDriftStatus": "NOT_CHECKED"
+        },
+        "LastOperations": [
+            {
+                "OperationType": "DELETE_STACK",
+                "OperationId": "6955f529-46e4-4fa2-994a-3515785df64f"
+            }
+        ]
+    },
+    {
+        "StackId": "arn:aws:cloudformation:us-west-2:858688938258:stack/play-pkg-20261214-1-33-conformance-r2/5f79eaf0-f800-11f1-a1e1-02b9c6c9d397",
+        "StackName": "play-pkg-20261214-1-33-conformance-r2",
+        "TemplateDescription": "brtest --create-cluster: a throwaway EKS control plane for one run. This is the construct-warm cluster shape without its node group, launch template and node role. The node launches separately with the run's input instance profile, and NodeAccessEntry lets that profile's role join. The stack's tags (play-run, play-expires-at, brtest) propagate to every resource, and the stack is deleted at teardown.\n",
+        "CreationTime": "2026-12-14T20:53:11.106000+00:00",
+        "DeletionTime": "2026-12-14T21:30:59.758000+00:00",
+        "StackStatus": "DELETE_COMPLETE",
+        "DriftInformation": {
+            "StackDriftStatus": "NOT_CHECKED"
+        },
+        "LastOperations": [
+            {
+                "OperationType": "DELETE_STACK",
+                "OperationId": "b6ba94d3-db4e-4bd0-88fb-5652241f576e"
+            }
+        ]
+    }
+]

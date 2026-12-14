@@ -1,0 +1,53 @@
+{
+  "run_id": "pkg-20261214-1-35-conformance-r2",
+  "minor": "1.35",
+  "pod_uid": "31273732-d1d8-4d25-8705-d4a43bf709dc",
+  "pod_name": "brtest-a81024b2-e2e",
+  "namespace": "brtest-a81024b2",
+  "identity_argv": [
+    "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/tools/kubectl-1.35",
+    "--kubeconfig",
+    "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.35-conformance/runs/pkg-20261214-1-35-conformance-r2/kubeconfig",
+    "--cache-dir",
+    "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/conformance-full-logs/1.35/kube-cache",
+    "--request-timeout=60s",
+    "get",
+    "pod",
+    "brtest-a81024b2-e2e",
+    "-n",
+    "brtest-a81024b2",
+    "-o",
+    "json"
+  ],
+  "argv": [
+    "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/tools/kubectl-1.35",
+    "--kubeconfig",
+    "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.35-conformance/runs/pkg-20261214-1-35-conformance-r2/kubeconfig",
+    "--cache-dir",
+    "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/conformance-full-logs/1.35/kube-cache",
+    "--request-timeout=0",
+    "logs",
+    "brtest-a81024b2-e2e",
+    "-n",
+    "brtest-a81024b2",
+    "--container=e2e",
+    "--follow",
+    "--tail=-1"
+  ],
+  "started_at": "2026-12-14T21:08:45.574576+00:00",
+  "scope": "Supplemental read-only full pod stdout; not a Construct verdict.",
+  "exit_code": 0,
+  "finished_at": "2026-12-14T21:27:03.327521+00:00",
+  "stdout.log": {
+    "bytes": 9065,
+    "sha256": "9b12e2a2851dca4d5cb94db0aeda2428ea01ac31830afe4fa6db10b4f9472a39"
+  },
+  "stderr.log": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "pod-before.json": {
+    "bytes": 8165,
+    "sha256": "505cdb061d1619a674f7b8070c2413fa8232160475d94602da42c952932ccbbf"
+  }
+}

@@ -1,0 +1,142 @@
+[cargo-make] INFO - cargo make 0.37.24
+[cargo-make] INFO - 
+[cargo-make] INFO - Build File: Makefile.toml
+[cargo-make] INFO - Task: default
+[cargo-make] INFO - Profile: development
+[cargo-make] INFO - Running Task: install-twoliter
+Found Twoliter v0.28.0 installed.
+Skipping installation.
+[cargo-make] INFO - Execute Command: "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.32/tools/twoliter/twoliter" "--log-level=info" "fetch" "--project-path=/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.32/Twoliter.toml" "--arch=x86_64"
+[2026-12-14T20:34:44Z WARN  twoliter::project] A Release.toml file was found. Release.toml is deprecated. Please remove it from your project.
+[2026-12-14T20:34:44Z INFO  twoliter::project] Detected override file, loading override information
+[2026-12-14T20:34:44Z INFO  twoliter::project::lock] Resolving project references to check against lock file
+[2026-12-14T20:34:44Z INFO  twoliter::project::lock::image] Resolving dependency image dependency 'bottlerocket-kernel-kit-9.8.2@public.ecr.aws/bottlerocket/bottlerocket-kernel-kit:v9.8.2 (overridden-to: localhost:32834/bottlerocket-kernel-kit:v9.8.2)'.
+[2026-12-14T20:34:44Z INFO  twoliter::project::lock::image] Resolving dependency image dependency 'bottlerocket-core-kit-18.1.1@public.ecr.aws/bottlerocket/bottlerocket-core-kit:v18.1.1 (overridden-to: localhost:32834/bottlerocket-core-kit:v18.1.1)'.
+[2026-12-14T20:34:44Z INFO  twoliter::project::lock::image] Resolving dependency image dependency 'bottlerocket-sdk-0.84.0@public.ecr.aws/bottlerocket/bottlerocket-sdk:v0.84.0'.
+[2026-12-14T20:34:44Z INFO  twoliter::project::lock] Extracting kit dependencies. dependencies=["bottlerocket-kernel-kit-9.8.2@bottlerocket (public.ecr.aws/bottlerocket/bottlerocket-kernel-kit:v9.8.2)", "bottlerocket-core-kit-18.1.1@bottlerocket (public.ecr.aws/bottlerocket/bottlerocket-core-kit:v18.1.1)"]
+[2026-12-14T20:34:44Z INFO  twoliter::project::lock::image] Extracting kit 'bottlerocket-kernel-kit' to '/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.32/build/external-kits'
+[2026-12-14T20:34:44Z INFO  twoliter::project::lock::image] Extracting kit 'bottlerocket-core-kit' to '/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.32/build/external-kits'
+[2026-12-14T20:38:08Z INFO  twoliter::project::lock] Finished fetching kit dependencies.
+[cargo-make] INFO - Running Task: install-twoliter
+Found Twoliter v0.28.0 installed.
+Skipping installation.
+[cargo-make] INFO - Execute Command: "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.32/tools/twoliter/twoliter" "--log-level=info" "make" "default" "--project-path=/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.32/Twoliter.toml" "--cargo-home=/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.32/.cargo" "--"
+[2026-12-14T20:38:08Z WARN  twoliter::project] A Release.toml file was found. Release.toml is deprecated. Please remove it from your project.
+[2026-12-14T20:38:08Z INFO  twoliter::project] Detected override file, loading override information
+[2026-12-14T20:38:08Z INFO  twoliter::project::lock] Resolving project references to check against lock file
+[2026-12-14T20:38:08Z INFO  twoliter::project::lock::image] Resolving dependency image dependency 'bottlerocket-kernel-kit-9.8.2@public.ecr.aws/bottlerocket/bottlerocket-kernel-kit:v9.8.2 (overridden-to: localhost:32834/bottlerocket-kernel-kit:v9.8.2)'.
+[2026-12-14T20:38:08Z INFO  twoliter::project::lock::image] Resolving dependency image dependency 'bottlerocket-core-kit-18.1.1@public.ecr.aws/bottlerocket/bottlerocket-core-kit:v18.1.1 (overridden-to: localhost:32834/bottlerocket-core-kit:v18.1.1)'.
+[2026-12-14T20:38:08Z INFO  twoliter::project::lock::image] Resolving dependency image dependency 'bottlerocket-sdk-0.84.0@public.ecr.aws/bottlerocket/bottlerocket-sdk:v0.84.0'.
+[2026-12-14T20:38:08Z INFO  twoliter::project::lock] Extracting kit dependencies. dependencies=["bottlerocket-kernel-kit-9.8.2@bottlerocket (public.ecr.aws/bottlerocket/bottlerocket-kernel-kit:v9.8.2)", "bottlerocket-core-kit-18.1.1@bottlerocket (public.ecr.aws/bottlerocket/bottlerocket-core-kit:v18.1.1)"]
+[2026-12-14T20:38:08Z INFO  twoliter::project::lock::image] Extracting kit 'bottlerocket-kernel-kit' to '/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.32/build/external-kits'
+[2026-12-14T20:38:08Z INFO  twoliter::project::lock::image] Extracting kit 'bottlerocket-core-kit' to '/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.32/build/external-kits'
+[2026-12-14T20:38:08Z INFO  twoliter::project::lock] Finished fetching kit dependencies.
+[cargo-make][1] INFO - 
+[cargo-make][1] INFO - Build File: /home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.32/build/tools/Makefile.toml
+[cargo-make][1] INFO - Task: default
+[cargo-make][1] INFO - Profile: development
+[cargo-make][1] INFO - Running Task: setup
+[cargo-make][1] INFO - Running Task: setup-build
+[cargo-make][1] INFO - Running Task: fetch-sdk
+[cargo-make][1] INFO - Running Task: fetch-sources
+[cargo-make][1] INFO - Running Task: fetch-vendored
+[cargo-make][1] INFO - Running Task: check-licenses
+bans ok, licenses ok, sources ok
+[cargo-make][1] INFO - Running Task: build-sbkeys
+No Secure Boot signing profile found in /home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.32/sbkeys/local.
+Generating local keys.
+...................+..+++++++++++++++++++++++++++++++++++++++*..+++++++++++++++++++++++++++++++++++++++*.+.......+......+.....+....+...+..+.+........+.+.....+....+........................+...........+.......+..+...+............+.+.....+..........+......+........+...+....+.....+.........+.......+...+...........++++++
+...+...+..............+.+.....+.+........+...+...+++++++++++++++++++++++++++++++++++++++*........+..+...+......+....+...........+...+.......+........+...+.......+++++++++++++++++++++++++++++++++++++++*.....+..+............+...+.+..+...+......+......+...+.......+...+..............+...+....+.....................+...+......+.........+.....+......+.+..+...+............+......+.......+........+......+....+.....................+.........+.....+.+...+...++++++
+-----
+...+++++++++++++++++++++++++++++++++++++++*............+....+..+....+.....+......+.............+..+...+....+.....+............+....+......+...+...........+.........+.+.....+.......+...+..+....+.....+.+.....+....+...+..+.+.....+++++++++++++++++++++++++++++++++++++++*.+.+...........+....+............+........+......+.+.....+..........+...+...............+..+..........+...+......+.....+...+......+......+...+.......+...+........+....+.........+............+..............+...+.+.....+.......+..+......+.+...+..+.........+.......+..+......+.+...........+....+..............+......+....+.........+...............+.....+......+.......+...+............+.....+....+..............+....+..+.........+.......+..+..........+........+...+.+...+.....+.......+......+..............+....+.....+.......+.........+...........+...+.........+.......+...+..+......+...+....+......+..+.........+....+.................+...+.......+.....+...............+...+.......+...+..+.......+...............+.....+......+..........+..............+.+..+..........+.....+...+.+...........+.......+..+.+..+.......+...............+......+...+..+...+......+....+............+.....+...+.......+............+......+.........+..+.+...+......+........+...+....+...+............+.........+......+.....+.+...+.....+.+...+.....+...+..........++++++
+.+..+.............+..+.......+++++++++++++++++++++++++++++++++++++++*...+.......+...+..+.........+.+......+.....+++++++++++++++++++++++++++++++++++++++*...+...+..+.........+.+..+............+.+..............+..........+...........+.......+...+..+...+.......+.....+.+.....+......+.+..+.+...........+.+........+....+........+...+....+........+....+.....+.............+...+.....+.........+....+......+......+...+......+......+..............+......+...+.........+.+......+...+..+...+.+.....+....+...+............+...+.........+.....+......+...+.+...+...+...............+...+..+...+......+...+.......+........+...............+.+..+.......+...+...+......+..................+..+.........+....+...+.....+.......+...+..+.+..+.........+.........+..........+............+........+......+...+......+.......+..+......+.+.....+.............+......+......+...+..+...+......+.......+.....+...+....+...+........+.+.........+..+...................+.....+.+...+..+.......+..+.+..+.+..+.......+.....+.......+...+.....+...+............+.+......+.........+..+............+...+....+......+...+..............+.......+........+.....................+......+.........+.+.....+.+..+.+..+.......+...........+....+...+..............+.+..+.......+...+............+...+......+.....+.......+..+.............+..+...+....+...+...+.........+.....+.+...+.....+....+..+..........+.....+.............+.....+..........+...+..+.......+........+..........+..+.........+..........+.........+..+...+...+.......+..+......+...+....+.....+.+.....+.+.....+.+...+...............+.................+...+.......+..................+..+.........+......+....+...+......+.........+..+...+.+.....+..........+..+....+....................................+..+.......+...+......+......+........+.+..+...+....+...+..+.+...........+..........+......+..+...+...............++++++
+-----
+..........+++++++++++++++++++++++++++++++++++++++*..+..........+.....+++++++++++++++++++++++++++++++++++++++*......+...................+..+...+.+...........................+..+.+..+.............+......+......+.........+...+.....+.......+....................+....+......+.....+..........+...+...+..+.+..+...+....+..+...+.+......+..............+.+.....+...............+.+.............................+...+...+.......+...+............+...+.........+.....+.+.....+..........+.....+...+......+.+.....+.........+...+.......+...+......+.....+.+...........+....+...+......+......+.....+....+......+..............+....+..+...................+..+....+...+.....+.+............+........+.........+.............+...+............+..+......+......+.+...+.........+............+........+...+..........+.........+..............+.+......+..+..........+.....+..........+......+...........+.+..............+...+......+.+...+...+..+...+....+........+.......+.....+...+............+.............+......+..+.........+.+..+...+.................................+....+..+.+...+.....+.+......+...+..+...+....+..+...+......+....+...+...+............+.........+...+.....+......+.+...........+....+........+.............+.........+...+...+.........+...+..+....+..+...............+.............+....................+.+.....+.........+.........+.......+...+..+...+......+......+......+...+....+.....+.+....................+.+........+.+...........+....+......+.........+......+...+..+.+.....+.......+..+.+...+.....+......+......+....+.....................+.....+.......+.....+............+...+.+............+.........+.........+..+.......+.................+.........+....+...+..+...+.........+....+.....+......+.+..+...+....+.....+.+.......................+....+......+..+.......+..+.............+.....+......+.+.........+...........+......+..................+.+...+...+...+..+...+................+...+.....+...+............+.......+......+..+......+......+....+......+.....+...+......+............+...+....+......+.........+......+..+.............+......+...+.................+.+...+............+.....+...+..........+..+.......+..+..........+...+..+................+..+.+.....+......+..........+.........+.....+.+...+...+..+.......+.....+.+............+..+....+...........+...++++++
+..........+......+.+.....+.+..+.............+...+..+.......+......+++++++++++++++++++++++++++++++++++++++*..+.+..+.......+.....+...................+......+.....+++++++++++++++++++++++++++++++++++++++*.+....+...+..+................+.....+...+.+......+..+.+.....+..........+...........+.+........+....+...+............+..+..........+.....+....+..+....+...........+.........+....+.....+.+.....+....+............+.....+...............+..........+..+.+......+.....................+...+..++++++
+-----
+...+..+.......+......+..+++++++++++++++++++++++++++++++++++++++*....+..................+.............+.....+...+......+...+...+++++++++++++++++++++++++++++++++++++++*...+.+......+..............+.+...............+...+..+.+..............+...+..........+......+.....+.......+...............+........+......+...+.......+......+........+....+...........+....+...+..+.+......+.....+....+..+.......+...+.....+....+...+...........+.......+............+...+........+......+....+...........+...+...+....+...+..+...+..........+...+..+......+.+......+..+.................................+....+..............+.........+.+...........+....+..............+...+...+.......+...+......+......+.....+....+..............+....+..+.+........+......+...+...+.............+.........+...+..+..........+..+.........+......+.+........+................+...........+...+......+...+................+..+.......+.....+............+..........+.....+......+....+...++++++
+.........+.+..+.+++++++++++++++++++++++++++++++++++++++*....+..+.+.....+............+...+....+........+...+...+.+......+...+..+....+...+.....+............+.+...+...........+...+......+......+.............+..+..........+.........+..+...+.......+...+...........+...+++++++++++++++++++++++++++++++++++++++*......+...+...+.........+..+.+........+.........+......+...............+.+.....+.+.....+.............+..+....+...+..+....++++++
+-----
+Generating RSA key with 2048 bits
+..+..+.+.........+.....+++++++++++++++++++++++++++++++++++++++*.....+++++++++++++++++++++++++++++++++++++++*..........+............+...+....+......+.....+...............+......+...............+.+.....+.......+.....+............+......+...+.+...+...+.....+.......+......+......+........+......+......+.............+...+...+..+...+.........+.+...........+...+................+..+............+......+.+.....+....+..+....+.....+.............+..+.........+.......+..+...+....+...+........+.......+........+...++++++
+......+++++++++++++++++++++++++++++++++++++++*...+.....+....+.....+............+...+.........+.......+...+...............+..+.+.....+.......+.....+.+.....+................+.....+...+......+......+.+.........+++++++++++++++++++++++++++++++++++++++*...+......+...+....++++++
+e is 65537 (0x010001)
+Generating RSA key with 2048 bits
+..+++++++++++++++++++++++++++++++++++++++*.+.........+..................+++++++++++++++++++++++++++++++++++++++*..+.+.....+...+....+..+.........+.......+..+.+......+...+............+...........+.............+...........+....+.....+.++++++
+.+....+..+.+.........+.....+....+.....+............+++++++++++++++++++++++++++++++++++++++*......+...+........+....+...+++++++++++++++++++++++++++++++++++++++*........+.+......+...+.....+......+............+...+....+...+.........+...+........+....+........+.+...............+......+......+.....+..................+....+..+.........+....+........+....+.....+......+....+......+...+...........+...+.+....................+.+...+.....+...+...+............+...+....+...+..+...+....+...............+...+........+..........+..+......+.+...........+..........+............+..+......+............+............+...+......+...............+....+...+..............+.+.....+.........+.+.....+....+......+..............+....+...........+..........+......+..+.+.........+...+..+.+......+.........+......+...+..+...+......+.+......+............+.....+...+.......+..+......+...+....+......+.....+.+..............+......+..........+...+...........+.+.....+....+.........+.....+.+..+............+......+.+...+...+..+.+..+..........+........+..........+.....+.......+...............+...+..+...+.......+..............+...+.......+......+..+......+.+......+..+.......+.........+.....+......+...+...+....+.....+.........................+...+.....+......+.+......+...+.........+......+.....+.+.....+.+..+...+.......+...+..+..........+...+...+..............+............+...+..................+....+...+......+.....+.+......+.....+...+.+......+..............+....+..+..........+...+...........+......+...+..........+....................+.+........+.+.........+..+......+....+...+......+.....+.......+..+...+.........+......+....+......+........+......+.+........+......+....+......+...+.....+..........+...+............+............+.....+.............+...+..+...+...+......+....+.....+......+....+..+....+...+...+........+....+.................+...+...+.......+......+..+...+..........+..+.........+...+.......+........+.+...........+.............+......+..+...+.........+.+..+....+...........+............+...............+.............+..+.+.....+......+......+...+....+..+.+...+.....+....+...+..+.+......+........+.+..++++++
+e is 65537 (0x010001)
+Generating RSA key with 2048 bits
+.+.....+......+...+......+++++++++++++++++++++++++++++++++++++++*......+.....+.+..+....+...+...+.....+...................+.....+....+......+......+.....+....+...+......+..+...+....+......+......+.....+...+......+++++++++++++++++++++++++++++++++++++++*...+...............+...+...........+.+...+......+...........+...+.+.....+....+.....+...+....+......+...+.........+...+.....+....+..............+.+...+......+.....+.+.....+...+.......+......+.....+...+.........+..........+..+.+............+..+.+.....+.........+...+.............+...+.....+.......+..+.......+...........+....++++++
+....+..+...+.+...+++++++++++++++++++++++++++++++++++++++*.+++++++++++++++++++++++++++++++++++++++*.+...++++++
+e is 65537 (0x010001)
+gpg: keybox '/tmp/tmp.YcMFbwSk9T/pubring.kbx' created
+gpg: /tmp/tmp.YcMFbwSk9T/trustdb.gpg: trustdb created
+gpg: directory '/tmp/tmp.YcMFbwSk9T/openpgp-revocs.d' created
+gpg: revocation certificate stored as '/tmp/tmp.YcMFbwSk9T/openpgp-revocs.d/9157562736DDC0CF774C3D1D865036E4D7CE260E.rev'
+INFO: create variable PK
+INFO: clear PK sigdb
+INFO: add PK cert file PK.crt
+INFO: create variable KEK
+INFO: add KEK cert file KEK.crt
+INFO: create variable db
+INFO: add db cert file db.crt
+INFO: add dummy dbx entry
+INFO: create variable dbx
+INFO: create variable SecureBootEnable
+INFO: set variable SecureBootEnable: True
+INFO: create variable CustomMode
+INFO: set variable CustomMode: False
+INFO: writing json varstore to efi-vars.json
+INFO: set variable PK from efi-vars.json
+INFO: set variable KEK from efi-vars.json
+INFO: set variable db from efi-vars.json
+INFO: set variable dbx from efi-vars.json
+INFO: set variable SecureBootEnable from efi-vars.json
+INFO: set variable CustomMode from efi-vars.json
+INFO: writing aws varstore to efi-vars.aws
+[cargo-make][1] INFO - Running Task: publish-setup
+20:43:42 [INFO] Found infra config at path: /home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.32/Infra.toml
+20:43:42 [INFO] No repo config in '/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.32/Infra.toml' - using local roles/keys
+20:43:42 [INFO] Didn't find root role or signing key in Infra.toml, generating...
+80f49dcba8cbdaf89825246820b06401423528d24de4318087d435e5394d2e0a
+20:43:42 [WARN] Created a key at /home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.32/keys/default.pem - note that for production use, you should use a key stored in a trusted service like KMS or SSM
+20:43:42 [WARN] Created a root role at /home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.32/roles/default.root.json - note that for production use, you should create a role with a shorter expiration and higher thresholds
+[cargo-make][1] INFO - Running Task: cargo-metadata
+[cargo-make][1] INFO - Running Task: validate-kits
+[cargo-make][1] INFO - Running Task: build-variant
+   Compiling settings-defaults v0.1.0 (/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.32/packages/settings-defaults)
+   Compiling settings-migrations v0.1.0 (/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.32/packages/settings-migrations)
+   Compiling settings-plugins v0.1.0 (/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.32/packages/settings-plugins)
+   Compiling aws-k8s-1_32 v0.1.0 (/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.32/variants/aws-k8s-1.32)
+warning: aws-k8s-1_32@0.1.0: Image feature GRUB_SET_PRIVATE_VAR is deprecated and will be removed in a future release!
+warning: aws-k8s-1_32@0.1.0: Image feature SYSTEMD_NETWORKD is deprecated and will be removed in a future release!
+warning: aws-k8s-1_32@0.1.0: Image feature GRUB_SET_PRIVATE_VAR is deprecated and will be removed in a future release!
+warning: aws-k8s-1_32@0.1.0: Image feature SYSTEMD_NETWORKD is deprecated and will be removed in a future release!
+warning: aws-k8s-1_32@0.1.0: Image feature GRUB_SET_PRIVATE_VAR is deprecated and will be removed in a future release!
+warning: aws-k8s-1_32@0.1.0: Image feature SYSTEMD_NETWORKD is deprecated and will be removed in a future release!
+warning: unused dependency `settings-defaults`
+  --> variants/aws-k8s-1.32/Cargo.toml:45:1
+   |
+45 | settings-defaults = { path = "../../packages/settings-defaults" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `settings-defaults`
+warning: unused dependency `settings-migrations`
+  --> variants/aws-k8s-1.32/Cargo.toml:47:1
+   |
+47 | settings-migrations = { path = "../../packages/settings-migrations" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `settings-migrations`
+warning: unused dependency `settings-plugins`
+  --> variants/aws-k8s-1.32/Cargo.toml:46:1
+   |
+46 | settings-plugins = { path = "../../packages/settings-plugins" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `settings-plugins`
+warning: `aws-k8s-1_32` (manifest) generated 3 warnings
+    Finished `dev` profile [optimized] target(s) in 8m 05s
+[cargo-make][1] INFO - Build Done in 815.12 seconds.
+[cargo-make] INFO - Build Done in 1023.67 seconds.

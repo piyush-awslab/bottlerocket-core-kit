@@ -1,0 +1,100 @@
+{
+  "run_id": "pkg-20261214-1-37-conformance-r2",
+  "run_directory": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.37-conformance/runs/pkg-20261214-1-37-conformance-r2",
+  "run_exit": 0,
+  "artifacts_sha256": "4aaf07cedd6dbad976d0be81058d8d2e15a9541e610bf1d4af4d61a1e2042481",
+  "verdict": "PASS",
+  "evidence_sha256": "31994d25222c63c5ea96a7965b34692741115185d68a99a470d8dded21a92a5b",
+  "audits": {},
+  "reasons": [
+    "version: aws-iam-authenticator expected 0.7.25 observed 0.7.25",
+    "version: aws-signing-helper expected 1.8.7 observed 1.8.7",
+    "version: ecr-credential-provider-1.37 expected 1.37.1 observed 1.37.1",
+    "version: kubelet-1.37 expected 1.37.1 observed 1.37.1"
+  ],
+  "target": {
+    "ami_id": "ami-0930930b38801c9b0",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "play-pkg-20261214-1-37-conformance-r2",
+        "kind": "Stack"
+      },
+      {
+        "id": "sg-04f0d4a3f5e7b15c1",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-06fe24f7ec7b6be82",
+        "kind": "Instance"
+      },
+      {
+        "id": "i-02399d0570436ffc4",
+        "kind": "Instance"
+      },
+      {
+        "id": "i-03417b2efeb1ac32c",
+        "kind": "Instance"
+      },
+      {
+        "id": "play-pkg-20261214-1-37-conformance-r2/-/namespace/brtest-b016046f",
+        "kind": "KubeObject"
+      },
+      {
+        "id": "play-pkg-20261214-1-37-conformance-r2/brtest-b016046f/serviceaccount/brtest-b016046f-e2e",
+        "kind": "KubeObject"
+      },
+      {
+        "id": "play-pkg-20261214-1-37-conformance-r2/-/clusterrolebinding.rbac.authorization.k8s.io/brtest-b016046f-e2e",
+        "kind": "KubeObject"
+      },
+      {
+        "id": "play-pkg-20261214-1-37-conformance-r2/brtest-b016046f/pod/brtest-b016046f-e2e",
+        "kind": "KubeObject"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "play-pkg-20261214-1-37-conformance-r2/brtest-b016046f/pod/brtest-b016046f-e2e",
+        "kind": "KubeObject"
+      },
+      {
+        "id": "play-pkg-20261214-1-37-conformance-r2/-/clusterrolebinding.rbac.authorization.k8s.io/brtest-b016046f-e2e",
+        "kind": "KubeObject"
+      },
+      {
+        "id": "play-pkg-20261214-1-37-conformance-r2/brtest-b016046f/serviceaccount/brtest-b016046f-e2e",
+        "kind": "KubeObject"
+      },
+      {
+        "id": "play-pkg-20261214-1-37-conformance-r2/-/namespace/brtest-b016046f",
+        "kind": "KubeObject"
+      },
+      {
+        "id": "i-06fe24f7ec7b6be82",
+        "kind": "Instance"
+      },
+      {
+        "id": "i-02399d0570436ffc4",
+        "kind": "Instance"
+      },
+      {
+        "id": "i-03417b2efeb1ac32c",
+        "kind": "Instance"
+      },
+      {
+        "id": "sg-04f0d4a3f5e7b15c1",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "play-pkg-20261214-1-37-conformance-r2",
+        "kind": "Stack"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "variant": "aws-k8s-1.35",
+  "ami_output_file": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.35/build/images/x86_64-aws-k8s-1.35/1.71.0-pkgupdates20261214/bottlerocket-aws-k8s-1.35-x86_64-1.71.0-pkgupdates20261214-amis.json",
+  "images": {
+    "us-west-2": {
+      "id": "ami-00defbe1c5cd8f600",
+      "name": "bottlerocket-aws-k8s-1.35-pkgupdates20261214-f2a99bc987b6ffa8a8adbc446d3f8306bc9a6f3c0d9e6e2fd4d2df8210b807f3",
+      "public": false,
+      "launch_permissions": []
+    }
+  },
+  "disk_identity": {
+    "variant": "aws-k8s-1.35",
+    "disks": {
+      "bottlerocket-aws-k8s-1.35-x86_64-1.71.0-pkgupdates20261214.img.lz4": "19d07056e72c2c7e91ac62e05eb25904fc7528a146f8944cb6a2d728b7d5ee0a",
+      "bottlerocket-aws-k8s-1.35-x86_64-1.71.0-pkgupdates20261214-data.img.lz4": "15cbee6e1d25438a7eb7f4c81fccf120a4c5fd0abe2063dd90299b9867b861af"
+    },
+    "combined_sha256": "f2a99bc987b6ffa8a8adbc446d3f8306bc9a6f3c0d9e6e2fd4d2df8210b807f3",
+    "ami_name": "bottlerocket-aws-k8s-1.35-pkgupdates20261214-f2a99bc987b6ffa8a8adbc446d3f8306bc9a6f3c0d9e6e2fd4d2df8210b807f3"
+  }
+}

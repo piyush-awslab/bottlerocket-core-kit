@@ -1,0 +1,1 @@
+brtest: refused: allowlist '/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.36-conformance/allowlist.toml' is invalid: allowlist entry 'kubelet-unjoined': link 'docs/noise/kubelet-unjoined.md' does not exist

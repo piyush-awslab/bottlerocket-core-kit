@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "/usr/bin/python3",
+    "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/prepare-matrix.py",
+    "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/execution/artifacts.json"
+  ],
+  "started_at": "2026-12-14T20:52:18Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-14T20:52:19Z",
+  "stdout_sha256": "ecf13c8b057255a65c519e7a95b5e8a27bce9cce96d0968440abb65b1fcd7fea",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

@@ -1,0 +1,257 @@
+{
+  "recorded_at": "2026-12-14T21:14:28.917979+00:00",
+  "status": "PASS",
+  "scope": "Read-only independent audit of retained AWS DescribeInstances responses, capture hashes, original Construct Created events, and Ready Node observations.",
+  "instances_verified": 18,
+  "binary_hash_scope": "Four binary hashes are measured on primary n1 only; these supplemental observations verify AMI identity on all three instances in each lane.",
+  "artifacts_sha256": "4aaf07cedd6dbad976d0be81058d8d2e15a9541e610bf1d4af4d61a1e2042481",
+  "summary_sha256": "d7e033691034b53049c3a03b81b73298bed09ffb9d8f44fe24be5b217d36f625",
+  "lanes": [
+    {
+      "minor": "1.32",
+      "run_id": "pkg-20261214-1-32-conformance-r2",
+      "ami": "ami-0d4e565c63d9ef551",
+      "instances": [
+        {
+          "instance_id": "i-0b371bfee170f9ac4",
+          "ami": "ami-0d4e565c63d9ef551",
+          "architecture": "x86_64",
+          "state": "running",
+          "node": "ip-10-1-0-180.us-west-2.compute.internal",
+          "node_uid": "a419fa59-9f3c-41d2-bf99-593f5e2c53a4",
+          "provider_id": "aws:///us-west-2a/i-0b371bfee170f9ac4",
+          "ready": true
+        },
+        {
+          "instance_id": "i-071692ba5b8cf84e2",
+          "ami": "ami-0d4e565c63d9ef551",
+          "architecture": "x86_64",
+          "state": "running",
+          "node": "ip-10-1-15-24.us-west-2.compute.internal",
+          "node_uid": "8a025421-455b-4efa-baaa-21c6fc62a0f7",
+          "provider_id": "aws:///us-west-2a/i-071692ba5b8cf84e2",
+          "ready": true
+        },
+        {
+          "instance_id": "i-098a888550436d67f",
+          "ami": "ami-0d4e565c63d9ef551",
+          "architecture": "x86_64",
+          "state": "running",
+          "node": "ip-10-1-14-210.us-west-2.compute.internal",
+          "node_uid": "edc1b744-c841-4669-b72b-4fa15399d140",
+          "provider_id": "aws:///us-west-2a/i-098a888550436d67f",
+          "ready": true
+        }
+      ],
+      "receipt": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/conformance-instance-identities/1.32/receipt.json",
+      "receipt_sha256": "570121c38ac3a2d32c7e158e513e706223b2790665cec0e36a8d7338fa25aee4",
+      "describe_instances_sha256": "d358a9eb74bc8d700c82404772eff0c26a9e2c572202e8b437c7dc2edeca3399",
+      "observed_at": "2026-12-14T21:13:35.087342+00:00"
+    },
+    {
+      "minor": "1.33",
+      "run_id": "pkg-20261214-1-33-conformance-r2",
+      "ami": "ami-0e20ae3a40a17db44",
+      "instances": [
+        {
+          "instance_id": "i-0e9caf7a7628a11de",
+          "ami": "ami-0e20ae3a40a17db44",
+          "architecture": "x86_64",
+          "state": "running",
+          "node": "ip-10-1-11-220.us-west-2.compute.internal",
+          "node_uid": "c006e81b-25df-4e07-926b-f80d520b9fdf",
+          "provider_id": "aws:///us-west-2a/i-0e9caf7a7628a11de",
+          "ready": true
+        },
+        {
+          "instance_id": "i-0a36ecda907af8e0f",
+          "ami": "ami-0e20ae3a40a17db44",
+          "architecture": "x86_64",
+          "state": "running",
+          "node": "ip-10-1-14-11.us-west-2.compute.internal",
+          "node_uid": "7cfcdb65-5ce2-49ac-a717-97f98be45206",
+          "provider_id": "aws:///us-west-2a/i-0a36ecda907af8e0f",
+          "ready": true
+        },
+        {
+          "instance_id": "i-08bc57ece500eafdb",
+          "ami": "ami-0e20ae3a40a17db44",
+          "architecture": "x86_64",
+          "state": "running",
+          "node": "ip-10-1-0-197.us-west-2.compute.internal",
+          "node_uid": "1c5994d7-24fb-4c45-baa6-954ed4f628f5",
+          "provider_id": "aws:///us-west-2a/i-08bc57ece500eafdb",
+          "ready": true
+        }
+      ],
+      "receipt": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/conformance-instance-identities/1.33/receipt.json",
+      "receipt_sha256": "392899e8099c7a0dddbaac860086255f80e00bf3e65f3439d86f844511fdce78",
+      "describe_instances_sha256": "9f212b877da9d1aca199cceb55ab914358ffa85e93e4636ce40894f0f518337c",
+      "observed_at": "2026-12-14T21:13:35.113417+00:00"
+    },
+    {
+      "minor": "1.34",
+      "run_id": "pkg-20261214-1-34-conformance-r2",
+      "ami": "ami-0b3b78284ae3153b6",
+      "instances": [
+        {
+          "instance_id": "i-0c1e8f484d8235080",
+          "ami": "ami-0b3b78284ae3153b6",
+          "architecture": "x86_64",
+          "state": "running",
+          "node": "ip-10-1-12-140.us-west-2.compute.internal",
+          "node_uid": "797ca6dd-af6d-42af-abb8-753ee215ee46",
+          "provider_id": "aws:///us-west-2a/i-0c1e8f484d8235080",
+          "ready": true
+        },
+        {
+          "instance_id": "i-064cab7ad8355bb51",
+          "ami": "ami-0b3b78284ae3153b6",
+          "architecture": "x86_64",
+          "state": "running",
+          "node": "ip-10-1-8-183.us-west-2.compute.internal",
+          "node_uid": "8fbac31c-cbb7-403d-a97e-1a49981d6a8c",
+          "provider_id": "aws:///us-west-2a/i-064cab7ad8355bb51",
+          "ready": true
+        },
+        {
+          "instance_id": "i-09c229e12566af474",
+          "ami": "ami-0b3b78284ae3153b6",
+          "architecture": "x86_64",
+          "state": "running",
+          "node": "ip-10-1-9-221.us-west-2.compute.internal",
+          "node_uid": "ffb5cca2-8aa9-4dfb-b7b0-6dc5e5a78ede",
+          "provider_id": "aws:///us-west-2a/i-09c229e12566af474",
+          "ready": true
+        }
+      ],
+      "receipt": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/conformance-instance-identities/1.34/receipt.json",
+      "receipt_sha256": "2c8032ca52f44222049092b53f77d398389ffb163d22433cf667b18d35e8ca12",
+      "describe_instances_sha256": "53b9d2448032d0d2051abffd60fd1edab18c38db29b88d765f497b8caef56f9c",
+      "observed_at": "2026-12-14T21:13:35.056796+00:00"
+    },
+    {
+      "minor": "1.35",
+      "run_id": "pkg-20261214-1-35-conformance-r2",
+      "ami": "ami-00defbe1c5cd8f600",
+      "instances": [
+        {
+          "instance_id": "i-0f76a6ea47ce3c022",
+          "ami": "ami-00defbe1c5cd8f600",
+          "architecture": "x86_64",
+          "state": "running",
+          "node": "ip-10-1-10-31.us-west-2.compute.internal",
+          "node_uid": "e8f184e1-4167-4511-a2a7-041c59758988",
+          "provider_id": "aws:///us-west-2a/i-0f76a6ea47ce3c022",
+          "ready": true
+        },
+        {
+          "instance_id": "i-008a08c42f490e7e7",
+          "ami": "ami-00defbe1c5cd8f600",
+          "architecture": "x86_64",
+          "state": "running",
+          "node": "ip-10-1-7-21.us-west-2.compute.internal",
+          "node_uid": "092e3eba-3101-4738-a99a-03f6646edd7c",
+          "provider_id": "aws:///us-west-2a/i-008a08c42f490e7e7",
+          "ready": true
+        },
+        {
+          "instance_id": "i-097bcaa098fc89755",
+          "ami": "ami-00defbe1c5cd8f600",
+          "architecture": "x86_64",
+          "state": "running",
+          "node": "ip-10-1-4-59.us-west-2.compute.internal",
+          "node_uid": "bfa564ed-ce82-4aa0-8c8f-86e749f8be21",
+          "provider_id": "aws:///us-west-2a/i-097bcaa098fc89755",
+          "ready": true
+        }
+      ],
+      "receipt": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/conformance-instance-identities/1.35/receipt.json",
+      "receipt_sha256": "bcf26982a56b69d596e963c6890f0bd31043c7819e1b5114b8a6a39638f26960",
+      "describe_instances_sha256": "04c49d08b23439082858f5ea464b1f4c1efad577da367eedc6198cfa9cb55a47",
+      "observed_at": "2026-12-14T21:13:35.128756+00:00"
+    },
+    {
+      "minor": "1.36",
+      "run_id": "pkg-20261214-1-36-conformance-r2",
+      "ami": "ami-0dfe40343a72ed6e3",
+      "instances": [
+        {
+          "instance_id": "i-00484b4f310509173",
+          "ami": "ami-0dfe40343a72ed6e3",
+          "architecture": "x86_64",
+          "state": "running",
+          "node": "ip-10-1-1-183.us-west-2.compute.internal",
+          "node_uid": "451d6bc7-a47f-4c9f-b568-30aa89113029",
+          "provider_id": "aws:///us-west-2a/i-00484b4f310509173",
+          "ready": true
+        },
+        {
+          "instance_id": "i-0b8e3cee274f81843",
+          "ami": "ami-0dfe40343a72ed6e3",
+          "architecture": "x86_64",
+          "state": "running",
+          "node": "ip-10-1-11-176.us-west-2.compute.internal",
+          "node_uid": "8aefecbb-ed8d-4aac-b567-dde97db9905d",
+          "provider_id": "aws:///us-west-2a/i-0b8e3cee274f81843",
+          "ready": true
+        },
+        {
+          "instance_id": "i-094626ae14210f63e",
+          "ami": "ami-0dfe40343a72ed6e3",
+          "architecture": "x86_64",
+          "state": "running",
+          "node": "ip-10-1-0-105.us-west-2.compute.internal",
+          "node_uid": "ce705f8c-ef22-4985-8558-517aa1d9a7a2",
+          "provider_id": "aws:///us-west-2a/i-094626ae14210f63e",
+          "ready": true
+        }
+      ],
+      "receipt": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/conformance-instance-identities/1.36/receipt.json",
+      "receipt_sha256": "961561a9c12d01c9c4c358cfe65a075548c270f05ec779569be8889109bab1d7",
+      "describe_instances_sha256": "02262d5d4ab190fb974c929ceb4f9f8a2568b4b43e7a5f3547379a11e940265f",
+      "observed_at": "2026-12-14T21:13:34.999906+00:00"
+    },
+    {
+      "minor": "1.37",
+      "run_id": "pkg-20261214-1-37-conformance-r2",
+      "ami": "ami-0930930b38801c9b0",
+      "instances": [
+        {
+          "instance_id": "i-02399d0570436ffc4",
+          "ami": "ami-0930930b38801c9b0",
+          "architecture": "x86_64",
+          "state": "running",
+          "node": "ip-10-1-14-206.us-west-2.compute.internal",
+          "node_uid": "ff676742-a4c2-4583-9305-22ba710ab14d",
+          "provider_id": "aws:///us-west-2a/i-02399d0570436ffc4",
+          "ready": true
+        },
+        {
+          "instance_id": "i-03417b2efeb1ac32c",
+          "ami": "ami-0930930b38801c9b0",
+          "architecture": "x86_64",
+          "state": "running",
+          "node": "ip-10-1-6-160.us-west-2.compute.internal",
+          "node_uid": "1efec17d-9866-462d-b0f4-1e47d3f1826f",
+          "provider_id": "aws:///us-west-2a/i-03417b2efeb1ac32c",
+          "ready": true
+        },
+        {
+          "instance_id": "i-06fe24f7ec7b6be82",
+          "ami": "ami-0930930b38801c9b0",
+          "architecture": "x86_64",
+          "state": "running",
+          "node": "ip-10-1-9-118.us-west-2.compute.internal",
+          "node_uid": "744a53f4-6383-4375-8071-05c8300902c4",
+          "provider_id": "aws:///us-west-2a/i-06fe24f7ec7b6be82",
+          "ready": true
+        }
+      ],
+      "receipt": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/conformance-instance-identities/1.37/receipt.json",
+      "receipt_sha256": "f9c77894c376317daa4f4ebc82db6d2893179210d82d63f865c982a9e6cf3cb8",
+      "describe_instances_sha256": "4b6bbcac3a4f88a9adf1ed316e2592151fe4dc8031d4ab75976c83a9007b690a",
+      "observed_at": "2026-12-14T21:13:35.079513+00:00"
+    }
+  ]
+}

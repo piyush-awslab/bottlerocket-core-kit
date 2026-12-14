@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "aws",
+    "eks",
+    "list-clusters",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json"
+  ],
+  "started_at": "2026-12-14T21:38:07.046865+00:00",
+  "finished_at": "2026-12-14T21:38:07.667753+00:00",
+  "exit_code": 0,
+  "expected_error": null,
+  "stdout_sha256": "9f9efca73867460f53fb7e64787e5ebd1da4af506d3c687e06cf030b5444760f",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

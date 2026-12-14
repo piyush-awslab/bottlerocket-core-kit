@@ -1,0 +1,62 @@
+{
+  "run_id": "pkg-20261214-1-36-conformance-r2",
+  "argv": [
+    "aws",
+    "ec2",
+    "describe-instances",
+    "--region",
+    "us-west-2",
+    "--instance-ids",
+    "i-00484b4f310509173",
+    "i-094626ae14210f63e",
+    "i-0b8e3cee274f81843",
+    "--output",
+    "json"
+  ],
+  "started_at": "2026-12-14T21:13:34.198140+00:00",
+  "finished_at": "2026-12-14T21:13:34.999906+00:00",
+  "exit_code": 0,
+  "expected_ami": "ami-0dfe40343a72ed6e3",
+  "expected_architecture": "x86_64",
+  "scope": "All three EC2 image identities and matching Ready node providerIDs; four binary hashes are measured on primary n1 only.",
+  "instances": [
+    {
+      "instance_id": "i-00484b4f310509173",
+      "ami": "ami-0dfe40343a72ed6e3",
+      "architecture": "x86_64",
+      "state": "running",
+      "node": "ip-10-1-1-183.us-west-2.compute.internal",
+      "node_uid": "451d6bc7-a47f-4c9f-b568-30aa89113029",
+      "provider_id": "aws:///us-west-2a/i-00484b4f310509173",
+      "ready": true
+    },
+    {
+      "instance_id": "i-0b8e3cee274f81843",
+      "ami": "ami-0dfe40343a72ed6e3",
+      "architecture": "x86_64",
+      "state": "running",
+      "node": "ip-10-1-11-176.us-west-2.compute.internal",
+      "node_uid": "8aefecbb-ed8d-4aac-b567-dde97db9905d",
+      "provider_id": "aws:///us-west-2a/i-0b8e3cee274f81843",
+      "ready": true
+    },
+    {
+      "instance_id": "i-094626ae14210f63e",
+      "ami": "ami-0dfe40343a72ed6e3",
+      "architecture": "x86_64",
+      "state": "running",
+      "node": "ip-10-1-0-105.us-west-2.compute.internal",
+      "node_uid": "ce705f8c-ef22-4985-8558-517aa1d9a7a2",
+      "provider_id": "aws:///us-west-2a/i-094626ae14210f63e",
+      "ready": true
+    }
+  ],
+  "all_three_verified": true,
+  "sha256": {
+    "created-instance-events.json": "37338ce6f6b7929f3ce6b133ace4af6b04a30b5f8d811b0e6dab5d8b924db3f9",
+    "nodes-ready-event.json": "54a7a5f6512812b3080fa7bcbf6834a6a7788e05b82f2c6b2c03644d3082308c",
+    "nodes-ready.json": "0ae9b6b71e7ee33361a293ae2468f6f1a755a68be52e4535935390bdd23fbd36",
+    "describe-instances.json": "02262d5d4ab190fb974c929ceb4f9f8a2568b4b43e7a5f3547379a11e940265f",
+    "describe-instances.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

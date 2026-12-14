@@ -1,0 +1,6 @@
+verdict: Pass
+  version: aws-iam-authenticator expected 0.7.25 observed 0.7.25
+  version: aws-signing-helper expected 1.8.7 observed 1.8.7
+  version: ecr-credential-provider-1.33 expected 1.33.4 observed 1.33.4
+  version: kubelet-1.33 expected 1.33.13 observed 1.33.13
+verify: identical to the recorded judgement

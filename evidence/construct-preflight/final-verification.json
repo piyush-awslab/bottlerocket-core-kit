@@ -1,0 +1,13 @@
+{
+  "checked_at": "2026-12-14T21:38:51.397656+00:00",
+  "combined_report_sha256": "c22845c1b28cf5c9a0d334540748fd07bb189d7720c7bde99eaddedee7b0a255",
+  "all_checks_passed": true,
+  "runtime_lanes_passed": 13,
+  "primary_binary_hash_observations": 52,
+  "conformance_specs_passed": 2363,
+  "conformance_specs_failed": 0,
+  "conformance_peer_and_primary_instances_verified": 18,
+  "first_attempt_refusals_not_counted_as_runtime": 13,
+  "original_smoke_audit_exit_7_preserved": 4,
+  "supplemental_and_final_cleanup_verified": true
+}

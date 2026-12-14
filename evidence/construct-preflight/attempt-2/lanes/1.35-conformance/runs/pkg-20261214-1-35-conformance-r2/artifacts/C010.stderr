@@ -1,0 +1,1 @@
+Error from server (BadRequest): container "e2e" in pod "brtest-a81024b2-e2e" is waiting to start: ContainerCreating

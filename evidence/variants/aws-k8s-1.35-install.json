@@ -1,0 +1,12 @@
+{
+  "command": [
+    "cargo",
+    "make",
+    "install-twoliter"
+  ],
+  "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/variants/aws-k8s-1.35",
+  "started": "2026-12-14T20:34:43.388073+00:00",
+  "finished": "2026-12-14T20:34:43.717152+00:00",
+  "exit_status": 0,
+  "log": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/variants/aws-k8s-1.35-install.log"
+}

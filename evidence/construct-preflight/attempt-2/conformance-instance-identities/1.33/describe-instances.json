@@ -1,0 +1,1147 @@
+{
+    "Reservations": [
+        {
+            "ReservationId": "r-000c155ab36ca49f1",
+            "OwnerId": "858688938258",
+            "Groups": [],
+            "Instances": [
+                {
+                    "Architecture": "x86_64",
+                    "BlockDeviceMappings": [
+                        {
+                            "DeviceName": "/dev/xvda",
+                            "Ebs": {
+                                "AttachTime": "2026-12-14T21:07:10+00:00",
+                                "DeleteOnTermination": true,
+                                "Status": "attached",
+                                "VolumeId": "vol-0500d0930f4f98400",
+                                "EbsCardIndex": 0
+                            }
+                        },
+                        {
+                            "DeviceName": "/dev/xvdb",
+                            "Ebs": {
+                                "AttachTime": "2026-12-14T21:07:08.958000+00:00",
+                                "DeleteOnTermination": true,
+                                "Status": "attached",
+                                "VolumeId": "vol-0a2407b59858086d1",
+                                "EbsCardIndex": 0
+                            }
+                        }
+                    ],
+                    "ClientToken": "4167bee171eceba836e4d8f1ac1b39ac54c6306d5cf2622e20ecaade083b38e1",
+                    "EbsOptimized": false,
+                    "EnaSupport": true,
+                    "Hypervisor": "xen",
+                    "IamInstanceProfile": {
+                        "Arn": "arn:aws:iam::858688938258:instance-profile/eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5",
+                        "Id": "AIPA4P3OZMEJIAHDYFXRZ"
+                    },
+                    "NetworkInterfaces": [
+                        {
+                            "Association": {
+                                "IpOwnerId": "amazon",
+                                "PublicDnsName": "ec2-16-148-24-106.us-west-2.compute.amazonaws.com",
+                                "PublicIp": "16.148.24.106"
+                            },
+                            "Attachment": {
+                                "AttachTime": "2026-12-14T21:07:09+00:00",
+                                "AttachmentId": "eni-attach-01b1af7024b64244b",
+                                "DeleteOnTermination": true,
+                                "DeviceIndex": 0,
+                                "Status": "attached",
+                                "NetworkCardIndex": 0
+                            },
+                            "Description": "",
+                            "Groups": [
+                                {
+                                    "GroupId": "sg-0628940e8cfbf1bb3",
+                                    "GroupName": "eks-cluster-sg-play-pkg-20261214-1-33-conformance-r2-1482598204"
+                                },
+                                {
+                                    "GroupId": "sg-01ddbb6d819c8bd13",
+                                    "GroupName": "play-pkg-20261214-1-33-conformance-r2"
+                                }
+                            ],
+                            "Ipv6Addresses": [],
+                            "MacAddress": "06:ff:ed:b8:55:d7",
+                            "NetworkInterfaceId": "eni-0d4f818fa53188edd",
+                            "OwnerId": "858688938258",
+                            "PrivateDnsName": "ip-10-1-11-220.us-west-2.compute.internal",
+                            "PrivateIpAddress": "10.1.11.220",
+                            "PrivateIpAddresses": [
+                                {
+                                    "Association": {
+                                        "IpOwnerId": "amazon",
+                                        "PublicDnsName": "ec2-16-148-24-106.us-west-2.compute.amazonaws.com",
+                                        "PublicIp": "16.148.24.106"
+                                    },
+                                    "Primary": true,
+                                    "PrivateDnsName": "ip-10-1-11-220.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.11.220"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-11-96.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.11.96"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-11-99.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.11.99"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-1-67.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.1.67"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-15-163.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.15.163"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-9-99.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.9.99"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-0-103.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.0.103"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-9-201.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.9.201"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-13-236.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.13.236"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-15-145.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.15.145"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-5-179.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.5.179"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-2-114.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.2.114"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-5-181.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.5.181"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-0-223.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.0.223"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-3-222.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.3.222"
+                                }
+                            ],
+                            "SourceDestCheck": true,
+                            "Status": "in-use",
+                            "SubnetId": "subnet-08f5e5b3f16d9373a",
+                            "VpcId": "vpc-016ff31512245589b",
+                            "InterfaceType": "interface",
+                            "Operator": {
+                                "Managed": false
+                            }
+                        },
+                        {
+                            "Attachment": {
+                                "AttachTime": "2026-12-14T21:07:51+00:00",
+                                "AttachmentId": "eni-attach-0c96023767e8133af",
+                                "DeleteOnTermination": true,
+                                "DeviceIndex": 1,
+                                "Status": "attached",
+                                "NetworkCardIndex": 0
+                            },
+                            "Description": "aws-K8S-i-0e9caf7a7628a11de",
+                            "Groups": [
+                                {
+                                    "GroupId": "sg-0628940e8cfbf1bb3",
+                                    "GroupName": "eks-cluster-sg-play-pkg-20261214-1-33-conformance-r2-1482598204"
+                                },
+                                {
+                                    "GroupId": "sg-01ddbb6d819c8bd13",
+                                    "GroupName": "play-pkg-20261214-1-33-conformance-r2"
+                                }
+                            ],
+                            "Ipv6Addresses": [],
+                            "MacAddress": "06:ff:d4:52:28:85",
+                            "NetworkInterfaceId": "eni-0617fa1c76e0aa8d2",
+                            "OwnerId": "858688938258",
+                            "PrivateDnsName": "ip-10-1-12-131.us-west-2.compute.internal",
+                            "PrivateIpAddress": "10.1.12.131",
+                            "PrivateIpAddresses": [
+                                {
+                                    "Primary": true,
+                                    "PrivateDnsName": "ip-10-1-12-131.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.12.131"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-7-3.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.7.3"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-14-4.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.14.4"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-7-135.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.7.135"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-9-70.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.9.70"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-5-168.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.5.168"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-11-139.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.11.139"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-7-42.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.7.42"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-10-42.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.10.42"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-4-207.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.4.207"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-3-174.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.3.174"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-12-147.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.12.147"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-2-155.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.2.155"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-10-219.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.10.219"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-8-253.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.8.253"
+                                }
+                            ],
+                            "SourceDestCheck": true,
+                            "Status": "in-use",
+                            "SubnetId": "subnet-08f5e5b3f16d9373a",
+                            "VpcId": "vpc-016ff31512245589b",
+                            "InterfaceType": "interface",
+                            "Operator": {
+                                "Managed": false
+                            }
+                        }
+                    ],
+                    "RootDeviceName": "/dev/xvda",
+                    "RootDeviceType": "ebs",
+                    "SecurityGroups": [
+                        {
+                            "GroupId": "sg-0628940e8cfbf1bb3",
+                            "GroupName": "eks-cluster-sg-play-pkg-20261214-1-33-conformance-r2-1482598204"
+                        },
+                        {
+                            "GroupId": "sg-01ddbb6d819c8bd13",
+                            "GroupName": "play-pkg-20261214-1-33-conformance-r2"
+                        }
+                    ],
+                    "SourceDestCheck": true,
+                    "Tags": [
+                        {
+                            "Key": "play-expires-at",
+                            "Value": "2026-12-15T02:53:10Z"
+                        },
+                        {
+                            "Key": "play-run",
+                            "Value": "pkg-20261214-1-33-conformance-r2"
+                        },
+                        {
+                            "Key": "brtest",
+                            "Value": "1"
+                        },
+                        {
+                            "Key": "Name",
+                            "Value": "play-pkg-20261214-1-33-conformance-r2"
+                        },
+                        {
+                            "Key": "aws:eks:cluster-name",
+                            "Value": "play-pkg-20261214-1-33-conformance-r2"
+                        }
+                    ],
+                    "VirtualizationType": "hvm",
+                    "CpuOptions": {
+                        "CoreCount": 2,
+                        "ThreadsPerCore": 2
+                    },
+                    "CapacityReservationSpecification": {
+                        "CapacityReservationPreference": "open"
+                    },
+                    "HibernationOptions": {
+                        "Configured": false
+                    },
+                    "MetadataOptions": {
+                        "State": "applied",
+                        "HttpTokens": "required",
+                        "HttpPutResponseHopLimit": 2,
+                        "HttpEndpoint": "enabled",
+                        "HttpProtocolIpv6": "disabled",
+                        "InstanceMetadataTags": "disabled"
+                    },
+                    "EnclaveOptions": {
+                        "Enabled": false
+                    },
+                    "BootMode": "uefi-preferred",
+                    "PlatformDetails": "Linux/UNIX",
+                    "UsageOperation": "RunInstances",
+                    "UsageOperationUpdateTime": "2026-12-14T21:07:09+00:00",
+                    "PrivateDnsNameOptions": {
+                        "HostnameType": "ip-name",
+                        "EnableResourceNameDnsARecord": false,
+                        "EnableResourceNameDnsAAAARecord": false
+                    },
+                    "MaintenanceOptions": {
+                        "AutoRecovery": "default",
+                        "RebootMigration": "default"
+                    },
+                    "CurrentInstanceBootMode": "uefi",
+                    "NetworkPerformanceOptions": {
+                        "BandwidthWeighting": "default"
+                    },
+                    "Operator": {
+                        "Managed": false,
+                        "HiddenByDefault": false
+                    },
+                    "SecondaryInterfaces": [],
+                    "InstanceId": "i-0e9caf7a7628a11de",
+                    "ImageId": "ami-0e20ae3a40a17db44",
+                    "State": {
+                        "Code": 16,
+                        "Name": "running"
+                    },
+                    "PrivateDnsName": "ip-10-1-11-220.us-west-2.compute.internal",
+                    "PublicDnsName": "ec2-16-148-24-106.us-west-2.compute.amazonaws.com",
+                    "StateTransitionReason": "",
+                    "AmiLaunchIndex": 0,
+                    "ProductCodes": [],
+                    "InstanceType": "m5.xlarge",
+                    "LaunchTime": "2026-12-14T21:07:09+00:00",
+                    "Placement": {
+                        "AvailabilityZoneId": "usw2-az2",
+                        "GroupName": "",
+                        "Tenancy": "default",
+                        "AvailabilityZone": "us-west-2a"
+                    },
+                    "Monitoring": {
+                        "State": "disabled"
+                    },
+                    "SubnetId": "subnet-08f5e5b3f16d9373a",
+                    "VpcId": "vpc-016ff31512245589b",
+                    "PrivateIpAddress": "10.1.11.220",
+                    "PublicIpAddress": "16.148.24.106"
+                }
+            ]
+        },
+        {
+            "ReservationId": "r-06b0ddab7eec3444a",
+            "OwnerId": "858688938258",
+            "Groups": [],
+            "Instances": [
+                {
+                    "Architecture": "x86_64",
+                    "BlockDeviceMappings": [
+                        {
+                            "DeviceName": "/dev/xvda",
+                            "Ebs": {
+                                "AttachTime": "2026-12-14T21:05:56+00:00",
+                                "DeleteOnTermination": true,
+                                "Status": "attached",
+                                "VolumeId": "vol-0b7c6ef46dc5de100",
+                                "EbsCardIndex": 0
+                            }
+                        },
+                        {
+                            "DeviceName": "/dev/xvdb",
+                            "Ebs": {
+                                "AttachTime": "2026-12-14T21:05:54.806000+00:00",
+                                "DeleteOnTermination": true,
+                                "Status": "attached",
+                                "VolumeId": "vol-065d7e22298a033b8",
+                                "EbsCardIndex": 0
+                            }
+                        }
+                    ],
+                    "ClientToken": "000cde4e6ee0dbd0ed2745863dc675b2d39508ad6e8f2326cfd72f7aa3967105",
+                    "EbsOptimized": false,
+                    "EnaSupport": true,
+                    "Hypervisor": "xen",
+                    "IamInstanceProfile": {
+                        "Arn": "arn:aws:iam::858688938258:instance-profile/eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5",
+                        "Id": "AIPA4P3OZMEJIAHDYFXRZ"
+                    },
+                    "NetworkInterfaces": [
+                        {
+                            "Association": {
+                                "IpOwnerId": "amazon",
+                                "PublicDnsName": "ec2-35-91-89-183.us-west-2.compute.amazonaws.com",
+                                "PublicIp": "35.91.89.183"
+                            },
+                            "Attachment": {
+                                "AttachTime": "2026-12-14T21:05:54+00:00",
+                                "AttachmentId": "eni-attach-0673ec87646c7b715",
+                                "DeleteOnTermination": true,
+                                "DeviceIndex": 0,
+                                "Status": "attached",
+                                "NetworkCardIndex": 0
+                            },
+                            "Description": "",
+                            "Groups": [
+                                {
+                                    "GroupId": "sg-0628940e8cfbf1bb3",
+                                    "GroupName": "eks-cluster-sg-play-pkg-20261214-1-33-conformance-r2-1482598204"
+                                },
+                                {
+                                    "GroupId": "sg-01ddbb6d819c8bd13",
+                                    "GroupName": "play-pkg-20261214-1-33-conformance-r2"
+                                }
+                            ],
+                            "Ipv6Addresses": [],
+                            "MacAddress": "06:ff:e9:6e:df:f5",
+                            "NetworkInterfaceId": "eni-09dab731309fa7fc5",
+                            "OwnerId": "858688938258",
+                            "PrivateDnsName": "ip-10-1-14-11.us-west-2.compute.internal",
+                            "PrivateIpAddress": "10.1.14.11",
+                            "PrivateIpAddresses": [
+                                {
+                                    "Association": {
+                                        "IpOwnerId": "amazon",
+                                        "PublicDnsName": "ec2-35-91-89-183.us-west-2.compute.amazonaws.com",
+                                        "PublicIp": "35.91.89.183"
+                                    },
+                                    "Primary": true,
+                                    "PrivateDnsName": "ip-10-1-14-11.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.14.11"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-6-165.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.6.165"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-4-102.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.4.102"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-10-75.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.10.75"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-2-202.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.2.202"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-3-49.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.3.49"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-0-17.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.0.17"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-1-146.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.1.146"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-7-18.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.7.18"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-14-213.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.14.213"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-15-215.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.15.215"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-15-151.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.15.151"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-8-88.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.8.88"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-10-120.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.10.120"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-4-221.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.4.221"
+                                }
+                            ],
+                            "SourceDestCheck": true,
+                            "Status": "in-use",
+                            "SubnetId": "subnet-08f5e5b3f16d9373a",
+                            "VpcId": "vpc-016ff31512245589b",
+                            "InterfaceType": "interface",
+                            "Operator": {
+                                "Managed": false
+                            }
+                        },
+                        {
+                            "Attachment": {
+                                "AttachTime": "2026-12-14T21:06:24+00:00",
+                                "AttachmentId": "eni-attach-027f5d89ff75c7fa8",
+                                "DeleteOnTermination": true,
+                                "DeviceIndex": 1,
+                                "Status": "attached",
+                                "NetworkCardIndex": 0
+                            },
+                            "Description": "aws-K8S-i-0a36ecda907af8e0f",
+                            "Groups": [
+                                {
+                                    "GroupId": "sg-0628940e8cfbf1bb3",
+                                    "GroupName": "eks-cluster-sg-play-pkg-20261214-1-33-conformance-r2-1482598204"
+                                },
+                                {
+                                    "GroupId": "sg-01ddbb6d819c8bd13",
+                                    "GroupName": "play-pkg-20261214-1-33-conformance-r2"
+                                }
+                            ],
+                            "Ipv6Addresses": [],
+                            "MacAddress": "06:ff:e1:39:4e:8f",
+                            "NetworkInterfaceId": "eni-0f456f11a8526c1b6",
+                            "OwnerId": "858688938258",
+                            "PrivateDnsName": "ip-10-1-15-129.us-west-2.compute.internal",
+                            "PrivateIpAddress": "10.1.15.129",
+                            "PrivateIpAddresses": [
+                                {
+                                    "Primary": true,
+                                    "PrivateDnsName": "ip-10-1-15-129.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.15.129"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-5-32.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.5.32"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-11-3.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.11.3"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-4-163.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.4.163"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-10-229.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.10.229"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-13-230.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.13.230"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-5-9.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.5.9"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-5-11.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.5.11"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-5-46.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.5.46"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-14-80.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.14.80"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-13-178.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.13.178"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-4-155.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.4.155"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-5-93.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.5.93"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-10-124.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.10.124"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-3-63.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.3.63"
+                                }
+                            ],
+                            "SourceDestCheck": true,
+                            "Status": "in-use",
+                            "SubnetId": "subnet-08f5e5b3f16d9373a",
+                            "VpcId": "vpc-016ff31512245589b",
+                            "InterfaceType": "interface",
+                            "Operator": {
+                                "Managed": false
+                            }
+                        }
+                    ],
+                    "RootDeviceName": "/dev/xvda",
+                    "RootDeviceType": "ebs",
+                    "SecurityGroups": [
+                        {
+                            "GroupId": "sg-0628940e8cfbf1bb3",
+                            "GroupName": "eks-cluster-sg-play-pkg-20261214-1-33-conformance-r2-1482598204"
+                        },
+                        {
+                            "GroupId": "sg-01ddbb6d819c8bd13",
+                            "GroupName": "play-pkg-20261214-1-33-conformance-r2"
+                        }
+                    ],
+                    "SourceDestCheck": true,
+                    "Tags": [
+                        {
+                            "Key": "Name",
+                            "Value": "play-pkg-20261214-1-33-conformance-r2"
+                        },
+                        {
+                            "Key": "play-expires-at",
+                            "Value": "2026-12-15T02:53:10Z"
+                        },
+                        {
+                            "Key": "aws:eks:cluster-name",
+                            "Value": "play-pkg-20261214-1-33-conformance-r2"
+                        },
+                        {
+                            "Key": "brtest",
+                            "Value": "1"
+                        },
+                        {
+                            "Key": "play-run",
+                            "Value": "pkg-20261214-1-33-conformance-r2"
+                        }
+                    ],
+                    "VirtualizationType": "hvm",
+                    "CpuOptions": {
+                        "CoreCount": 2,
+                        "ThreadsPerCore": 2
+                    },
+                    "CapacityReservationSpecification": {
+                        "CapacityReservationPreference": "open"
+                    },
+                    "HibernationOptions": {
+                        "Configured": false
+                    },
+                    "MetadataOptions": {
+                        "State": "applied",
+                        "HttpTokens": "required",
+                        "HttpPutResponseHopLimit": 2,
+                        "HttpEndpoint": "enabled",
+                        "HttpProtocolIpv6": "disabled",
+                        "InstanceMetadataTags": "disabled"
+                    },
+                    "EnclaveOptions": {
+                        "Enabled": false
+                    },
+                    "BootMode": "uefi-preferred",
+                    "PlatformDetails": "Linux/UNIX",
+                    "UsageOperation": "RunInstances",
+                    "UsageOperationUpdateTime": "2026-12-14T21:05:54+00:00",
+                    "PrivateDnsNameOptions": {
+                        "HostnameType": "ip-name",
+                        "EnableResourceNameDnsARecord": false,
+                        "EnableResourceNameDnsAAAARecord": false
+                    },
+                    "MaintenanceOptions": {
+                        "AutoRecovery": "default",
+                        "RebootMigration": "default"
+                    },
+                    "CurrentInstanceBootMode": "uefi",
+                    "NetworkPerformanceOptions": {
+                        "BandwidthWeighting": "default"
+                    },
+                    "Operator": {
+                        "Managed": false,
+                        "HiddenByDefault": false
+                    },
+                    "SecondaryInterfaces": [],
+                    "InstanceId": "i-0a36ecda907af8e0f",
+                    "ImageId": "ami-0e20ae3a40a17db44",
+                    "State": {
+                        "Code": 16,
+                        "Name": "running"
+                    },
+                    "PrivateDnsName": "ip-10-1-14-11.us-west-2.compute.internal",
+                    "PublicDnsName": "ec2-35-91-89-183.us-west-2.compute.amazonaws.com",
+                    "StateTransitionReason": "",
+                    "AmiLaunchIndex": 0,
+                    "ProductCodes": [],
+                    "InstanceType": "m5.xlarge",
+                    "LaunchTime": "2026-12-14T21:05:54+00:00",
+                    "Placement": {
+                        "AvailabilityZoneId": "usw2-az2",
+                        "GroupName": "",
+                        "Tenancy": "default",
+                        "AvailabilityZone": "us-west-2a"
+                    },
+                    "Monitoring": {
+                        "State": "disabled"
+                    },
+                    "SubnetId": "subnet-08f5e5b3f16d9373a",
+                    "VpcId": "vpc-016ff31512245589b",
+                    "PrivateIpAddress": "10.1.14.11",
+                    "PublicIpAddress": "35.91.89.183"
+                }
+            ]
+        },
+        {
+            "ReservationId": "r-0059a146ccfcc0463",
+            "OwnerId": "858688938258",
+            "Groups": [],
+            "Instances": [
+                {
+                    "Architecture": "x86_64",
+                    "BlockDeviceMappings": [
+                        {
+                            "DeviceName": "/dev/xvda",
+                            "Ebs": {
+                                "AttachTime": "2026-12-14T21:07:11+00:00",
+                                "DeleteOnTermination": true,
+                                "Status": "attached",
+                                "VolumeId": "vol-04a0fe27495f40615",
+                                "EbsCardIndex": 0
+                            }
+                        },
+                        {
+                            "DeviceName": "/dev/xvdb",
+                            "Ebs": {
+                                "AttachTime": "2026-12-14T21:07:10.086000+00:00",
+                                "DeleteOnTermination": true,
+                                "Status": "attached",
+                                "VolumeId": "vol-05b0df172844e248a",
+                                "EbsCardIndex": 0
+                            }
+                        }
+                    ],
+                    "ClientToken": "7511464284fd1708bdd16d29bcc60a38c3139d06a7ff518b98096a5b218b2ead",
+                    "EbsOptimized": false,
+                    "EnaSupport": true,
+                    "Hypervisor": "xen",
+                    "IamInstanceProfile": {
+                        "Arn": "arn:aws:iam::858688938258:instance-profile/eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5",
+                        "Id": "AIPA4P3OZMEJIAHDYFXRZ"
+                    },
+                    "NetworkInterfaces": [
+                        {
+                            "Association": {
+                                "IpOwnerId": "amazon",
+                                "PublicDnsName": "ec2-52-88-98-250.us-west-2.compute.amazonaws.com",
+                                "PublicIp": "52.88.98.250"
+                            },
+                            "Attachment": {
+                                "AttachTime": "2026-12-14T21:07:10+00:00",
+                                "AttachmentId": "eni-attach-0e87d3c95a6514543",
+                                "DeleteOnTermination": true,
+                                "DeviceIndex": 0,
+                                "Status": "attached",
+                                "NetworkCardIndex": 0
+                            },
+                            "Description": "",
+                            "Groups": [
+                                {
+                                    "GroupId": "sg-0628940e8cfbf1bb3",
+                                    "GroupName": "eks-cluster-sg-play-pkg-20261214-1-33-conformance-r2-1482598204"
+                                },
+                                {
+                                    "GroupId": "sg-01ddbb6d819c8bd13",
+                                    "GroupName": "play-pkg-20261214-1-33-conformance-r2"
+                                }
+                            ],
+                            "Ipv6Addresses": [],
+                            "MacAddress": "06:ff:c2:9d:29:d3",
+                            "NetworkInterfaceId": "eni-0276d68392c9fd4fe",
+                            "OwnerId": "858688938258",
+                            "PrivateDnsName": "ip-10-1-0-197.us-west-2.compute.internal",
+                            "PrivateIpAddress": "10.1.0.197",
+                            "PrivateIpAddresses": [
+                                {
+                                    "Association": {
+                                        "IpOwnerId": "amazon",
+                                        "PublicDnsName": "ec2-52-88-98-250.us-west-2.compute.amazonaws.com",
+                                        "PublicIp": "52.88.98.250"
+                                    },
+                                    "Primary": true,
+                                    "PrivateDnsName": "ip-10-1-0-197.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.0.197"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-1-3.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.1.3"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-15-130.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.15.130"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-1-69.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.1.69"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-13-166.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.13.166"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-15-139.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.15.139"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-13-142.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.13.142"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-12-113.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.12.113"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-15-48.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.15.48"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-6-240.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.6.240"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-11-208.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.11.208"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-15-246.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.15.246"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-12-56.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.12.56"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-11-123.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.11.123"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-10-95.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.10.95"
+                                }
+                            ],
+                            "SourceDestCheck": true,
+                            "Status": "in-use",
+                            "SubnetId": "subnet-08f5e5b3f16d9373a",
+                            "VpcId": "vpc-016ff31512245589b",
+                            "InterfaceType": "interface",
+                            "Operator": {
+                                "Managed": false
+                            }
+                        },
+                        {
+                            "Attachment": {
+                                "AttachTime": "2026-12-14T21:07:57+00:00",
+                                "AttachmentId": "eni-attach-0b0ee12f9d4ee391b",
+                                "DeleteOnTermination": true,
+                                "DeviceIndex": 1,
+                                "Status": "attached",
+                                "NetworkCardIndex": 0
+                            },
+                            "Description": "aws-K8S-i-08bc57ece500eafdb",
+                            "Groups": [
+                                {
+                                    "GroupId": "sg-0628940e8cfbf1bb3",
+                                    "GroupName": "eks-cluster-sg-play-pkg-20261214-1-33-conformance-r2-1482598204"
+                                },
+                                {
+                                    "GroupId": "sg-01ddbb6d819c8bd13",
+                                    "GroupName": "play-pkg-20261214-1-33-conformance-r2"
+                                }
+                            ],
+                            "Ipv6Addresses": [],
+                            "MacAddress": "06:ff:fb:2c:ee:b3",
+                            "NetworkInterfaceId": "eni-061f5c3c32fa44b32",
+                            "OwnerId": "858688938258",
+                            "PrivateDnsName": "ip-10-1-13-224.us-west-2.compute.internal",
+                            "PrivateIpAddress": "10.1.13.224",
+                            "PrivateIpAddresses": [
+                                {
+                                    "Primary": true,
+                                    "PrivateDnsName": "ip-10-1-13-224.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.13.224"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-13-195.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.13.195"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-3-66.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.3.66"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-13-107.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.13.107"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-8-108.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.8.108"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-9-12.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.9.12"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-2-108.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.2.108"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-10-175.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.10.175"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-8-238.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.8.238"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-5-78.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.5.78"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-10-176.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.10.176"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-15-210.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.15.210"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-5-146.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.5.146"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-12-146.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.12.146"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-1-2-21.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "10.1.2.21"
+                                }
+                            ],
+                            "SourceDestCheck": true,
+                            "Status": "in-use",
+                            "SubnetId": "subnet-08f5e5b3f16d9373a",
+                            "VpcId": "vpc-016ff31512245589b",
+                            "InterfaceType": "interface",
+                            "Operator": {
+                                "Managed": false
+                            }
+                        }
+                    ],
+                    "RootDeviceName": "/dev/xvda",
+                    "RootDeviceType": "ebs",
+                    "SecurityGroups": [
+                        {
+                            "GroupId": "sg-0628940e8cfbf1bb3",
+                            "GroupName": "eks-cluster-sg-play-pkg-20261214-1-33-conformance-r2-1482598204"
+                        },
+                        {
+                            "GroupId": "sg-01ddbb6d819c8bd13",
+                            "GroupName": "play-pkg-20261214-1-33-conformance-r2"
+                        }
+                    ],
+                    "SourceDestCheck": true,
+                    "Tags": [
+                        {
+                            "Key": "aws:eks:cluster-name",
+                            "Value": "play-pkg-20261214-1-33-conformance-r2"
+                        },
+                        {
+                            "Key": "play-run",
+                            "Value": "pkg-20261214-1-33-conformance-r2"
+                        },
+                        {
+                            "Key": "brtest",
+                            "Value": "1"
+                        },
+                        {
+                            "Key": "Name",
+                            "Value": "play-pkg-20261214-1-33-conformance-r2"
+                        },
+                        {
+                            "Key": "play-expires-at",
+                            "Value": "2026-12-15T02:53:10Z"
+                        }
+                    ],
+                    "VirtualizationType": "hvm",
+                    "CpuOptions": {
+                        "CoreCount": 2,
+                        "ThreadsPerCore": 2
+                    },
+                    "CapacityReservationSpecification": {
+                        "CapacityReservationPreference": "open"
+                    },
+                    "HibernationOptions": {
+                        "Configured": false
+                    },
+                    "MetadataOptions": {
+                        "State": "applied",
+                        "HttpTokens": "required",
+                        "HttpPutResponseHopLimit": 2,
+                        "HttpEndpoint": "enabled",
+                        "HttpProtocolIpv6": "disabled",
+                        "InstanceMetadataTags": "disabled"
+                    },
+                    "EnclaveOptions": {
+                        "Enabled": false
+                    },
+                    "BootMode": "uefi-preferred",
+                    "PlatformDetails": "Linux/UNIX",
+                    "UsageOperation": "RunInstances",
+                    "UsageOperationUpdateTime": "2026-12-14T21:07:10+00:00",
+                    "PrivateDnsNameOptions": {
+                        "HostnameType": "ip-name",
+                        "EnableResourceNameDnsARecord": false,
+                        "EnableResourceNameDnsAAAARecord": false
+                    },
+                    "MaintenanceOptions": {
+                        "AutoRecovery": "default",
+                        "RebootMigration": "default"
+                    },
+                    "CurrentInstanceBootMode": "uefi",
+                    "NetworkPerformanceOptions": {
+                        "BandwidthWeighting": "default"
+                    },
+                    "Operator": {
+                        "Managed": false,
+                        "HiddenByDefault": false
+                    },
+                    "SecondaryInterfaces": [],
+                    "InstanceId": "i-08bc57ece500eafdb",
+                    "ImageId": "ami-0e20ae3a40a17db44",
+                    "State": {
+                        "Code": 16,
+                        "Name": "running"
+                    },
+                    "PrivateDnsName": "ip-10-1-0-197.us-west-2.compute.internal",
+                    "PublicDnsName": "ec2-52-88-98-250.us-west-2.compute.amazonaws.com",
+                    "StateTransitionReason": "",
+                    "AmiLaunchIndex": 0,
+                    "ProductCodes": [],
+                    "InstanceType": "m5.xlarge",
+                    "LaunchTime": "2026-12-14T21:07:10+00:00",
+                    "Placement": {
+                        "AvailabilityZoneId": "usw2-az2",
+                        "GroupName": "",
+                        "Tenancy": "default",
+                        "AvailabilityZone": "us-west-2a"
+                    },
+                    "Monitoring": {
+                        "State": "disabled"
+                    },
+                    "SubnetId": "subnet-08f5e5b3f16d9373a",
+                    "VpcId": "vpc-016ff31512245589b",
+                    "PrivateIpAddress": "10.1.0.197",
+                    "PublicIpAddress": "52.88.98.250"
+                }
+            ]
+        }
+    ]
+}

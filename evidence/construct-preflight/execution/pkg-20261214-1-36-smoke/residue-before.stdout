@@ -1,0 +1,8 @@
+not checked: KubeObject on construct-karpenter: KubectlUnauthorized: E1214 20:52:42.253514 3223819 memcache.go:265] "Unhandled Error" err="couldn't get current server API group list: the server has asked for the client to provide credentials"
+not checked: KubeObject on construct-warm-1-31: KubectlUnauthorized: E1214 20:52:48.669065 3224838 memcache.go:265] "Unhandled Error" err="couldn't get current server API group list: the server has asked for the client to provide credentials"
+not checked: KubeObject on construct-warm-1-32: KubectlUnauthorized: E1214 20:52:55.130763 3225879 memcache.go:265] "Unhandled Error" err="couldn't get current server API group list: the server has asked for the client to provide credentials"
+not checked: KubeObject on construct-warm-1-33: KubectlUnauthorized: E1214 20:53:01.674762 3227041 memcache.go:265] "Unhandled Error" err="couldn't get current server API group list: the server has asked for the client to provide credentials"
+not checked: KubeObject on construct-warm-1-34: KubectlUnauthorized: E1214 20:53:08.172239 3228264 memcache.go:265] "Unhandled Error" err="couldn't get current server API group list: the server has asked for the client to provide credentials"
+not checked: KubeObject on construct-warm-1-35: Forbidden: kubectl exited 1: Error from server (Forbidden): namespaces is forbidden: User "arn:aws:sts::858688938258:assumed-role/piyush-br-admin/i-01cf65c46280839cc" cannot list resource "namespaces" in API group "" at the cluster scope
+not checked: KubeObject on symphony-sym-384who5t: KubectlTimedOut: killed after 120 s
+info: KubeObject checked on bf-syq-20261127b-cluster, construct-warm-1-36, construct-warm-1-37, symphony-infra

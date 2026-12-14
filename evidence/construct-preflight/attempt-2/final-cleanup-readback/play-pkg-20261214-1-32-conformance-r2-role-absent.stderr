@@ -1,0 +1,2 @@
+
+aws: [ERROR]: An error occurred (NoSuchEntity) when calling the GetRole operation: The role with name play-pkg-20261214-1-32-conformance-r2-ClusterRole-0rFWflikDN1S cannot be found.

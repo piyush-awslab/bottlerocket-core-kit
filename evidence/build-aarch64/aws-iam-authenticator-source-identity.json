@@ -1,0 +1,12 @@
+{
+  "files": [
+    {
+      "path": "packages/aws-iam-authenticator/Cargo.toml",
+      "sha256": "858b2d6dc9d366965a2e8a865effe5051c870c1af8a9d87488675f9916a1cdee"
+    },
+    {
+      "path": "packages/aws-iam-authenticator/aws-iam-authenticator.spec",
+      "sha256": "186b30fce35f039e88ee9be35d7aedd00f09b560f1b08ed81aafcbd1344cc638"
+    }
+  ]
+}

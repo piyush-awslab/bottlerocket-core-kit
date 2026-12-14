@@ -1,0 +1,136 @@
+{
+  "state": "complete",
+  "updated_at": "2026-12-14T21:01:41Z",
+  "jobs": {
+    "pkg-20261214-1-32-smoke": {
+      "state": "complete",
+      "verdict": null,
+      "run_exit": 6,
+      "audit_exits": {
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      }
+    },
+    "pkg-20261214-1-32-conformance": {
+      "state": "complete",
+      "verdict": null,
+      "run_exit": 6,
+      "audit_exits": {
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      }
+    },
+    "pkg-20261214-1-33-smoke": {
+      "state": "complete",
+      "verdict": null,
+      "run_exit": 6,
+      "audit_exits": {
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      }
+    },
+    "pkg-20261214-1-33-conformance": {
+      "state": "complete",
+      "verdict": null,
+      "run_exit": 6,
+      "audit_exits": {
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      }
+    },
+    "pkg-20261214-1-34-smoke": {
+      "state": "complete",
+      "verdict": null,
+      "run_exit": 6,
+      "audit_exits": {
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      }
+    },
+    "pkg-20261214-1-34-conformance": {
+      "state": "complete",
+      "verdict": null,
+      "run_exit": 6,
+      "audit_exits": {
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      }
+    },
+    "pkg-20261214-1-35-smoke": {
+      "state": "complete",
+      "verdict": null,
+      "run_exit": 6,
+      "audit_exits": {
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      }
+    },
+    "pkg-20261214-1-35-conformance": {
+      "state": "complete",
+      "verdict": null,
+      "run_exit": 6,
+      "audit_exits": {
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      }
+    },
+    "pkg-20261214-1-36-smoke": {
+      "state": "complete",
+      "verdict": null,
+      "run_exit": 6,
+      "audit_exits": {
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      }
+    },
+    "pkg-20261214-1-36-conformance": {
+      "state": "complete",
+      "verdict": null,
+      "run_exit": 6,
+      "audit_exits": {
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      }
+    },
+    "pkg-20261214-1-37-smoke": {
+      "state": "complete",
+      "verdict": null,
+      "run_exit": 6,
+      "audit_exits": {
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      }
+    },
+    "pkg-20261214-1-37-conformance": {
+      "state": "complete",
+      "verdict": null,
+      "run_exit": 6,
+      "audit_exits": {
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      }
+    },
+    "pkg-20261214-signing": {
+      "state": "complete",
+      "verdict": null,
+      "run_exit": 6,
+      "audit_exits": {
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      }
+    }
+  }
+}

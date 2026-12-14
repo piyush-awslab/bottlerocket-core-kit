@@ -1,0 +1,467 @@
+{
+  "recorded_at": "2026-12-14T21:30:05.583904+00:00",
+  "scope": "Full retained logs and final Pod observations only; final host checks, teardown and follow-up audit results tracked separately. JUnit not exported.",
+  "results": [
+    {
+      "minor": "1.32",
+      "run_id": "pkg-20261214-1-32-conformance-r2",
+      "counts": {
+        "passed": 372,
+        "failed": 0,
+        "pending": 0,
+        "skipped": 6252
+      },
+      "flaked_count_reported": false,
+      "selected": 372,
+      "executed": 372,
+      "catalog": 6624,
+      "seconds": 1188.729,
+      "full_log_sha256": "c11f2f1685e7fb2d5ce100b9539034aa5f9ba3ddd05c8fb9e5017a2523f834e4",
+      "pod_uid": "2a930fb8-c8ec-44fa-8d41-1dcfa8eb194a",
+      "pod_phase": "Succeeded",
+      "pod_exit_code": 0,
+      "pod_image": "registry.k8s.io/conformance:v1.32.13",
+      "pod_conditions": [
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-14T21:26:38Z",
+          "status": "False",
+          "type": "PodReadyToStartContainers"
+        },
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-14T21:06:43Z",
+          "reason": "PodCompleted",
+          "status": "True",
+          "type": "Initialized"
+        },
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-14T21:26:37Z",
+          "reason": "PodCompleted",
+          "status": "False",
+          "type": "Ready"
+        },
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-14T21:26:37Z",
+          "reason": "PodCompleted",
+          "status": "False",
+          "type": "ContainersReady"
+        },
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-14T21:06:43Z",
+          "status": "True",
+          "type": "PodScheduled"
+        }
+      ],
+      "pod_terminated": {
+        "containerID": "containerd://48dd206d34f8b8949fb2d76b52c38611c38731f43d98565336131879f04fcf14",
+        "exitCode": 0,
+        "finishedAt": "2026-12-14T21:26:37Z",
+        "reason": "Completed",
+        "startedAt": "2026-12-14T21:06:46Z"
+      },
+      "capture_receipt": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/conformance-full-logs/1.32/receipt.json",
+      "capture_receipt_sha256": "5bfefac3c2c5c95dd87b404ca77c6b839ade8fa6f1464375620306e72a6eb3d0",
+      "scope": {
+        "E2E_FOCUS": "\\[Conformance\\]",
+        "E2E_SKIP": "\\[Serial\\]|\\[Disruptive\\]|\\[Slow\\]|Garbage.collector",
+        "E2E_PARALLEL": "y",
+        "E2E_EXTRA_GINKGO_ARGS": "--flake-attempts=3",
+        "E2E_PROVIDER": "skeleton",
+        "E2E_USE_GO_RUNNER": "true",
+        "RESULTS_DIR": "/tmp/results"
+      }
+    },
+    {
+      "minor": "1.33",
+      "run_id": "pkg-20261214-1-33-conformance-r2",
+      "counts": {
+        "passed": 380,
+        "failed": 0,
+        "pending": 0,
+        "skipped": 6361
+      },
+      "flaked_count_reported": false,
+      "selected": 380,
+      "executed": 380,
+      "catalog": 6741,
+      "seconds": 1177.586,
+      "full_log_sha256": "1e634d00ef76ceb8ce97059853855d019b643f0ca599452bdba26caff98eb123",
+      "pod_uid": "5dc84549-1c6a-4764-b10b-0af8a436f5ac",
+      "pod_phase": "Succeeded",
+      "pod_exit_code": 0,
+      "pod_image": "registry.k8s.io/conformance:v1.33.13",
+      "pod_conditions": [
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-14T21:27:31Z",
+          "status": "False",
+          "type": "PodReadyToStartContainers"
+        },
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-14T21:07:46Z",
+          "reason": "PodCompleted",
+          "status": "True",
+          "type": "Initialized"
+        },
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-14T21:27:30Z",
+          "reason": "PodCompleted",
+          "status": "False",
+          "type": "Ready"
+        },
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-14T21:27:30Z",
+          "reason": "PodCompleted",
+          "status": "False",
+          "type": "ContainersReady"
+        },
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-14T21:07:46Z",
+          "status": "True",
+          "type": "PodScheduled"
+        }
+      ],
+      "pod_terminated": {
+        "containerID": "containerd://23ab0adff96d38be01ad56ac1bdead135bf3b28455354547e146f8a70e8af4f3",
+        "exitCode": 0,
+        "finishedAt": "2026-12-14T21:27:29Z",
+        "reason": "Completed",
+        "startedAt": "2026-12-14T21:07:50Z"
+      },
+      "capture_receipt": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/conformance-full-logs/1.33/receipt.json",
+      "capture_receipt_sha256": "59c429f880cdc14a9069359288458983b58986b2ed59bccedf5f569351ad5744",
+      "scope": {
+        "E2E_FOCUS": "\\[Conformance\\]",
+        "E2E_SKIP": "\\[Serial\\]|\\[Disruptive\\]|\\[Slow\\]|Garbage.collector",
+        "E2E_PARALLEL": "y",
+        "E2E_EXTRA_GINKGO_ARGS": "--flake-attempts=3",
+        "E2E_PROVIDER": "skeleton",
+        "E2E_USE_GO_RUNNER": "true",
+        "RESULTS_DIR": "/tmp/results"
+      }
+    },
+    {
+      "minor": "1.34",
+      "run_id": "pkg-20261214-1-34-conformance-r2",
+      "counts": {
+        "passed": 385,
+        "failed": 0,
+        "pending": 0,
+        "skipped": 6759
+      },
+      "flaked_count_reported": false,
+      "selected": 385,
+      "executed": 385,
+      "catalog": 7144,
+      "seconds": 1152.731,
+      "full_log_sha256": "bc4b6303469883cd6f690c0fe4bbf1ea595d63e70badedc8719d3e92f09d4a30",
+      "pod_uid": "0d143cb9-6a0e-4382-b4df-cd3068f89520",
+      "pod_phase": "Succeeded",
+      "pod_exit_code": 0,
+      "pod_image": "registry.k8s.io/conformance:v1.34.12",
+      "pod_conditions": [
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-14T21:25:04Z",
+          "observedGeneration": 1,
+          "status": "False",
+          "type": "PodReadyToStartContainers"
+        },
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-14T21:05:43Z",
+          "observedGeneration": 1,
+          "reason": "PodCompleted",
+          "status": "True",
+          "type": "Initialized"
+        },
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-14T21:25:03Z",
+          "observedGeneration": 1,
+          "reason": "PodCompleted",
+          "status": "False",
+          "type": "Ready"
+        },
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-14T21:25:03Z",
+          "observedGeneration": 1,
+          "reason": "PodCompleted",
+          "status": "False",
+          "type": "ContainersReady"
+        },
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-14T21:05:43Z",
+          "observedGeneration": 1,
+          "status": "True",
+          "type": "PodScheduled"
+        }
+      ],
+      "pod_terminated": {
+        "containerID": "containerd://376f428d909c01b0d8dbf23e66b35704800e5a85f4b1d6ee2d70e09ba257ec58",
+        "exitCode": 0,
+        "finishedAt": "2026-12-14T21:25:02Z",
+        "reason": "Completed",
+        "startedAt": "2026-12-14T21:05:47Z"
+      },
+      "capture_receipt": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/conformance-full-logs/1.34/receipt.json",
+      "capture_receipt_sha256": "720a6139a680b833bf741f16129b5f403a8716ad0c90f1c29f0b56112cba5add",
+      "scope": {
+        "E2E_FOCUS": "\\[Conformance\\]",
+        "E2E_SKIP": "\\[Serial\\]|\\[Disruptive\\]|\\[Slow\\]|Garbage.collector",
+        "E2E_PARALLEL": "y",
+        "E2E_EXTRA_GINKGO_ARGS": "--flake-attempts=3",
+        "E2E_PROVIDER": "skeleton",
+        "E2E_USE_GO_RUNNER": "true",
+        "RESULTS_DIR": "/tmp/results"
+      }
+    },
+    {
+      "minor": "1.35",
+      "run_id": "pkg-20261214-1-35-conformance-r2",
+      "counts": {
+        "passed": 399,
+        "failed": 0,
+        "pending": 0,
+        "skipped": 6956
+      },
+      "flaked_count_reported": false,
+      "selected": 399,
+      "executed": 399,
+      "catalog": 7355,
+      "seconds": 1203.396,
+      "full_log_sha256": "9b12e2a2851dca4d5cb94db0aeda2428ea01ac31830afe4fa6db10b4f9472a39",
+      "pod_uid": "31273732-d1d8-4d25-8705-d4a43bf709dc",
+      "pod_phase": "Succeeded",
+      "pod_exit_code": 0,
+      "pod_image": "registry.k8s.io/conformance:v1.35.9",
+      "pod_conditions": [
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-14T21:27:04Z",
+          "observedGeneration": 1,
+          "status": "False",
+          "type": "PodReadyToStartContainers"
+        },
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-14T21:06:52Z",
+          "observedGeneration": 1,
+          "reason": "PodCompleted",
+          "status": "True",
+          "type": "Initialized"
+        },
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-14T21:27:03Z",
+          "observedGeneration": 1,
+          "reason": "PodCompleted",
+          "status": "False",
+          "type": "Ready"
+        },
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-14T21:27:03Z",
+          "observedGeneration": 1,
+          "reason": "PodCompleted",
+          "status": "False",
+          "type": "ContainersReady"
+        },
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-14T21:06:52Z",
+          "observedGeneration": 1,
+          "status": "True",
+          "type": "PodScheduled"
+        }
+      ],
+      "pod_terminated": {
+        "containerID": "containerd://66bded5573b176cf1f6b9a6c9f837c9ad96c9457b643e3002e091571df9f3553",
+        "exitCode": 0,
+        "finishedAt": "2026-12-14T21:27:02Z",
+        "reason": "Completed",
+        "startedAt": "2026-12-14T21:06:56Z"
+      },
+      "capture_receipt": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/conformance-full-logs/1.35/receipt.json",
+      "capture_receipt_sha256": "6ef418c7c5f3ce5b3ab34dda2303663da4ca73bb3b5ccad6ce25fbb9b2551cbb",
+      "scope": {
+        "E2E_FOCUS": "\\[Conformance\\]",
+        "E2E_SKIP": "\\[Serial\\]|\\[Disruptive\\]|\\[Slow\\]|Garbage.collector",
+        "E2E_PARALLEL": "y",
+        "E2E_EXTRA_GINKGO_ARGS": "--flake-attempts=3",
+        "E2E_PROVIDER": "skeleton",
+        "E2E_USE_GO_RUNNER": "true",
+        "RESULTS_DIR": "/tmp/results"
+      }
+    },
+    {
+      "minor": "1.36",
+      "run_id": "pkg-20261214-1-36-conformance-r2",
+      "counts": {
+        "passed": 404,
+        "failed": 0,
+        "pending": 0,
+        "skipped": 7175
+      },
+      "flaked_count_reported": false,
+      "selected": 404,
+      "executed": 404,
+      "catalog": 7579,
+      "seconds": 1257.275,
+      "full_log_sha256": "ddf54611bbbbc3df5faba96da4b7e0419f5fed4be087e9cb7720d4462664a8a3",
+      "pod_uid": "9327b615-ed95-4b64-b4da-482175ed4915",
+      "pod_phase": "Succeeded",
+      "pod_exit_code": 0,
+      "pod_image": "registry.k8s.io/conformance:v1.36.5",
+      "pod_conditions": [
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-14T21:27:47Z",
+          "observedGeneration": 1,
+          "status": "False",
+          "type": "PodReadyToStartContainers"
+        },
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-14T21:06:41Z",
+          "observedGeneration": 1,
+          "reason": "PodCompleted",
+          "status": "True",
+          "type": "Initialized"
+        },
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-14T21:27:46Z",
+          "observedGeneration": 1,
+          "reason": "PodCompleted",
+          "status": "False",
+          "type": "Ready"
+        },
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-14T21:27:46Z",
+          "observedGeneration": 1,
+          "reason": "PodCompleted",
+          "status": "False",
+          "type": "ContainersReady"
+        },
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-14T21:06:41Z",
+          "observedGeneration": 1,
+          "status": "True",
+          "type": "PodScheduled"
+        }
+      ],
+      "pod_terminated": {
+        "containerID": "containerd://b98bd8fc71b22f719d9c44efb609ebf404a588c005ed86de405655a8ae70149f",
+        "exitCode": 0,
+        "finishedAt": "2026-12-14T21:27:45Z",
+        "reason": "Completed",
+        "startedAt": "2026-12-14T21:06:45Z"
+      },
+      "capture_receipt": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/conformance-full-logs/1.36/receipt.json",
+      "capture_receipt_sha256": "0f628045297b24739c9a9cb3583d58e4ffcb27f0e227ec79f7f2fb58769407c3",
+      "scope": {
+        "E2E_FOCUS": "\\[Conformance\\]",
+        "E2E_SKIP": "\\[Serial\\]|\\[Disruptive\\]|\\[Slow\\]|Garbage.collector",
+        "E2E_PARALLEL": "y",
+        "E2E_EXTRA_GINKGO_ARGS": "--flake-attempts=3",
+        "E2E_PROVIDER": "skeleton",
+        "E2E_USE_GO_RUNNER": "true",
+        "RESULTS_DIR": "/tmp/results"
+      }
+    },
+    {
+      "minor": "1.37",
+      "run_id": "pkg-20261214-1-37-conformance-r2",
+      "counts": {
+        "passed": 423,
+        "failed": 0,
+        "pending": 0,
+        "skipped": 2783
+      },
+      "flaked_count_reported": false,
+      "selected": 423,
+      "executed": 423,
+      "catalog": 3206,
+      "seconds": 1300.805,
+      "full_log_sha256": "2e5aefc578bac7aa3db2cae7415cab96a1f31edd9d92371bf87a00750ea5d11a",
+      "pod_uid": "367ea9fa-1eb7-4d8c-8a3b-234f3f525848",
+      "pod_phase": "Succeeded",
+      "pod_exit_code": 0,
+      "pod_image": "registry.k8s.io/conformance:v1.37.1",
+      "pod_conditions": [
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-14T21:28:35Z",
+          "message": "pod sandbox is not ready",
+          "observedGeneration": 1,
+          "reason": "PodSandboxNotReady",
+          "status": "False",
+          "type": "PodReadyToStartContainers"
+        },
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-14T21:06:46Z",
+          "observedGeneration": 1,
+          "reason": "PodCompleted",
+          "status": "True",
+          "type": "Initialized"
+        },
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-14T21:28:34Z",
+          "observedGeneration": 1,
+          "reason": "PodCompleted",
+          "status": "False",
+          "type": "Ready"
+        },
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-14T21:28:34Z",
+          "observedGeneration": 1,
+          "reason": "PodCompleted",
+          "status": "False",
+          "type": "ContainersReady"
+        },
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-14T21:06:46Z",
+          "observedGeneration": 1,
+          "status": "True",
+          "type": "PodScheduled"
+        }
+      ],
+      "pod_terminated": {
+        "containerID": "containerd://89fa694cafe901589dbf257eccef0e31c4f38261ea4fbb63a3896bee96188cb5",
+        "exitCode": 0,
+        "finishedAt": "2026-12-14T21:28:33Z",
+        "reason": "Completed",
+        "startedAt": "2026-12-14T21:06:50Z"
+      },
+      "capture_receipt": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/conformance-full-logs/1.37/receipt.json",
+      "capture_receipt_sha256": "d54217880fd80940f74a1c5259b36bbcef1a5aa268671793cbbf3589b08fc6ed",
+      "scope": {
+        "E2E_FOCUS": "\\[Conformance\\]",
+        "E2E_SKIP": "\\[Serial\\]|\\[Disruptive\\]|\\[Slow\\]|Garbage.collector",
+        "E2E_PARALLEL": "y",
+        "E2E_EXTRA_GINKGO_ARGS": "--flake-attempts=3",
+        "E2E_PROVIDER": "skeleton",
+        "E2E_USE_GO_RUNNER": "true",
+        "RESULTS_DIR": "/tmp/results"
+      }
+    }
+  ],
+  "pending": []
+}

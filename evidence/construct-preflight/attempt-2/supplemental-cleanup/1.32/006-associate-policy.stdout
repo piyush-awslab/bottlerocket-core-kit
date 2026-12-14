@@ -1,0 +1,13 @@
+{
+    "clusterName": "construct-warm-1-32",
+    "principalArn": "arn:aws:iam::858688938258:role/piyush-br-admin",
+    "associatedAccessPolicy": {
+        "policyArn": "arn:aws:eks::aws:cluster-access-policy/AmazonEKSClusterAdminPolicy",
+        "accessScope": {
+            "type": "cluster",
+            "namespaces": []
+        },
+        "associatedAt": "2026-12-14T21:00:56.304000+00:00",
+        "modifiedAt": "2026-12-14T21:00:56.304000+00:00"
+    }
+}

@@ -1,0 +1,12 @@
+{
+  "package": "aws-iam-authenticator",
+  "sha512_verified": true,
+  "version": "0.7.25",
+  "go_requirement": "1.27.4",
+  "epoch_unchanged": true,
+  "release_correct": true,
+  "spec_only_versions_changed": true,
+  "patches": [],
+  "sdk_go_selection": "1.27 (preexisting)",
+  "sdk_go_version_verified": "1.27.5"
+}

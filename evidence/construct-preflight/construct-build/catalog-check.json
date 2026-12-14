@@ -1,0 +1,6 @@
+{
+  "exit_code": 0,
+  "binary_sha256": "dd551e196de075265c5962d48723e8357228fa72f90c712c1397719282f2670b",
+  "catalog_sha256": "db965be3b74ebcfe395ec0af2b1da4495ba71c0bb47aef858b06f02c60d95993",
+  "note": "The locked release build accepted cached artifacts; the binary bytes are unchanged from the prior 13-lane parser checks."
+}

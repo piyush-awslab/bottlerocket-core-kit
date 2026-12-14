@@ -1,0 +1,64 @@
+{
+  "run_id": "pkg-20261214-signing",
+  "run_directory": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/signing/runs/pkg-20261214-signing",
+  "run_exit": 6,
+  "artifacts_sha256": "4aaf07cedd6dbad976d0be81058d8d2e15a9541e610bf1d4af4d61a1e2042481",
+  "verdict": null,
+  "evidence_sha256": null,
+  "audits": {
+    "residue-before": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/signing",
+        "residue",
+        "--run-id",
+        "pkg-20261214-signing",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-14T20:52:21Z",
+      "exit_code": 7,
+      "finished_at": "2026-12-14T20:55:19Z",
+      "stdout_sha256": "bed85fa817f438daf272e3f2b0ba5c11efd3972b84df05f08754f59ee747d44d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "cleanup": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/signing",
+        "cleanup",
+        "--run-id",
+        "pkg-20261214-signing",
+        "--region",
+        "us-west-2",
+        "--runs-dir",
+        "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/signing/runs"
+      ],
+      "started_at": "2026-12-14T20:55:19Z",
+      "exit_code": 7,
+      "finished_at": "2026-12-14T20:58:11Z",
+      "stdout_sha256": "de5df2d74e60be866d806f456511a418849f67575c5079c0cee1e4c4e2cb507b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "residue-after": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/signing",
+        "residue",
+        "--run-id",
+        "pkg-20261214-signing",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-14T20:58:11Z",
+      "exit_code": 7,
+      "finished_at": "2026-12-14T21:01:26Z",
+      "stdout_sha256": "968cdf3297d4e5aae7feccfa6871ee642d74b135e3b96f3eb09a882a5df3ddea",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "finished_at": "2026-12-14T21:01:26Z"
+}

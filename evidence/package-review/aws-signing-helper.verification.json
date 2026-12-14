@@ -1,0 +1,10 @@
+{
+  "package": "aws-signing-helper",
+  "sha512_verified": true,
+  "version": "1.8.7",
+  "go_requirement": "1.27.5",
+  "epoch_unchanged": true,
+  "release_correct": true,
+  "spec_only_versions_changed": false,
+  "patches": []
+}

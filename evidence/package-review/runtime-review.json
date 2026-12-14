@@ -1,0 +1,2139 @@
+{
+  "recorded_at": "2026-12-14T21:38:26.810092+00:00",
+  "status": "complete",
+  "scope": "Independent review of raw local runtime observations and frozen evidence; no cloud calls or cleanup mutations.",
+  "artifacts_sha256": "4aaf07cedd6dbad976d0be81058d8d2e15a9541e610bf1d4af4d61a1e2042481",
+  "original_attempt": [
+    {
+      "run": "pkg-20261214-1-32-conformance",
+      "exit_code": 6,
+      "reason": "brtest: refused: allowlist '/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.32-conformance/allowlist.toml' is invalid: allowlist entry 'kubelet-unjoined': link 'docs/noise/kubelet-unjoined.md' does not exist"
+    },
+    {
+      "run": "pkg-20261214-1-32-smoke",
+      "exit_code": 6,
+      "reason": "brtest: refused: allowlist '/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.32-smoke/allowlist.toml' is invalid: allowlist entry 'kubelet-unjoined': link 'docs/noise/kubelet-unjoined.md' does not exist"
+    },
+    {
+      "run": "pkg-20261214-1-33-conformance",
+      "exit_code": 6,
+      "reason": "brtest: refused: allowlist '/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.33-conformance/allowlist.toml' is invalid: allowlist entry 'kubelet-unjoined': link 'docs/noise/kubelet-unjoined.md' does not exist"
+    },
+    {
+      "run": "pkg-20261214-1-33-smoke",
+      "exit_code": 6,
+      "reason": "brtest: refused: allowlist '/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.33-smoke/allowlist.toml' is invalid: allowlist entry 'kubelet-unjoined': link 'docs/noise/kubelet-unjoined.md' does not exist"
+    },
+    {
+      "run": "pkg-20261214-1-34-conformance",
+      "exit_code": 6,
+      "reason": "brtest: refused: allowlist '/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.34-conformance/allowlist.toml' is invalid: allowlist entry 'kubelet-unjoined': link 'docs/noise/kubelet-unjoined.md' does not exist"
+    },
+    {
+      "run": "pkg-20261214-1-34-smoke",
+      "exit_code": 6,
+      "reason": "brtest: refused: allowlist '/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.34-smoke/allowlist.toml' is invalid: allowlist entry 'kubelet-unjoined': link 'docs/noise/kubelet-unjoined.md' does not exist"
+    },
+    {
+      "run": "pkg-20261214-1-35-conformance",
+      "exit_code": 6,
+      "reason": "brtest: refused: allowlist '/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.35-conformance/allowlist.toml' is invalid: allowlist entry 'kubelet-unjoined': link 'docs/noise/kubelet-unjoined.md' does not exist"
+    },
+    {
+      "run": "pkg-20261214-1-35-smoke",
+      "exit_code": 6,
+      "reason": "brtest: refused: allowlist '/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.35-smoke/allowlist.toml' is invalid: allowlist entry 'kubelet-unjoined': link 'docs/noise/kubelet-unjoined.md' does not exist"
+    },
+    {
+      "run": "pkg-20261214-1-36-conformance",
+      "exit_code": 6,
+      "reason": "brtest: refused: allowlist '/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.36-conformance/allowlist.toml' is invalid: allowlist entry 'kubelet-unjoined': link 'docs/noise/kubelet-unjoined.md' does not exist"
+    },
+    {
+      "run": "pkg-20261214-1-36-smoke",
+      "exit_code": 6,
+      "reason": "brtest: refused: allowlist '/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.36-smoke/allowlist.toml' is invalid: allowlist entry 'kubelet-unjoined': link 'docs/noise/kubelet-unjoined.md' does not exist"
+    },
+    {
+      "run": "pkg-20261214-1-37-conformance",
+      "exit_code": 6,
+      "reason": "brtest: refused: allowlist '/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.37-conformance/allowlist.toml' is invalid: allowlist entry 'kubelet-unjoined': link 'docs/noise/kubelet-unjoined.md' does not exist"
+    },
+    {
+      "run": "pkg-20261214-1-37-smoke",
+      "exit_code": 6,
+      "reason": "brtest: refused: allowlist '/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/1.37-smoke/allowlist.toml' is invalid: allowlist entry 'kubelet-unjoined': link 'docs/noise/kubelet-unjoined.md' does not exist"
+    },
+    {
+      "run": "pkg-20261214-signing",
+      "exit_code": 6,
+      "reason": "brtest: refused: allowlist '/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/lanes/signing/allowlist.toml' is invalid: allowlist entry 'kubelet-unjoined': link 'docs/noise/kubelet-unjoined.md' does not exist"
+    }
+  ],
+  "attempt_2": [
+    {
+      "lane": "1.32-conformance",
+      "status": "reviewed PASS",
+      "evidence": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.32-conformance/runs/pkg-20261214-1-32-conformance-r2/evidence.json",
+      "evidence_sha256": "9270fa881a2ea987feb8f12f5b93e4d39779e17b71814418fd7c96e40e797a6b",
+      "ami": "ami-0d4e565c63d9ef551",
+      "host_observed_instances": [
+        {
+          "node_id": "n1",
+          "instance_id": "i-071692ba5b8cf84e2"
+        }
+      ],
+      "created_instance_ids": [
+        "i-071692ba5b8cf84e2",
+        "i-098a888550436d67f",
+        "i-0b371bfee170f9ac4"
+      ],
+      "binary_checks": [
+        {
+          "path": "/usr/bin/kubelet",
+          "node_id": "n1",
+          "sha256": "bf6ebee436d275ab9f8a71b6e9c3ac2e2a59fdca6a3b1b982272668f1e4aba96",
+          "check_id": "C033"
+        },
+        {
+          "path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+          "node_id": "n1",
+          "sha256": "2b0bc3565bff9adb4172a438ce683c7ce8dd443acbfad1888d6c5a19b371741d",
+          "check_id": "C034"
+        },
+        {
+          "path": "/usr/bin/aws_signing_helper",
+          "node_id": "n1",
+          "sha256": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+          "check_id": "C035"
+        },
+        {
+          "path": "/usr/bin/aws-iam-authenticator",
+          "node_id": "n1",
+          "sha256": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b",
+          "check_id": "C036"
+        }
+      ],
+      "proof": {
+        "counts": {
+          "passed": 372,
+          "failed": 0,
+          "pending": 0,
+          "skipped": 6252
+        },
+        "summary": "SUCCESS! -- 372 Passed | 0 Failed | 0 Pending | 6252 Skipped",
+        "nodes_provisioned": 3,
+        "ami_identity_verified_instances": [
+          "i-071692ba5b8cf84e2",
+          "i-098a888550436d67f",
+          "i-0b371bfee170f9ac4"
+        ],
+        "ami_identity_review": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/package-review/runtime-conformance-instance-review.json",
+        "binary_hash_scope": "Four binary hashes measured on primary n1 only.",
+        "host_observed_node_ids": [
+          "n1"
+        ],
+        "suite_check_id": "C030",
+        "suite_log_argv": [
+          "kubectl-1.32",
+          "--request-timeout=60s",
+          "logs",
+          "brtest-bd7d7422-e2e",
+          "-n",
+          "brtest-bd7d7422",
+          "--tail=400"
+        ],
+        "runner_environment": {
+          "E2E_FOCUS": "\\[Conformance\\]",
+          "E2E_SKIP": "\\[Serial\\]|\\[Disruptive\\]|\\[Slow\\]|Garbage.collector",
+          "E2E_PARALLEL": "y",
+          "E2E_EXTRA_GINKGO_ARGS": "--flake-attempts=3",
+          "E2E_PROVIDER": "skeleton",
+          "E2E_USE_GO_RUNNER": "true",
+          "RESULTS_DIR": "/tmp/results"
+        },
+        "pod_exit_code": 0,
+        "pod_conditions": [
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-14T21:26:38Z",
+            "status": "False",
+            "type": "PodReadyToStartContainers"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-14T21:06:43Z",
+            "reason": "PodCompleted",
+            "status": "True",
+            "type": "Initialized"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-14T21:26:37Z",
+            "reason": "PodCompleted",
+            "status": "False",
+            "type": "Ready"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-14T21:26:37Z",
+            "reason": "PodCompleted",
+            "status": "False",
+            "type": "ContainersReady"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-14T21:06:43Z",
+            "status": "True",
+            "type": "PodScheduled"
+          }
+        ],
+        "conformance_image": "registry.k8s.io/conformance:v1.32.13",
+        "selected_specs": 372,
+        "catalog_specs": 6624,
+        "executed_specs": 372,
+        "duration_seconds": 1188.729,
+        "flaked_count_reported": false,
+        "full_log": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/conformance-full-logs/1.32/stdout.log",
+        "full_log_sha256": "c11f2f1685e7fb2d5ce100b9539034aa5f9ba3ddd05c8fb9e5017a2523f834e4",
+        "pod_uid": "2a930fb8-c8ec-44fa-8d41-1dcfa8eb194a",
+        "junit_exported": false,
+        "scope": "Construct's filtered upstream conformance selection; JUnit files were not exported."
+      },
+      "residue": {
+        "clean": true,
+        "resources": [
+          "NodeObject ip-10-1-14-210.us-west-2.compute.internal"
+        ]
+      },
+      "follow_up_audit_exits": {
+        "run": 0,
+        "validate": 0,
+        "judge-verify": 0,
+        "residue-before": 0,
+        "cleanup": 0,
+        "residue-after": 0
+      },
+      "cleanup_scope": "All original follow-up audits exited 0; retained final residue output reports no residue.",
+      "recorded_created_resources": [
+        [
+          "Instance",
+          "i-071692ba5b8cf84e2"
+        ],
+        [
+          "Instance",
+          "i-098a888550436d67f"
+        ],
+        [
+          "Instance",
+          "i-0b371bfee170f9ac4"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-32-conformance-r2/-/clusterrolebinding.rbac.authorization.k8s.io/brtest-bd7d7422-e2e"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-32-conformance-r2/-/namespace/brtest-bd7d7422"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-32-conformance-r2/brtest-bd7d7422/pod/brtest-bd7d7422-e2e"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-32-conformance-r2/brtest-bd7d7422/serviceaccount/brtest-bd7d7422-e2e"
+        ],
+        [
+          "SecurityGroup",
+          "sg-0afbca64f12d21a93"
+        ],
+        [
+          "Stack",
+          "play-pkg-20261214-1-32-conformance-r2"
+        ]
+      ],
+      "recorded_deleted_resources": [
+        [
+          "Instance",
+          "i-071692ba5b8cf84e2"
+        ],
+        [
+          "Instance",
+          "i-098a888550436d67f"
+        ],
+        [
+          "Instance",
+          "i-0b371bfee170f9ac4"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-32-conformance-r2/-/clusterrolebinding.rbac.authorization.k8s.io/brtest-bd7d7422-e2e"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-32-conformance-r2/-/namespace/brtest-bd7d7422"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-32-conformance-r2/brtest-bd7d7422/pod/brtest-bd7d7422-e2e"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-32-conformance-r2/brtest-bd7d7422/serviceaccount/brtest-bd7d7422-e2e"
+        ],
+        [
+          "SecurityGroup",
+          "sg-0afbca64f12d21a93"
+        ],
+        [
+          "Stack",
+          "play-pkg-20261214-1-32-conformance-r2"
+        ]
+      ],
+      "declared_not_proven": []
+    },
+    {
+      "lane": "1.32-smoke",
+      "status": "reviewed PASS",
+      "evidence": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.32-smoke/runs/pkg-20261214-1-32-smoke-r2/evidence.json",
+      "evidence_sha256": "4f6c8271c070b7a0c276497e70225d0ef54340cfa0b6450bf126a3240b818932",
+      "ami": "ami-0d4e565c63d9ef551",
+      "host_observed_instances": [
+        {
+          "node_id": "n1",
+          "instance_id": "i-02e1f2544d2f47233"
+        }
+      ],
+      "created_instance_ids": [
+        "i-02e1f2544d2f47233"
+      ],
+      "binary_checks": [
+        {
+          "path": "/usr/bin/kubelet",
+          "node_id": "n1",
+          "sha256": "bf6ebee436d275ab9f8a71b6e9c3ac2e2a59fdca6a3b1b982272668f1e4aba96",
+          "check_id": "C019"
+        },
+        {
+          "path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+          "node_id": "n1",
+          "sha256": "2b0bc3565bff9adb4172a438ce683c7ce8dd443acbfad1888d6c5a19b371741d",
+          "check_id": "C020"
+        },
+        {
+          "path": "/usr/bin/aws_signing_helper",
+          "node_id": "n1",
+          "sha256": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+          "check_id": "C021"
+        },
+        {
+          "path": "/usr/bin/aws-iam-authenticator",
+          "node_id": "n1",
+          "sha256": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b",
+          "check_id": "C022"
+        }
+      ],
+      "proof": {
+        "private_ecr_image": "858688938258.dkr.ecr.us-west-2.amazonaws.com/brtest/probe:al2023-minimal-c64f3b683d01",
+        "image_id": "858688938258.dkr.ecr.us-west-2.amazonaws.com/brtest/probe@sha256:c64f3b683d01c1c874831adc6a7b5a2fd6f0f9affd58bc638939a9f46cc03543",
+        "node_name": "ip-10-1-7-96.us-west-2.compute.internal",
+        "node_provider_id": "aws:///us-west-2a/i-02e1f2544d2f47233"
+      },
+      "residue": {
+        "clean": true,
+        "resources": [
+          "NodeObject ip-10-1-7-96.us-west-2.compute.internal"
+        ]
+      },
+      "follow_up_audit_exits": {
+        "run": 0,
+        "validate": 0,
+        "judge-verify": 0,
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      },
+      "cleanup_scope": "Original warm-cluster follow-up audits exited 7 after temporary access removal; supplemental authenticated readbacks verified no owned residue and removed their temporary access.",
+      "recorded_created_resources": [
+        [
+          "AccessEntry",
+          "construct-warm-1-32/arn:aws:iam::858688938258:role/piyush-br-admin"
+        ],
+        [
+          "Instance",
+          "i-02e1f2544d2f47233"
+        ],
+        [
+          "KubeObject",
+          "construct-warm-1-32/-/namespace/brtest-ce3a2f0d"
+        ],
+        [
+          "KubeObject",
+          "construct-warm-1-32/brtest-ce3a2f0d/pod/brtest-ce3a2f0d-probe"
+        ],
+        [
+          "SecurityGroup",
+          "sg-09180a70b127041fd"
+        ]
+      ],
+      "recorded_deleted_resources": [
+        [
+          "AccessEntry",
+          "construct-warm-1-32/arn:aws:iam::858688938258:role/piyush-br-admin"
+        ],
+        [
+          "Instance",
+          "i-02e1f2544d2f47233"
+        ],
+        [
+          "KubeObject",
+          "construct-warm-1-32/-/namespace/brtest-ce3a2f0d"
+        ],
+        [
+          "KubeObject",
+          "construct-warm-1-32/brtest-ce3a2f0d/pod/brtest-ce3a2f0d-probe"
+        ],
+        [
+          "SecurityGroup",
+          "sg-09180a70b127041fd"
+        ]
+      ],
+      "declared_not_proven": [
+        "version of containerd-2.3 (2.3.8): observed, not asserted",
+        "version of runc (1.4.4): observed, not asserted"
+      ]
+    },
+    {
+      "lane": "1.33-conformance",
+      "status": "reviewed PASS",
+      "evidence": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.33-conformance/runs/pkg-20261214-1-33-conformance-r2/evidence.json",
+      "evidence_sha256": "827da33f1f1dd9025ddb7735d54c0a675441f7ab7dbf33dff30a861ec870dbd7",
+      "ami": "ami-0e20ae3a40a17db44",
+      "host_observed_instances": [
+        {
+          "node_id": "n1",
+          "instance_id": "i-0a36ecda907af8e0f"
+        }
+      ],
+      "created_instance_ids": [
+        "i-08bc57ece500eafdb",
+        "i-0a36ecda907af8e0f",
+        "i-0e9caf7a7628a11de"
+      ],
+      "binary_checks": [
+        {
+          "path": "/usr/bin/kubelet",
+          "node_id": "n1",
+          "sha256": "366d96ba9902fb5ab610f06ee05876d86c90cc58bd05c265f87f1855a0d087f3",
+          "check_id": "C033"
+        },
+        {
+          "path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+          "node_id": "n1",
+          "sha256": "6de93557feeea0a8bee8e46e69f2e00ab6ebb27ce598b16dcbc98e84c3b8d79a",
+          "check_id": "C034"
+        },
+        {
+          "path": "/usr/bin/aws_signing_helper",
+          "node_id": "n1",
+          "sha256": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+          "check_id": "C035"
+        },
+        {
+          "path": "/usr/bin/aws-iam-authenticator",
+          "node_id": "n1",
+          "sha256": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b",
+          "check_id": "C036"
+        }
+      ],
+      "proof": {
+        "counts": {
+          "passed": 380,
+          "failed": 0,
+          "pending": 0,
+          "skipped": 6361
+        },
+        "summary": "SUCCESS! -- 380 Passed | 0 Failed | 0 Pending | 6361 Skipped",
+        "nodes_provisioned": 3,
+        "ami_identity_verified_instances": [
+          "i-08bc57ece500eafdb",
+          "i-0a36ecda907af8e0f",
+          "i-0e9caf7a7628a11de"
+        ],
+        "ami_identity_review": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/package-review/runtime-conformance-instance-review.json",
+        "binary_hash_scope": "Four binary hashes measured on primary n1 only.",
+        "host_observed_node_ids": [
+          "n1"
+        ],
+        "suite_check_id": "C030",
+        "suite_log_argv": [
+          "kubectl-1.33",
+          "--request-timeout=60s",
+          "logs",
+          "brtest-844280d3-e2e",
+          "-n",
+          "brtest-844280d3",
+          "--tail=400"
+        ],
+        "runner_environment": {
+          "E2E_FOCUS": "\\[Conformance\\]",
+          "E2E_SKIP": "\\[Serial\\]|\\[Disruptive\\]|\\[Slow\\]|Garbage.collector",
+          "E2E_PARALLEL": "y",
+          "E2E_EXTRA_GINKGO_ARGS": "--flake-attempts=3",
+          "E2E_PROVIDER": "skeleton",
+          "E2E_USE_GO_RUNNER": "true",
+          "RESULTS_DIR": "/tmp/results"
+        },
+        "pod_exit_code": 0,
+        "pod_conditions": [
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-14T21:27:31Z",
+            "status": "False",
+            "type": "PodReadyToStartContainers"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-14T21:07:46Z",
+            "reason": "PodCompleted",
+            "status": "True",
+            "type": "Initialized"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-14T21:27:30Z",
+            "reason": "PodCompleted",
+            "status": "False",
+            "type": "Ready"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-14T21:27:30Z",
+            "reason": "PodCompleted",
+            "status": "False",
+            "type": "ContainersReady"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-14T21:07:46Z",
+            "status": "True",
+            "type": "PodScheduled"
+          }
+        ],
+        "conformance_image": "registry.k8s.io/conformance:v1.33.13",
+        "selected_specs": 380,
+        "catalog_specs": 6741,
+        "executed_specs": 380,
+        "duration_seconds": 1177.586,
+        "flaked_count_reported": false,
+        "full_log": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/conformance-full-logs/1.33/stdout.log",
+        "full_log_sha256": "1e634d00ef76ceb8ce97059853855d019b643f0ca599452bdba26caff98eb123",
+        "pod_uid": "5dc84549-1c6a-4764-b10b-0af8a436f5ac",
+        "junit_exported": false,
+        "scope": "Construct's filtered upstream conformance selection; JUnit files were not exported."
+      },
+      "residue": {
+        "clean": true,
+        "resources": [
+          "NodeObject ip-10-1-0-197.us-west-2.compute.internal"
+        ]
+      },
+      "follow_up_audit_exits": {
+        "run": 0,
+        "validate": 0,
+        "judge-verify": 0,
+        "residue-before": 0,
+        "cleanup": 0,
+        "residue-after": 0
+      },
+      "cleanup_scope": "All original follow-up audits exited 0; retained final residue output reports no residue.",
+      "recorded_created_resources": [
+        [
+          "Instance",
+          "i-08bc57ece500eafdb"
+        ],
+        [
+          "Instance",
+          "i-0a36ecda907af8e0f"
+        ],
+        [
+          "Instance",
+          "i-0e9caf7a7628a11de"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-33-conformance-r2/-/clusterrolebinding.rbac.authorization.k8s.io/brtest-844280d3-e2e"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-33-conformance-r2/-/namespace/brtest-844280d3"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-33-conformance-r2/brtest-844280d3/pod/brtest-844280d3-e2e"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-33-conformance-r2/brtest-844280d3/serviceaccount/brtest-844280d3-e2e"
+        ],
+        [
+          "SecurityGroup",
+          "sg-01ddbb6d819c8bd13"
+        ],
+        [
+          "Stack",
+          "play-pkg-20261214-1-33-conformance-r2"
+        ]
+      ],
+      "recorded_deleted_resources": [
+        [
+          "Instance",
+          "i-08bc57ece500eafdb"
+        ],
+        [
+          "Instance",
+          "i-0a36ecda907af8e0f"
+        ],
+        [
+          "Instance",
+          "i-0e9caf7a7628a11de"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-33-conformance-r2/-/clusterrolebinding.rbac.authorization.k8s.io/brtest-844280d3-e2e"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-33-conformance-r2/-/namespace/brtest-844280d3"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-33-conformance-r2/brtest-844280d3/pod/brtest-844280d3-e2e"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-33-conformance-r2/brtest-844280d3/serviceaccount/brtest-844280d3-e2e"
+        ],
+        [
+          "SecurityGroup",
+          "sg-01ddbb6d819c8bd13"
+        ],
+        [
+          "Stack",
+          "play-pkg-20261214-1-33-conformance-r2"
+        ]
+      ],
+      "declared_not_proven": []
+    },
+    {
+      "lane": "1.33-smoke",
+      "status": "reviewed PASS",
+      "evidence": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.33-smoke/runs/pkg-20261214-1-33-smoke-r2/evidence.json",
+      "evidence_sha256": "f8bd15dca224b13affdd9036e41d9cb58c833603ba12793e213e34822183248d",
+      "ami": "ami-0e20ae3a40a17db44",
+      "host_observed_instances": [
+        {
+          "node_id": "n1",
+          "instance_id": "i-06e17a5b5c5887bba"
+        }
+      ],
+      "created_instance_ids": [
+        "i-06e17a5b5c5887bba"
+      ],
+      "binary_checks": [
+        {
+          "path": "/usr/bin/kubelet",
+          "node_id": "n1",
+          "sha256": "366d96ba9902fb5ab610f06ee05876d86c90cc58bd05c265f87f1855a0d087f3",
+          "check_id": "C019"
+        },
+        {
+          "path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+          "node_id": "n1",
+          "sha256": "6de93557feeea0a8bee8e46e69f2e00ab6ebb27ce598b16dcbc98e84c3b8d79a",
+          "check_id": "C020"
+        },
+        {
+          "path": "/usr/bin/aws_signing_helper",
+          "node_id": "n1",
+          "sha256": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+          "check_id": "C021"
+        },
+        {
+          "path": "/usr/bin/aws-iam-authenticator",
+          "node_id": "n1",
+          "sha256": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b",
+          "check_id": "C022"
+        }
+      ],
+      "proof": {
+        "private_ecr_image": "858688938258.dkr.ecr.us-west-2.amazonaws.com/brtest/probe:al2023-minimal-c64f3b683d01",
+        "image_id": "858688938258.dkr.ecr.us-west-2.amazonaws.com/brtest/probe@sha256:c64f3b683d01c1c874831adc6a7b5a2fd6f0f9affd58bc638939a9f46cc03543",
+        "node_name": "ip-10-1-2-148.us-west-2.compute.internal",
+        "node_provider_id": "aws:///us-west-2a/i-06e17a5b5c5887bba"
+      },
+      "residue": {
+        "clean": true,
+        "resources": [
+          "NodeObject ip-10-1-2-148.us-west-2.compute.internal"
+        ]
+      },
+      "follow_up_audit_exits": {
+        "run": 0,
+        "validate": 0,
+        "judge-verify": 0,
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      },
+      "cleanup_scope": "Original warm-cluster follow-up audits exited 7 after temporary access removal; supplemental authenticated readbacks verified no owned residue and removed their temporary access.",
+      "recorded_created_resources": [
+        [
+          "AccessEntry",
+          "construct-warm-1-33/arn:aws:iam::858688938258:role/piyush-br-admin"
+        ],
+        [
+          "Instance",
+          "i-06e17a5b5c5887bba"
+        ],
+        [
+          "KubeObject",
+          "construct-warm-1-33/-/namespace/brtest-de9f6d17"
+        ],
+        [
+          "KubeObject",
+          "construct-warm-1-33/brtest-de9f6d17/pod/brtest-de9f6d17-probe"
+        ],
+        [
+          "SecurityGroup",
+          "sg-08cff08c1ca07a07d"
+        ]
+      ],
+      "recorded_deleted_resources": [
+        [
+          "AccessEntry",
+          "construct-warm-1-33/arn:aws:iam::858688938258:role/piyush-br-admin"
+        ],
+        [
+          "Instance",
+          "i-06e17a5b5c5887bba"
+        ],
+        [
+          "KubeObject",
+          "construct-warm-1-33/-/namespace/brtest-de9f6d17"
+        ],
+        [
+          "KubeObject",
+          "construct-warm-1-33/brtest-de9f6d17/pod/brtest-de9f6d17-probe"
+        ],
+        [
+          "SecurityGroup",
+          "sg-08cff08c1ca07a07d"
+        ]
+      ],
+      "declared_not_proven": [
+        "version of containerd-2.3 (2.3.8): observed, not asserted",
+        "version of runc (1.4.4): observed, not asserted"
+      ]
+    },
+    {
+      "lane": "1.34-conformance",
+      "status": "reviewed PASS",
+      "evidence": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.34-conformance/runs/pkg-20261214-1-34-conformance-r2/evidence.json",
+      "evidence_sha256": "fbb89d6208187e4867318369f8972e2d31e797a9780757f192b4330f3e5e1132",
+      "ami": "ami-0b3b78284ae3153b6",
+      "host_observed_instances": [
+        {
+          "node_id": "n1",
+          "instance_id": "i-064cab7ad8355bb51"
+        }
+      ],
+      "created_instance_ids": [
+        "i-064cab7ad8355bb51",
+        "i-09c229e12566af474",
+        "i-0c1e8f484d8235080"
+      ],
+      "binary_checks": [
+        {
+          "path": "/usr/bin/kubelet",
+          "node_id": "n1",
+          "sha256": "5846b768d4330b3b73f96ab2383239b5b3629f9c6bb2aac7c0d15c8962ea6502",
+          "check_id": "C032"
+        },
+        {
+          "path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+          "node_id": "n1",
+          "sha256": "487a992ddf07574fb95818a1a7d28c8db2c82a558e1875f3084eb0593b7ffc74",
+          "check_id": "C033"
+        },
+        {
+          "path": "/usr/bin/aws_signing_helper",
+          "node_id": "n1",
+          "sha256": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+          "check_id": "C034"
+        },
+        {
+          "path": "/usr/bin/aws-iam-authenticator",
+          "node_id": "n1",
+          "sha256": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b",
+          "check_id": "C035"
+        }
+      ],
+      "proof": {
+        "counts": {
+          "passed": 385,
+          "failed": 0,
+          "pending": 0,
+          "skipped": 6759
+        },
+        "summary": "SUCCESS! -- 385 Passed | 0 Failed | 0 Pending | 6759 Skipped",
+        "nodes_provisioned": 3,
+        "ami_identity_verified_instances": [
+          "i-064cab7ad8355bb51",
+          "i-09c229e12566af474",
+          "i-0c1e8f484d8235080"
+        ],
+        "ami_identity_review": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/package-review/runtime-conformance-instance-review.json",
+        "binary_hash_scope": "Four binary hashes measured on primary n1 only.",
+        "host_observed_node_ids": [
+          "n1"
+        ],
+        "suite_check_id": "C029",
+        "suite_log_argv": [
+          "kubectl-1.34",
+          "--request-timeout=60s",
+          "logs",
+          "brtest-66a32e81-e2e",
+          "-n",
+          "brtest-66a32e81",
+          "--tail=400"
+        ],
+        "runner_environment": {
+          "E2E_FOCUS": "\\[Conformance\\]",
+          "E2E_SKIP": "\\[Serial\\]|\\[Disruptive\\]|\\[Slow\\]|Garbage.collector",
+          "E2E_PARALLEL": "y",
+          "E2E_EXTRA_GINKGO_ARGS": "--flake-attempts=3",
+          "E2E_PROVIDER": "skeleton",
+          "E2E_USE_GO_RUNNER": "true",
+          "RESULTS_DIR": "/tmp/results"
+        },
+        "pod_exit_code": 0,
+        "pod_conditions": [
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-14T21:25:04Z",
+            "observedGeneration": 1,
+            "status": "False",
+            "type": "PodReadyToStartContainers"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-14T21:05:43Z",
+            "observedGeneration": 1,
+            "reason": "PodCompleted",
+            "status": "True",
+            "type": "Initialized"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-14T21:25:03Z",
+            "observedGeneration": 1,
+            "reason": "PodCompleted",
+            "status": "False",
+            "type": "Ready"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-14T21:25:03Z",
+            "observedGeneration": 1,
+            "reason": "PodCompleted",
+            "status": "False",
+            "type": "ContainersReady"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-14T21:05:43Z",
+            "observedGeneration": 1,
+            "status": "True",
+            "type": "PodScheduled"
+          }
+        ],
+        "conformance_image": "registry.k8s.io/conformance:v1.34.12",
+        "selected_specs": 385,
+        "catalog_specs": 7144,
+        "executed_specs": 385,
+        "duration_seconds": 1152.731,
+        "flaked_count_reported": false,
+        "full_log": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/conformance-full-logs/1.34/stdout.log",
+        "full_log_sha256": "bc4b6303469883cd6f690c0fe4bbf1ea595d63e70badedc8719d3e92f09d4a30",
+        "pod_uid": "0d143cb9-6a0e-4382-b4df-cd3068f89520",
+        "junit_exported": false,
+        "scope": "Construct's filtered upstream conformance selection; JUnit files were not exported."
+      },
+      "residue": {
+        "clean": true,
+        "resources": []
+      },
+      "follow_up_audit_exits": {
+        "run": 0,
+        "validate": 0,
+        "judge-verify": 0,
+        "residue-before": 0,
+        "cleanup": 0,
+        "residue-after": 0
+      },
+      "cleanup_scope": "All original follow-up audits exited 0; retained final residue output reports no residue.",
+      "recorded_created_resources": [
+        [
+          "Instance",
+          "i-064cab7ad8355bb51"
+        ],
+        [
+          "Instance",
+          "i-09c229e12566af474"
+        ],
+        [
+          "Instance",
+          "i-0c1e8f484d8235080"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-34-conformance-r2/-/clusterrolebinding.rbac.authorization.k8s.io/brtest-66a32e81-e2e"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-34-conformance-r2/-/namespace/brtest-66a32e81"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-34-conformance-r2/brtest-66a32e81/pod/brtest-66a32e81-e2e"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-34-conformance-r2/brtest-66a32e81/serviceaccount/brtest-66a32e81-e2e"
+        ],
+        [
+          "SecurityGroup",
+          "sg-009ef3e5807146a6e"
+        ],
+        [
+          "Stack",
+          "play-pkg-20261214-1-34-conformance-r2"
+        ]
+      ],
+      "recorded_deleted_resources": [
+        [
+          "Instance",
+          "i-064cab7ad8355bb51"
+        ],
+        [
+          "Instance",
+          "i-09c229e12566af474"
+        ],
+        [
+          "Instance",
+          "i-0c1e8f484d8235080"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-34-conformance-r2/-/clusterrolebinding.rbac.authorization.k8s.io/brtest-66a32e81-e2e"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-34-conformance-r2/-/namespace/brtest-66a32e81"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-34-conformance-r2/brtest-66a32e81/pod/brtest-66a32e81-e2e"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-34-conformance-r2/brtest-66a32e81/serviceaccount/brtest-66a32e81-e2e"
+        ],
+        [
+          "SecurityGroup",
+          "sg-009ef3e5807146a6e"
+        ],
+        [
+          "Stack",
+          "play-pkg-20261214-1-34-conformance-r2"
+        ]
+      ],
+      "declared_not_proven": []
+    },
+    {
+      "lane": "1.34-smoke",
+      "status": "reviewed PASS",
+      "evidence": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.34-smoke/runs/pkg-20261214-1-34-smoke-r2/evidence.json",
+      "evidence_sha256": "38e9f0136bcdf17776b7dd5a63f36f62487b1f33f95fa484b6401b9e02dcf187",
+      "ami": "ami-0b3b78284ae3153b6",
+      "host_observed_instances": [
+        {
+          "node_id": "n1",
+          "instance_id": "i-069795a2524cc2cbf"
+        }
+      ],
+      "created_instance_ids": [
+        "i-069795a2524cc2cbf"
+      ],
+      "binary_checks": [
+        {
+          "path": "/usr/bin/kubelet",
+          "node_id": "n1",
+          "sha256": "5846b768d4330b3b73f96ab2383239b5b3629f9c6bb2aac7c0d15c8962ea6502",
+          "check_id": "C019"
+        },
+        {
+          "path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+          "node_id": "n1",
+          "sha256": "487a992ddf07574fb95818a1a7d28c8db2c82a558e1875f3084eb0593b7ffc74",
+          "check_id": "C020"
+        },
+        {
+          "path": "/usr/bin/aws_signing_helper",
+          "node_id": "n1",
+          "sha256": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+          "check_id": "C021"
+        },
+        {
+          "path": "/usr/bin/aws-iam-authenticator",
+          "node_id": "n1",
+          "sha256": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b",
+          "check_id": "C022"
+        }
+      ],
+      "proof": {
+        "private_ecr_image": "858688938258.dkr.ecr.us-west-2.amazonaws.com/brtest/probe:al2023-minimal-c64f3b683d01",
+        "image_id": "858688938258.dkr.ecr.us-west-2.amazonaws.com/brtest/probe@sha256:c64f3b683d01c1c874831adc6a7b5a2fd6f0f9affd58bc638939a9f46cc03543",
+        "node_name": "ip-10-1-1-31.us-west-2.compute.internal",
+        "node_provider_id": "aws:///us-west-2a/i-069795a2524cc2cbf"
+      },
+      "residue": {
+        "clean": true,
+        "resources": [
+          "NodeObject ip-10-1-1-31.us-west-2.compute.internal"
+        ]
+      },
+      "follow_up_audit_exits": {
+        "run": 0,
+        "validate": 0,
+        "judge-verify": 0,
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      },
+      "cleanup_scope": "Original warm-cluster follow-up audits exited 7 after temporary access removal; supplemental authenticated readbacks verified no owned residue and removed their temporary access.",
+      "recorded_created_resources": [
+        [
+          "AccessEntry",
+          "construct-warm-1-34/arn:aws:iam::858688938258:role/piyush-br-admin"
+        ],
+        [
+          "Instance",
+          "i-069795a2524cc2cbf"
+        ],
+        [
+          "KubeObject",
+          "construct-warm-1-34/-/namespace/brtest-e9437d11"
+        ],
+        [
+          "KubeObject",
+          "construct-warm-1-34/brtest-e9437d11/pod/brtest-e9437d11-probe"
+        ],
+        [
+          "SecurityGroup",
+          "sg-0ed2665797a96da80"
+        ]
+      ],
+      "recorded_deleted_resources": [
+        [
+          "AccessEntry",
+          "construct-warm-1-34/arn:aws:iam::858688938258:role/piyush-br-admin"
+        ],
+        [
+          "Instance",
+          "i-069795a2524cc2cbf"
+        ],
+        [
+          "KubeObject",
+          "construct-warm-1-34/-/namespace/brtest-e9437d11"
+        ],
+        [
+          "KubeObject",
+          "construct-warm-1-34/brtest-e9437d11/pod/brtest-e9437d11-probe"
+        ],
+        [
+          "SecurityGroup",
+          "sg-0ed2665797a96da80"
+        ]
+      ],
+      "declared_not_proven": [
+        "version of containerd-2.3 (2.3.8): observed, not asserted",
+        "version of runc (1.4.4): observed, not asserted"
+      ]
+    },
+    {
+      "lane": "1.35-conformance",
+      "status": "reviewed PASS",
+      "evidence": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.35-conformance/runs/pkg-20261214-1-35-conformance-r2/evidence.json",
+      "evidence_sha256": "98b13356bd3a441b3d2465d449656db15e5e85ea27549d3a1d000c4bf4a177ca",
+      "ami": "ami-00defbe1c5cd8f600",
+      "host_observed_instances": [
+        {
+          "node_id": "n1",
+          "instance_id": "i-008a08c42f490e7e7"
+        }
+      ],
+      "created_instance_ids": [
+        "i-008a08c42f490e7e7",
+        "i-097bcaa098fc89755",
+        "i-0f76a6ea47ce3c022"
+      ],
+      "binary_checks": [
+        {
+          "path": "/usr/bin/kubelet",
+          "node_id": "n1",
+          "sha256": "4c4a5ac6d34a451ff9f831dea4e41b26015e74fb2d5ce5ed6915ff6e4b4cf926",
+          "check_id": "C033"
+        },
+        {
+          "path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+          "node_id": "n1",
+          "sha256": "b84507368481241af7cfab0ec679e9e19fdb0441f32b9cc91f6f1b3fda556eac",
+          "check_id": "C034"
+        },
+        {
+          "path": "/usr/bin/aws_signing_helper",
+          "node_id": "n1",
+          "sha256": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+          "check_id": "C035"
+        },
+        {
+          "path": "/usr/bin/aws-iam-authenticator",
+          "node_id": "n1",
+          "sha256": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b",
+          "check_id": "C036"
+        }
+      ],
+      "proof": {
+        "counts": {
+          "passed": 399,
+          "failed": 0,
+          "pending": 0,
+          "skipped": 6956
+        },
+        "summary": "SUCCESS! -- 399 Passed | 0 Failed | 0 Pending | 6956 Skipped",
+        "nodes_provisioned": 3,
+        "ami_identity_verified_instances": [
+          "i-008a08c42f490e7e7",
+          "i-097bcaa098fc89755",
+          "i-0f76a6ea47ce3c022"
+        ],
+        "ami_identity_review": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/package-review/runtime-conformance-instance-review.json",
+        "binary_hash_scope": "Four binary hashes measured on primary n1 only.",
+        "host_observed_node_ids": [
+          "n1"
+        ],
+        "suite_check_id": "C030",
+        "suite_log_argv": [
+          "kubectl-1.35",
+          "--request-timeout=60s",
+          "logs",
+          "brtest-a81024b2-e2e",
+          "-n",
+          "brtest-a81024b2",
+          "--tail=400"
+        ],
+        "runner_environment": {
+          "E2E_FOCUS": "\\[Conformance\\]",
+          "E2E_SKIP": "\\[Serial\\]|\\[Disruptive\\]|\\[Slow\\]|Garbage.collector",
+          "E2E_PARALLEL": "y",
+          "E2E_EXTRA_GINKGO_ARGS": "--flake-attempts=3",
+          "E2E_PROVIDER": "skeleton",
+          "E2E_USE_GO_RUNNER": "true",
+          "RESULTS_DIR": "/tmp/results"
+        },
+        "pod_exit_code": 0,
+        "pod_conditions": [
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-14T21:27:04Z",
+            "observedGeneration": 1,
+            "status": "False",
+            "type": "PodReadyToStartContainers"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-14T21:06:52Z",
+            "observedGeneration": 1,
+            "reason": "PodCompleted",
+            "status": "True",
+            "type": "Initialized"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-14T21:27:03Z",
+            "observedGeneration": 1,
+            "reason": "PodCompleted",
+            "status": "False",
+            "type": "Ready"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-14T21:27:03Z",
+            "observedGeneration": 1,
+            "reason": "PodCompleted",
+            "status": "False",
+            "type": "ContainersReady"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-14T21:06:52Z",
+            "observedGeneration": 1,
+            "status": "True",
+            "type": "PodScheduled"
+          }
+        ],
+        "conformance_image": "registry.k8s.io/conformance:v1.35.9",
+        "selected_specs": 399,
+        "catalog_specs": 7355,
+        "executed_specs": 399,
+        "duration_seconds": 1203.396,
+        "flaked_count_reported": false,
+        "full_log": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/conformance-full-logs/1.35/stdout.log",
+        "full_log_sha256": "9b12e2a2851dca4d5cb94db0aeda2428ea01ac31830afe4fa6db10b4f9472a39",
+        "pod_uid": "31273732-d1d8-4d25-8705-d4a43bf709dc",
+        "junit_exported": false,
+        "scope": "Construct's filtered upstream conformance selection; JUnit files were not exported."
+      },
+      "residue": {
+        "clean": true,
+        "resources": []
+      },
+      "follow_up_audit_exits": {
+        "run": 0,
+        "validate": 0,
+        "judge-verify": 0,
+        "residue-before": 0,
+        "cleanup": 0,
+        "residue-after": 0
+      },
+      "cleanup_scope": "All original follow-up audits exited 0; retained final residue output reports no residue.",
+      "recorded_created_resources": [
+        [
+          "Instance",
+          "i-008a08c42f490e7e7"
+        ],
+        [
+          "Instance",
+          "i-097bcaa098fc89755"
+        ],
+        [
+          "Instance",
+          "i-0f76a6ea47ce3c022"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-35-conformance-r2/-/clusterrolebinding.rbac.authorization.k8s.io/brtest-a81024b2-e2e"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-35-conformance-r2/-/namespace/brtest-a81024b2"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-35-conformance-r2/brtest-a81024b2/pod/brtest-a81024b2-e2e"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-35-conformance-r2/brtest-a81024b2/serviceaccount/brtest-a81024b2-e2e"
+        ],
+        [
+          "SecurityGroup",
+          "sg-033a1bfa4c0eebad7"
+        ],
+        [
+          "Stack",
+          "play-pkg-20261214-1-35-conformance-r2"
+        ]
+      ],
+      "recorded_deleted_resources": [
+        [
+          "Instance",
+          "i-008a08c42f490e7e7"
+        ],
+        [
+          "Instance",
+          "i-097bcaa098fc89755"
+        ],
+        [
+          "Instance",
+          "i-0f76a6ea47ce3c022"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-35-conformance-r2/-/clusterrolebinding.rbac.authorization.k8s.io/brtest-a81024b2-e2e"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-35-conformance-r2/-/namespace/brtest-a81024b2"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-35-conformance-r2/brtest-a81024b2/pod/brtest-a81024b2-e2e"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-35-conformance-r2/brtest-a81024b2/serviceaccount/brtest-a81024b2-e2e"
+        ],
+        [
+          "SecurityGroup",
+          "sg-033a1bfa4c0eebad7"
+        ],
+        [
+          "Stack",
+          "play-pkg-20261214-1-35-conformance-r2"
+        ]
+      ],
+      "declared_not_proven": []
+    },
+    {
+      "lane": "1.35-smoke",
+      "status": "reviewed PASS",
+      "evidence": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.35-smoke/runs/pkg-20261214-1-35-smoke-r2/evidence.json",
+      "evidence_sha256": "e18e5e916491e548d59bfd640ea4d16940e43ef996b231e97d711b77306afc60",
+      "ami": "ami-00defbe1c5cd8f600",
+      "host_observed_instances": [
+        {
+          "node_id": "n1",
+          "instance_id": "i-00f1629114a1c9759"
+        }
+      ],
+      "created_instance_ids": [
+        "i-00f1629114a1c9759"
+      ],
+      "binary_checks": [
+        {
+          "path": "/usr/bin/kubelet",
+          "node_id": "n1",
+          "sha256": "4c4a5ac6d34a451ff9f831dea4e41b26015e74fb2d5ce5ed6915ff6e4b4cf926",
+          "check_id": "C019"
+        },
+        {
+          "path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+          "node_id": "n1",
+          "sha256": "b84507368481241af7cfab0ec679e9e19fdb0441f32b9cc91f6f1b3fda556eac",
+          "check_id": "C020"
+        },
+        {
+          "path": "/usr/bin/aws_signing_helper",
+          "node_id": "n1",
+          "sha256": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+          "check_id": "C021"
+        },
+        {
+          "path": "/usr/bin/aws-iam-authenticator",
+          "node_id": "n1",
+          "sha256": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b",
+          "check_id": "C022"
+        }
+      ],
+      "proof": {
+        "private_ecr_image": "858688938258.dkr.ecr.us-west-2.amazonaws.com/brtest/probe:al2023-minimal-c64f3b683d01",
+        "image_id": "858688938258.dkr.ecr.us-west-2.amazonaws.com/brtest/probe@sha256:c64f3b683d01c1c874831adc6a7b5a2fd6f0f9affd58bc638939a9f46cc03543",
+        "node_name": "ip-10-1-9-15.us-west-2.compute.internal",
+        "node_provider_id": "aws:///us-west-2a/i-00f1629114a1c9759"
+      },
+      "residue": {
+        "clean": true,
+        "resources": []
+      },
+      "follow_up_audit_exits": {
+        "run": 0,
+        "validate": 0,
+        "judge-verify": 0,
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      },
+      "cleanup_scope": "Original warm-cluster follow-up audits exited 7 after temporary access removal; supplemental authenticated readbacks verified no owned residue and removed their temporary access.",
+      "recorded_created_resources": [
+        [
+          "AccessEntry",
+          "construct-warm-1-35/arn:aws:iam::858688938258:role/piyush-br-admin"
+        ],
+        [
+          "Instance",
+          "i-00f1629114a1c9759"
+        ],
+        [
+          "KubeObject",
+          "construct-warm-1-35/-/namespace/brtest-c7d1bb98"
+        ],
+        [
+          "KubeObject",
+          "construct-warm-1-35/brtest-c7d1bb98/pod/brtest-c7d1bb98-probe"
+        ],
+        [
+          "SecurityGroup",
+          "sg-0f836131fe99f653e"
+        ]
+      ],
+      "recorded_deleted_resources": [
+        [
+          "AccessEntry",
+          "construct-warm-1-35/arn:aws:iam::858688938258:role/piyush-br-admin"
+        ],
+        [
+          "Instance",
+          "i-00f1629114a1c9759"
+        ],
+        [
+          "KubeObject",
+          "construct-warm-1-35/-/namespace/brtest-c7d1bb98"
+        ],
+        [
+          "KubeObject",
+          "construct-warm-1-35/brtest-c7d1bb98/pod/brtest-c7d1bb98-probe"
+        ],
+        [
+          "SecurityGroup",
+          "sg-0f836131fe99f653e"
+        ]
+      ],
+      "declared_not_proven": [
+        "version of containerd-2.3 (2.3.8): observed, not asserted",
+        "version of runc (1.4.4): observed, not asserted"
+      ]
+    },
+    {
+      "lane": "1.36-conformance",
+      "status": "reviewed PASS",
+      "evidence": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.36-conformance/runs/pkg-20261214-1-36-conformance-r2/evidence.json",
+      "evidence_sha256": "d33b7033abf8562ea27358e8c1b2146ab0249b7febee9acbba644c1b43fa8251",
+      "ami": "ami-0dfe40343a72ed6e3",
+      "host_observed_instances": [
+        {
+          "node_id": "n1",
+          "instance_id": "i-00484b4f310509173"
+        }
+      ],
+      "created_instance_ids": [
+        "i-00484b4f310509173",
+        "i-094626ae14210f63e",
+        "i-0b8e3cee274f81843"
+      ],
+      "binary_checks": [
+        {
+          "path": "/usr/bin/kubelet",
+          "node_id": "n1",
+          "sha256": "d94d7b2b66abc82058d2e8cb95f7a348e100a734035d31d5b842bfa1af2fa8c4",
+          "check_id": "C034"
+        },
+        {
+          "path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+          "node_id": "n1",
+          "sha256": "af88ba3d15d550c9a8b28b38bb318f375068932bdf872d64c18fbc171b11a4ab",
+          "check_id": "C035"
+        },
+        {
+          "path": "/usr/bin/aws_signing_helper",
+          "node_id": "n1",
+          "sha256": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+          "check_id": "C036"
+        },
+        {
+          "path": "/usr/bin/aws-iam-authenticator",
+          "node_id": "n1",
+          "sha256": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b",
+          "check_id": "C037"
+        }
+      ],
+      "proof": {
+        "counts": {
+          "passed": 404,
+          "failed": 0,
+          "pending": 0,
+          "skipped": 7175
+        },
+        "summary": "SUCCESS! -- 404 Passed | 0 Failed | 0 Pending | 7175 Skipped",
+        "nodes_provisioned": 3,
+        "ami_identity_verified_instances": [
+          "i-00484b4f310509173",
+          "i-094626ae14210f63e",
+          "i-0b8e3cee274f81843"
+        ],
+        "ami_identity_review": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/package-review/runtime-conformance-instance-review.json",
+        "binary_hash_scope": "Four binary hashes measured on primary n1 only.",
+        "host_observed_node_ids": [
+          "n1"
+        ],
+        "suite_check_id": "C031",
+        "suite_log_argv": [
+          "kubectl-1.36",
+          "--request-timeout=60s",
+          "logs",
+          "brtest-c5b9a9bc-e2e",
+          "-n",
+          "brtest-c5b9a9bc",
+          "--tail=400"
+        ],
+        "runner_environment": {
+          "E2E_FOCUS": "\\[Conformance\\]",
+          "E2E_SKIP": "\\[Serial\\]|\\[Disruptive\\]|\\[Slow\\]|Garbage.collector",
+          "E2E_PARALLEL": "y",
+          "E2E_EXTRA_GINKGO_ARGS": "--flake-attempts=3",
+          "E2E_PROVIDER": "skeleton",
+          "E2E_USE_GO_RUNNER": "true",
+          "RESULTS_DIR": "/tmp/results"
+        },
+        "pod_exit_code": 0,
+        "pod_conditions": [
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-14T21:27:47Z",
+            "observedGeneration": 1,
+            "status": "False",
+            "type": "PodReadyToStartContainers"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-14T21:06:41Z",
+            "observedGeneration": 1,
+            "reason": "PodCompleted",
+            "status": "True",
+            "type": "Initialized"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-14T21:27:46Z",
+            "observedGeneration": 1,
+            "reason": "PodCompleted",
+            "status": "False",
+            "type": "Ready"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-14T21:27:46Z",
+            "observedGeneration": 1,
+            "reason": "PodCompleted",
+            "status": "False",
+            "type": "ContainersReady"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-14T21:06:41Z",
+            "observedGeneration": 1,
+            "status": "True",
+            "type": "PodScheduled"
+          }
+        ],
+        "conformance_image": "registry.k8s.io/conformance:v1.36.5",
+        "selected_specs": 404,
+        "catalog_specs": 7579,
+        "executed_specs": 404,
+        "duration_seconds": 1257.275,
+        "flaked_count_reported": false,
+        "full_log": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/conformance-full-logs/1.36/stdout.log",
+        "full_log_sha256": "ddf54611bbbbc3df5faba96da4b7e0419f5fed4be087e9cb7720d4462664a8a3",
+        "pod_uid": "9327b615-ed95-4b64-b4da-482175ed4915",
+        "junit_exported": false,
+        "scope": "Construct's filtered upstream conformance selection; JUnit files were not exported."
+      },
+      "residue": {
+        "clean": true,
+        "resources": []
+      },
+      "follow_up_audit_exits": {
+        "run": 0,
+        "validate": 0,
+        "judge-verify": 0,
+        "residue-before": 0,
+        "cleanup": 0,
+        "residue-after": 0
+      },
+      "cleanup_scope": "All original follow-up audits exited 0; retained final residue output reports no residue.",
+      "recorded_created_resources": [
+        [
+          "Instance",
+          "i-00484b4f310509173"
+        ],
+        [
+          "Instance",
+          "i-094626ae14210f63e"
+        ],
+        [
+          "Instance",
+          "i-0b8e3cee274f81843"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-36-conformance-r2/-/clusterrolebinding.rbac.authorization.k8s.io/brtest-c5b9a9bc-e2e"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-36-conformance-r2/-/namespace/brtest-c5b9a9bc"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-36-conformance-r2/brtest-c5b9a9bc/pod/brtest-c5b9a9bc-e2e"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-36-conformance-r2/brtest-c5b9a9bc/serviceaccount/brtest-c5b9a9bc-e2e"
+        ],
+        [
+          "SecurityGroup",
+          "sg-08c860abbaa8d4368"
+        ],
+        [
+          "Stack",
+          "play-pkg-20261214-1-36-conformance-r2"
+        ]
+      ],
+      "recorded_deleted_resources": [
+        [
+          "Instance",
+          "i-00484b4f310509173"
+        ],
+        [
+          "Instance",
+          "i-094626ae14210f63e"
+        ],
+        [
+          "Instance",
+          "i-0b8e3cee274f81843"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-36-conformance-r2/-/clusterrolebinding.rbac.authorization.k8s.io/brtest-c5b9a9bc-e2e"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-36-conformance-r2/-/namespace/brtest-c5b9a9bc"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-36-conformance-r2/brtest-c5b9a9bc/pod/brtest-c5b9a9bc-e2e"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-36-conformance-r2/brtest-c5b9a9bc/serviceaccount/brtest-c5b9a9bc-e2e"
+        ],
+        [
+          "SecurityGroup",
+          "sg-08c860abbaa8d4368"
+        ],
+        [
+          "Stack",
+          "play-pkg-20261214-1-36-conformance-r2"
+        ]
+      ],
+      "declared_not_proven": []
+    },
+    {
+      "lane": "1.36-smoke",
+      "status": "reviewed PASS",
+      "evidence": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.36-smoke/runs/pkg-20261214-1-36-smoke-r2/evidence.json",
+      "evidence_sha256": "341e380deef204f4dc8a5ab8132f0383beb81a7f604242950ede79fe47e773f1",
+      "ami": "ami-0dfe40343a72ed6e3",
+      "host_observed_instances": [
+        {
+          "node_id": "n1",
+          "instance_id": "i-0bdeb66dfa854f7b6"
+        }
+      ],
+      "created_instance_ids": [
+        "i-0bdeb66dfa854f7b6"
+      ],
+      "binary_checks": [
+        {
+          "path": "/usr/bin/kubelet",
+          "node_id": "n1",
+          "sha256": "d94d7b2b66abc82058d2e8cb95f7a348e100a734035d31d5b842bfa1af2fa8c4",
+          "check_id": "C019"
+        },
+        {
+          "path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+          "node_id": "n1",
+          "sha256": "af88ba3d15d550c9a8b28b38bb318f375068932bdf872d64c18fbc171b11a4ab",
+          "check_id": "C020"
+        },
+        {
+          "path": "/usr/bin/aws_signing_helper",
+          "node_id": "n1",
+          "sha256": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+          "check_id": "C021"
+        },
+        {
+          "path": "/usr/bin/aws-iam-authenticator",
+          "node_id": "n1",
+          "sha256": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b",
+          "check_id": "C022"
+        }
+      ],
+      "proof": {
+        "private_ecr_image": "858688938258.dkr.ecr.us-west-2.amazonaws.com/brtest/probe:al2023-minimal-c64f3b683d01",
+        "image_id": "858688938258.dkr.ecr.us-west-2.amazonaws.com/brtest/probe@sha256:c64f3b683d01c1c874831adc6a7b5a2fd6f0f9affd58bc638939a9f46cc03543",
+        "node_name": "ip-10-1-4-154.us-west-2.compute.internal",
+        "node_provider_id": "aws:///us-west-2a/i-0bdeb66dfa854f7b6"
+      },
+      "residue": {
+        "clean": true,
+        "resources": []
+      },
+      "follow_up_audit_exits": {
+        "run": 0,
+        "validate": 0,
+        "judge-verify": 0,
+        "residue-before": 0,
+        "cleanup": 0,
+        "residue-after": 0
+      },
+      "cleanup_scope": "All original follow-up audits exited 0; retained final residue output reports no residue.",
+      "recorded_created_resources": [
+        [
+          "Instance",
+          "i-0bdeb66dfa854f7b6"
+        ],
+        [
+          "KubeObject",
+          "construct-warm-1-36/-/namespace/brtest-869b067a"
+        ],
+        [
+          "KubeObject",
+          "construct-warm-1-36/brtest-869b067a/pod/brtest-869b067a-probe"
+        ],
+        [
+          "SecurityGroup",
+          "sg-0198105de84989a20"
+        ]
+      ],
+      "recorded_deleted_resources": [
+        [
+          "Instance",
+          "i-0bdeb66dfa854f7b6"
+        ],
+        [
+          "KubeObject",
+          "construct-warm-1-36/-/namespace/brtest-869b067a"
+        ],
+        [
+          "KubeObject",
+          "construct-warm-1-36/brtest-869b067a/pod/brtest-869b067a-probe"
+        ],
+        [
+          "SecurityGroup",
+          "sg-0198105de84989a20"
+        ]
+      ],
+      "declared_not_proven": [
+        "version of containerd-2.3 (2.3.8): observed, not asserted",
+        "version of runc (1.4.4): observed, not asserted"
+      ]
+    },
+    {
+      "lane": "1.37-conformance",
+      "status": "reviewed PASS",
+      "evidence": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.37-conformance/runs/pkg-20261214-1-37-conformance-r2/evidence.json",
+      "evidence_sha256": "31994d25222c63c5ea96a7965b34692741115185d68a99a470d8dded21a92a5b",
+      "ami": "ami-0930930b38801c9b0",
+      "host_observed_instances": [
+        {
+          "node_id": "n1",
+          "instance_id": "i-06fe24f7ec7b6be82"
+        }
+      ],
+      "created_instance_ids": [
+        "i-02399d0570436ffc4",
+        "i-03417b2efeb1ac32c",
+        "i-06fe24f7ec7b6be82"
+      ],
+      "binary_checks": [
+        {
+          "path": "/usr/bin/kubelet",
+          "node_id": "n1",
+          "sha256": "c544626a373dd9053be64193bce0b2497f04ef14f1cba274a299b4fcb230d2e2",
+          "check_id": "C035"
+        },
+        {
+          "path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+          "node_id": "n1",
+          "sha256": "2216b00771078bf1fba368746eb510c1d462369817fb67a9775b7b8460f6af31",
+          "check_id": "C036"
+        },
+        {
+          "path": "/usr/bin/aws_signing_helper",
+          "node_id": "n1",
+          "sha256": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+          "check_id": "C037"
+        },
+        {
+          "path": "/usr/bin/aws-iam-authenticator",
+          "node_id": "n1",
+          "sha256": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b",
+          "check_id": "C038"
+        }
+      ],
+      "proof": {
+        "counts": {
+          "passed": 423,
+          "failed": 0,
+          "pending": 0,
+          "skipped": 2783
+        },
+        "summary": "SUCCESS! -- 423 Passed | 0 Failed | 0 Pending | 2783 Skipped",
+        "nodes_provisioned": 3,
+        "ami_identity_verified_instances": [
+          "i-02399d0570436ffc4",
+          "i-03417b2efeb1ac32c",
+          "i-06fe24f7ec7b6be82"
+        ],
+        "ami_identity_review": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/package-review/runtime-conformance-instance-review.json",
+        "binary_hash_scope": "Four binary hashes measured on primary n1 only.",
+        "host_observed_node_ids": [
+          "n1"
+        ],
+        "suite_check_id": "C032",
+        "suite_log_argv": [
+          "kubectl-1.37",
+          "--request-timeout=60s",
+          "logs",
+          "brtest-b016046f-e2e",
+          "-n",
+          "brtest-b016046f",
+          "--tail=400"
+        ],
+        "runner_environment": {
+          "E2E_FOCUS": "\\[Conformance\\]",
+          "E2E_SKIP": "\\[Serial\\]|\\[Disruptive\\]|\\[Slow\\]|Garbage.collector",
+          "E2E_PARALLEL": "y",
+          "E2E_EXTRA_GINKGO_ARGS": "--flake-attempts=3",
+          "E2E_PROVIDER": "skeleton",
+          "E2E_USE_GO_RUNNER": "true",
+          "RESULTS_DIR": "/tmp/results"
+        },
+        "pod_exit_code": 0,
+        "pod_conditions": [
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-14T21:28:35Z",
+            "message": "pod sandbox is not ready",
+            "observedGeneration": 1,
+            "reason": "PodSandboxNotReady",
+            "status": "False",
+            "type": "PodReadyToStartContainers"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-14T21:06:46Z",
+            "observedGeneration": 1,
+            "reason": "PodCompleted",
+            "status": "True",
+            "type": "Initialized"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-14T21:28:34Z",
+            "observedGeneration": 1,
+            "reason": "PodCompleted",
+            "status": "False",
+            "type": "Ready"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-14T21:28:34Z",
+            "observedGeneration": 1,
+            "reason": "PodCompleted",
+            "status": "False",
+            "type": "ContainersReady"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-14T21:06:46Z",
+            "observedGeneration": 1,
+            "status": "True",
+            "type": "PodScheduled"
+          }
+        ],
+        "conformance_image": "registry.k8s.io/conformance:v1.37.1",
+        "selected_specs": 423,
+        "catalog_specs": 3206,
+        "executed_specs": 423,
+        "duration_seconds": 1300.805,
+        "flaked_count_reported": false,
+        "full_log": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/conformance-full-logs/1.37/stdout.log",
+        "full_log_sha256": "2e5aefc578bac7aa3db2cae7415cab96a1f31edd9d92371bf87a00750ea5d11a",
+        "pod_uid": "367ea9fa-1eb7-4d8c-8a3b-234f3f525848",
+        "junit_exported": false,
+        "scope": "Construct's filtered upstream conformance selection; JUnit files were not exported."
+      },
+      "residue": {
+        "clean": true,
+        "resources": [
+          "NodeObject ip-10-1-6-160.us-west-2.compute.internal"
+        ]
+      },
+      "follow_up_audit_exits": {
+        "run": 0,
+        "validate": 0,
+        "judge-verify": 0,
+        "residue-before": 0,
+        "cleanup": 0,
+        "residue-after": 0
+      },
+      "cleanup_scope": "All original follow-up audits exited 0; retained final residue output reports no residue.",
+      "recorded_created_resources": [
+        [
+          "Instance",
+          "i-02399d0570436ffc4"
+        ],
+        [
+          "Instance",
+          "i-03417b2efeb1ac32c"
+        ],
+        [
+          "Instance",
+          "i-06fe24f7ec7b6be82"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-37-conformance-r2/-/clusterrolebinding.rbac.authorization.k8s.io/brtest-b016046f-e2e"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-37-conformance-r2/-/namespace/brtest-b016046f"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-37-conformance-r2/brtest-b016046f/pod/brtest-b016046f-e2e"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-37-conformance-r2/brtest-b016046f/serviceaccount/brtest-b016046f-e2e"
+        ],
+        [
+          "SecurityGroup",
+          "sg-04f0d4a3f5e7b15c1"
+        ],
+        [
+          "Stack",
+          "play-pkg-20261214-1-37-conformance-r2"
+        ]
+      ],
+      "recorded_deleted_resources": [
+        [
+          "Instance",
+          "i-02399d0570436ffc4"
+        ],
+        [
+          "Instance",
+          "i-03417b2efeb1ac32c"
+        ],
+        [
+          "Instance",
+          "i-06fe24f7ec7b6be82"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-37-conformance-r2/-/clusterrolebinding.rbac.authorization.k8s.io/brtest-b016046f-e2e"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-37-conformance-r2/-/namespace/brtest-b016046f"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-37-conformance-r2/brtest-b016046f/pod/brtest-b016046f-e2e"
+        ],
+        [
+          "KubeObject",
+          "play-pkg-20261214-1-37-conformance-r2/brtest-b016046f/serviceaccount/brtest-b016046f-e2e"
+        ],
+        [
+          "SecurityGroup",
+          "sg-04f0d4a3f5e7b15c1"
+        ],
+        [
+          "Stack",
+          "play-pkg-20261214-1-37-conformance-r2"
+        ]
+      ],
+      "declared_not_proven": []
+    },
+    {
+      "lane": "1.37-smoke",
+      "status": "reviewed PASS",
+      "evidence": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/1.37-smoke/runs/pkg-20261214-1-37-smoke-r2/evidence.json",
+      "evidence_sha256": "fa1c48a491903821daca2548411f5e79a50c633488bbffb2670e3de0c6972fb3",
+      "ami": "ami-0930930b38801c9b0",
+      "host_observed_instances": [
+        {
+          "node_id": "n1",
+          "instance_id": "i-0233e936e846762b0"
+        }
+      ],
+      "created_instance_ids": [
+        "i-0233e936e846762b0"
+      ],
+      "binary_checks": [
+        {
+          "path": "/usr/bin/kubelet",
+          "node_id": "n1",
+          "sha256": "c544626a373dd9053be64193bce0b2497f04ef14f1cba274a299b4fcb230d2e2",
+          "check_id": "C019"
+        },
+        {
+          "path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+          "node_id": "n1",
+          "sha256": "2216b00771078bf1fba368746eb510c1d462369817fb67a9775b7b8460f6af31",
+          "check_id": "C020"
+        },
+        {
+          "path": "/usr/bin/aws_signing_helper",
+          "node_id": "n1",
+          "sha256": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+          "check_id": "C021"
+        },
+        {
+          "path": "/usr/bin/aws-iam-authenticator",
+          "node_id": "n1",
+          "sha256": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b",
+          "check_id": "C022"
+        }
+      ],
+      "proof": {
+        "private_ecr_image": "858688938258.dkr.ecr.us-west-2.amazonaws.com/brtest/probe:al2023-minimal-c64f3b683d01",
+        "image_id": "858688938258.dkr.ecr.us-west-2.amazonaws.com/brtest/probe@sha256:c64f3b683d01c1c874831adc6a7b5a2fd6f0f9affd58bc638939a9f46cc03543",
+        "node_name": "ip-10-1-15-232.us-west-2.compute.internal",
+        "node_provider_id": "aws:///us-west-2a/i-0233e936e846762b0"
+      },
+      "residue": {
+        "clean": true,
+        "resources": []
+      },
+      "follow_up_audit_exits": {
+        "run": 0,
+        "validate": 0,
+        "judge-verify": 0,
+        "residue-before": 0,
+        "cleanup": 0,
+        "residue-after": 0
+      },
+      "cleanup_scope": "All original follow-up audits exited 0; retained final residue output reports no residue.",
+      "recorded_created_resources": [
+        [
+          "Instance",
+          "i-0233e936e846762b0"
+        ],
+        [
+          "KubeObject",
+          "construct-warm-1-37/-/namespace/brtest-a897f03d"
+        ],
+        [
+          "KubeObject",
+          "construct-warm-1-37/brtest-a897f03d/pod/brtest-a897f03d-probe"
+        ],
+        [
+          "SecurityGroup",
+          "sg-031143f8f4ce9ca3e"
+        ]
+      ],
+      "recorded_deleted_resources": [
+        [
+          "Instance",
+          "i-0233e936e846762b0"
+        ],
+        [
+          "KubeObject",
+          "construct-warm-1-37/-/namespace/brtest-a897f03d"
+        ],
+        [
+          "KubeObject",
+          "construct-warm-1-37/brtest-a897f03d/pod/brtest-a897f03d-probe"
+        ],
+        [
+          "SecurityGroup",
+          "sg-031143f8f4ce9ca3e"
+        ]
+      ],
+      "declared_not_proven": [
+        "version of containerd-2.3 (2.3.8): observed, not asserted",
+        "version of runc (1.4.4): observed, not asserted"
+      ]
+    },
+    {
+      "lane": "signing",
+      "status": "reviewed PASS",
+      "evidence": "/home/fedora/Repositories/runs/package-updates-20261214/evidence/construct-preflight/attempt-2/lanes/signing/runs/pkg-20261214-signing-r2/evidence.json",
+      "evidence_sha256": "06775c18ae88db9077e232ef1ec1ae5cfe65b998305b3b0e2ad7da1090d1b7cf",
+      "ami": "ami-0930930b38801c9b0",
+      "host_observed_instances": [
+        {
+          "node_id": "n1",
+          "instance_id": "i-0f6d119820e79303d"
+        }
+      ],
+      "created_instance_ids": [
+        "i-0f6d119820e79303d"
+      ],
+      "binary_checks": [
+        {
+          "path": "/usr/bin/kubelet",
+          "node_id": "n1",
+          "sha256": "c544626a373dd9053be64193bce0b2497f04ef14f1cba274a299b4fcb230d2e2",
+          "check_id": "C009"
+        },
+        {
+          "path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+          "node_id": "n1",
+          "sha256": "2216b00771078bf1fba368746eb510c1d462369817fb67a9775b7b8460f6af31",
+          "check_id": "C010"
+        },
+        {
+          "path": "/usr/bin/aws_signing_helper",
+          "node_id": "n1",
+          "sha256": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+          "check_id": "C011"
+        },
+        {
+          "path": "/usr/bin/aws-iam-authenticator",
+          "node_id": "n1",
+          "sha256": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b",
+          "check_id": "C012"
+        }
+      ],
+      "proof": {
+        "signature_sha256": "2f9b65be3d9226abab1d2de501f81976f6558ae96f8f7ceedbce3e58b9bf8738",
+        "signature_check_id": "C008"
+      },
+      "residue": {
+        "clean": true,
+        "resources": []
+      },
+      "follow_up_audit_exits": {
+        "run": 0,
+        "validate": 0,
+        "judge-verify": 0,
+        "residue-before": 0,
+        "cleanup": 0,
+        "residue-after": 0
+      },
+      "cleanup_scope": "All original follow-up audits exited 0; retained final residue output reports no residue.",
+      "recorded_created_resources": [
+        [
+          "Instance",
+          "i-0f6d119820e79303d"
+        ]
+      ],
+      "recorded_deleted_resources": [
+        [
+          "Instance",
+          "i-0f6d119820e79303d"
+        ]
+      ],
+      "declared_not_proven": []
+    }
+  ]
+}
