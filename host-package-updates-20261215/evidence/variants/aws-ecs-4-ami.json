@@ -1,0 +1,28 @@
+{
+  "argv": [
+    "cargo",
+    "make",
+    "-e",
+    "BUILDSYS_VARIANT=aws-ecs-4",
+    "-e",
+    "BUILDSYS_ARCH=x86_64",
+    "-e",
+    "BUILDSYS_VERSION_BUILD=hostupdates20261215",
+    "-e",
+    "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+    "-e",
+    "PUBLISH_REGIONS=us-west-2",
+    "-e",
+    "NO_PROGRESS=true",
+    "-e",
+    "BUILDSYS_JOBS=4",
+    "-e",
+    "PUBLISH_AMI_NAME=bottlerocket-aws-ecs-4-hostupdates20261215-1c2e6eb3e817763cafe3388547d0c5cfe76c0f7a8181342e369af78bbfadade3",
+    "ami"
+  ],
+  "cwd": "/home/fedora/Repositories/runs/host-package-updates-20261215/variants/aws-ecs-4",
+  "started": "2026-12-15T02:37:49.053750+00:00",
+  "exit_code": 0,
+  "finished": "2026-12-15T02:38:05.733071+00:00",
+  "log_sha256": "9db67bc14c5642e1f8e62f11c50e40cba6d9f08a8b0ebecba9085acd6a78892f"
+}

@@ -1,0 +1,41 @@
+{
+  "run_id": "host-20261215-libtss2",
+  "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libtss2/runs/host-20261215-libtss2",
+  "run_exit": 0,
+  "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+  "verdict": "PASS",
+  "evidence_sha256": "418f931407846184c15303bf0c67e7e093d2962d0a2fbee207b28203d76ee910",
+  "audits": {},
+  "reasons": [
+    "version: libtss2 expected 4.2.3 observed 4.2.3"
+  ],
+  "target": {
+    "ami_id": "ami-0b5dcfbfa9dc43a73",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "sg-0a8e82e3710e2ebbf",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-0cc333ac595e9eec6",
+        "kind": "Instance"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "i-0cc333ac595e9eec6",
+        "kind": "Instance"
+      },
+      {
+        "id": "sg-0a8e82e3710e2ebbf",
+        "kind": "SecurityGroup"
+      }
+    ]
+  }
+}

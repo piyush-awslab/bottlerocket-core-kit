@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "aws",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json",
+    "ec2",
+    "describe-iam-instance-profile-associations",
+    "--filters",
+    "Name=instance-id,Values=i-0aca1220c34024cb0"
+  ],
+  "at": "2026-12-15T02:42:30.988178+00:00",
+  "exit_code": 0,
+  "stdout": "{\n    \"IamInstanceProfileAssociations\": [\n        {\n            \"AssociationId\": \"iip-assoc-0f2a3c229b4f9d34b\",\n            \"InstanceId\": \"i-0aca1220c34024cb0\",\n            \"IamInstanceProfile\": {\n                \"Arn\": \"arn:aws:iam::858688938258:instance-profile/construct-ecs-node\",\n                \"Id\": \"AIPA4P3OZMEJBQA7BG63S\"\n            },\n            \"State\": \"associated\"\n        }\n    ]\n}\n",
+  "stderr": ""
+}

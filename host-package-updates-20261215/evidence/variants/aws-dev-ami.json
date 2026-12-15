@@ -1,0 +1,28 @@
+{
+  "argv": [
+    "cargo",
+    "make",
+    "-e",
+    "BUILDSYS_VARIANT=aws-dev",
+    "-e",
+    "BUILDSYS_ARCH=x86_64",
+    "-e",
+    "BUILDSYS_VERSION_BUILD=hostupdates20261215",
+    "-e",
+    "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+    "-e",
+    "PUBLISH_REGIONS=us-west-2",
+    "-e",
+    "NO_PROGRESS=true",
+    "-e",
+    "BUILDSYS_JOBS=4",
+    "-e",
+    "PUBLISH_AMI_NAME=bottlerocket-aws-dev-hostupdates20261215-34b933598f6c0dff0bcbf4f15c8f102f96efdc25aabc27d346d01e53fd051771",
+    "ami"
+  ],
+  "cwd": "/home/fedora/Repositories/runs/host-package-updates-20261215/variants/aws-dev",
+  "started": "2026-12-15T02:37:49.331426+00:00",
+  "exit_code": 0,
+  "finished": "2026-12-15T02:38:05.973394+00:00",
+  "log_sha256": "feb359aa0fd97e39e66b1cb63c03067d78f3228de217f42717b94203aef6cde1"
+}

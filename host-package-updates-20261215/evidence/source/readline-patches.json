@@ -1,0 +1,6 @@
+{
+  "upstream_patches_applied": 6,
+  "patchlevel_file": "# Do not edit -- exists only for use by patch\n\n6\n",
+  "base_already_contains_all_six": true,
+  "source_sha256": "94b8d64803a5f579532a488cbf57e05d83650af0b02c9fac5836dbebcd9331dc"
+}

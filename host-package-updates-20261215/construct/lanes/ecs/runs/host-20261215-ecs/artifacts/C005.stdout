@@ -1,0 +1,5 @@
+{
+    "containerInstanceArns": [
+        "arn:aws:ecs:us-west-2:858688938258:container-instance/construct-ecs-warm/6adb92ad147246c0b1cdbfaedbb7048b"
+    ]
+}

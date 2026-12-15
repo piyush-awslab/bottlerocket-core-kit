@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "aws",
+    "service-quotas",
+    "get-service-quota",
+    "--service-code",
+    "ec2",
+    "--quota-code",
+    "L-1216C47A",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json"
+  ],
+  "exit_code": 0,
+  "checked_at": "2026-12-15T02:07:40.701225+00:00"
+}

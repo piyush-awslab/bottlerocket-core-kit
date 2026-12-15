@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "aws",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json",
+    "sts",
+    "get-caller-identity"
+  ],
+  "at": "2026-12-15T02:42:28.370540+00:00",
+  "exit_code": 0,
+  "stdout": "{\n    \"UserId\": \"AROA4P3OZMEJBBEZO2W3V:i-01cf65c46280839cc\",\n    \"Account\": \"858688938258\",\n    \"Arn\": \"arn:aws:sts::858688938258:assumed-role/piyush-br-admin/i-01cf65c46280839cc\"\n}\n",
+  "stderr": ""
+}

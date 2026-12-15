@@ -1,0 +1,28 @@
+{
+  "state": "complete",
+  "pid": 3681643,
+  "started_at": "2026-12-15T02:38:13Z",
+  "run_id": "host-20261215-kmod",
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kmod",
+    "run",
+    "kmod",
+    "--ami",
+    "ami-0393748551873fc42",
+    "--region",
+    "us-west-2",
+    "--run-id",
+    "host-20261215-kmod",
+    "--expect",
+    "kmod=34.4",
+    "--instance-profile",
+    "construct-ecs-node"
+  ],
+  "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kmod/runs/host-20261215-kmod",
+  "run_exit": 0,
+  "run_finished_at": "2026-12-15T02:46:35Z",
+  "verdict": "PASS",
+  "finished_at": "2026-12-15T02:47:28Z"
+}

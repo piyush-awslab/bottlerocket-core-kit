@@ -1,0 +1,7 @@
+State  Recv-Q Send-Q                   Local Address:Port Peer Address:Port
+UNCONN 0      0                           127.0.0.54:53        0.0.0.0:*
+UNCONN 0      0                        127.0.0.53%lo:53        0.0.0.0:*
+UNCONN 0      0                   172.31.41.110%eth0:68        0.0.0.0:*
+UNCONN 0      0                            127.0.0.1:323       0.0.0.0:*
+UNCONN 0      0      [fe80::4ff:eeff:fe9e:1bd1]%eth0:546          [::]:*
+UNCONN 0      0                                [::1]:323          [::]:*

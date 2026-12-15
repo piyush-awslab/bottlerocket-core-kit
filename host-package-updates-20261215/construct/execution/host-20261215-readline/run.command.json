@@ -1,0 +1,24 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/readline",
+    "run",
+    "readline",
+    "--ami",
+    "ami-0393748551873fc42",
+    "--region",
+    "us-west-2",
+    "--run-id",
+    "host-20261215-readline",
+    "--expect",
+    "readline=8.3",
+    "--instance-profile",
+    "construct-ecs-node"
+  ],
+  "started_at": "2026-12-15T02:38:13Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T02:48:00Z",
+  "stdout_sha256": "cb6ff7436c20cdb04493b05221b50922dd8c1d541026774fe83eee387ae4eba3",
+  "stderr_sha256": "c77acfd52c07d9ac907b3ba275390950420e7d8b66870427f33b7fde6875b27f"
+}

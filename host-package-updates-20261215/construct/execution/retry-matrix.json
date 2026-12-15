@@ -1,0 +1,39 @@
+{
+  "jobs": [
+    {
+      "name": "host-20261215-nvme-cli-v3",
+      "repo": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli-v3",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli-v3",
+        "run",
+        "nvme-cli",
+        "--ami",
+        "ami-0393748551873fc42",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "host-20261215-nvme-cli-v3",
+        "--expect",
+        "nvme-cli=3.3",
+        "--instance-profile",
+        "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5"
+      ],
+      "test": "nvme-cli",
+      "variant": "aws-k8s-1.37",
+      "packages": [
+        "nvme-cli"
+      ],
+      "expected_hash_checks": [
+        "nvme-cli-artifact-0",
+        "nvme-cli-artifact-1"
+      ],
+      "test_definition_sha256": "e2e45bab77046f307d5f6b3e840c43b4d1945efbab6c63af8a75a057b8fa41be",
+      "supersedes": "host-20261215-nvme-cli"
+    }
+  ],
+  "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+  "construct_binary_sha256": "dd551e196de075265c5962d48723e8357228fa72f90c712c1397719282f2670b",
+  "reason": "The legacy aliases warn on stderr, which apiclient exec merges into stdout. Use current syntax while retaining the JSON expectations, and exercise ghostdog's separate binary-output consumer."
+}

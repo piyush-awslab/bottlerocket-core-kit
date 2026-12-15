@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "aws",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json",
+    "ec2",
+    "delete-snapshot",
+    "--snapshot-id",
+    "snap-036b5f87ef4a383b7"
+  ],
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": ""
+}

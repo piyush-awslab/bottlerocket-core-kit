@@ -1,0 +1,44 @@
+{
+  "run_id": "host-20261215-kdump",
+  "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kdump/runs/host-20261215-kdump",
+  "run_exit": 0,
+  "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+  "verdict": "PASS",
+  "evidence_sha256": "d9cc12647cca1859828b1639f713ee309967c509b8a985ebb85de36393bf99b9",
+  "audits": {},
+  "reasons": [
+    "version: makedumpfile expected 1.8.0 observed 1.8.0"
+  ],
+  "target": {
+    "ami_id": "ami-0c1d6a95bdebee438",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [
+    "version of kexec-tools (2.0.32): observed, not asserted",
+    "version of libelf (0.197): observed, not asserted"
+  ],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "sg-0045d1a8ad0c50bf8",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-0ba23a8ba4b574787",
+        "kind": "Instance"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "i-0ba23a8ba4b574787",
+        "kind": "Instance"
+      },
+      {
+        "id": "sg-0045d1a8ad0c50bf8",
+        "kind": "SecurityGroup"
+      }
+    ]
+  }
+}

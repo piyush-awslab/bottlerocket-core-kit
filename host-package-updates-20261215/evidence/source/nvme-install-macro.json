@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "docker",
+    "run",
+    "--rm",
+    "--entrypoint",
+    "rpm",
+    "public.ecr.aws/bottlerocket/bottlerocket-sdk:v0.84.0",
+    "--load",
+    "/usr/lib/rpm/platform/x86_64-bottlerocket/macros",
+    "--eval",
+    "%cross_meson_install --tags runtime\n%_cross_target\n%__meson"
+  ],
+  "exit_code": 0,
+  "stdout": "\n  \n    DESTDIR=%{buildroot} /usr/bin/ninja install -v -j${RPM_BUILD_NCPUS} -C x86_64-bottlerocket-linux-gnu --tags runtime\nx86_64-bottlerocket-linux-gnu\n/usr/bin/meson\n",
+  "reason": "The standard cross install macro invokes Ninja, which does not accept Meson install tags. Invoke Meson install directly with the SDK target and DESTDIR to select runtime files."
+}

@@ -1,0 +1,46 @@
+{
+  "package": "libtss2",
+  "architecture": "aarch64",
+  "version": "4.2.3",
+  "requested": "4.2.3",
+  "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/libtss2/bottlerocket-libtss2-4.2.3-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+  "rpm_identity": [
+    "bottlerocket-libtss2",
+    "4.2.3",
+    "1.1797277255.a86c2dc9.br1",
+    "aarch64"
+  ],
+  "rpm_sha256": "20beba6849c776d1be8885aba08b2a14def0c9b3d1b616d7f7a8ceaf0e2b45bc",
+  "files": [
+    {
+      "host_path": "/usr/lib/libtss2-esys.so.0.0.1",
+      "sha256": "f06ccc3a8d0fa5a668964f34ab2e3f9d8719c71fb3778fb525927cf37cacb971",
+      "elf_machine": "AArch64"
+    },
+    {
+      "host_path": "/usr/lib/libtss2-mu.so.0.0.1",
+      "sha256": "bf1b44681c98efa47006eb06c352db3aff75c0de076b88cf92d0ba8c21337c34",
+      "elf_machine": "AArch64"
+    },
+    {
+      "host_path": "/usr/lib/libtss2-rc.so.0.0.0",
+      "sha256": "2f0b668df122b8de7748f7b959fc28a954fd1b3c0c61f6337227bf98494b29a4",
+      "elf_machine": "AArch64"
+    },
+    {
+      "host_path": "/usr/lib/libtss2-sys.so.1.0.1",
+      "sha256": "bc581aee91eb6200d28c9287e1d39d5df57e5f034b65cbe352c378bdb844fb0f",
+      "elf_machine": "AArch64"
+    },
+    {
+      "host_path": "/usr/lib/libtss2-tcti-device.so.0.0.0",
+      "sha256": "c0a5a6fe0ed629f97f3bf06ff3bdd1fa0b3abdd3eb5aab8ccac41b0b0bf2e122",
+      "elf_machine": "AArch64"
+    },
+    {
+      "host_path": "/usr/lib/libtss2-tctildr.so.0.0.0",
+      "sha256": "2198faa0b82fe6e405eb73a8549af6fd57780e95d426c217938b4f310ef64721",
+      "elf_machine": "AArch64"
+    }
+  ]
+}

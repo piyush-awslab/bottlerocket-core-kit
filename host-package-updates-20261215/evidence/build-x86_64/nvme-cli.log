@@ -1,0 +1,412 @@
+Found Twoliter v0.28.0 installed.
+Skipping installation.
+[2026-12-15T02:11:19Z INFO  twoliter::project::lock] Resolving project references to check against lock file
+[2026-12-15T02:11:19Z INFO  twoliter::project::lock::image] Resolving dependency image dependency 'bottlerocket-sdk-0.84.0@public.ecr.aws/bottlerocket/bottlerocket-sdk:v0.84.0'.
+[2026-12-15T02:11:20Z INFO  twoliter::project::lock] Extracting kit dependencies. dependencies=[]
+[2026-12-15T02:11:20Z INFO  twoliter::project::lock] Finished fetching kit dependencies.
+[cargo-make] INFO - cargo make 0.37.24
+[cargo-make] INFO - 
+[cargo-make] INFO - Build File: /home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/tools/Makefile.toml
+[cargo-make] INFO - Task: build-package
+[cargo-make] INFO - Profile: development
+[cargo-make] INFO - Running Task: check-cargo-version
+[cargo-make] INFO - Running Task: setup
+[cargo-make] INFO - Running Task: setup-build
+[cargo-make] INFO - Running Task: fetch-sdk
+[cargo-make] INFO - Running Task: fetch-sources
+[cargo-make] INFO - Running Task: fetch-vendored
+[cargo-make] INFO - Running Task: publish-setup
+02:11:27 [INFO] Found infra config at path: /home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/Infra.toml
+02:11:27 [INFO] No repo config in '/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/Infra.toml' - using local roles/keys
+[cargo-make] INFO - Running Task: cargo-metadata
+[cargo-make] INFO - Running Task: validate-kits
+[cargo-make] INFO - Running Task: build-package
+   Compiling nvme-cli v0.1.0 (/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/packages/nvme-cli)
+error: failed to run custom build command for `nvme-cli v0.1.0 (/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/packages/nvme-cli)`
+
+Caused by:
+  process didn't exit successfully: `/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/target/x86_64/debug/build/nvme-cli/e69e8ca5e44a676d/out/build_script_build` (exit status: 1)
+  --- stdout
+  cargo:rerun-if-env-changed=BUILDSYS_ARCH
+  cargo:rerun-if-env-changed=BUILDSYS_EXTERNAL_KITS_DIR
+  cargo:rerun-if-env-changed=BUILDSYS_OUTPUT_GENERATION_ID
+  cargo:rerun-if-env-changed=BUILDSYS_PACKAGES_DIR
+  cargo:rerun-if-env-changed=BUILDSYS_ROOT_DIR
+  cargo:rerun-if-env-changed=BUILDSYS_STATE_DIR
+  cargo:rerun-if-env-changed=TLPRIVATE_SDK_IMAGE
+  cargo:rerun-if-changed=Cargo.toml
+  cargo:rerun-if-changed=/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/external-kits/external-kit-metadata.json
+  Source not found in lookaside-cache. Fetching "nvme-cli-3.3.tar.gz" from upstream source
+  cargo:rerun-if-changed=nvme-cli.spec
+  Error response from daemon: No such image: buildsys-pkg-nvme-cli-x86_64-7c64e48fc54d:latest
+
+
+  d6561860e92069c85db0b3957873914b0049d3f951ff3fb22db03c2498c20619
+
+  #0 building with "default" instance using docker driver
+
+  #1 [rpmbuild 1/8] WORKDIR /home/builder
+  #1 CACHED
+
+  #2 [sdk 1/1] FROM public.ecr.aws/bottlerocket/bottlerocket-sdk:v0.84.0@sha256:710c087925abb0c79bb9688c9ccad7063eb4136fb7bde14599b422ee3077ed26
+  #2 resolve public.ecr.aws/bottlerocket/bottlerocket-sdk:v0.84.0@sha256:710c087925abb0c79bb9688c9ccad7063eb4136fb7bde14599b422ee3077ed26 0.1s done
+  #2 CACHED
+
+  #3 [cache 1/2] COPY --chown=1000:1000 --from=sdk /tmp /cache
+  #3 CACHED
+
+  #4 [internal] load build definition from build.Dockerfile
+  #4 transferring dockerfile: 32.47kB done
+  #4 DONE 0.0s
+
+  #5 [internal] load metadata for public.ecr.aws/bottlerocket/bottlerocket-sdk:v0.84.0
+  #5 DONE 0.1s
+
+  #6 [internal] load build context
+  #6 transferring context: 85B
+  #6 transferring context: 18.88MB 5.5s
+  #6 transferring context: 49.32MB 6.3s done
+  #6 DONE 6.4s
+
+  #7 [rpmbuild 2/8] COPY ./packages/nvme-cli/nvme-cli.spec .
+  #7 ...
+
+  #8 [cache 2/2] COPY --chown=1000:1000 Twoliter.toml /cache/.nvme-cli.x86_64.7c64e48fc54d
+  #8 CACHED
+
+  #7 [rpmbuild 2/8] COPY ./packages/nvme-cli/nvme-cli.spec .
+  #7 DONE 0.2s
+
+  #9 [rpmbuild 3/8] RUN    cp "/usr/lib/rpm/platform/x86_64-bottlerocket/macros" .rpmmacros    && echo '%clamp_mtime_to_source_date_epoch 1' >> .rpmmacros    && cat nvme-cli.spec >> rpmbuild/SPECS/nvme-cli.spec    && find . -maxdepth 1 -not -path '*/\.*' -type f -exec mv {} rpmbuild/SOURCES/ \;    && echo 10158604377368068953245653541258104420
+  #9 0.156 10158604377368068953245653541258104420
+  #9 DONE 0.2s
+
+  #10 [rpmbuild 4/8] RUN --mount=target=/host     if [ -d "/host/advisories/" ]; then         /host/build/tools/advisory-checker             --packages-dir /host/packages/             --advisories-dir /host/advisories/;     else         echo "Advisories directory not found, skipping check.";     fi
+  #10 3.436 All advisories validated. No errors were found.
+  #10 3.436 Advisory validation passed for /host/advisories/
+  #10 DONE 3.6s
+
+  #11 [rpmbuild 5/8] RUN --mount=target=/host     cp /host/build/tools/builder-group.spec rpmbuild/SPECS/builder-group.spec     && rpmbuild -bb --clean          --undefine _auto_set_build_flags          --define "_target_cpu x86_64"          rpmbuild/SPECS/builder-group.spec
+  #11 0.173 Executing(%mkbuilddir): /bin/sh -e /var/tmp/rpm-tmp.Wvd3Ga
+  #11 0.178 Executing(%prep): /bin/sh -e /var/tmp/rpm-tmp.lPxB09
+  #11 0.180 + umask 022
+  #11 0.180 + cd /home/builder/rpmbuild/BUILD/bottlerocket-builder-group-1.0-build
+  #11 0.180 + '[' /home/builder/rpmbuild/BUILD/sources '!=' /home/builder/rpmbuild/BUILD/bottlerocket-builder-group-1.0-build/sources ']'
+  #11 0.180 + ln -srnf /home/builder/rpmbuild/BUILD/sources /home/builder/rpmbuild/BUILD/bottlerocket-builder-group-1.0-build/sources
+  #11 0.181 + RPM_EC=0
+  #11 0.181 ++ jobs -p
+  #11 0.181 + exit 0
+  #11 0.182 Executing(%build): /bin/sh -e /var/tmp/rpm-tmp.44z8tp
+  #11 0.184 + umask 022
+  #11 0.184 + cd /home/builder/rpmbuild/BUILD/bottlerocket-builder-group-1.0-build
+  #11 0.184 + RPM_EC=0
+  #11 0.184 ++ jobs -p
+  #11 0.184 + exit 0
+  #11 0.187 Executing(%install): /bin/sh -e /var/tmp/rpm-tmp.NlDVag
+  #11 0.189 + umask 022
+  #11 0.189 + cd /home/builder/rpmbuild/BUILD/bottlerocket-builder-group-1.0-build
+  #11 0.189 + '[' /home/builder/rpmbuild/BUILD/bottlerocket-builder-group-1.0-build/BUILDROOT '!=' / ']'
+  #11 0.189 + rm -rf /home/builder/rpmbuild/BUILD/bottlerocket-builder-group-1.0-build/BUILDROOT
+  #11 0.190 ++ dirname /home/builder/rpmbuild/BUILD/bottlerocket-builder-group-1.0-build/BUILDROOT
+  #11 0.191 + mkdir -p /home/builder/rpmbuild/BUILD/bottlerocket-builder-group-1.0-build
+  #11 0.192 + mkdir /home/builder/rpmbuild/BUILD/bottlerocket-builder-group-1.0-build/BUILDROOT
+  #11 0.193 + /usr/lib/rpm/check-buildroot
+  #11 0.198 + /usr/lib/rpm/bottlerocket/check-fips --target=x86_64-bottlerocket-linux-gnu --bindir=/x86_64-bottlerocket-linux-gnu/sys-root/usr/bin --fips-bindir=/x86_64-bottlerocket-linux-gnu/sys-root/usr/fips/bin --libexecdir=/x86_64-bottlerocket-linux-gnu/sys-root/usr/libexec --fips-libexecdir=/x86_64-bottlerocket-linux-gnu/sys-root/usr/fips/libexec
+  #11 0.200 no binaries found, skipping FIPS check
+  #11 0.200 + /usr/lib/rpm/brp-compress
+  #11 0.202 + /usr/lib/rpm/brp-strip /usr/bin/x86_64-bottlerocket-linux-gnu-strip
+  #11 0.207 + /usr/lib/rpm/brp-strip-comment-note /usr/bin/x86_64-bottlerocket-linux-gnu-strip /usr/bin/x86_64-bottlerocket-linux-gnu-objdump
+  #11 0.211 + /usr/lib/rpm/redhat/brp-strip-lto /usr/bin/x86_64-bottlerocket-linux-gnu-strip
+  #11 0.215 + /usr/lib/rpm/check-rpaths
+  #11 0.217 + /bin/true
+  #11 0.218 + /usr/lib/rpm/brp-remove-la-files
+  #11 0.226 + /usr/lib/rpm/redhat/brp-python-rpm-in-distinfo
+  #11 0.228 + env /usr/lib/rpm/redhat/brp-python-bytecompile '' 1 0 -j128
+  #11 0.232 + /usr/lib/rpm/redhat/brp-python-hardlink
+  #11 0.234 + /usr/bin/add-determinism --brp -j128 /home/builder/rpmbuild/BUILD/bottlerocket-builder-group-1.0-build/BUILDROOT
+  #11 0.263 Scanned 1 directories and 0 files,
+  #11 0.263                processed 0 inodes,
+  #11 0.263                0 modified (0 replaced + 0 rewritten),
+  #11 0.263                0 unsupported format, 0 errors
+  #11 0.264 Processing files: bottlerocket-builder-group-1.0-1.x86_64
+  #11 0.264 Checking for unpackaged file(s): /usr/lib/rpm/check-files /home/builder/rpmbuild/BUILD/bottlerocket-builder-group-1.0-build/BUILDROOT
+  #11 0.278 Wrote: /home/builder/rpmbuild/RPMS/x86_64/bottlerocket-builder-group-1.0-1.x86_64.rpm
+  #11 0.284 Executing(rmbuild): /bin/sh -e /var/tmp/rpm-tmp.6RPzdW
+  #11 0.286 + umask 022
+  #11 0.286 + cd /home/builder/rpmbuild/BUILD/bottlerocket-builder-group-1.0-build
+  #11 0.286 + test -d /home/builder/rpmbuild/BUILD/bottlerocket-builder-group-1.0-build
+  #11 0.286 + /usr/bin/chmod -Rf a+rX,u+w,g-w,o-w /home/builder/rpmbuild/BUILD/bottlerocket-builder-group-1.0-build
+  #11 0.287 + rm -rf /home/builder/rpmbuild/BUILD/bottlerocket-builder-group-1.0-build
+  #11 0.288 + RPM_EC=0
+  #11 0.289 ++ jobs -p
+  #11 0.289 + exit 0
+  #11 DONE 0.3s
+
+  #12 [rpmbuild 6/8] RUN --mount=target=/host     /host/build/tools/pipesys link --fd-socket "${BYPASS_SOCKET}" --target /bypass &&     find /bypass/build/rpms/ -mindepth 1 -maxdepth 1 -name '*.rpm' -size +0c -print -exec       ln -snft ./rpmbuild/RPMS {} \+ &&     for pkg in ${PACKAGE_DEPENDENCIES} ; do       [ -d "/bypass/build/rpms/${pkg}" ] || continue ;       find /bypass/build/rpms/${pkg}/ -mindepth 1 -maxdepth 1 -name '*.rpm' -size +0c -print -exec         ln -snft ./rpmbuild/RPMS {} \+ ;     done &&     createrepo_c       -o ./rpmbuild/RPMS       -x '*-debuginfo-*.rpm'       -x '*-debugsource-*.rpm'       --no-database       ./rpmbuild/RPMS &&     cp .rpmmacros /root/.rpmmacros &&     declare -a KIT_REPOS &&     for kit in ${KIT_DEPENDENCIES} ; do       KIT_REPOS+=("--repofrompath=${kit},/bypass/build/kits/${kit}/${ARCH}" --enablerepo "${kit}") ;     done &&     echo "${KIT_REPOS[@]}" &&     declare -a EXTERNAL_KIT_REPOS &&     for kit in ${EXTERNAL_KIT_DEPENDENCIES} ; do       REPO_NAME="$(tr -s '/' '-' <<< "${kit}")" &&       REPO_PATH="/bypass/build/external-kits/${kit}/${ARCH}" &&       EXTERNAL_KIT_REPOS+=("--repofrompath=${REPO_NAME},${REPO_PATH}" --enablerepo "${REPO_NAME}");     done &&     echo "${EXTERNAL_KIT_REPOS[@]}" &&     dnf -y       --disablerepo '*'       --repofrompath repo,./rpmbuild/RPMS       --enablerepo 'repo'       "${KIT_REPOS[@]}"       "${EXTERNAL_KIT_REPOS[@]}"       --nogpgcheck       --forcearch "${ARCH}"       builddep rpmbuild/SPECS/${PACKAGE}.spec &&     find "/bypass/packages/${PACKAGE}"       -maxdepth 1       -not -path '*/\.*'       -type f       -exec cp {} ./rpmbuild/SOURCES/ \; &&     rm /bypass
+  #12 0.209 /bypass/build/rpms/glibc/bottlerocket-glibc-2.44-1.1797277255.a86c2dc9.br1.x86_64.rpm
+  #12 0.209 /bypass/build/rpms/glibc/bottlerocket-glibc-devel-2.44-1.1797277255.a86c2dc9.br1.x86_64.rpm
+  #12 0.209 /bypass/build/rpms/glibc/bottlerocket-glibc-sbom-2.44-1.1797277255.a86c2dc9.br1.x86_64.rpm
+  #12 0.212 /bypass/build/rpms/libjson-c/bottlerocket-libjson-c-0.19-20260627.1797277255.a86c2dc9.br1.x86_64.rpm
+  #12 0.212 /bypass/build/rpms/libjson-c/bottlerocket-libjson-c-devel-0.19-20260627.1797277255.a86c2dc9.br1.x86_64.rpm
+  #12 0.212 /bypass/build/rpms/libjson-c/bottlerocket-libjson-c-sbom-0.19-20260627.1797277255.a86c2dc9.br1.x86_64.rpm
+  #12 0.261 Directory walk started
+  #12 0.261 Directory walk done - 7 packages
+  #12 0.261 Temporary output repo path: ./rpmbuild/RPMS/.repodata/
+  #12 0.261 Pool started (with 5 workers)
+  #12 0.261 Pool finished
+  #12 0.263 
+  #12 0.263 
+  #12 0.299 Updating and loading repositories:
+  #12 0.304  repo                                   100% |   1.6 MiB/s |   3.2 KiB |  00m00s
+  #12 0.353 Repositories loaded.
+  #12 0.362 Package "meson-1.8.5-3.fc43.noarch" is already installed.
+  #12 0.362 
+  #12 0.362 Total size of inbound packages is 8 MiB. Need to download 8 MiB.
+  #12 0.362 After this operation, 28 MiB extra will be used (install 28 MiB, remove 0 B).
+  #12 0.362 Package                       Arch   Version                               Repository      Size
+  #12 0.362 Installing:
+  #12 0.362  bottlerocket-glibc-devel     x86_64 1:2.44-1.1797277255.a86c2dc9.br1      repo        21.2 MiB
+  #12 0.362  bottlerocket-libjson-c-devel x86_64 0.19-20260627.1797277255.a86c2dc9.br1 repo        98.0 KiB
+  #12 0.362 Installing dependencies:
+  #12 0.362  bottlerocket-glibc           x86_64 1:2.44-1.1797277255.a86c2dc9.br1      repo         6.5 MiB
+  #12 0.362  bottlerocket-libjson-c       x86_64 0.19-20260627.1797277255.a86c2dc9.br1 repo        86.2 KiB
+  #12 0.362 
+  #12 0.362 Transaction Summary:
+  #12 0.362  Installing:         4 packages
+  #12 0.362 
+  #12 0.384 [1/4] bottlerocket-glibc-devel-1:2.44-1 100% | 277.4 MiB/s |   5.5 MiB |  00m00s
+  #12 0.389 [2/4] bottlerocket-libjson-c-devel-0:0. 100% |   1.7 MiB/s |  35.9 KiB |  00m00s
+  #12 0.399 [3/4] bottlerocket-glibc-1:2.44-1.17972 100% |  91.2 MiB/s |   2.8 MiB |  00m00s
+  #12 0.404 [4/4] bottlerocket-libjson-c-0:0.19-202 100% |  11.1 MiB/s |  45.4 KiB |  00m00s
+  #12 0.404 --------------------------------------------------------------------------------
+  #12 0.404 [4/4] Total                             100% | 206.2 MiB/s |   8.5 MiB |  00m00s
+  #12 0.404 Running transaction
+  #12 0.606 [1/6] Verify package files              100% | 114.0   B/s |   4.0   B |  00m00s
+  #12 0.932 [2/6] Prepare transaction               100% |   9.0   B/s |   4.0   B |  00m00s
+  #12 0.963 [3/6] Installing bottlerocket-libjson-c 100% |   9.5 MiB/s |  87.2 KiB |  00m00s
+  #12 1.033 [4/6] Installing bottlerocket-glibc-1:2 100% | 225.4 MiB/s |   6.5 MiB |  00m00s
+  #12 1.082 [5/6] Installing bottlerocket-glibc-dev 100% | 195.3 MiB/s |  21.3 MiB |  00m00s
+  #12 1.270 [6/6] Installing bottlerocket-libjson-c 100% | 535.5 KiB/s | 101.2 KiB |  00m00s
+  #12 1.270 Warning: skipped OpenPGP checks for 4 packages from repository: repo
+  #12 1.270 Complete!
+  #12 DONE 1.4s
+
+  #13 [rpmbuild 7/8] RUN --mount=source=.cargo/twoliter_cargo_config.toml,target=/home/builder/rpmbuild/.cargo/config.toml     --mount=source=.cargo/vendor,target=/home/builder/rpmbuild/.cargo/vendor     --mount=type=cache,target=/home/builder/.cache,from=cache,source=/cache     --mount=source=sources,target=/home/builder/rpmbuild/BUILD/sources     --mount=target=/host     --mount=type=secret,id=module-signing-key.pem,target=/run/secrets/module-signing-key.pem,mode=0444     if [[ -z "${BUILD_ID_TIMESTAMP:-}" ]] ||        ! [[ "${BUILD_ID_TIMESTAMP}" =~ ^[0-9]+$ ]]; then         echo "BUILD_ID_TIMESTAMP must be a Unix seconds value for reproducible RPMs, got '${BUILD_ID_TIMESTAMP:-}'" >&2;         exit 1;     fi &&     key=/run/secrets/module-signing-key.pem &&     signing=() &&     if [[ -f "${key}" ]]; then         signing=(--define "cross_sign_kernel_modules 1" --define "_cross_module_signing_key ${key}");     fi &&     /host/build/tools/unplug       rpmbuild -bb --clean         --undefine _auto_set_build_flags         --define "_target_cpu ${ARCH}"         --define "_buildtime ${BUILD_ID_TIMESTAMP}"         --define "dist .${BUILD_ID_TIMESTAMP}.${BUILD_ID//-dirty/}.br1"         "${signing[@]}"         rpmbuild/SPECS/${PACKAGE}.spec
+  #13 0.244 Executing(%mkbuilddir): /bin/sh -e /var/tmp/rpm-tmp.F1sC8E
+  #13 0.253 Executing(%prep): /bin/sh -e /var/tmp/rpm-tmp.RGFkxF
+  #13 0.254 + umask 022
+  #13 0.254 + cd /home/builder/rpmbuild/BUILD/bottlerocket-nvme-cli-3.3-build
+  #13 0.255 + '[' /home/builder/rpmbuild/BUILD/sources '!=' /home/builder/rpmbuild/BUILD/bottlerocket-nvme-cli-3.3-build/sources ']'
+  #13 0.255 + ln -srnf /home/builder/rpmbuild/BUILD/sources /home/builder/rpmbuild/BUILD/bottlerocket-nvme-cli-3.3-build/sources
+  #13 0.256 + cd /home/builder/rpmbuild/BUILD/bottlerocket-nvme-cli-3.3-build
+  #13 0.256 + rm -rf nvme-cli-3.3
+  #13 0.257 + /usr/lib/rpm/rpmuncompress -x /home/builder/rpmbuild/SOURCES/nvme-cli-3.3.tar.gz
+  #13 0.512 + STATUS=0
+  #13 0.512 + '[' 0 -ne 0 ']'
+  #13 0.512 + cd nvme-cli-3.3
+  #13 0.512 + /usr/bin/chmod -Rf a+rX,u+w,g-w,o-w .
+  #13 0.537 + RPM_EC=0
+  #13 0.537 ++ jobs -p
+  #13 0.538 + exit 0
+  #13 0.540 Executing(%build): /bin/sh -e /var/tmp/rpm-tmp.8EssiA
+  #13 0.542 + umask 022
+  #13 0.542 + cd /home/builder/rpmbuild/BUILD/bottlerocket-nvme-cli-3.3-build
+  #13 0.542 + cd nvme-cli-3.3
+  #13 0.542 + CONFIGURE_OPTS=(-Ddocs=false -Djson-c=enabled -Dpython=disabled -Dopenssl=disabled -Dkeyutils=disabled -Dlibkmod=disabled -Dlibarchive=disabled -Dnvme-discoverd=disabled -Dplugin-modules=disabled -Dtests=false -Dexamples=false)
+  #13 0.542 + cat
+  #13 0.543 + CFLAGS='-O2 -g1 -pipe -Wall -Werror=trampolines -Wbidi-chars=any -Werror=format-security -Werror=strict-aliasing -Wp,-U_FORTIFY_SOURCE -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-clash-protection -fno-semantic-interposition -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -ftrivial-auto-var-init=zero -flto=auto -ffat-lto-objects -march=x86-64-v2 -mtune=generic -fcf-protection=full'
+  #13 0.543 + export CFLAGS
+  #13 0.543 + CXXFLAGS='-O2 -g1 -pipe -Wall -Werror=trampolines -Wbidi-chars=any -Werror=format-security -Werror=strict-aliasing -Wp,-U_FORTIFY_SOURCE -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-clash-protection -fno-semantic-interposition -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -ftrivial-auto-var-init=zero -flto=auto -ffat-lto-objects -march=x86-64-v2 -mtune=generic -fcf-protection=full'
+  #13 0.543 + export CXXFLAGS
+  #13 0.543 + LDFLAGS='-Wl,-z,relro -Wl,-z,now -Wl,-z,noexecstack -Wl,--as-needed -Wl,-Bsymbolic-functions -Wl,-z,pack-relative-relocs -Wl,-z,ibt -Wl,-z,shstk -Wl,-z,cet-report=error'
+  #13 0.543 + export LDFLAGS
+  #13 0.543 + PKG_CONFIG_PATH=/x86_64-bottlerocket-linux-gnu/sys-root/usr/lib/pkgconfig
+  #13 0.543 + export PKG_CONFIG_PATH
+  #13 0.543 + PKG_CONFIG_ALLOW_CROSS=1
+  #13 0.543 + export PKG_CONFIG_ALLOW_CROSS
+  #13 0.543 + /usr/bin/meson --buildtype=plain --default-library=shared --cross-file=./cross-compilation.conf --prefix=/x86_64-bottlerocket-linux-gnu/sys-root/usr --libdir=/x86_64-bottlerocket-linux-gnu/sys-root/usr/lib --libexecdir=/x86_64-bottlerocket-linux-gnu/sys-root/usr/libexec --bindir=/x86_64-bottlerocket-linux-gnu/sys-root/usr/bin --sbindir=/x86_64-bottlerocket-linux-gnu/sys-root/usr/sbin --includedir=/x86_64-bottlerocket-linux-gnu/sys-root/usr/include --datadir=/x86_64-bottlerocket-linux-gnu/sys-root/usr/share --mandir=/x86_64-bottlerocket-linux-gnu/sys-root/usr/share/man --infodir=/x86_64-bottlerocket-linux-gnu/sys-root/usr/share/info --localedir=/x86_64-bottlerocket-linux-gnu/sys-root/usr/share/locale --sysconfdir=/etc --localstatedir=/var --sharedstatedir=/var/lib --wrap-mode=nodownload --auto-features=enabled . x86_64-bottlerocket-linux-gnu -Ddocs=false -Djson-c=enabled -Dpython=disabled -Dopenssl=disabled -Dkeyutils=disabled -Dlibkmod=disabled -Dlibarchive=disabled -Dnvme-discoverd=disabled -Dplugin-modules=disabled -Dtests=false -Dexamples=false
+  #13 1.545 DEPRECATION: "pkgconfig" entry is deprecated and should be replaced by "pkg-config"
+  #13 1.545 The Meson build system
+  #13 1.545 Version: 1.8.5
+  #13 1.545 Source dir: /home/builder/rpmbuild/BUILD/bottlerocket-nvme-cli-3.3-build/nvme-cli-3.3
+  #13 1.545 Build dir: /home/builder/rpmbuild/BUILD/bottlerocket-nvme-cli-3.3-build/nvme-cli-3.3/x86_64-bottlerocket-linux-gnu
+  #13 1.545 Build type: cross build
+  #13 1.545 Project name: nvme-cli
+  #13 1.545 Project version: 3.3
+  #13 1.545 C compiler for the host machine: x86_64-bottlerocket-linux-gnu-gcc (gcc 13.4.0 "x86_64-bottlerocket-linux-gnu-gcc (Buildroot 2025.05.1) 13.4.0")
+  #13 1.545 C linker for the host machine: x86_64-bottlerocket-linux-gnu-gcc ld.bfd 2.44
+  #13 1.545 C compiler for the build machine: ccache cc (gcc 15.3.1 "cc (GCC) 15.3.1 20260722 (Red Hat 15.3.1-1)")
+  #13 1.545 C linker for the build machine: cc ld.bfd 2.45.1-5
+  #13 1.545 Build machine cpu family: x86_64
+  #13 1.545 Build machine cpu: x86_64
+  #13 1.545 Host machine cpu family: x86
+  #13 1.545 Host machine cpu: x86_64
+  #13 1.545 Target machine cpu family: x86
+  #13 1.545 Target machine cpu: x86_64
+  #13 1.545 C++ compiler for the host machine: x86_64-bottlerocket-linux-gnu-g++ (gcc 13.4.0 "x86_64-bottlerocket-linux-gnu-g++ (Buildroot 2025.05.1) 13.4.0")
+  #13 1.545 C++ linker for the host machine: x86_64-bottlerocket-linux-gnu-g++ ld.bfd 2.44
+  #13 1.545 Program git found: YES (/usr/sbin/git)
+  #13 1.545 Configuring git-version.h using configuration
+  #13 1.545 Library bcrypt found: NO
+  #13 1.545 Found pkg-config: YES (/usr/bin/pkg-config) 2.3.0
+  #13 1.545 Run-time dependency json-c found: YES 0.19
+  #13 1.545 Checking if "__builtin_type_compatible_p" compiles: YES 
+  #13 1.545 Checking if "typeof" compiles: YES 
+  #13 1.545 Checking if "byteswap.h" compiles: YES 
+  #13 1.545 Checking if "bswap64" links: YES 
+  #13 1.545 Checking if "isblank" links: YES 
+  #13 1.545 Checking if "sys/random.h" compiles: YES 
+  #13 1.545 Checking if "linux/sed-opal.h" compiles: YES 
+  #13 1.545 Checking if "key_type" compiles: NO 
+  #13 1.545 Checking if "tm_gmtoff" compiles: YES 
+  #13 1.545 Checking if "strsep" compiles: YES 
+  #13 1.545 Compiler for C supports function attribute fallthrough: YES 
+  #13 1.545 
+  #13 1.545 meson.build:537:31: ERROR: Feature kmip cannot be enabled: kmip requires nvme-keysd
+  #13 1.545 
+  #13 1.545 A full log can be found at /home/builder/rpmbuild/BUILD/bottlerocket-nvme-cli-3.3-build/nvme-cli-3.3/x86_64-bottlerocket-linux-gnu/meson-logs/meson-log.txt
+  #13 1.545 WARNING: Running the setup command as `meson [options]` instead of `meson setup [options]` is ambiguous and deprecated.
+  #13 1.600 error: Bad exit status from /var/tmp/rpm-tmp.8EssiA (%build)
+  #13 1.600     Bad exit status from /var/tmp/rpm-tmp.8EssiA (%build)
+  #13 1.600 
+  #13 1.600 RPM build errors:
+  #13 ERROR: process "/bin/sh -c if [[ -z \"${BUILD_ID_TIMESTAMP:-}\" ]] ||        ! [[ \"${BUILD_ID_TIMESTAMP}\" =~ ^[0-9]+$ ]]; then         echo \"BUILD_ID_TIMESTAMP must be a Unix seconds value for reproducible RPMs, got '${BUILD_ID_TIMESTAMP:-}'\" >&2;         exit 1;     fi &&     key=/run/secrets/module-signing-key.pem &&     signing=() &&     if [[ -f \"${key}\" ]]; then         signing=(--define \"cross_sign_kernel_modules 1\" --define \"_cross_module_signing_key ${key}\");     fi &&     /host/build/tools/unplug       rpmbuild -bb --clean         --undefine _auto_set_build_flags         --define \"_target_cpu ${ARCH}\"         --define \"_buildtime ${BUILD_ID_TIMESTAMP}\"         --define \"dist .${BUILD_ID_TIMESTAMP}.${BUILD_ID//-dirty/}.br1\"         \"${signing[@]}\"         rpmbuild/SPECS/${PACKAGE}.spec" did not complete successfully: exit code: 1
+  ------
+   > [rpmbuild 7/8] RUN --mount=source=.cargo/twoliter_cargo_config.toml,target=/home/builder/rpmbuild/.cargo/config.toml     --mount=source=.cargo/vendor,target=/home/builder/rpmbuild/.cargo/vendor     --mount=type=cache,target=/home/builder/.cache,from=cache,source=/cache     --mount=source=sources,target=/home/builder/rpmbuild/BUILD/sources     --mount=target=/host     --mount=type=secret,id=module-signing-key.pem,target=/run/secrets/module-signing-key.pem,mode=0444     if [[ -z "${BUILD_ID_TIMESTAMP:-}" ]] ||        ! [[ "${BUILD_ID_TIMESTAMP}" =~ ^[0-9]+$ ]]; then         echo "BUILD_ID_TIMESTAMP must be a Unix seconds value for reproducible RPMs, got '${BUILD_ID_TIMESTAMP:-}'" >&2;         exit 1;     fi &&     key=/run/secrets/module-signing-key.pem &&     signing=() &&     if [[ -f "${key}" ]]; then         signing=(--define "cross_sign_kernel_modules 1" --define "_cross_module_signing_key ${key}");     fi &&     /host/build/tools/unplug       rpmbuild -bb --clean         --undefine _auto_set_build_flags         --define "_target_cpu ${ARCH}"         --define "_buildtime ${BUILD_ID_TIMESTAMP}"         --define "dist .${BUILD_ID_TIMESTAMP}.${BUILD_ID//-dirty/}.br1"         "${signing[@]}"         rpmbuild/SPECS/${PACKAGE}.spec:
+  1.545 Compiler for C supports function attribute fallthrough: YES 
+  1.545 
+  1.545 meson.build:537:31: ERROR: Feature kmip cannot be enabled: kmip requires nvme-keysd
+  1.545 
+  1.545 A full log can be found at /home/builder/rpmbuild/BUILD/bottlerocket-nvme-cli-3.3-build/nvme-cli-3.3/x86_64-bottlerocket-linux-gnu/meson-logs/meson-log.txt
+  1.545 WARNING: Running the setup command as `meson [options]` instead of `meson setup [options]` is ambiguous and deprecated.
+  1.600 error: Bad exit status from /var/tmp/rpm-tmp.8EssiA (%build)
+  1.600     Bad exit status from /var/tmp/rpm-tmp.8EssiA (%build)
+  1.600 
+  1.600 RPM build errors:
+  ------
+  build.Dockerfile:140
+  --------------------
+   139 |         # incapatibility between the host cargo and the cargo in the sdk
+   140 | >>> RUN --mount=source=.cargo/twoliter_cargo_config.toml,target=/home/builder/rpmbuild/.cargo/config.toml \
+   141 | >>>     --mount=source=.cargo/vendor,target=/home/builder/rpmbuild/.cargo/vendor \
+   142 | >>>     --mount=type=cache,target=/home/builder/.cache,from=cache,source=/cache \
+   143 | >>>     --mount=source=sources,target=/home/builder/rpmbuild/BUILD/sources \
+   144 | >>>     --mount=target=/host \
+   145 | >>>     # Mode 0444: rpmbuild runs as builder.
+   146 | >>>     --mount=type=secret,id=module-signing-key.pem,target=/run/secrets/module-signing-key.pem,mode=0444 \
+   147 | >>>     # Require a numeric BUILD_ID_TIMESTAMP; an empty value silently disables
+   148 | >>>     # rpm's mtime clamp and buildtime override.
+   149 | >>>     if [[ -z "${BUILD_ID_TIMESTAMP:-}" ]] || \
+   150 | >>>        ! [[ "${BUILD_ID_TIMESTAMP}" =~ ^[0-9]+$ ]]; then \
+   151 | >>>         echo "BUILD_ID_TIMESTAMP must be a Unix seconds value for reproducible RPMs, got '${BUILD_ID_TIMESTAMP:-}'" >&2; \
+   152 | >>>         exit 1; \
+   153 | >>>     fi && \
+   154 | >>>     # Packages that have the module-signing key turn on module signing and get a
+   155 | >>>     # macro naming the key.
+   156 | >>>     key=/run/secrets/module-signing-key.pem && \
+   157 | >>>     signing=() && \
+   158 | >>>     if [[ -f "${key}" ]]; then \
+   159 | >>>         signing=(--define "cross_sign_kernel_modules 1" --define "_cross_module_signing_key ${key}"); \
+   160 | >>>     fi && \
+   161 | >>>     # The dist tag is set as the `Release` field in Bottlerocket RPMs. Define it to be
+   162 | >>>     # in the form <timestamp of latest commit>.<latest commit short sha>.br1
+   163 | >>>     # Remove '-dirty' from the commit sha: '-' is an illegal character for the Release field
+   164 | >>>     # and '-dirty' may not be accurate to the state of the actual package being built.
+   165 | >>>     /host/build/tools/unplug \
+   166 | >>>       rpmbuild -bb --clean \
+   167 | >>>         --undefine _auto_set_build_flags \
+   168 | >>>         --define "_target_cpu ${ARCH}" \
+   169 | >>>         --define "_buildtime ${BUILD_ID_TIMESTAMP}" \
+   170 | >>>         --define "dist .${BUILD_ID_TIMESTAMP}.${BUILD_ID//-dirty/}.br1" \
+   171 | >>>         "${signing[@]}" \
+   172 | >>>         rpmbuild/SPECS/${PACKAGE}.spec
+   173 |     
+  --------------------
+  ERROR: failed to build: failed to solve: process "/bin/sh -c if [[ -z \"${BUILD_ID_TIMESTAMP:-}\" ]] ||        ! [[ \"${BUILD_ID_TIMESTAMP}\" =~ ^[0-9]+$ ]]; then         echo \"BUILD_ID_TIMESTAMP must be a Unix seconds value for reproducible RPMs, got '${BUILD_ID_TIMESTAMP:-}'\" >&2;         exit 1;     fi &&     key=/run/secrets/module-signing-key.pem &&     signing=() &&     if [[ -f \"${key}\" ]]; then         signing=(--define \"cross_sign_kernel_modules 1\" --define \"_cross_module_signing_key ${key}\");     fi &&     /host/build/tools/unplug       rpmbuild -bb --clean         --undefine _auto_set_build_flags         --define \"_target_cpu ${ARCH}\"         --define \"_buildtime ${BUILD_ID_TIMESTAMP}\"         --define \"dist .${BUILD_ID_TIMESTAMP}.${BUILD_ID//-dirty/}.br1\"         \"${signing[@]}\"         rpmbuild/SPECS/${PACKAGE}.spec" did not complete successfully: exit code: 1
+  3673622 v0.39.1 /usr/libexec/docker/cli-plugins/docker-buildx buildx build /home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit --target package --tag buildsys-pkg-nvme-cli-x86_64-7c64e48fc54d --network host --file /home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/tools/build.Dockerfile --no-cache-filter rpmbuild,kitbuild,repobuild,imgbuild,migrationbuild,kmodkitbuild,imgrepack --build-arg BYPASS_SOCKET=buildsys-pkg-nvme-cli-x86_64-7c64e48fc54d-bypass --build-arg BUILDER_UID=1000 --build-arg KIT_DEPENDENCIES= --build-arg EXTERNAL_KIT_DEPENDENCIES= --build-arg PACKAGE=nvme-cli --build-arg PACKAGE_DEPENDENCIES=glibc libjson-c --build-arg BUILD_ID=282a7963-dirty --build-arg BUILD_ID_TIMESTAMP=1797297232 --build-arg ARCH=x86_64 --build-arg GOARCH=amd64 --build-arg SDK=public.ecr.aws/bottlerocket/bottlerocket-sdk:v0.84.0 --build-arg NOCACHE=10158604377368068953245653541258104420 --build-arg TOKEN=7c64e48fc54d --build-arg OUTPUT_SOCKET=buildsys-output-7c64e48fc54d-10158604377368068953245653541258104420 --build-arg BUILDKIT_DOCKERFILE_CHECK=skip=InvalidDefaultArgInFrom,SecretsUsedInArgOrEnv
+  github.com/docker/buildx/commands.runBuildWithOptions
+  	github.com/docker/buildx/commands/build.go:506
+  github.com/docker/buildx/commands.runBuild
+  	github.com/docker/buildx/commands/build.go:421
+  github.com/docker/buildx/commands.buildCmd.func1
+  	github.com/docker/buildx/commands/build.go:542
+  github.com/docker/cli/cli-plugins/plugin.RunPlugin.func1.1.2
+  	github.com/docker/cli@v29.9.3+incompatible/cli-plugins/plugin/plugin.go:68
+  github.com/spf13/cobra.(*Command).execute
+  	github.com/spf13/cobra@v1.10.2/command.go:1015
+  github.com/spf13/cobra.(*Command).ExecuteC
+  	github.com/spf13/cobra@v1.10.2/command.go:1148
+  github.com/spf13/cobra.(*Command).Execute
+  	github.com/spf13/cobra@v1.10.2/command.go:1071
+  github.com/docker/cli/cli-plugins/plugin.RunPlugin
+  	github.com/docker/cli@v29.9.3+incompatible/cli-plugins/plugin/plugin.go:83
+  main.runPlugin
+  	github.com/docker/buildx/cmd/buildx/main.go:66
+  main.run
+  	github.com/docker/buildx/cmd/buildx/main.go:80
+  main.main
+  	github.com/docker/buildx/cmd/buildx/main.go:90
+  runtime.main
+  	runtime/proc.go:302
+  runtime.goexit
+  	runtime/asm_amd64.s:1264
+
+  4201  /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+  github.com/moby/buildkit/executor/runcexecutor.exitError
+  	/go/src/github.com/docker/docker/vendor/github.com/moby/buildkit/executor/runcexecutor/executor.go:459
+  github.com/moby/buildkit/executor/runcexecutor.(*runcExecutor).Run
+  	/go/src/github.com/docker/docker/vendor/github.com/moby/buildkit/executor/runcexecutor/executor.go:407
+  github.com/moby/buildkit/solver/llbsolver/ops.(*ExecOp).Exec
+  	/go/src/github.com/docker/docker/vendor/github.com/moby/buildkit/solver/llbsolver/ops/exec.go:521
+  github.com/moby/buildkit/solver.(*sharedOp).Exec.func2
+  	/go/src/github.com/docker/docker/vendor/github.com/moby/buildkit/solver/jobs.go:1351
+  github.com/moby/buildkit/util/flightcontrol.(*call[...]).run
+  	/go/src/github.com/docker/docker/vendor/github.com/moby/buildkit/util/flightcontrol/flightcontrol.go:122
+  sync.(*Once).doSlow
+  	/usr/local/go/src/sync/once.go:78
+  sync.(*Once).Do
+  	/usr/local/go/src/sync/once.go:69
+  runtime.goexit
+  	/usr/local/go/src/runtime/asm_amd64.s:1264
+
+  3673622 v0.39.1 /usr/libexec/docker/cli-plugins/docker-buildx buildx build /home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit --target package --tag buildsys-pkg-nvme-cli-x86_64-7c64e48fc54d --network host --file /home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/tools/build.Dockerfile --no-cache-filter rpmbuild,kitbuild,repobuild,imgbuild,migrationbuild,kmodkitbuild,imgrepack --build-arg BYPASS_SOCKET=buildsys-pkg-nvme-cli-x86_64-7c64e48fc54d-bypass --build-arg BUILDER_UID=1000 --build-arg KIT_DEPENDENCIES= --build-arg EXTERNAL_KIT_DEPENDENCIES= --build-arg PACKAGE=nvme-cli --build-arg PACKAGE_DEPENDENCIES=glibc libjson-c --build-arg BUILD_ID=282a7963-dirty --build-arg BUILD_ID_TIMESTAMP=1797297232 --build-arg ARCH=x86_64 --build-arg GOARCH=amd64 --build-arg SDK=public.ecr.aws/bottlerocket/bottlerocket-sdk:v0.84.0 --build-arg NOCACHE=10158604377368068953245653541258104420 --build-arg TOKEN=7c64e48fc54d --build-arg OUTPUT_SOCKET=buildsys-output-7c64e48fc54d-10158604377368068953245653541258104420 --build-arg BUILDKIT_DOCKERFILE_CHECK=skip=InvalidDefaultArgInFrom,SecretsUsedInArgOrEnv
+  google.golang.org/grpc.(*ClientConn).Invoke
+  	google.golang.org/grpc@v1.85.0/call.go:35
+  github.com/moby/buildkit/api/services/control.(*controlClient).Solve
+  	github.com/moby/buildkit@v0.35.1/api/services/control/control_grpc.pb.go:88
+  github.com/moby/buildkit/client.(*Client).solve.func2
+  	github.com/moby/buildkit@v0.35.1/client/solve.go:357
+  golang.org/x/sync/errgroup.(*Group).Go.func1
+  	golang.org/x/sync@v0.24.0/errgroup/errgroup.go:93
+  runtime.goexit
+  	runtime/asm_amd64.s:1264
+
+  4201  /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+  github.com/moby/buildkit/solver.(*edge).execOp
+  	/go/src/github.com/docker/docker/vendor/github.com/moby/buildkit/solver/edge.go:990
+  github.com/moby/buildkit/solver/internal/pipe.NewWithFunction[...].func2
+  	/go/src/github.com/docker/docker/vendor/github.com/moby/buildkit/solver/internal/pipe/pipe.go:78
+  runtime.goexit
+  	/usr/local/go/src/runtime/asm_amd64.s:1264
+
+  3673622 v0.39.1 /usr/libexec/docker/cli-plugins/docker-buildx buildx build /home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit --target package --tag buildsys-pkg-nvme-cli-x86_64-7c64e48fc54d --network host --file /home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/tools/build.Dockerfile --no-cache-filter rpmbuild,kitbuild,repobuild,imgbuild,migrationbuild,kmodkitbuild,imgrepack --build-arg BYPASS_SOCKET=buildsys-pkg-nvme-cli-x86_64-7c64e48fc54d-bypass --build-arg BUILDER_UID=1000 --build-arg KIT_DEPENDENCIES= --build-arg EXTERNAL_KIT_DEPENDENCIES= --build-arg PACKAGE=nvme-cli --build-arg PACKAGE_DEPENDENCIES=glibc libjson-c --build-arg BUILD_ID=282a7963-dirty --build-arg BUILD_ID_TIMESTAMP=1797297232 --build-arg ARCH=x86_64 --build-arg GOARCH=amd64 --build-arg SDK=public.ecr.aws/bottlerocket/bottlerocket-sdk:v0.84.0 --build-arg NOCACHE=10158604377368068953245653541258104420 --build-arg TOKEN=7c64e48fc54d --build-arg OUTPUT_SOCKET=buildsys-output-7c64e48fc54d-10158604377368068953245653541258104420 --build-arg BUILDKIT_DOCKERFILE_CHECK=skip=InvalidDefaultArgInFrom,SecretsUsedInArgOrEnv
+  github.com/moby/buildkit/client.(*Client).solve.func2
+  	github.com/moby/buildkit@v0.35.1/client/solve.go:359
+  golang.org/x/sync/errgroup.(*Group).Go.func1
+  	golang.org/x/sync@v0.24.0/errgroup/errgroup.go:93
+
+  4201  /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+  github.com/moby/buildkit/solver/llbsolver/ops.(*ExecOp).Exec
+  	/go/src/github.com/docker/docker/vendor/github.com/moby/buildkit/solver/llbsolver/ops/exec.go:552
+  github.com/moby/buildkit/solver.(*sharedOp).Exec.func2
+  	/go/src/github.com/docker/docker/vendor/github.com/moby/buildkit/solver/jobs.go:1351
+
+
+  buildsys-pkg-nvme-cli-x86_64-7c64e48fc54d-bypass
+
+
+  --- stderr
+  Failed to execute command: 'docker build /home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit --target package --tag buildsys-pkg-nvme-cli-x86_64-7c64e48fc54d --network host --file /home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/tools/build.Dockerfile --no-cache-filter rpmbuild,kitbuild,repobuild,imgbuild,migrationbuild,kmodkitbuild,imgrepack --build-arg BYPASS_SOCKET=buildsys-pkg-nvme-cli-x86_64-7c64e48fc54d-bypass --build-arg BUILDER_UID=1000 --build-arg KIT_DEPENDENCIES= --build-arg EXTERNAL_KIT_DEPENDENCIES= --build-arg PACKAGE=nvme-cli --build-arg PACKAGE_DEPENDENCIES=glibc libjson-c --build-arg BUILD_ID=282a7963-dirty --build-arg BUILD_ID_TIMESTAMP=1797297232 --build-arg ARCH=x86_64 --build-arg GOARCH=amd64 --build-arg SDK=public.ecr.aws/bottlerocket/bottlerocket-sdk:v0.84.0 --build-arg NOCACHE=10158604377368068953245653541258104420 --build-arg TOKEN=7c64e48fc54d --build-arg OUTPUT_SOCKET=buildsys-output-7c64e48fc54d-10158604377368068953245653541258104420 --build-arg BUILDKIT_DOCKERFILE_CHECK=skip=InvalidDefaultArgInFrom,SecretsUsedInArgOrEnv'
+Error while executing command, exit code: 101
+Error: Command was unsuccessful, exit code 105
+make: *** [Makefile:65: twoliter] Error 1

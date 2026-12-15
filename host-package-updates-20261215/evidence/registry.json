@@ -1,0 +1,6 @@
+{
+  "id": "a772eda1fa44d530900b95f711d227fc242047c5243d944078c8961e56ed7853",
+  "name": "host-package-registry-20261215",
+  "volume": "host-package-registry-20261215-data",
+  "registry": "localhost:32836"
+}

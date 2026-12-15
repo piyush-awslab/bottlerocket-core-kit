@@ -1,0 +1,3 @@
+verdict: Pass
+  version: kmod expected 34.4 observed 34.4
+verify: identical to the recorded judgement

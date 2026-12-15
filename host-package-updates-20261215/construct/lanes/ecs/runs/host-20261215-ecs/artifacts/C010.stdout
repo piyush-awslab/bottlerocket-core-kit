@@ -1,0 +1,10 @@
+
+The Session Manager plugin was installed successfully. Use the AWS CLI to start a session.
+
+
+Starting session with SessionId: ecs-execute-command-8p8teq3ch62nfovvd3k83zypuu
+brtest-exec-907173f9
+
+
+Exiting session with sessionId: ecs-execute-command-8p8teq3ch62nfovvd3k83zypuu.
+

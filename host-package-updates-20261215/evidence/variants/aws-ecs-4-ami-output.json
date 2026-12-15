@@ -1,0 +1,68 @@
+{
+  "variant": "aws-ecs-4",
+  "ami_output_file": "/home/fedora/Repositories/runs/host-package-updates-20261215/variants/aws-ecs-4/build/images/x86_64-aws-ecs-4/1.71.0-hostupdates20261215/bottlerocket-aws-ecs-4-x86_64-1.71.0-hostupdates20261215-amis.json",
+  "images": {
+    "us-west-2": {
+      "id": "ami-02f42bad6d260b12a",
+      "name": "bottlerocket-aws-ecs-4-hostupdates20261215-1c2e6eb3e817763cafe3388547d0c5cfe76c0f7a8181342e369af78bbfadade3",
+      "public": false,
+      "launch_permissions": []
+    }
+  },
+  "disk_identity": {
+    "variant": "aws-ecs-4",
+    "disks": {
+      "bottlerocket-aws-ecs-4-x86_64-1.71.0-hostupdates20261215.img.lz4": "efeea0de1864eca1e5d8847360d183f19f4bcf26b3735cc20bab5e24eb495b7c",
+      "bottlerocket-aws-ecs-4-x86_64-1.71.0-hostupdates20261215-data.img.lz4": "b432b8fef3dbe7a83ba656754b3f5da6cd6d4f6f851ba541a5be691f22e5e2d6"
+    },
+    "combined_sha256": "1c2e6eb3e817763cafe3388547d0c5cfe76c0f7a8181342e369af78bbfadade3",
+    "ami_name": "bottlerocket-aws-ecs-4-hostupdates20261215-1c2e6eb3e817763cafe3388547d0c5cfe76c0f7a8181342e369af78bbfadade3"
+  },
+  "aws_image": {
+    "PlatformDetails": "Linux/UNIX",
+    "UsageOperation": "RunInstances",
+    "BlockDeviceMappings": [
+      {
+        "Ebs": {
+          "DeleteOnTermination": true,
+          "SnapshotId": "snap-0e01b55b1bd2a0bef",
+          "VolumeSize": 2,
+          "VolumeType": "gp3",
+          "Encrypted": false
+        },
+        "DeviceName": "/dev/xvda"
+      },
+      {
+        "Ebs": {
+          "DeleteOnTermination": true,
+          "SnapshotId": "snap-0c9502b8818de4dfc",
+          "VolumeSize": 20,
+          "VolumeType": "gp3",
+          "Encrypted": false
+        },
+        "DeviceName": "/dev/xvdb"
+      }
+    ],
+    "Description": "This variant is in preview. It contains the newly released Docker v29.0.0 along with features related to image verification and encrypted storage.",
+    "EnaSupport": true,
+    "Hypervisor": "xen",
+    "Name": "bottlerocket-aws-ecs-4-hostupdates20261215-1c2e6eb3e817763cafe3388547d0c5cfe76c0f7a8181342e369af78bbfadade3",
+    "RootDeviceName": "/dev/xvda",
+    "RootDeviceType": "ebs",
+    "SriovNetSupport": "simple",
+    "VirtualizationType": "hvm",
+    "BootMode": "uefi",
+    "TpmSupport": "v2.0",
+    "ImdsSupport": "v2.0",
+    "DeregistrationProtection": "disabled",
+    "FreeTierEligible": true,
+    "ImageId": "ami-02f42bad6d260b12a",
+    "ImageLocation": "858688938258/bottlerocket-aws-ecs-4-hostupdates20261215-1c2e6eb3e817763cafe3388547d0c5cfe76c0f7a8181342e369af78bbfadade3",
+    "State": "available",
+    "OwnerId": "858688938258",
+    "CreationDate": "2026-12-15T02:38:05.000Z",
+    "Public": false,
+    "Architecture": "x86_64",
+    "ImageType": "machine"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "aws",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json",
+    "iam",
+    "get-instance-profile",
+    "--instance-profile-name",
+    "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5"
+  ],
+  "at": "2026-12-15T02:42:29.171404+00:00",
+  "exit_code": 0,
+  "stdout": "{\n    \"InstanceProfile\": {\n        \"Path\": \"/\",\n        \"InstanceProfileName\": \"eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5\",\n        \"InstanceProfileId\": \"AIPA4P3OZMEJIAHDYFXRZ\",\n        \"Arn\": \"arn:aws:iam::858688938258:instance-profile/eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5\",\n        \"CreateDate\": \"2026-10-15T09:46:19+00:00\",\n        \"Roles\": [\n            {\n                \"Path\": \"/\",\n                \"RoleName\": \"construct-eks-1-37-NodeRole-rBLKNtTpuCyQ\",\n                \"RoleId\": \"AROA4P3OZMEJOLK6MOWHL\",\n                \"Arn\": \"arn:aws:iam::858688938258:role/construct-eks-1-37-NodeRole-rBLKNtTpuCyQ\",\n                \"CreateDate\": \"2026-10-15T09:34:45+00:00\",\n                \"AssumeRolePolicyDocument\": {\n                    \"Version\": \"2012-10-17\",\n                    \"Statement\": [\n                        {\n                            \"Effect\": \"Allow\",\n                            \"Principal\": {\n                                \"Service\": \"ec2.amazonaws.com\"\n                            },\n                            \"Action\": \"sts:AssumeRole\"\n                        }\n                    ]\n                }\n            }\n        ],\n        \"Tags\": []\n    }\n}\n",
+  "stderr": ""
+}

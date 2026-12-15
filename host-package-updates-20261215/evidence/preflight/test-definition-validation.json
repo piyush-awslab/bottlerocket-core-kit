@@ -1,0 +1,82 @@
+[
+  {
+    "test": "ethtool",
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "test": "iproute",
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "test": "kmod",
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "test": "kdump",
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "test": "nvme-cli",
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "test": "strace",
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "test": "xfsprogs",
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "test": "libtss2",
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "test": "readline",
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "test": "libffi",
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "test": "libinih",
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "test": "rdma-core",
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "test": "ecs",
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "test": "aws-otel-collector",
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "test": "ephemeral-storage",
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "test": "kubernetes",
+    "exit_code": 0,
+    "stderr": ""
+  }
+]

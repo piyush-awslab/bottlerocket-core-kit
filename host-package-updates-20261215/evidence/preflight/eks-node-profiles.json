@@ -1,0 +1,32 @@
+{
+    "InstanceProfiles": [
+        {
+            "Path": "/",
+            "InstanceProfileName": "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5",
+            "InstanceProfileId": "AIPA4P3OZMEJIAHDYFXRZ",
+            "Arn": "arn:aws:iam::858688938258:instance-profile/eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5",
+            "CreateDate": "2026-10-15T09:46:19+00:00",
+            "Roles": [
+                {
+                    "Path": "/",
+                    "RoleName": "construct-eks-1-37-NodeRole-rBLKNtTpuCyQ",
+                    "RoleId": "AROA4P3OZMEJOLK6MOWHL",
+                    "Arn": "arn:aws:iam::858688938258:role/construct-eks-1-37-NodeRole-rBLKNtTpuCyQ",
+                    "CreateDate": "2026-10-15T09:34:45+00:00",
+                    "AssumeRolePolicyDocument": {
+                        "Version": "2012-10-17",
+                        "Statement": [
+                            {
+                                "Effect": "Allow",
+                                "Principal": {
+                                    "Service": "ec2.amazonaws.com"
+                                },
+                                "Action": "sts:AssumeRole"
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    ]
+}

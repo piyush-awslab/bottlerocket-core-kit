@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "aws",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json",
+    "ec2",
+    "replace-iam-instance-profile-association",
+    "--association-id",
+    "iip-assoc-074e56ef4a6d4f23b",
+    "--iam-instance-profile",
+    "Name=eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5"
+  ],
+  "at": "2026-12-15T02:42:32.007873+00:00",
+  "exit_code": 0,
+  "stdout": "{\n    \"IamInstanceProfileAssociation\": {\n        \"AssociationId\": \"iip-assoc-023652d16b4ff78e6\",\n        \"InstanceId\": \"i-073e6e0199bd4070c\",\n        \"IamInstanceProfile\": {\n            \"Arn\": \"arn:aws:iam::858688938258:instance-profile/eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5\",\n            \"Id\": \"AIPA4P3OZMEJIAHDYFXRZ\"\n        },\n        \"State\": \"associating\"\n    }\n}\n",
+  "stderr": ""
+}

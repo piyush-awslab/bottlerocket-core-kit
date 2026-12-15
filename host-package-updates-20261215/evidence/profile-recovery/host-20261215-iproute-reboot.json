@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "aws",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json",
+    "ec2",
+    "reboot-instances",
+    "--instance-ids",
+    "i-0c32f8e02c12d21d1"
+  ],
+  "at": "2026-12-15T02:42:33.025618+00:00",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": ""
+}

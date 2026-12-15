@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "cargo",
+    "make",
+    "install-twoliter"
+  ],
+  "cwd": "/home/fedora/Repositories/runs/host-package-updates-20261215/variants/aws-k8s-1.37",
+  "started": "2026-12-15T02:28:37.928076+00:00",
+  "exit_code": 0,
+  "finished": "2026-12-15T02:28:38.109290+00:00",
+  "log_sha256": "f44d295a3f29cc640e824bb621c5ecd056d29ca8fd51bdc646a0b9fb8ef7b803"
+}

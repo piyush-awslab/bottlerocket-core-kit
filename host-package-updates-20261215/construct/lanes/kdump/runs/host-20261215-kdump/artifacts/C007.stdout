@@ -1,0 +1,4 @@
+OS disk: /dev/nvme0n1
+Set A:   boot=/dev/nvme0n1p3 root=/dev/nvme0n1p4 hash=/dev/nvme0n1p5 priority=1 tries_left=0 successful=true
+Active:  Set A
+Next:    Set A

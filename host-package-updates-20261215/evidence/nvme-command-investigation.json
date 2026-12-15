@@ -1,0 +1,34 @@
+{
+  "finding": "The deprecated alias writes a warning to stderr. Construct host execution merges stderr into stdout, so its JSON assertion sees both. ghostdog captures nvme stdout separately and is additionally tested in the retry.",
+  "source_commit": "83276c3bccdd9c49218a2c0faf9770860e221a1b",
+  "sources": [
+    {
+      "path": "/home/fedora/Repositories/runs/host-package-updates-20261215/sources/nvme-cli/unpacked/nvme-cli-3.3/src/plugin.c",
+      "sha256": "35617ba5c354c1c4e66ab2ce9ec87e27320947f11e104832ced11fdf50428e94",
+      "first_line": 586,
+      "last_line": 609,
+      "text": " * @cmd's replacement.\n */\nint run_replacement_command(struct plugin *plugin, struct command *cmd,\n\t\t\t    const char *command, int argc, char **argv)\n{\n\tconst char *name = cmd->replacement.plugin;\n\t__cleanup_free char **sub_argv = NULL;\n\tstruct plugin *extension;\n\n\textension = find_extension(plugin, name);\n\tif (!extension) {\n\t\targconfig_error(\n\t\t\t\"'%s' is deprecated and requires the '%s' plugin, which is not available in this build; use 'nvme %s %s'\",\n\t\t\tcmd->name, name, name, command);\n\t\treturn -ENOTTY;\n\t}\n\n\targconfig_print_warning();\n\tfprintf(stderr,\n\t\t\" '%s' is deprecated and will be removed in the next major version, use 'nvme %s %s' instead\\n\",\n\t\tcmd->name, name, command);\n\n\t/*\n\t * handle_plugin() skips argv[0] like a program name and dispatches"
+    },
+    {
+      "path": "/home/fedora/Repositories/runs/host-package-updates-20261215/sources/nvme-cli/unpacked/nvme-cli-3.3/src/argconfig.c",
+      "sha256": "8a40622c7d9e29fc9f77262f26badc5311b0fd5b00c1178132fab7ee7e8c1eef",
+      "first_line": 253,
+      "last_line": 257,
+      "text": "void argconfig_print_warning(void)\n{\n\tfprintf(stderr, \"%sWARNING:%s\", argconfig_esc(stderr, ARGCONFIG_YELLOW),\n\t\targconfig_esc(stderr, ARGCONFIG_RESET));\n}"
+    },
+    {
+      "path": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/sources/ghostdog/src/main.rs",
+      "sha256": "09247eaa8951fa3183b00d36c3cdd13a16f82f27fdc54350b836ef958d05520d",
+      "first_line": 283,
+      "last_line": 305,
+      "text": "/// Finds the device name using the nvme-cli\nfn find_device_name(path: String) -> Result<String> {\n    // nvme-cli writes the binary data to STDOUT\n    let output = Command::new(NVME_CLI_PATH)\n        .args([\"id-ctrl\", &path, \"-b\"])\n        .output()\n        .context(error::NvmeCommandSnafu { path: path.clone() })?;\n\n    parse_device_name(&output.stdout, path)\n}\n\n/// Parses the device name from the binary data returned by nvme-cli\nfn parse_device_name(device_info: &[u8], path: String) -> Result<String> {\n    // Bail out if the data returned isn't complete\n    ensure!(\n        device_info.len() == NVME_IDENTIFY_DATA_SIZE,\n        error::InvalidDeviceInfoSnafu { path }\n    );\n\n    // The vendor data is stored at the last 1024 bytes\n    // The device name is stored at the first 32 bytes of the vendor data\n    let offset = NVME_IDENTIFY_DATA_SIZE - 1024;\n    let device_name = &device_info[offset..offset + 32];"
+    },
+    {
+      "path": "/home/fedora/Repositories/bottlerocket-construct/crates/brtest-core/src/def.rs",
+      "sha256": "05f240f990a8ad20954c2a2363d016a4482966d1ae20c72d06083611e7ca294e",
+      "first_line": 205,
+      "last_line": 218,
+      "text": "\n    #[snafu(display(\"var '{name}': {reason}\"))]\n    BadVar { name: String, reason: String },\n\n    #[snafu(display(\"control sets neither reason-regex nor reason-regexes\"))]\n    ControlWithoutRegex,\n\n    #[snafu(display(\n        \"check '{check}' sets stderr-matches, but host checks run through apiclient exec, \\\n         which merges stderr into stdout; match the text with stdout-matches\"\n    ))]\n    StderrOnHost { check: String },\n\n    #[snafu(display(\"check '{check}': '{verb}' is not an allowed {context} subcommand\"))]"
+    }
+  ]
+}

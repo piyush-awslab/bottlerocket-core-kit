@@ -1,0 +1,51 @@
+format = 1
+name = "strace"
+summary = "strace traces the execve of a child process into a file."
+covers = ["strace"]
+variants = ["aws-dev"]
+host = "changes-host"
+baseline = false
+
+[[fixture]]
+id = "work"
+kind = "scratch"
+
+[[check]]
+id = "version"
+kind = "version-proof"
+purpose = "strace reports the strace version from the inventory"
+context = "host"
+argv = ["strace", "-V"]
+expect = { exit = 0, stdout-has-version-of = "strace" }
+
+[[check]]
+id = "trace"
+kind = "functional"
+purpose = "strace runs true under ptrace and writes its execve calls to a file"
+context = "host"
+argv = ["strace", "-f", "-e", "trace=execve", "-o", "${work.path}/t", "true"]
+expect = { exit = 0 }
+
+[[check]]
+id = "trace-file"
+kind = "functional"
+purpose = "the trace file records the successful execve of true"
+context = "host"
+argv = ["cat", "${work.path}/t"]
+expect = { exit = 0, stdout-matches = '(?m)^(?:[0-9]+ +)?execve\("[^"]*/true", \["true"\], .* = 0$' }
+
+[[check]]
+id = "exit-status"
+kind = "functional"
+purpose = "strace returns the traced command's exit status, 2 for ls of a missing path"
+context = "host"
+argv = ["strace", "-e", "trace=none", "-o", "${work.path}/f", "ls", "/brtest-absent"]
+expect = { exit = 2 }
+
+[[check]]
+id = "strace-artifact-0"
+kind = "version-proof"
+purpose = "the running strace file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/bin/strace"]
+expect = { exit = 0, stdout-trimmed-equals = "313724199169aa87b1d48f2b8ae024a9eba69d82db7198a21d7e2266c9d5da5a  /usr/bin/strace" }

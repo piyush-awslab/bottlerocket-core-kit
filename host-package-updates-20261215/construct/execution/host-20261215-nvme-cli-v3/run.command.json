@@ -1,0 +1,24 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli-v3",
+    "run",
+    "nvme-cli",
+    "--ami",
+    "ami-0393748551873fc42",
+    "--region",
+    "us-west-2",
+    "--run-id",
+    "host-20261215-nvme-cli-v3",
+    "--expect",
+    "nvme-cli=3.3",
+    "--instance-profile",
+    "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5"
+  ],
+  "started_at": "2026-12-15T02:47:22Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T02:50:52Z",
+  "stdout_sha256": "b9acccf9f18f63c487ef80c9d7b49ff92cf63e8e85bbc4534a284d8e94c994b9",
+  "stderr_sha256": "423c81309e82e4c70330d219d713f0c64a6d1909a8df1131b25ec4a06440fe92"
+}

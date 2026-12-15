@@ -1,0 +1,112 @@
+{
+  "run_id": "host-20261215-ecs",
+  "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ecs/runs/host-20261215-ecs",
+  "run_exit": 0,
+  "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+  "verdict": "PASS",
+  "evidence_sha256": "08c81519d273a3a899fe0f4728f4aaee946c9e8fe7040772b61fe53fdc3507f0",
+  "audits": {},
+  "reasons": [
+    "docker-engine-version-25: not applicable on aws-ecs-4",
+    "docker-cli-version-25: not applicable on aws-ecs-4",
+    "version: docker-cli-25 not checked on aws-ecs-4 (scoped to aws-ecs-2*)",
+    "version: docker-engine-25 not checked on aws-ecs-4 (scoped to aws-ecs-2*)",
+    "version: ecs-agent expected 1.108.3 observed 1.108.3"
+  ],
+  "target": {
+    "ami_id": "ami-02f42bad6d260b12a",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [
+    "vpc-branch-eni: not tested: needs the account-wide awsvpcTrunking setting, which brtest leaves off (A3)",
+    "ecs-eni: not tested: only the ECS agent's netlib platforms call it, and the EC2 agent never uses them (ecs-agent netlib/platform/common_linux.go:819, A4)",
+    "vpc-tunnel: not tested: only the ECS agent's netlib platforms call it, and the EC2 agent never uses them (ecs-agent netlib/platform/common_linux.go:893-897, A4)",
+    "vpc-bridge: not tested: the EC2 ECS agent never calls it: no agent Go file names it, and awsvpc tasks use vpc-eni or vpc-branch-eni (ecs-agent task_linux.go:322-335, A4)",
+    "version of amazon-ecs-cni-plugins (2026.05.0): observed, not asserted",
+    "version of amazon-ssm-agent-plugin (amazon-ssm-agent) (3.3.5828.0): observed, not asserted",
+    "version of amazon-vpc-cni-plugins (1.3): observed, not asserted",
+    "version of docker-cli-29 (29.9.3): observed, not asserted",
+    "version of docker-engine-29 (29.9.3): observed, not asserted",
+    "version of docker-init (19.03.15): observed, not asserted"
+  ],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "sg-047f6f5ac55729c84",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-010c1e6c279c3ed1a",
+        "kind": "Instance"
+      },
+      {
+        "id": "arn:aws:ecs:us-west-2:858688938258:container-instance/construct-ecs-warm/6adb92ad147246c0b1cdbfaedbb7048b",
+        "kind": "EcsContainerInstance"
+      },
+      {
+        "id": "arn:aws:ecs:us-west-2:858688938258:task-definition/brtest-907173f9-bridge:1",
+        "kind": "EcsTaskDefinition"
+      },
+      {
+        "id": "arn:aws:ecs:us-west-2:858688938258:task/construct-ecs-warm/a66da3a2939442a6875b60f25a21b2c9",
+        "kind": "EcsTask"
+      },
+      {
+        "id": "arn:aws:ecs:us-west-2:858688938258:task-definition/brtest-907173f9-exec:1",
+        "kind": "EcsTaskDefinition"
+      },
+      {
+        "id": "arn:aws:ecs:us-west-2:858688938258:task/construct-ecs-warm/f9cbb2d3f0974a8c8a37192e0004cc3c",
+        "kind": "EcsTask"
+      },
+      {
+        "id": "arn:aws:ecs:us-west-2:858688938258:task-definition/brtest-907173f9-awsvpc:1",
+        "kind": "EcsTaskDefinition"
+      },
+      {
+        "id": "arn:aws:ecs:us-west-2:858688938258:task/construct-ecs-warm/683ad74ef62747fc877ad24d7750e845",
+        "kind": "EcsTask"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "arn:aws:ecs:us-west-2:858688938258:task/construct-ecs-warm/683ad74ef62747fc877ad24d7750e845",
+        "kind": "EcsTask"
+      },
+      {
+        "id": "arn:aws:ecs:us-west-2:858688938258:task/construct-ecs-warm/a66da3a2939442a6875b60f25a21b2c9",
+        "kind": "EcsTask"
+      },
+      {
+        "id": "arn:aws:ecs:us-west-2:858688938258:task/construct-ecs-warm/f9cbb2d3f0974a8c8a37192e0004cc3c",
+        "kind": "EcsTask"
+      },
+      {
+        "id": "arn:aws:ecs:us-west-2:858688938258:container-instance/construct-ecs-warm/6adb92ad147246c0b1cdbfaedbb7048b",
+        "kind": "EcsContainerInstance"
+      },
+      {
+        "id": "i-010c1e6c279c3ed1a",
+        "kind": "Instance"
+      },
+      {
+        "id": "sg-047f6f5ac55729c84",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "arn:aws:ecs:us-west-2:858688938258:task-definition/brtest-907173f9-awsvpc:1",
+        "kind": "EcsTaskDefinition"
+      },
+      {
+        "id": "arn:aws:ecs:us-west-2:858688938258:task-definition/brtest-907173f9-bridge:1",
+        "kind": "EcsTaskDefinition"
+      },
+      {
+        "id": "arn:aws:ecs:us-west-2:858688938258:task-definition/brtest-907173f9-exec:1",
+        "kind": "EcsTaskDefinition"
+      }
+    ]
+  }
+}

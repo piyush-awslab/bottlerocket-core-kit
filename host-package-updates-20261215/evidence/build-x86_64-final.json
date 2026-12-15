@@ -1,0 +1,314 @@
+[
+  {
+    "package": "libffi",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "libffi"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T02:05:53.687935+00:00",
+    "finished": "2026-12-15T02:06:32.785693+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/build-x86_64/libffi.log"
+  },
+  {
+    "package": "libinih",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "libinih"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T02:06:32.786086+00:00",
+    "finished": "2026-12-15T02:07:03.659239+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/build-x86_64/libinih.log"
+  },
+  {
+    "package": "libtss2",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "libtss2"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T02:18:30.299530+00:00",
+    "finished": "2026-12-15T02:19:12.375336+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/build-x86_64-retry/libtss2.log",
+    "retry_of": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/build-x86_64/libtss2.log"
+  },
+  {
+    "package": "readline",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "readline"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T02:07:33.536299+00:00",
+    "finished": "2026-12-15T02:09:12.014969+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/build-x86_64/readline.log"
+  },
+  {
+    "package": "ethtool",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "ethtool"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T02:09:12.015265+00:00",
+    "finished": "2026-12-15T02:09:44.448371+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/build-x86_64/ethtool.log"
+  },
+  {
+    "package": "iproute",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "iproute"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T02:19:12.375652+00:00",
+    "finished": "2026-12-15T02:20:19.707255+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/build-x86_64-retry/iproute.log",
+    "retry_of": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/build-x86_64/iproute.log"
+  },
+  {
+    "package": "kmod",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "kmod"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T02:10:11.288371+00:00",
+    "finished": "2026-12-15T02:10:44.786411+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/build-x86_64/kmod.log"
+  },
+  {
+    "package": "makedumpfile",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "makedumpfile"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T02:10:44.786732+00:00",
+    "finished": "2026-12-15T02:11:19.793891+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/build-x86_64/makedumpfile.log"
+  },
+  {
+    "package": "nvme-cli",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "nvme-cli"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T02:20:19.707578+00:00",
+    "finished": "2026-12-15T02:20:57.578831+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/build-x86_64-retry/nvme-cli.log",
+    "retry_of": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/build-x86_64/nvme-cli.log"
+  },
+  {
+    "package": "strace",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "strace"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T02:11:45.073465+00:00",
+    "finished": "2026-12-15T02:13:02.682549+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/build-x86_64/strace.log"
+  },
+  {
+    "package": "xfsprogs",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "xfsprogs"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T02:13:02.682883+00:00",
+    "finished": "2026-12-15T02:14:36.162204+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/build-x86_64/xfsprogs.log"
+  },
+  {
+    "package": "rdma-core",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "rdma-core"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T02:20:57.579145+00:00",
+    "finished": "2026-12-15T02:21:31.817236+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/build-x86_64-retry/rdma-core.log",
+    "retry_of": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/build-x86_64/rdma-core.log"
+  },
+  {
+    "package": "ecs-agent",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "ecs-agent"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T02:15:10.530420+00:00",
+    "finished": "2026-12-15T02:16:29.620086+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/build-x86_64/ecs-agent.log"
+  },
+  {
+    "package": "aws-otel-collector",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "aws-otel-collector"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T02:16:29.620424+00:00",
+    "finished": "2026-12-15T02:18:26.276358+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/build-x86_64/aws-otel-collector.log"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "argv": [
+    "aws",
+    "service-quotas",
+    "get-service-quota",
+    "--service-code",
+    "ec2",
+    "--quota-code",
+    "L-1216C47A",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json"
+  ],
+  "started_at": "2026-12-15T02:38:10Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T02:38:11Z",
+  "stdout_sha256": "147074ad2a456e3d8a2c7c01d5ba91503e1cd2f49c09ad5756b7cd10bbe676cb",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

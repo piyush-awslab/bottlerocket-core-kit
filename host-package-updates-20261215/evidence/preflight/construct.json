@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "cargo",
+    "build",
+    "--release",
+    "--locked",
+    "-p",
+    "brtest",
+    "--bin",
+    "brtest",
+    "-j8"
+  ],
+  "exit_code": 0,
+  "head": "4ed89947671803413b24ba98b0d4093cd5a6d849",
+  "tree": "4e713a92f1c74d42679c7a432d8ed1d03a3ea033",
+  "status_before": "",
+  "status_after": "",
+  "binary_sha256": "dd551e196de075265c5962d48723e8357228fa72f90c712c1397719282f2670b"
+}

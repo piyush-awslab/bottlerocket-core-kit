@@ -1,0 +1,5 @@
+2026-12-15T02:38:13.773861Z  INFO run started run=host-20261215-libffi dir=~/Repositories/runs/host-package-updates-20261215/construct/lanes/libffi/runs/host-20261215-libffi
+2026-12-15T02:38:15.261496Z  INFO launched instance=i-0927573a9f7e9a9c0
+2026-12-15T02:38:15.261526Z  INFO waiting for SSM Online
+2026-12-15T02:40:44.638901Z  INFO deleting resource=Instance i-0927573a9f7e9a9c0
+2026-12-15T02:41:15.675069Z  INFO deleting resource=SecurityGroup sg-0a3c0d1d920bf817a

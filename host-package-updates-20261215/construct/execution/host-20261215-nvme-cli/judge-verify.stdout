@@ -1,0 +1,3 @@
+verdict: Fail
+  id-ctrl: stdout is not JSON
+verify: identical to the recorded judgement

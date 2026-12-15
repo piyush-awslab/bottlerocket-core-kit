@@ -1,0 +1,41 @@
+{
+  "run_id": "host-20261215-ethtool",
+  "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ethtool/runs/host-20261215-ethtool",
+  "run_exit": 0,
+  "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+  "verdict": "PASS",
+  "evidence_sha256": "d9ae85b475607cb732b3aeee2e2fa5699d0b7e2e6e85548cfae910c8d5c6285b",
+  "audits": {},
+  "reasons": [
+    "version: ethtool expected 7.2 observed 7.2"
+  ],
+  "target": {
+    "ami_id": "ami-0393748551873fc42",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "sg-0c1622c5a3a203095",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-0b4ed563537b14350",
+        "kind": "Instance"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "i-0b4ed563537b14350",
+        "kind": "Instance"
+      },
+      {
+        "id": "sg-0c1622c5a3a203095",
+        "kind": "SecurityGroup"
+      }
+    ]
+  }
+}

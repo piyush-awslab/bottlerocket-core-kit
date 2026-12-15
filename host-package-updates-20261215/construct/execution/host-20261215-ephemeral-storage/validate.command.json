@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ephemeral-storage",
+    "validate",
+    "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ephemeral-storage/runs/host-20261215-ephemeral-storage/evidence.json"
+  ],
+  "started_at": "2026-12-15T02:47:02Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T02:47:02Z",
+  "stdout_sha256": "6d27db1adeadd694c28a0536840249830184f37972ca1dd741b8a645bdfcd38b",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "aws",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json",
+    "ec2",
+    "describe-images",
+    "--owners",
+    "self",
+    "--filters",
+    "Name=block-device-mapping.snapshot-id,Values=snap-02537eda2dd4af2e8"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n    \"Images\": [\n        {\n            \"PlatformDetails\": \"Linux/UNIX\",\n            \"UsageOperation\": \"RunInstances\",\n            \"BlockDeviceMappings\": [\n                {\n                    \"Ebs\": {\n                        \"DeleteOnTermination\": true,\n                        \"SnapshotId\": \"snap-02537eda2dd4af2e8\",\n                        \"VolumeSize\": 2,\n                        \"VolumeType\": \"gp2\",\n                        \"Encrypted\": false\n                    },\n                    \"DeviceName\": \"/dev/xvda\"\n                },\n                {\n                    \"Ebs\": {\n                        \"DeleteOnTermination\": true,\n                        \"SnapshotId\": \"snap-0671e20d03958f157\",\n                        \"VolumeSize\": 20,\n                        \"VolumeType\": \"gp2\",\n                        \"Encrypted\": false\n                    },\n                    \"DeviceName\": \"/dev/xvdb\"\n                }\n            ],\n            \"Description\": \"bottlerocket-aws-dev-hostupdates20261215-34b933598f6c0dff0bcbf4f15c8f102f96efdc25aabc27d346d01e53fd051771\",\n            \"EnaSupport\": true,\n            \"Hypervisor\": \"xen\",\n            \"Name\": \"bottlerocket-aws-dev-hostupdates20261215-34b933598f6c0dff0bcbf4f15c8f102f96efdc25aabc27d346d01e53fd051771\",\n            \"RootDeviceName\": \"/dev/xvda\",\n            \"RootDeviceType\": \"ebs\",\n            \"SriovNetSupport\": \"simple\",\n            \"VirtualizationType\": \"hvm\",\n            \"BootMode\": \"uefi-preferred\",\n            \"DeregistrationProtection\": \"disabled\",\n            \"FreeTierEligible\": true,\n            \"ImageId\": \"ami-0c1d6a95bdebee438\",\n            \"ImageLocation\": \"858688938258/bottlerocket-aws-dev-hostupdates20261215-34b933598f6c0dff0bcbf4f15c8f102f96efdc25aabc27d346d01e53fd051771\",\n            \"State\": \"available\",\n            \"OwnerId\": \"858688938258\",\n            \"CreationDate\": \"2026-12-15T02:38:05.000Z\",\n            \"Public\": false,\n            \"Architecture\": \"x86_64\",\n            \"ImageType\": \"machine\"\n        }\n    ]\n}\n",
+  "stderr": ""
+}

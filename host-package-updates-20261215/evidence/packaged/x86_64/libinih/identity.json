@@ -1,0 +1,21 @@
+{
+  "package": "libinih",
+  "architecture": "x86_64",
+  "version": "63",
+  "requested": "63",
+  "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/libinih/bottlerocket-libinih-63-1.1797297232.282a7963.br1.x86_64.rpm",
+  "rpm_identity": [
+    "bottlerocket-libinih",
+    "63",
+    "1.1797297232.282a7963.br1",
+    "x86_64"
+  ],
+  "rpm_sha256": "35765866d70ef577142101d9b786e14b17ea9888fbf06dcd3e2820e9707f2559",
+  "files": [
+    {
+      "host_path": "/usr/lib/libinih.so.0",
+      "sha256": "73efbb36aadf611a2a6addf11305ba8af55722f34c992545e781201d7fe0f152",
+      "elf_machine": "Advanced Micro Devices X86-64"
+    }
+  ]
+}

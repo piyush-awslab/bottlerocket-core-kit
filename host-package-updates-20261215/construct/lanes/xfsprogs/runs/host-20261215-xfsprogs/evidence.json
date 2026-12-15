@@ -1,0 +1,2902 @@
+{
+  "artifacts": [
+    {
+      "bytes": 8,
+      "check_id": "C001",
+      "kind": "stdout",
+      "path": "artifacts/C001.stdout",
+      "sha256": "a4ecc5c87d811bbff7a118c17ef8cf83318cb623a103c15b8549089aa2a7f0ac"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C001",
+      "kind": "stderr",
+      "path": "artifacts/C001.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 200,
+      "check_id": "C002",
+      "kind": "stdout",
+      "path": "artifacts/C002.stdout",
+      "sha256": "b087bb2978d9648e8742a9b1e009e8ca275672e2fa84092512e7b3a6a1eb7688"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C002",
+      "kind": "stderr",
+      "path": "artifacts/C002.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 1600,
+      "check_id": "C003",
+      "kind": "stdout",
+      "path": "artifacts/C003.stdout",
+      "sha256": "cf9849fbcae53034a9aca8f812b6ba4b2c5b5a9232f074f029a0591232430050"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C003",
+      "kind": "stderr",
+      "path": "artifacts/C003.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C004",
+      "kind": "stdout",
+      "path": "artifacts/C004.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C004",
+      "kind": "stderr",
+      "path": "artifacts/C004.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 19,
+      "check_id": "C005",
+      "kind": "stdout",
+      "path": "artifacts/C005.stdout",
+      "sha256": "f1fd8992c11acea1f024d9d61dfb5cf36b1d86bb0023d9886ce063acee3d0b5c"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C005",
+      "kind": "stderr",
+      "path": "artifacts/C005.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C006",
+      "kind": "stdout",
+      "path": "artifacts/C006.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C006",
+      "kind": "stderr",
+      "path": "artifacts/C006.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 11,
+      "check_id": "C007",
+      "kind": "stdout",
+      "path": "artifacts/C007.stdout",
+      "sha256": "028e35dd3dd262f20feccb1a8c4c6f4e4299b60e2e6e599ca70cab7ff40e6bb9"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C007",
+      "kind": "stderr",
+      "path": "artifacts/C007.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 1012,
+      "check_id": "C008",
+      "kind": "stdout",
+      "path": "artifacts/C008.stdout",
+      "sha256": "d6ad1dae08d150521849b4ca3ae82c2f6463d4c775383c5e0353817bd4cfef72"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C008",
+      "kind": "stderr",
+      "path": "artifacts/C008.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 109,
+      "check_id": "C009",
+      "kind": "stdout",
+      "path": "artifacts/C009.stdout",
+      "sha256": "fd67ddcea23dd1110a2d9a178f669b8d5366d39a4116de969556b1b0d159b8ee"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C009",
+      "kind": "stderr",
+      "path": "artifacts/C009.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 58,
+      "check_id": "C010",
+      "kind": "stdout",
+      "path": "artifacts/C010.stdout",
+      "sha256": "5341a227224479d2ae43fa728acd68def7964c804e873a0e077b733516ea245c"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C010",
+      "kind": "stderr",
+      "path": "artifacts/C010.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C011",
+      "kind": "stdout",
+      "path": "artifacts/C011.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C011",
+      "kind": "stderr",
+      "path": "artifacts/C011.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 107,
+      "check_id": "C012",
+      "kind": "stdout",
+      "path": "artifacts/C012.stdout",
+      "sha256": "25c908cee6bad607b06c8680643ff23066ab457189b305ffa759bccf92af3af7"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C012",
+      "kind": "stderr",
+      "path": "artifacts/C012.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 409,
+      "check_id": "C013",
+      "kind": "stdout",
+      "path": "artifacts/C013.stdout",
+      "sha256": "4606422b1847a2442176fce7d0cad31a0685441d85e41989d9dc06280399b936"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C013",
+      "kind": "stderr",
+      "path": "artifacts/C013.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 900,
+      "check_id": "C014",
+      "kind": "stdout",
+      "path": "artifacts/C014.stdout",
+      "sha256": "11f84b79dc68d74437fb7cb5e1edb9286e42d7c6b60872421803be90768eb78d"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C014",
+      "kind": "stderr",
+      "path": "artifacts/C014.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C015",
+      "kind": "stdout",
+      "path": "artifacts/C015.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C015",
+      "kind": "stderr",
+      "path": "artifacts/C015.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 949,
+      "check_id": "C016",
+      "kind": "stdout",
+      "path": "artifacts/C016.stdout",
+      "sha256": "6e2239286d5d450eb9942eb1f8fa95a0cf9c7b2c6c8d21bf214823ab55178a67"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C016",
+      "kind": "stderr",
+      "path": "artifacts/C016.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 85,
+      "check_id": "C017",
+      "kind": "stdout",
+      "path": "artifacts/C017.stdout",
+      "sha256": "918ea45c7ae9d14c6059d6005466e5ac274813adf50869525f699750dc3b01f1"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C017",
+      "kind": "stderr",
+      "path": "artifacts/C017.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 83,
+      "check_id": "C018",
+      "kind": "stdout",
+      "path": "artifacts/C018.stdout",
+      "sha256": "7e58c3ccb49a1b64e3d7b9ac2490effa6a527b9b600fe39ac8eee0bf6b3329eb"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C018",
+      "kind": "stderr",
+      "path": "artifacts/C018.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 83,
+      "check_id": "C019",
+      "kind": "stdout",
+      "path": "artifacts/C019.stdout",
+      "sha256": "50b2869c27f1d4a4c5d37b522e87ba7dd12fb8122075d02666e12f9edb74ce11"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C019",
+      "kind": "stderr",
+      "path": "artifacts/C019.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 87,
+      "check_id": "C020",
+      "kind": "stdout",
+      "path": "artifacts/C020.stdout",
+      "sha256": "106a28a29c0acc06016d2c6165a13bd81445caebc524f248af7aa17f6b57b19f"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C020",
+      "kind": "stderr",
+      "path": "artifacts/C020.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 89,
+      "check_id": "C021",
+      "kind": "stdout",
+      "path": "artifacts/C021.stdout",
+      "sha256": "b4095ffd959e2fb4de6fe87ea8979668a8eb5696305aeaf17f297d7062aefb22"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C021",
+      "kind": "stderr",
+      "path": "artifacts/C021.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 15,
+      "check_id": "C022",
+      "kind": "stdout",
+      "path": "artifacts/C022.stdout",
+      "sha256": "90dbfd0982f83e13c410989a09ecc699622ad6dea7a518ac1872146e27c3b202"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C022",
+      "kind": "stderr",
+      "path": "artifacts/C022.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C023",
+      "kind": "stdout",
+      "path": "artifacts/C023.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C023",
+      "kind": "stderr",
+      "path": "artifacts/C023.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C024",
+      "kind": "stdout",
+      "path": "artifacts/C024.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C024",
+      "kind": "stderr",
+      "path": "artifacts/C024.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C025",
+      "kind": "stdout",
+      "path": "artifacts/C025.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C025",
+      "kind": "stderr",
+      "path": "artifacts/C025.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C026",
+      "kind": "stdout",
+      "path": "artifacts/C026.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C026",
+      "kind": "stderr",
+      "path": "artifacts/C026.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C027",
+      "kind": "stdout",
+      "path": "artifacts/C027.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C027",
+      "kind": "stderr",
+      "path": "artifacts/C027.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C028",
+      "kind": "stdout",
+      "path": "artifacts/C028.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C028",
+      "kind": "stderr",
+      "path": "artifacts/C028.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 8,
+      "check_id": "C029",
+      "kind": "stdout",
+      "path": "artifacts/C029.stdout",
+      "sha256": "47655a160996b94d73cf4a35f221feac83b671c52c0d2b61288897b82a5e0bee"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C029",
+      "kind": "stderr",
+      "path": "artifacts/C029.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 96748,
+      "check_id": "C030",
+      "kind": "stdout",
+      "path": "artifacts/C030.stdout",
+      "sha256": "8dc082689eb249a7c54bbaa04c5ea883712e04cee5490935b5314d297afb65a6"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C030",
+      "kind": "stderr",
+      "path": "artifacts/C030.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C031",
+      "kind": "stdout",
+      "path": "artifacts/C031.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C031",
+      "kind": "stderr",
+      "path": "artifacts/C031.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 2055,
+      "check_id": "C032",
+      "kind": "stdout",
+      "path": "artifacts/C032.stdout",
+      "sha256": "85c4033c8904dcf49c2b58e01a10e2da689d636bf0fc8d103af2df8a1349b00f"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C032",
+      "kind": "stderr",
+      "path": "artifacts/C032.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 44431,
+      "check_id": "C033",
+      "kind": "stdout",
+      "path": "artifacts/C033.stdout",
+      "sha256": "ad0554fcdb605bcaddab3db8d6725a49e71e642e314db5bc2410ba3818174ca9"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C033",
+      "kind": "stderr",
+      "path": "artifacts/C033.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 138,
+      "check_id": "C034",
+      "kind": "stdout",
+      "path": "artifacts/C034.stdout",
+      "sha256": "a3898537f66201efe098004983fd7662520a0e95aa5dad4a05b4c2d3082a9551"
+    },
+    {
+      "bytes": 0,
+      "check_id": "C034",
+      "kind": "stderr",
+      "path": "artifacts/C034.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "checks": [
+    {
+      "argv": [
+        "systemctl",
+        "is-system-running",
+        "--wait"
+      ],
+      "attempt": 1,
+      "check_id": "C001",
+      "command": "systemctl is-system-running --wait",
+      "context": "host-sheltie",
+      "ended_at": "2026-12-15T02:43:15Z",
+      "exit_code": 0,
+      "expect": {
+        "exit": 0,
+        "stdout_trimmed_equals": "running",
+        "type": "rule"
+      },
+      "kind": "provision",
+      "node_id": "n1",
+      "plan_item": "boot-finished",
+      "purpose": "the host finished booting before any other check",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "started_at": "2026-12-15T02:43:04Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C001.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C001.stdout",
+          "sha256": "a4ecc5c87d811bbff7a118c17ef8cf83318cb623a103c15b8549089aa2a7f0ac"
+        },
+        "bytes": 8,
+        "host_bytes": 8,
+        "host_sha256": "a4ecc5c87d811bbff7a118c17ef8cf83318cb623a103c15b8549089aa2a7f0ac",
+        "inline_truncated": false,
+        "lines": 1,
+        "sha256": "a4ecc5c87d811bbff7a118c17ef8cf83318cb623a103c15b8549089aa2a7f0ac",
+        "text": "running\n",
+        "transport_truncated": false
+      },
+      "timeout_s": 599,
+      "transport": {
+        "kind": "ssm",
+        "sha_verified": true,
+        "ssm_command_id": "1db3e555-817c-4b16-906f-3fd2075362ef",
+        "status": "Success"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "argv": [
+        "apiclient",
+        "get",
+        "os"
+      ],
+      "attempt": 1,
+      "check_id": "C002",
+      "command": "apiclient get os",
+      "context": "control-container",
+      "ended_at": "2026-12-15T02:43:23Z",
+      "exit_code": 0,
+      "expect": {
+        "type": "none"
+      },
+      "kind": "os-identity",
+      "node_id": "n1",
+      "plan_item": "os",
+      "purpose": "the OS identity the API reports",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "started_at": "2026-12-15T02:43:15Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C002.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C002.stdout",
+          "sha256": "b087bb2978d9648e8742a9b1e009e8ca275672e2fa84092512e7b3a6a1eb7688"
+        },
+        "bytes": 200,
+        "host_bytes": 200,
+        "host_sha256": "b087bb2978d9648e8742a9b1e009e8ca275672e2fa84092512e7b3a6a1eb7688",
+        "inline_truncated": false,
+        "lines": 9,
+        "sha256": "b087bb2978d9648e8742a9b1e009e8ca275672e2fa84092512e7b3a6a1eb7688",
+        "text": "{\n  \"os\": {\n    \"arch\": \"x86_64\",\n    \"build_id\": \"hostupdates20261215\",\n    \"pretty_name\": \"Bottlerocket OS 1.71.0 (aws-k8s-1.37)\",\n    \"variant_id\": \"aws-k8s-1.37\",\n    \"version_id\": \"1.71.0\"\n  }\n}\n",
+        "transport_truncated": false
+      },
+      "timeout_s": 120,
+      "transport": {
+        "kind": "ssm",
+        "sha_verified": true,
+        "ssm_command_id": "d8b32204-8257-408f-9cf2-9a331f4f1b1d",
+        "status": "Success"
+      },
+      "verdict": "INFO"
+    },
+    {
+      "argv": [
+        "apiclient",
+        "get",
+        "settings.kubernetes"
+      ],
+      "attempt": 1,
+      "check_id": "C003",
+      "command": "apiclient get settings.kubernetes",
+      "context": "control-container",
+      "ended_at": "2026-12-15T02:43:31Z",
+      "exit_code": 0,
+      "expect": {
+        "type": "none"
+      },
+      "kind": "info",
+      "node_id": "n1",
+      "plan_item": "settings-kubernetes",
+      "purpose": "the Kubernetes settings the clean-host rule reads",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "started_at": "2026-12-15T02:43:23Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C003.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C003.stdout",
+          "sha256": "cf9849fbcae53034a9aca8f812b6ba4b2c5b5a9232f074f029a0591232430050"
+        },
+        "bytes": 1600,
+        "host_bytes": 1600,
+        "host_sha256": "cf9849fbcae53034a9aca8f812b6ba4b2c5b5a9232f074f029a0591232430050",
+        "inline_truncated": false,
+        "lines": 46,
+        "sha256": "cf9849fbcae53034a9aca8f812b6ba4b2c5b5a9232f074f029a0591232430050",
+        "text": "{\n  \"settings\": {\n    \"kubernetes\": {\n      \"authentication-mode\": \"aws\",\n      \"cloud-provider\": \"external\",\n      \"cluster-dns-ip\": \"10.100.0.10\",\n      \"cluster-domain\": \"cluster.local\",\n      \"credential-providers\": {\n        \"ecr-credential-provider\": {\n          \"cache-duration\": \"12h\",\n          \"enabled\": true,\n          \"image-patterns\": [\n            \"*.dkr.ecr.*.amazonaws.com\",\n            \"*.dkr.ecr.*.amazonaws.com.cn\",\n            \"*.dkr.ecr.*.amazonaws.eu\",\n            \"*.dkr-ecr.*.on.aws\",\n            \"*.dkr-ecr.*.on.amazonwebservices.com.cn\",\n            \"*.dkr.ecr-fips.*.amazonaws.com\",\n            \"*.dkr.ecr-fips.*.amazonaws.eu\",\n            \"*.dkr.ecr.*.cloud.adc-e.uk\",\n            \"*.dkr.ecr-fips.*.cloud.adc-e.uk\",\n            \"*.dkr.ecr.*.c2s.ic.gov\",\n            \"*.dkr.ecr-fips.*.c2s.ic.gov\",\n            \"*.dkr.ecr.*.sc2s.sgov.gov\",\n            \"*.dkr.ecr-fips.*.sc2s.sgov.gov\",\n            \"*.dkr.ecr.*.csp.hci.ic.gov\",\n            \"*.dkr.ecr-fips.*.csp.hci.ic.gov\",\n            \"public.ecr.aws\",\n            \"ecr-public.aws.com\"\n          ]\n        }\n      },\n      \"device-ownership-from-security-context\": true,\n      \"hostname-override\": \"ip-172-31-46-164.us-west-2.compute.internal\",\n      \"hostname-override-source\": \"private-dns-name\",\n      \"max-pods\": 29,\n      \"node-ip\": \"172.31.46.164\",\n      \"provider-id\": \"aws:///us-west-2a/i-073e6e0199bd4070c\",\n      \"seccomp-default\": true,\n      \"server-tls-bootstrap\": true,\n      \"shutdown-grace-period\": \"150s\",\n      \"shutdown-grace-period-for-critical-pods\": \"30s\",\n      \"standalone-mode\": true\n    }\n  }\n}\n",
+        "transport_truncated": false
+      },
+      "timeout_s": 120,
+      "transport": {
+        "kind": "ssm",
+        "sha_verified": true,
+        "ssm_command_id": "79be596b-e77d-4d5c-a5ef-e19d517ebfe4",
+        "status": "Success"
+      },
+      "verdict": "INFO"
+    },
+    {
+      "argv": [
+        "mkdir",
+        "-p",
+        "--",
+        "/local/brtest/host-20261215-xfsprogs/work",
+        "/local/brtest/host-20261215-xfsprogs/work/mnt"
+      ],
+      "attempt": 1,
+      "check_id": "C004",
+      "command": "mkdir -p -- /local/brtest/host-20261215-xfsprogs/work /local/brtest/host-20261215-xfsprogs/work/mnt",
+      "context": "host-sheltie",
+      "ended_at": "2026-12-15T02:43:39Z",
+      "exit_code": 0,
+      "expect": {
+        "exit": 0,
+        "type": "rule"
+      },
+      "kind": "provision",
+      "node_id": "n1",
+      "plan_item": "fixture-work-setup",
+      "purpose": "create the scratch directory and its subdirectories",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "started_at": "2026-12-15T02:43:31Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C004.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C004.stdout",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "timeout_s": 120,
+      "transport": {
+        "kind": "ssm",
+        "sha_verified": true,
+        "ssm_command_id": "b4c192e0-6736-4b22-8270-ee1278ceda96",
+        "status": "Success"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "argv": [
+        "sh",
+        "-c",
+        "# shellcheck disable=SC2329 # shared helpers; not every script calls each\nset -u\nh() {\n  apiclient exec admin sheltie -- /usr/bin/env PATH=/usr/sbin:/usr/bin:/sbin:/bin \"$@\" </dev/null\n}\nhas_line() {\n  case \"\n$1\n\" in\n    *\"\n$2\n\"*) return 0 ;;\n  esac\n  return 1\n}\nexists() {\n  out=$(h ls -d -- \"$1\" 2>&1)\n  case $? in\n    0) return 0 ;;\n    2) return 1 ;;\n  esac\n  echo \"cannot tell whether $1 exists: $out\" >&2\n  exit 1\n}\n: \"${1:?}\"\nh mkdir -p -- \"$1\" || exit 1\nstate=$(h systemctl show -p ActiveState --value mdmonitor.service) || exit 1\nprintf 'mdmonitor=%s\\n' \"$state\"\n",
+        "sh",
+        "/local/brtest/host-20261215-xfsprogs/disk"
+      ],
+      "attempt": 1,
+      "check_id": "C005",
+      "command": "sh -c # shellcheck disable=SC2329 # shared helpers; not every script calls each\nset -u\nh() {\n  apiclient exec admin sheltie -- /usr/bin/env PATH=/usr/sbin:/usr/bin:/sbin:/bin \"$@\" </dev/null\n}\nhas_line() {\n  case \"\n$1\n\" in\n    *\"\n$2\n\"*) return 0 ;;\n  esac\n  return 1\n}\nexists() {\n  out=$(h ls -d -- \"$1\" 2>&1)\n  case $? in\n    0) return 0 ;;\n    2) return 1 ;;\n  esac\n  echo \"cannot tell whether $1 exists: $out\" >&2\n  exit 1\n}\n: \"${1:?}\"\nh mkdir -p -- \"$1\" || exit 1\nstate=$(h systemctl show -p ActiveState --value mdmonitor.service) || exit 1\nprintf 'mdmonitor=%s\\n' \"$state\"\n sh /local/brtest/host-20261215-xfsprogs/disk",
+      "context": "control-container",
+      "ended_at": "2026-12-15T02:43:51Z",
+      "exit_code": 0,
+      "expect": {
+        "exit": 0,
+        "type": "rule"
+      },
+      "kind": "provision",
+      "node_id": "n1",
+      "plan_item": "fixture-disk-setup",
+      "purpose": "create the loop fixture's directory and record mdmonitor's state",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "started_at": "2026-12-15T02:43:39Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C005.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C005.stdout",
+          "sha256": "f1fd8992c11acea1f024d9d61dfb5cf36b1d86bb0023d9886ce063acee3d0b5c"
+        },
+        "bytes": 19,
+        "host_bytes": 19,
+        "host_sha256": "f1fd8992c11acea1f024d9d61dfb5cf36b1d86bb0023d9886ce063acee3d0b5c",
+        "inline_truncated": false,
+        "lines": 1,
+        "sha256": "f1fd8992c11acea1f024d9d61dfb5cf36b1d86bb0023d9886ce063acee3d0b5c",
+        "text": "mdmonitor=inactive\n",
+        "transport_truncated": false
+      },
+      "timeout_s": 120,
+      "transport": {
+        "kind": "ssm",
+        "sha_verified": true,
+        "ssm_command_id": "d189a91b-9604-4974-ad2b-73b5eb94b2a4",
+        "status": "Success"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "argv": [
+        "truncate",
+        "-s",
+        "536870912",
+        "--",
+        "/local/brtest/host-20261215-xfsprogs/disk/0"
+      ],
+      "attempt": 1,
+      "check_id": "C006",
+      "command": "truncate -s 536870912 -- /local/brtest/host-20261215-xfsprogs/disk/0",
+      "context": "host-sheltie",
+      "ended_at": "2026-12-15T02:44:04Z",
+      "exit_code": 0,
+      "expect": {
+        "exit": 0,
+        "type": "rule"
+      },
+      "kind": "provision",
+      "node_id": "n1",
+      "plan_item": "fixture-disk-setup",
+      "purpose": "create sparse backing file 0",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "rerun_of": "C005",
+      "started_at": "2026-12-15T02:43:51Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C006.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C006.stdout",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "timeout_s": 120,
+      "transport": {
+        "kind": "ssm",
+        "sha_verified": true,
+        "ssm_command_id": "6ab6bc15-b7f1-485f-9822-08beac072328",
+        "status": "Success"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "argv": [
+        "sh",
+        "-c",
+        "# shellcheck disable=SC2329 # shared helpers; not every script calls each\nset -u\nh() {\n  apiclient exec admin sheltie -- /usr/bin/env PATH=/usr/sbin:/usr/bin:/sbin:/bin \"$@\" </dev/null\n}\nhas_line() {\n  case \"\n$1\n\" in\n    *\"\n$2\n\"*) return 0 ;;\n  esac\n  return 1\n}\nexists() {\n  out=$(h ls -d -- \"$1\" 2>&1)\n  case $? in\n    0) return 0 ;;\n    2) return 1 ;;\n  esac\n  echo \"cannot tell whether $1 exists: $out\" >&2\n  exit 1\n}\n: \"${1:?}\"\nd=$(h losetup -f --show -- \"$1\") || exit 1\ncase $d in\n  /dev/loop[0-9]*) printf '%s\\n' \"$d\" ;;\n  *) echo \"losetup printed '$d', not a loop device\" >&2; exit 1 ;;\nesac\n",
+        "sh",
+        "/local/brtest/host-20261215-xfsprogs/disk/0"
+      ],
+      "attempt": 1,
+      "check_id": "C007",
+      "command": "sh -c # shellcheck disable=SC2329 # shared helpers; not every script calls each\nset -u\nh() {\n  apiclient exec admin sheltie -- /usr/bin/env PATH=/usr/sbin:/usr/bin:/sbin:/bin \"$@\" </dev/null\n}\nhas_line() {\n  case \"\n$1\n\" in\n    *\"\n$2\n\"*) return 0 ;;\n  esac\n  return 1\n}\nexists() {\n  out=$(h ls -d -- \"$1\" 2>&1)\n  case $? in\n    0) return 0 ;;\n    2) return 1 ;;\n  esac\n  echo \"cannot tell whether $1 exists: $out\" >&2\n  exit 1\n}\n: \"${1:?}\"\nd=$(h losetup -f --show -- \"$1\") || exit 1\ncase $d in\n  /dev/loop[0-9]*) printf '%s\\n' \"$d\" ;;\n  *) echo \"losetup printed '$d', not a loop device\" >&2; exit 1 ;;\nesac\n sh /local/brtest/host-20261215-xfsprogs/disk/0",
+      "context": "control-container",
+      "ended_at": "2026-12-15T02:44:13Z",
+      "exit_code": 0,
+      "expect": {
+        "exit": 0,
+        "type": "rule"
+      },
+      "kind": "provision",
+      "node_id": "n1",
+      "plan_item": "fixture-disk-setup",
+      "purpose": "attach backing file 0 to a free loop device",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "rerun_of": "C005",
+      "started_at": "2026-12-15T02:44:04Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C007.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C007.stdout",
+          "sha256": "028e35dd3dd262f20feccb1a8c4c6f4e4299b60e2e6e599ca70cab7ff40e6bb9"
+        },
+        "bytes": 11,
+        "host_bytes": 11,
+        "host_sha256": "028e35dd3dd262f20feccb1a8c4c6f4e4299b60e2e6e599ca70cab7ff40e6bb9",
+        "inline_truncated": false,
+        "lines": 1,
+        "sha256": "028e35dd3dd262f20feccb1a8c4c6f4e4299b60e2e6e599ca70cab7ff40e6bb9",
+        "text": "/dev/loop0\n",
+        "transport_truncated": false
+      },
+      "timeout_s": 120,
+      "transport": {
+        "kind": "ssm",
+        "sha_verified": true,
+        "ssm_command_id": "04d22399-4b36-47c1-892d-252b7049e096",
+        "status": "Success"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "argv": [
+        "mkfs.xfs",
+        "-f",
+        "-L",
+        "brtest",
+        "/dev/loop0"
+      ],
+      "attempt": 1,
+      "check_id": "C008",
+      "command": "mkfs.xfs -f -L brtest /dev/loop0",
+      "context": "host-sheltie",
+      "ended_at": "2026-12-15T02:44:22Z",
+      "exit_code": 0,
+      "expect": {
+        "exit": 0,
+        "stdout_matches": "(?m)^data\\s+=\\s+bsize=4096\\s+blocks=131072, imaxpct=25$",
+        "type": "rule"
+      },
+      "kind": "functional",
+      "node_id": "n1",
+      "plan_item": "mkfs",
+      "purpose": "mkfs.xfs makes a labelled XFS filesystem on the 512 MiB device",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "started_at": "2026-12-15T02:44:13Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C008.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C008.stdout",
+          "sha256": "d6ad1dae08d150521849b4ca3ae82c2f6463d4c775383c5e0353817bd4cfef72"
+        },
+        "bytes": 1012,
+        "host_bytes": 1012,
+        "host_sha256": "d6ad1dae08d150521849b4ca3ae82c2f6463d4c775383c5e0353817bd4cfef72",
+        "inline_truncated": false,
+        "lines": 15,
+        "sha256": "d6ad1dae08d150521849b4ca3ae82c2f6463d4c775383c5e0353817bd4cfef72",
+        "text": "Parameters parsed from config file /usr/share/xfsprogs/mkfs/default.conf successfully\nmeta-data=/dev/loop0             isize=512    agcount=4, agsize=32768 blks\n         =                       sectsz=512   attr=2, projid32bit=1\n         =                       crc=1        finobt=1, sparse=1, rmapbt=1\n         =                       reflink=1    bigtime=1 inobtcount=1 nrext64=1\n         =                       exchange=1   metadir=0\ndata     =                       bsize=4096   blocks=131072, imaxpct=25\n         =                       sunit=0      swidth=0 blks\nnaming   =version 2              bsize=4096   ascii-ci=0, ftype=1, parent=1\nlog      =internal log           bsize=4096   blocks=16384, version=2\n         =                       sectsz=512   sunit=0 blks, lazy-count=1\nrealtime =none                   extsz=4096   blocks=0, rtextents=0\n         =                       rgcount=0    rgsize=0 extents\n         =                       zoned=0      start=0 reserved=0\nDiscarding blocks...Done.\n",
+        "transport_truncated": false
+      },
+      "timeout_s": 120,
+      "transport": {
+        "kind": "ssm",
+        "sha_verified": true,
+        "ssm_command_id": "35807c1e-4b39-465f-a744-d8f391c8d3c5",
+        "status": "Success"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "argv": [
+        "mkfs.xfs",
+        "-V"
+      ],
+      "attempt": 1,
+      "check_id": "C009",
+      "command": "mkfs.xfs -V",
+      "context": "host-sheltie",
+      "ended_at": "2026-12-15T02:44:30Z",
+      "exit_code": 0,
+      "expect": {
+        "exit": 0,
+        "stdout_has_version_of": "xfsprogs",
+        "type": "rule"
+      },
+      "kind": "version-proof",
+      "node_id": "n1",
+      "plan_item": "version",
+      "purpose": "mkfs.xfs reports the xfsprogs version in the host inventory",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "started_at": "2026-12-15T02:44:22Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C009.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C009.stdout",
+          "sha256": "fd67ddcea23dd1110a2d9a178f669b8d5366d39a4116de969556b1b0d159b8ee"
+        },
+        "bytes": 109,
+        "host_bytes": 109,
+        "host_sha256": "fd67ddcea23dd1110a2d9a178f669b8d5366d39a4116de969556b1b0d159b8ee",
+        "inline_truncated": false,
+        "lines": 2,
+        "sha256": "fd67ddcea23dd1110a2d9a178f669b8d5366d39a4116de969556b1b0d159b8ee",
+        "text": "Parameters parsed from config file /usr/share/xfsprogs/mkfs/default.conf successfully\nmkfs.xfs version 7.3.0\n",
+        "transport_truncated": false
+      },
+      "timeout_s": 120,
+      "transport": {
+        "kind": "ssm",
+        "sha_verified": true,
+        "ssm_command_id": "ab251b9c-8690-4b16-999d-ec23e8444361",
+        "status": "Success"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "argv": [
+        "xfs_db",
+        "-r",
+        "-c",
+        "sb 0",
+        "-c",
+        "p dblocks",
+        "-c",
+        "p fname",
+        "/dev/loop0"
+      ],
+      "attempt": 1,
+      "check_id": "C010",
+      "command": "xfs_db -r -c sb 0 -c p dblocks -c p fname /dev/loop0",
+      "context": "host-sheltie",
+      "ended_at": "2026-12-15T02:44:40Z",
+      "exit_code": 0,
+      "expect": {
+        "exit": 0,
+        "stdout_matches": "^dblocks = 131072\\nfname = \"brtest(\\\\000)*\"\\n$",
+        "type": "rule"
+      },
+      "kind": "functional",
+      "node_id": "n1",
+      "plan_item": "db-superblock",
+      "purpose": "xfs_db reads the label and the data block count from the superblock",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "started_at": "2026-12-15T02:44:31Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C010.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C010.stdout",
+          "sha256": "5341a227224479d2ae43fa728acd68def7964c804e873a0e077b733516ea245c"
+        },
+        "bytes": 58,
+        "host_bytes": 58,
+        "host_sha256": "5341a227224479d2ae43fa728acd68def7964c804e873a0e077b733516ea245c",
+        "inline_truncated": false,
+        "lines": 2,
+        "sha256": "5341a227224479d2ae43fa728acd68def7964c804e873a0e077b733516ea245c",
+        "text": "dblocks = 131072\nfname = \"brtest\\000\\000\\000\\000\\000\\000\"\n",
+        "transport_truncated": false
+      },
+      "timeout_s": 120,
+      "transport": {
+        "kind": "ssm",
+        "sha_verified": true,
+        "ssm_command_id": "cd5f9527-5d07-42e9-a808-113bb8083988",
+        "status": "Success"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "argv": [
+        "mount",
+        "-t",
+        "xfs",
+        "/dev/loop0",
+        "/local/brtest/host-20261215-xfsprogs/work/mnt"
+      ],
+      "attempt": 1,
+      "check_id": "C011",
+      "command": "mount -t xfs /dev/loop0 /local/brtest/host-20261215-xfsprogs/work/mnt",
+      "context": "host-sheltie",
+      "ended_at": "2026-12-15T02:44:51Z",
+      "exit_code": 0,
+      "expect": {
+        "exit": 0,
+        "type": "rule"
+      },
+      "kind": "functional",
+      "node_id": "n1",
+      "plan_item": "mount",
+      "purpose": "the kernel mounts the new XFS filesystem in scratch",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "started_at": "2026-12-15T02:44:40Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C011.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C011.stdout",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "timeout_s": 120,
+      "transport": {
+        "kind": "ssm",
+        "sha_verified": true,
+        "ssm_command_id": "aa56f746-45cb-4b01-9164-ea0bc53d68ba",
+        "status": "Success"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "argv": [
+        "xfs_io",
+        "-f",
+        "-c",
+        "pwrite -S 0x62 0 1m",
+        "-c",
+        "fsync",
+        "/local/brtest/host-20261215-xfsprogs/work/mnt/brtest"
+      ],
+      "attempt": 1,
+      "check_id": "C012",
+      "command": "xfs_io -f -c pwrite -S 0x62 0 1m -c fsync /local/brtest/host-20261215-xfsprogs/work/mnt/brtest",
+      "context": "host-sheltie",
+      "ended_at": "2026-12-15T02:45:00Z",
+      "exit_code": 0,
+      "expect": {
+        "exit": 0,
+        "stdout_matches": "(?m)^wrote 1048576/1048576 bytes at offset 0$",
+        "type": "rule"
+      },
+      "kind": "functional",
+      "node_id": "n1",
+      "plan_item": "io-write",
+      "purpose": "xfs_io writes 1 MiB to a new file and fsyncs it",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "started_at": "2026-12-15T02:44:51Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C012.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C012.stdout",
+          "sha256": "25c908cee6bad607b06c8680643ff23066ab457189b305ffa759bccf92af3af7"
+        },
+        "bytes": 107,
+        "host_bytes": 107,
+        "host_sha256": "25c908cee6bad607b06c8680643ff23066ab457189b305ffa759bccf92af3af7",
+        "inline_truncated": false,
+        "lines": 2,
+        "sha256": "25c908cee6bad607b06c8680643ff23066ab457189b305ffa759bccf92af3af7",
+        "text": "wrote 1048576/1048576 bytes at offset 0\n1 MiB, 256 ops; 0.0005 sec (1.741 GiB/sec and 456327.9857 ops/sec)\n",
+        "transport_truncated": false
+      },
+      "timeout_s": 120,
+      "transport": {
+        "kind": "ssm",
+        "sha_verified": true,
+        "ssm_command_id": "878b858c-088a-42f9-a128-5e317d2b1881",
+        "status": "Success"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "argv": [
+        "xfs_io",
+        "-r",
+        "-c",
+        "stat",
+        "/local/brtest/host-20261215-xfsprogs/work/mnt/brtest"
+      ],
+      "attempt": 1,
+      "check_id": "C013",
+      "command": "xfs_io -r -c stat /local/brtest/host-20261215-xfsprogs/work/mnt/brtest",
+      "context": "host-sheltie",
+      "ended_at": "2026-12-15T02:45:06Z",
+      "exit_code": 0,
+      "expect": {
+        "exit": 0,
+        "stdout_matches": "(?m)^stat\\.size = 1048576$",
+        "type": "rule"
+      },
+      "kind": "functional",
+      "node_id": "n1",
+      "plan_item": "io-stat",
+      "purpose": "xfs_io stat reads the file's size and extent count through XFS ioctls",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "started_at": "2026-12-15T02:45:00Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C013.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C013.stdout",
+          "sha256": "4606422b1847a2442176fce7d0cad31a0685441d85e41989d9dc06280399b936"
+        },
+        "bytes": 409,
+        "host_bytes": 409,
+        "host_sha256": "4606422b1847a2442176fce7d0cad31a0685441d85e41989d9dc06280399b936",
+        "inline_truncated": false,
+        "lines": 15,
+        "sha256": "4606422b1847a2442176fce7d0cad31a0685441d85e41989d9dc06280399b936",
+        "text": "fd.path = \"/local/brtest/host-20261215-xfsprogs/work/mnt/brtest\"\nfd.flags = non-sync,non-direct,read-only\nstat.ino = 131\nstat.type = regular file\nstat.size = 1048576\nstat.blocks = 2048\nfsxattr.xflags = 0x80000000 [----------------X]\nfsxattr.projid = 0\nfsxattr.extsize = 0\nfsxattr.cowextsize = 0\nfsxattr.nextents = 1\nfsxattr.naextents = 4\ndioattr.mem = 0x200\ndioattr.miniosz = 512\ndioattr.maxiosz = 2147483136\n",
+        "transport_truncated": false
+      },
+      "timeout_s": 120,
+      "transport": {
+        "kind": "ssm",
+        "sha_verified": true,
+        "ssm_command_id": "44239fdc-ce00-470f-a38d-38026b9ea17a",
+        "status": "Success"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "argv": [
+        "xfs_spaceman",
+        "-c",
+        "info",
+        "/local/brtest/host-20261215-xfsprogs/work/mnt"
+      ],
+      "attempt": 1,
+      "check_id": "C014",
+      "command": "xfs_spaceman -c info /local/brtest/host-20261215-xfsprogs/work/mnt",
+      "context": "host-sheltie",
+      "ended_at": "2026-12-15T02:45:12Z",
+      "exit_code": 0,
+      "expect": {
+        "exit": 0,
+        "stdout_matches": "(?m)^data\\s+=\\s+bsize=4096\\s+blocks=131072, imaxpct=25$",
+        "type": "rule"
+      },
+      "kind": "functional",
+      "node_id": "n1",
+      "plan_item": "spaceman-info",
+      "purpose": "xfs_spaceman info reads the mounted filesystem's geometry",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "started_at": "2026-12-15T02:45:06Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C014.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C014.stdout",
+          "sha256": "11f84b79dc68d74437fb7cb5e1edb9286e42d7c6b60872421803be90768eb78d"
+        },
+        "bytes": 900,
+        "host_bytes": 900,
+        "host_sha256": "11f84b79dc68d74437fb7cb5e1edb9286e42d7c6b60872421803be90768eb78d",
+        "inline_truncated": false,
+        "lines": 13,
+        "sha256": "11f84b79dc68d74437fb7cb5e1edb9286e42d7c6b60872421803be90768eb78d",
+        "text": "meta-data=/dev/loop0             isize=512    agcount=4, agsize=32768 blks\n         =                       sectsz=512   attr=2, projid32bit=1\n         =                       crc=1        finobt=1, sparse=1, rmapbt=1\n         =                       reflink=1    bigtime=1 inobtcount=1 nrext64=1\n         =                       exchange=1   metadir=0\ndata     =                       bsize=4096   blocks=131072, imaxpct=25\n         =                       sunit=0      swidth=0 blks\nnaming   =version 2              bsize=4096   ascii-ci=0, ftype=1, parent=1\nlog      =internal log           bsize=4096   blocks=16384, version=2\n         =                       sectsz=512   sunit=0 blks, lazy-count=1\nrealtime =none                   extsz=4096   blocks=0, rtextents=0\n         =                       rgcount=0    rgsize=0 extents\n         =                       zoned=0      start=0 reserved=0\n",
+        "transport_truncated": false
+      },
+      "timeout_s": 120,
+      "transport": {
+        "kind": "ssm",
+        "sha_verified": true,
+        "ssm_command_id": "6597e516-ce39-432c-ace4-dcf77a2aec7c",
+        "status": "Success"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "argv": [
+        "umount",
+        "/local/brtest/host-20261215-xfsprogs/work/mnt"
+      ],
+      "attempt": 1,
+      "check_id": "C015",
+      "command": "umount /local/brtest/host-20261215-xfsprogs/work/mnt",
+      "context": "host-sheltie",
+      "ended_at": "2026-12-15T02:45:15Z",
+      "exit_code": 0,
+      "expect": {
+        "exit": 0,
+        "type": "rule"
+      },
+      "kind": "functional",
+      "node_id": "n1",
+      "plan_item": "umount",
+      "purpose": "the filesystem unmounts cleanly",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "started_at": "2026-12-15T02:45:12Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C015.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C015.stdout",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "timeout_s": 120,
+      "transport": {
+        "kind": "ssm",
+        "sha_verified": true,
+        "ssm_command_id": "196a96d7-cd04-461e-8a3c-ee5685c4c0f5",
+        "status": "Success"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "argv": [
+        "xfs_repair",
+        "-n",
+        "/dev/loop0"
+      ],
+      "attempt": 1,
+      "check_id": "C016",
+      "command": "xfs_repair -n /dev/loop0",
+      "context": "host-sheltie",
+      "ended_at": "2026-12-15T02:45:25Z",
+      "exit_code": 0,
+      "expect": {
+        "exit": 0,
+        "stdout_matches": "(?m)^No modify flag set, skipping phase 5$",
+        "type": "rule"
+      },
+      "kind": "functional",
+      "node_id": "n1",
+      "plan_item": "repair-check",
+      "purpose": "xfs_repair -n checks the used filesystem without changing it and finds no damage",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "started_at": "2026-12-15T02:45:16Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C016.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C016.stdout",
+          "sha256": "6e2239286d5d450eb9942eb1f8fa95a0cf9c7b2c6c8d21bf214823ab55178a67"
+        },
+        "bytes": 949,
+        "host_bytes": 949,
+        "host_sha256": "6e2239286d5d450eb9942eb1f8fa95a0cf9c7b2c6c8d21bf214823ab55178a67",
+        "inline_truncated": false,
+        "lines": 27,
+        "sha256": "6e2239286d5d450eb9942eb1f8fa95a0cf9c7b2c6c8d21bf214823ab55178a67",
+        "text": "Phase 1 - find and verify superblock...\nPhase 2 - using internal log\n        - zero log...\n        - scan filesystem freespace and inode maps...\n        - found root inode chunk\nPhase 3 - for each AG...\n        - scan (but don't clear) agi unlinked lists...\n        - process known inodes and perform inode discovery...\n        - agno = 0\n        - agno = 1\n        - agno = 2\n        - agno = 3\n        - process newly discovered inodes...\nPhase 4 - check for duplicate blocks...\n        - setting up duplicate extent list...\n        - check for inodes claiming duplicate blocks...\n        - agno = 0\n        - agno = 1\n        - agno = 2\n        - agno = 3\nNo modify flag set, skipping phase 5\nPhase 6 - check inode connectivity...\n        - traversing filesystem ...\n        - traversal finished ...\n        - moving disconnected inodes to lost+found ...\nPhase 7 - verify link counts...\nNo modify flag set, skipping filesystem flush and exiting.\n",
+        "transport_truncated": false
+      },
+      "timeout_s": 120,
+      "transport": {
+        "kind": "ssm",
+        "sha_verified": true,
+        "ssm_command_id": "58ab67ad-b73f-4b17-aa4c-5ba10993191d",
+        "status": "Success"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "argv": [
+        "sha256sum",
+        "/usr/sbin/mkfs.xfs"
+      ],
+      "attempt": 1,
+      "check_id": "C017",
+      "command": "sha256sum /usr/sbin/mkfs.xfs",
+      "context": "host-sheltie",
+      "ended_at": "2026-12-15T02:45:36Z",
+      "exit_code": 0,
+      "expect": {
+        "exit": 0,
+        "stdout_trimmed_equals": "50124c3f11e6a9cf59cf402b73b56feffab1026c1b6ce941ad6da4f6deaf468c  /usr/sbin/mkfs.xfs",
+        "type": "rule"
+      },
+      "kind": "version-proof",
+      "node_id": "n1",
+      "plan_item": "xfsprogs-artifact-0",
+      "purpose": "the running xfsprogs file matches the exact built RPM bytes",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "started_at": "2026-12-15T02:45:25Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C017.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C017.stdout",
+          "sha256": "918ea45c7ae9d14c6059d6005466e5ac274813adf50869525f699750dc3b01f1"
+        },
+        "bytes": 85,
+        "host_bytes": 85,
+        "host_sha256": "918ea45c7ae9d14c6059d6005466e5ac274813adf50869525f699750dc3b01f1",
+        "inline_truncated": false,
+        "lines": 1,
+        "sha256": "918ea45c7ae9d14c6059d6005466e5ac274813adf50869525f699750dc3b01f1",
+        "text": "50124c3f11e6a9cf59cf402b73b56feffab1026c1b6ce941ad6da4f6deaf468c  /usr/sbin/mkfs.xfs\n",
+        "transport_truncated": false
+      },
+      "timeout_s": 120,
+      "transport": {
+        "kind": "ssm",
+        "sha_verified": true,
+        "ssm_command_id": "b41b6e41-1139-4730-a437-2de5e1c68f84",
+        "status": "Success"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "argv": [
+        "sha256sum",
+        "/usr/sbin/xfs_db"
+      ],
+      "attempt": 1,
+      "check_id": "C018",
+      "command": "sha256sum /usr/sbin/xfs_db",
+      "context": "host-sheltie",
+      "ended_at": "2026-12-15T02:45:44Z",
+      "exit_code": 0,
+      "expect": {
+        "exit": 0,
+        "stdout_trimmed_equals": "22e03cd67563c638382caed8fbea2b6ccb31c912bb4643d3a5b95a559cec961f  /usr/sbin/xfs_db",
+        "type": "rule"
+      },
+      "kind": "version-proof",
+      "node_id": "n1",
+      "plan_item": "xfsprogs-artifact-1",
+      "purpose": "the running xfsprogs file matches the exact built RPM bytes",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "started_at": "2026-12-15T02:45:36Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C018.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C018.stdout",
+          "sha256": "7e58c3ccb49a1b64e3d7b9ac2490effa6a527b9b600fe39ac8eee0bf6b3329eb"
+        },
+        "bytes": 83,
+        "host_bytes": 83,
+        "host_sha256": "7e58c3ccb49a1b64e3d7b9ac2490effa6a527b9b600fe39ac8eee0bf6b3329eb",
+        "inline_truncated": false,
+        "lines": 1,
+        "sha256": "7e58c3ccb49a1b64e3d7b9ac2490effa6a527b9b600fe39ac8eee0bf6b3329eb",
+        "text": "22e03cd67563c638382caed8fbea2b6ccb31c912bb4643d3a5b95a559cec961f  /usr/sbin/xfs_db\n",
+        "transport_truncated": false
+      },
+      "timeout_s": 120,
+      "transport": {
+        "kind": "ssm",
+        "sha_verified": true,
+        "ssm_command_id": "d95fb7d0-30c0-42d2-921b-160b5cb8e658",
+        "status": "Success"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "argv": [
+        "sha256sum",
+        "/usr/sbin/xfs_io"
+      ],
+      "attempt": 1,
+      "check_id": "C019",
+      "command": "sha256sum /usr/sbin/xfs_io",
+      "context": "host-sheltie",
+      "ended_at": "2026-12-15T02:45:54Z",
+      "exit_code": 0,
+      "expect": {
+        "exit": 0,
+        "stdout_trimmed_equals": "29407ccefff9a7abb1dfc48e99c38a76d96ff1b34c1505a8522cd78e0d4729c7  /usr/sbin/xfs_io",
+        "type": "rule"
+      },
+      "kind": "version-proof",
+      "node_id": "n1",
+      "plan_item": "xfsprogs-artifact-2",
+      "purpose": "the running xfsprogs file matches the exact built RPM bytes",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "started_at": "2026-12-15T02:45:44Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C019.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C019.stdout",
+          "sha256": "50b2869c27f1d4a4c5d37b522e87ba7dd12fb8122075d02666e12f9edb74ce11"
+        },
+        "bytes": 83,
+        "host_bytes": 83,
+        "host_sha256": "50b2869c27f1d4a4c5d37b522e87ba7dd12fb8122075d02666e12f9edb74ce11",
+        "inline_truncated": false,
+        "lines": 1,
+        "sha256": "50b2869c27f1d4a4c5d37b522e87ba7dd12fb8122075d02666e12f9edb74ce11",
+        "text": "29407ccefff9a7abb1dfc48e99c38a76d96ff1b34c1505a8522cd78e0d4729c7  /usr/sbin/xfs_io\n",
+        "transport_truncated": false
+      },
+      "timeout_s": 120,
+      "transport": {
+        "kind": "ssm",
+        "sha_verified": true,
+        "ssm_command_id": "1e1e73af-f1af-4a73-853a-f51e60cd82e8",
+        "status": "Success"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "argv": [
+        "sha256sum",
+        "/usr/sbin/xfs_repair"
+      ],
+      "attempt": 1,
+      "check_id": "C020",
+      "command": "sha256sum /usr/sbin/xfs_repair",
+      "context": "host-sheltie",
+      "ended_at": "2026-12-15T02:46:01Z",
+      "exit_code": 0,
+      "expect": {
+        "exit": 0,
+        "stdout_trimmed_equals": "cf1cb60507735b1d7b0f5dcb82b685c6bff05f9b35dbc603d154ccb934b8530e  /usr/sbin/xfs_repair",
+        "type": "rule"
+      },
+      "kind": "version-proof",
+      "node_id": "n1",
+      "plan_item": "xfsprogs-artifact-3",
+      "purpose": "the running xfsprogs file matches the exact built RPM bytes",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "started_at": "2026-12-15T02:45:54Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C020.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C020.stdout",
+          "sha256": "106a28a29c0acc06016d2c6165a13bd81445caebc524f248af7aa17f6b57b19f"
+        },
+        "bytes": 87,
+        "host_bytes": 87,
+        "host_sha256": "106a28a29c0acc06016d2c6165a13bd81445caebc524f248af7aa17f6b57b19f",
+        "inline_truncated": false,
+        "lines": 1,
+        "sha256": "106a28a29c0acc06016d2c6165a13bd81445caebc524f248af7aa17f6b57b19f",
+        "text": "cf1cb60507735b1d7b0f5dcb82b685c6bff05f9b35dbc603d154ccb934b8530e  /usr/sbin/xfs_repair\n",
+        "transport_truncated": false
+      },
+      "timeout_s": 120,
+      "transport": {
+        "kind": "ssm",
+        "sha_verified": true,
+        "ssm_command_id": "2584fccf-0d27-48eb-a850-f7b856f52cf6",
+        "status": "Success"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "argv": [
+        "sha256sum",
+        "/usr/sbin/xfs_spaceman"
+      ],
+      "attempt": 1,
+      "check_id": "C021",
+      "command": "sha256sum /usr/sbin/xfs_spaceman",
+      "context": "host-sheltie",
+      "ended_at": "2026-12-15T02:46:06Z",
+      "exit_code": 0,
+      "expect": {
+        "exit": 0,
+        "stdout_trimmed_equals": "318f799bb77d1bee83ad3d34990c63e859e8e917967416d968cb510a95b50d03  /usr/sbin/xfs_spaceman",
+        "type": "rule"
+      },
+      "kind": "version-proof",
+      "node_id": "n1",
+      "plan_item": "xfsprogs-artifact-4",
+      "purpose": "the running xfsprogs file matches the exact built RPM bytes",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "started_at": "2026-12-15T02:46:01Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C021.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C021.stdout",
+          "sha256": "b4095ffd959e2fb4de6fe87ea8979668a8eb5696305aeaf17f297d7062aefb22"
+        },
+        "bytes": 89,
+        "host_bytes": 89,
+        "host_sha256": "b4095ffd959e2fb4de6fe87ea8979668a8eb5696305aeaf17f297d7062aefb22",
+        "inline_truncated": false,
+        "lines": 1,
+        "sha256": "b4095ffd959e2fb4de6fe87ea8979668a8eb5696305aeaf17f297d7062aefb22",
+        "text": "318f799bb77d1bee83ad3d34990c63e859e8e917967416d968cb510a95b50d03  /usr/sbin/xfs_spaceman\n",
+        "transport_truncated": false
+      },
+      "timeout_s": 120,
+      "transport": {
+        "kind": "ssm",
+        "sha_verified": true,
+        "ssm_command_id": "857a7a49-1b49-4f9a-8a91-e1e2cce583bd",
+        "status": "Success"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "argv": [
+        "sh",
+        "-c",
+        "# shellcheck disable=SC2329 # shared helpers; not every script calls each\nset -u\nh() {\n  apiclient exec admin sheltie -- /usr/bin/env PATH=/usr/sbin:/usr/bin:/sbin:/bin \"$@\" </dev/null\n}\nhas_line() {\n  case \"\n$1\n\" in\n    *\"\n$2\n\"*) return 0 ;;\n  esac\n  return 1\n}\nexists() {\n  out=$(h ls -d -- \"$1\" 2>&1)\n  case $? in\n    0) return 0 ;;\n    2) return 1 ;;\n  esac\n  echo \"cannot tell whether $1 exists: $out\" >&2\n  exit 1\n}\n: \"${1:?}\"\nlist=$(h losetup -l -n -O NAME,BACK-FILE) || exit 1\nwhile read -r d f _; do\n  for want in \"$@\"; do\n    [ \"${f:-}\" = \"$want\" ] || continue\n    echo \"dev $d\"\n    held=$(h ls \"/sys/block/${d#/dev/}/holders\") || exit 1\n    while read -r m; do\n      if [ -n \"$m\" ]; then\n        echo \"holder $d $m\"\n      fi\n    done <<HELD\n$held\nHELD\n  done\ndone <<LIST\n$list\nLIST\nexit 0\n",
+        "sh",
+        "/local/brtest/host-20261215-xfsprogs/disk/0"
+      ],
+      "attempt": 1,
+      "check_id": "C022",
+      "command": "sh -c # shellcheck disable=SC2329 # shared helpers; not every script calls each\nset -u\nh() {\n  apiclient exec admin sheltie -- /usr/bin/env PATH=/usr/sbin:/usr/bin:/sbin:/bin \"$@\" </dev/null\n}\nhas_line() {\n  case \"\n$1\n\" in\n    *\"\n$2\n\"*) return 0 ;;\n  esac\n  return 1\n}\nexists() {\n  out=$(h ls -d -- \"$1\" 2>&1)\n  case $? in\n    0) return 0 ;;\n    2) return 1 ;;\n  esac\n  echo \"cannot tell whether $1 exists: $out\" >&2\n  exit 1\n}\n: \"${1:?}\"\nlist=$(h losetup -l -n -O NAME,BACK-FILE) || exit 1\nwhile read -r d f _; do\n  for want in \"$@\"; do\n    [ \"${f:-}\" = \"$want\" ] || continue\n    echo \"dev $d\"\n    held=$(h ls \"/sys/block/${d#/dev/}/holders\") || exit 1\n    while read -r m; do\n      if [ -n \"$m\" ]; then\n        echo \"holder $d $m\"\n      fi\n    done <<HELD\n$held\nHELD\n  done\ndone <<LIST\n$list\nLIST\nexit 0\n sh /local/brtest/host-20261215-xfsprogs/disk/0",
+      "context": "control-container",
+      "ended_at": "2026-12-15T02:46:17Z",
+      "exit_code": 0,
+      "expect": {
+        "exit": 0,
+        "type": "rule"
+      },
+      "kind": "teardown",
+      "node_id": "n1",
+      "plan_item": "fixture-disk-teardown",
+      "purpose": "find the loop devices that hold the backing files, and their holders",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "started_at": "2026-12-15T02:46:06Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C022.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C022.stdout",
+          "sha256": "90dbfd0982f83e13c410989a09ecc699622ad6dea7a518ac1872146e27c3b202"
+        },
+        "bytes": 15,
+        "host_bytes": 15,
+        "host_sha256": "90dbfd0982f83e13c410989a09ecc699622ad6dea7a518ac1872146e27c3b202",
+        "inline_truncated": false,
+        "lines": 1,
+        "sha256": "90dbfd0982f83e13c410989a09ecc699622ad6dea7a518ac1872146e27c3b202",
+        "text": "dev /dev/loop0\n",
+        "transport_truncated": false
+      },
+      "timeout_s": 120,
+      "transport": {
+        "kind": "ssm",
+        "sha_verified": true,
+        "ssm_command_id": "7f78ff08-5096-4acc-88b5-fd056cf01baa",
+        "status": "Success"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "argv": [
+        "sh",
+        "-c",
+        "# shellcheck disable=SC2329 # shared helpers; not every script calls each\nset -u\nh() {\n  apiclient exec admin sheltie -- /usr/bin/env PATH=/usr/sbin:/usr/bin:/sbin:/bin \"$@\" </dev/null\n}\nhas_line() {\n  case \"\n$1\n\" in\n    *\"\n$2\n\"*) return 0 ;;\n  esac\n  return 1\n}\nexists() {\n  out=$(h ls -d -- \"$1\" 2>&1)\n  case $? in\n    0) return 0 ;;\n    2) return 1 ;;\n  esac\n  echo \"cannot tell whether $1 exists: $out\" >&2\n  exit 1\n}\n: \"${1:?}\"\nd=$1\nrc=0\nmounts=$(h findmnt -n -r -o SOURCE,TARGET) || exit 1\nunmount() {\n  while read -r s t; do\n    if [ \"${s:-}\" = \"$1\" ]; then\n      h umount \"$(printf '%b' \"$t\")\" || rc=1\n    fi\n  done <<MOUNTS\n$mounts\nMOUNTS\n}\nunmount \"$d\"\nheld=$(h ls \"/sys/block/${d#/dev/}/holders\") || exit 1\nwhile read -r m; do\n  case $m in\n    '') ;;\n    md*)\n      unmount \"/dev/$m\"\n      h mdadm --stop \"/dev/$m\" || rc=1\n      ;;\n    *)\n      echo \"$d is held by $m, which is not an md array\" >&2\n      rc=1\n      ;;\n  esac\ndone <<HELD\n$held\nHELD\nh losetup -d \"$d\" || rc=1\nexit $rc\n",
+        "sh",
+        "/dev/loop0"
+      ],
+      "attempt": 1,
+      "check_id": "C023",
+      "command": "sh -c # shellcheck disable=SC2329 # shared helpers; not every script calls each\nset -u\nh() {\n  apiclient exec admin sheltie -- /usr/bin/env PATH=/usr/sbin:/usr/bin:/sbin:/bin \"$@\" </dev/null\n}\nhas_line() {\n  case \"\n$1\n\" in\n    *\"\n$2\n\"*) return 0 ;;\n  esac\n  return 1\n}\nexists() {\n  out=$(h ls -d -- \"$1\" 2>&1)\n  case $? in\n    0) return 0 ;;\n    2) return 1 ;;\n  esac\n  echo \"cannot tell whether $1 exists: $out\" >&2\n  exit 1\n}\n: \"${1:?}\"\nd=$1\nrc=0\nmounts=$(h findmnt -n -r -o SOURCE,TARGET) || exit 1\nunmount() {\n  while read -r s t; do\n    if [ \"${s:-}\" = \"$1\" ]; then\n      h umount \"$(printf '%b' \"$t\")\" || rc=1\n    fi\n  done <<MOUNTS\n$mounts\nMOUNTS\n}\nunmount \"$d\"\nheld=$(h ls \"/sys/block/${d#/dev/}/holders\") || exit 1\nwhile read -r m; do\n  case $m in\n    '') ;;\n    md*)\n      unmount \"/dev/$m\"\n      h mdadm --stop \"/dev/$m\" || rc=1\n      ;;\n    *)\n      echo \"$d is held by $m, which is not an md array\" >&2\n      rc=1\n      ;;\n  esac\ndone <<HELD\n$held\nHELD\nh losetup -d \"$d\" || rc=1\nexit $rc\n sh /dev/loop0",
+      "context": "control-container",
+      "ended_at": "2026-12-15T02:46:23Z",
+      "exit_code": 0,
+      "expect": {
+        "exit": 0,
+        "type": "rule"
+      },
+      "kind": "teardown",
+      "node_id": "n1",
+      "plan_item": "fixture-disk-teardown",
+      "purpose": "release /dev/loop0: unmount it, stop the md arrays on it and detach it",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "rerun_of": "C022",
+      "started_at": "2026-12-15T02:46:17Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C023.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C023.stdout",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "timeout_s": 120,
+      "transport": {
+        "kind": "ssm",
+        "sha_verified": true,
+        "ssm_command_id": "76f607ad-f392-4996-b289-67e6801158e8",
+        "status": "Success"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "argv": [
+        "sh",
+        "-c",
+        "# shellcheck disable=SC2329 # shared helpers; not every script calls each\nset -u\nh() {\n  apiclient exec admin sheltie -- /usr/bin/env PATH=/usr/sbin:/usr/bin:/sbin:/bin \"$@\" </dev/null\n}\nhas_line() {\n  case \"\n$1\n\" in\n    *\"\n$2\n\"*) return 0 ;;\n  esac\n  return 1\n}\nexists() {\n  out=$(h ls -d -- \"$1\" 2>&1)\n  case $? in\n    0) return 0 ;;\n    2) return 1 ;;\n  esac\n  echo \"cannot tell whether $1 exists: $out\" >&2\n  exit 1\n}\n: \"${1:?}\"\nlist=$(h losetup -l -n -O NAME,BACK-FILE) || exit 1\nleft=\nwhile read -r d f _; do\n  for want in \"$@\"; do\n    if [ \"${f:-}\" = \"$want\" ]; then\n      left=\"$left $d ($f)\"\n    fi\n  done\ndone <<LIST\n$list\nLIST\nif [ -n \"$left\" ]; then\n  echo \"still attached:$left\" >&2\n  exit 1\nfi\n",
+        "sh",
+        "/local/brtest/host-20261215-xfsprogs/disk/0"
+      ],
+      "attempt": 1,
+      "check_id": "C024",
+      "command": "sh -c # shellcheck disable=SC2329 # shared helpers; not every script calls each\nset -u\nh() {\n  apiclient exec admin sheltie -- /usr/bin/env PATH=/usr/sbin:/usr/bin:/sbin:/bin \"$@\" </dev/null\n}\nhas_line() {\n  case \"\n$1\n\" in\n    *\"\n$2\n\"*) return 0 ;;\n  esac\n  return 1\n}\nexists() {\n  out=$(h ls -d -- \"$1\" 2>&1)\n  case $? in\n    0) return 0 ;;\n    2) return 1 ;;\n  esac\n  echo \"cannot tell whether $1 exists: $out\" >&2\n  exit 1\n}\n: \"${1:?}\"\nlist=$(h losetup -l -n -O NAME,BACK-FILE) || exit 1\nleft=\nwhile read -r d f _; do\n  for want in \"$@\"; do\n    if [ \"${f:-}\" = \"$want\" ]; then\n      left=\"$left $d ($f)\"\n    fi\n  done\ndone <<LIST\n$list\nLIST\nif [ -n \"$left\" ]; then\n  echo \"still attached:$left\" >&2\n  exit 1\nfi\n sh /local/brtest/host-20261215-xfsprogs/disk/0",
+      "context": "control-container",
+      "ended_at": "2026-12-15T02:46:29Z",
+      "exit_code": 0,
+      "expect": {
+        "exit": 0,
+        "type": "rule"
+      },
+      "kind": "teardown",
+      "node_id": "n1",
+      "plan_item": "fixture-disk-teardown",
+      "purpose": "prove no loop device holds a backing file",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "rerun_of": "C022",
+      "started_at": "2026-12-15T02:46:23Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C024.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C024.stdout",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "timeout_s": 120,
+      "transport": {
+        "kind": "ssm",
+        "sha_verified": true,
+        "ssm_command_id": "1aa4adcd-944b-4ccd-a07e-7f33863b9082",
+        "status": "Success"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "argv": [
+        "sh",
+        "-c",
+        "# shellcheck disable=SC2329 # shared helpers; not every script calls each\nset -u\nh() {\n  apiclient exec admin sheltie -- /usr/bin/env PATH=/usr/sbin:/usr/bin:/sbin:/bin \"$@\" </dev/null\n}\nhas_line() {\n  case \"\n$1\n\" in\n    *\"\n$2\n\"*) return 0 ;;\n  esac\n  return 1\n}\nexists() {\n  out=$(h ls -d -- \"$1\" 2>&1)\n  case $? in\n    0) return 0 ;;\n    2) return 1 ;;\n  esac\n  echo \"cannot tell whether $1 exists: $out\" >&2\n  exit 1\n}\n: \"${1:?}\" \"${2:?}\" \"${3:?}\"\nd=$1\nr=$2\nshift 2\nh rm -f -- \"$@\" || exit 1\nif exists \"$d\"; then\n  h rmdir -- \"$d\" || exit 1\nfi\nif exists \"$r\"; then\n  h rmdir --ignore-fail-on-non-empty -- \"$r\" || exit 1\nfi\n",
+        "sh",
+        "/local/brtest/host-20261215-xfsprogs/disk",
+        "/local/brtest/host-20261215-xfsprogs",
+        "/local/brtest/host-20261215-xfsprogs/disk/0"
+      ],
+      "attempt": 1,
+      "check_id": "C025",
+      "command": "sh -c # shellcheck disable=SC2329 # shared helpers; not every script calls each\nset -u\nh() {\n  apiclient exec admin sheltie -- /usr/bin/env PATH=/usr/sbin:/usr/bin:/sbin:/bin \"$@\" </dev/null\n}\nhas_line() {\n  case \"\n$1\n\" in\n    *\"\n$2\n\"*) return 0 ;;\n  esac\n  return 1\n}\nexists() {\n  out=$(h ls -d -- \"$1\" 2>&1)\n  case $? in\n    0) return 0 ;;\n    2) return 1 ;;\n  esac\n  echo \"cannot tell whether $1 exists: $out\" >&2\n  exit 1\n}\n: \"${1:?}\" \"${2:?}\" \"${3:?}\"\nd=$1\nr=$2\nshift 2\nh rm -f -- \"$@\" || exit 1\nif exists \"$d\"; then\n  h rmdir -- \"$d\" || exit 1\nfi\nif exists \"$r\"; then\n  h rmdir --ignore-fail-on-non-empty -- \"$r\" || exit 1\nfi\n sh /local/brtest/host-20261215-xfsprogs/disk /local/brtest/host-20261215-xfsprogs /local/brtest/host-20261215-xfsprogs/disk/0",
+      "context": "control-container",
+      "ended_at": "2026-12-15T02:46:36Z",
+      "exit_code": 0,
+      "expect": {
+        "exit": 0,
+        "type": "rule"
+      },
+      "kind": "teardown",
+      "node_id": "n1",
+      "plan_item": "fixture-disk-teardown",
+      "purpose": "remove the backing files and the fixture's directory",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "rerun_of": "C022",
+      "started_at": "2026-12-15T02:46:29Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C025.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C025.stdout",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "timeout_s": 120,
+      "transport": {
+        "kind": "ssm",
+        "sha_verified": true,
+        "ssm_command_id": "432819ca-c585-4b2b-9ddf-f6d84e98fea0",
+        "status": "Success"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "argv": [
+        "sh",
+        "-c",
+        "# shellcheck disable=SC2329 # shared helpers; not every script calls each\nset -u\nh() {\n  apiclient exec admin sheltie -- /usr/bin/env PATH=/usr/sbin:/usr/bin:/sbin:/bin \"$@\" </dev/null\n}\nhas_line() {\n  case \"\n$1\n\" in\n    *\"\n$2\n\"*) return 0 ;;\n  esac\n  return 1\n}\nexists() {\n  out=$(h ls -d -- \"$1\" 2>&1)\n  case $? in\n    0) return 0 ;;\n    2) return 1 ;;\n  esac\n  echo \"cannot tell whether $1 exists: $out\" >&2\n  exit 1\n}\n: \"${1:?}\"\nif exists \"$1\"; then\n  echo \"$1 is still there\" >&2\n  exit 1\nfi\n",
+        "sh",
+        "/local/brtest/host-20261215-xfsprogs/disk"
+      ],
+      "attempt": 1,
+      "check_id": "C026",
+      "command": "sh -c # shellcheck disable=SC2329 # shared helpers; not every script calls each\nset -u\nh() {\n  apiclient exec admin sheltie -- /usr/bin/env PATH=/usr/sbin:/usr/bin:/sbin:/bin \"$@\" </dev/null\n}\nhas_line() {\n  case \"\n$1\n\" in\n    *\"\n$2\n\"*) return 0 ;;\n  esac\n  return 1\n}\nexists() {\n  out=$(h ls -d -- \"$1\" 2>&1)\n  case $? in\n    0) return 0 ;;\n    2) return 1 ;;\n  esac\n  echo \"cannot tell whether $1 exists: $out\" >&2\n  exit 1\n}\n: \"${1:?}\"\nif exists \"$1\"; then\n  echo \"$1 is still there\" >&2\n  exit 1\nfi\n sh /local/brtest/host-20261215-xfsprogs/disk",
+      "context": "control-container",
+      "ended_at": "2026-12-15T02:46:42Z",
+      "exit_code": 0,
+      "expect": {
+        "exit": 0,
+        "type": "rule"
+      },
+      "kind": "teardown",
+      "node_id": "n1",
+      "plan_item": "fixture-disk-teardown",
+      "purpose": "prove the backing files are gone",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "rerun_of": "C022",
+      "started_at": "2026-12-15T02:46:36Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C026.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C026.stdout",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "timeout_s": 120,
+      "transport": {
+        "kind": "ssm",
+        "sha_verified": true,
+        "ssm_command_id": "fc15e111-6ed9-405b-bde1-2c92e61839b5",
+        "status": "Success"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "argv": [
+        "sh",
+        "-c",
+        "# shellcheck disable=SC2329 # shared helpers; not every script calls each\nset -u\nh() {\n  apiclient exec admin sheltie -- /usr/bin/env PATH=/usr/sbin:/usr/bin:/sbin:/bin \"$@\" </dev/null\n}\nhas_line() {\n  case \"\n$1\n\" in\n    *\"\n$2\n\"*) return 0 ;;\n  esac\n  return 1\n}\nexists() {\n  out=$(h ls -d -- \"$1\" 2>&1)\n  case $? in\n    0) return 0 ;;\n    2) return 1 ;;\n  esac\n  echo \"cannot tell whether $1 exists: $out\" >&2\n  exit 1\n}\n: \"${1:?}\" \"${2:?}\"\nh rm -rf --one-file-system -- \"$1\" || exit 1\nif exists \"$2\"; then\n  h rmdir --ignore-fail-on-non-empty -- \"$2\" || exit 1\nfi\n",
+        "sh",
+        "/local/brtest/host-20261215-xfsprogs/work",
+        "/local/brtest/host-20261215-xfsprogs"
+      ],
+      "attempt": 1,
+      "check_id": "C027",
+      "command": "sh -c # shellcheck disable=SC2329 # shared helpers; not every script calls each\nset -u\nh() {\n  apiclient exec admin sheltie -- /usr/bin/env PATH=/usr/sbin:/usr/bin:/sbin:/bin \"$@\" </dev/null\n}\nhas_line() {\n  case \"\n$1\n\" in\n    *\"\n$2\n\"*) return 0 ;;\n  esac\n  return 1\n}\nexists() {\n  out=$(h ls -d -- \"$1\" 2>&1)\n  case $? in\n    0) return 0 ;;\n    2) return 1 ;;\n  esac\n  echo \"cannot tell whether $1 exists: $out\" >&2\n  exit 1\n}\n: \"${1:?}\" \"${2:?}\"\nh rm -rf --one-file-system -- \"$1\" || exit 1\nif exists \"$2\"; then\n  h rmdir --ignore-fail-on-non-empty -- \"$2\" || exit 1\nfi\n sh /local/brtest/host-20261215-xfsprogs/work /local/brtest/host-20261215-xfsprogs",
+      "context": "control-container",
+      "ended_at": "2026-12-15T02:46:49Z",
+      "exit_code": 0,
+      "expect": {
+        "exit": 0,
+        "type": "rule"
+      },
+      "kind": "teardown",
+      "node_id": "n1",
+      "plan_item": "fixture-work-teardown",
+      "purpose": "remove the scratch directory",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "started_at": "2026-12-15T02:46:42Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C027.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C027.stdout",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "timeout_s": 120,
+      "transport": {
+        "kind": "ssm",
+        "sha_verified": true,
+        "ssm_command_id": "ad867ee0-342b-4f6a-a72e-9d4bd1c5b773",
+        "status": "Success"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "argv": [
+        "sh",
+        "-c",
+        "# shellcheck disable=SC2329 # shared helpers; not every script calls each\nset -u\nh() {\n  apiclient exec admin sheltie -- /usr/bin/env PATH=/usr/sbin:/usr/bin:/sbin:/bin \"$@\" </dev/null\n}\nhas_line() {\n  case \"\n$1\n\" in\n    *\"\n$2\n\"*) return 0 ;;\n  esac\n  return 1\n}\nexists() {\n  out=$(h ls -d -- \"$1\" 2>&1)\n  case $? in\n    0) return 0 ;;\n    2) return 1 ;;\n  esac\n  echo \"cannot tell whether $1 exists: $out\" >&2\n  exit 1\n}\n: \"${1:?}\"\nif exists \"$1\"; then\n  echo \"$1 is still there\" >&2\n  exit 1\nfi\n",
+        "sh",
+        "/local/brtest/host-20261215-xfsprogs/work"
+      ],
+      "attempt": 1,
+      "check_id": "C028",
+      "command": "sh -c # shellcheck disable=SC2329 # shared helpers; not every script calls each\nset -u\nh() {\n  apiclient exec admin sheltie -- /usr/bin/env PATH=/usr/sbin:/usr/bin:/sbin:/bin \"$@\" </dev/null\n}\nhas_line() {\n  case \"\n$1\n\" in\n    *\"\n$2\n\"*) return 0 ;;\n  esac\n  return 1\n}\nexists() {\n  out=$(h ls -d -- \"$1\" 2>&1)\n  case $? in\n    0) return 0 ;;\n    2) return 1 ;;\n  esac\n  echo \"cannot tell whether $1 exists: $out\" >&2\n  exit 1\n}\n: \"${1:?}\"\nif exists \"$1\"; then\n  echo \"$1 is still there\" >&2\n  exit 1\nfi\n sh /local/brtest/host-20261215-xfsprogs/work",
+      "context": "control-container",
+      "ended_at": "2026-12-15T02:46:55Z",
+      "exit_code": 0,
+      "expect": {
+        "exit": 0,
+        "type": "rule"
+      },
+      "kind": "teardown",
+      "node_id": "n1",
+      "plan_item": "fixture-work-teardown",
+      "purpose": "prove the scratch directory is gone",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "rerun_of": "C027",
+      "started_at": "2026-12-15T02:46:49Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C028.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C028.stdout",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "timeout_s": 120,
+      "transport": {
+        "kind": "ssm",
+        "sha_verified": true,
+        "ssm_command_id": "7660af4b-dc47-48b0-bb30-3543c6b40d8a",
+        "status": "Success"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "argv": [
+        "uname",
+        "-r"
+      ],
+      "attempt": 1,
+      "check_id": "C029",
+      "command": "uname -r",
+      "context": "host-sheltie",
+      "ended_at": "2026-12-15T02:47:04Z",
+      "exit_code": 0,
+      "expect": {
+        "type": "none"
+      },
+      "kind": "kernel",
+      "node_id": "n1",
+      "plan_item": "kernel",
+      "purpose": "the running kernel release",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "started_at": "2026-12-15T02:46:55Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C029.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C029.stdout",
+          "sha256": "47655a160996b94d73cf4a35f221feac83b671c52c0d2b61288897b82a5e0bee"
+        },
+        "bytes": 8,
+        "host_bytes": 8,
+        "host_sha256": "47655a160996b94d73cf4a35f221feac83b671c52c0d2b61288897b82a5e0bee",
+        "inline_truncated": false,
+        "lines": 1,
+        "sha256": "47655a160996b94d73cf4a35f221feac83b671c52c0d2b61288897b82a5e0bee",
+        "text": "6.18.62\n",
+        "transport_truncated": false
+      },
+      "timeout_s": 120,
+      "transport": {
+        "kind": "ssm",
+        "sha_verified": true,
+        "ssm_command_id": "4f43d07e-38e0-45e4-93d2-1023b2f1c96b",
+        "status": "Success"
+      },
+      "verdict": "INFO"
+    },
+    {
+      "argv": [
+        "cat",
+        "/usr/share/bottlerocket/application-inventory.json"
+      ],
+      "attempt": 1,
+      "check_id": "C030",
+      "command": "cat /usr/share/bottlerocket/application-inventory.json",
+      "context": "host-sheltie",
+      "ended_at": "2026-12-15T02:47:23Z",
+      "exit_code": 0,
+      "expect": {
+        "type": "version"
+      },
+      "kind": "version-proof",
+      "node_id": "n1",
+      "plan_item": "inventory",
+      "purpose": "package versions from the host's application inventory",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "started_at": "2026-12-15T02:47:04Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C030.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C030.stdout",
+          "sha256": "8dc082689eb249a7c54bbaa04c5ea883712e04cee5490935b5314d297afb65a6"
+        },
+        "bytes": 96748,
+        "host_bytes": 96748,
+        "host_sha256": "8dc082689eb249a7c54bbaa04c5ea883712e04cee5490935b5314d297afb65a6",
+        "inline_truncated": true,
+        "lines": 2201,
+        "sha256": "8dc082689eb249a7c54bbaa04c5ea883712e04cee5490935b5314d297afb65a6",
+        "text": "{\n  \"Content\": [\n    {\n      \"Name\": \"apiclient\",\n      \"Publisher\": \"bottlerocket-core-kit\",\n      \"Version\": \"0.0\",\n      \"Release\": \"1.1797277255.a86c2dc9.br1\",\n      \"Epoch\": \"1\",\n      \"InstalledTime\": \"2026-12-14T19:33:51Z\",\n      \"ApplicationType\": \"Unspecified\",\n      \"Architecture\": \"x86_64\",\n      \"Url\": \"https://github.com/bottlerocket-os/bottlerocket\",\n      \"Summary\": \"Bottlerocket API client\",\n      \"PackageId\": \"bottlerocket-apiclient-0.0-1.1797277255.a86c2dc9.br1.x86_64.rpm@sha256:77a5a0eaa8e4fae59149fca0187c8359dd20366fc0d26dcd887f761d63f850c3\"\n    },\n    {\n      \"Name\": \"apiclient-bin\",\n      \"Publisher\": \"bottlerocket-core-kit\",\n      \"Version\": \"0.0\",\n      \"Release\": \"1.1797277255.a86c2dc9.br1\",\n      \"Epoch\": \"1\",\n      \"InstalledTime\": \"2026-12-14T19:33:51Z\",\n      \"ApplicationType\": \"Unspecified\",\n      \"Architecture\": \"x86_64\",\n      \"Url\": \"https://github.com/bottlerocket-os/bottlerocket\",\n      \"Summary\": \"Bottlerocket API client binaries\",\n      \"PackageId\": \"bottlerocket-apiclient-bin-0.0-1.1797277255.a86c2dc9.br1.x86_64.rpm@sha256:bb9431356411e2c8906c70512bac13899a2aa6a26d4ff7a26b9878ddf8365624\"\n    },\n    {\n      \"Name\": \"apiserver\",\n      \"Publisher\": \"bottlerocket-core-kit\",\n      \"Version\": \"0.0\",\n      \"Release\": \"1.1797277255.a86c2dc9.br1\",\n      \"Epoch\": \"1\",\n      \"InstalledTime\": \"2026-12-14T19:33:51Z\",\n      \"ApplicationType\": \"Unspecified\",\n      \"Architecture\": \"x86_64\",\n      \"Url\": \"https://github.com/bottlerocket-os/bottlerocket\",\n      \"Summary\": \"Bottlerocket API server\",\n      \"PackageId\": \"bottlerocket-apiserver-0.0-1.1797277255.a86c2dc9.br1.x86_64.rpm@sha256:61bd6813813580796355d61cb9517a16ca3234136600899dbc16c5c15022f7c1\"\n    },\n    {\n      \"Name\": \"audit\",\n      \"Publisher\": \"bottlerocket-core-kit\",\n      \"Version\": \"4.2.1\",\n      \"Release\": \"1.1797277255.a86c2dc9.br1\",\n      \"Epoch\": \"1\",\n      \"InstalledTime\": \"2026-12-14T19:33:51Z\",\n      \"ApplicationType\": \"Unspecified\",\n      \"Architecture\": \"x86_64\",\n      \"Url\": \"https://github.com/linux-audit/audit-userspace/\",\n      \"Summary\": \"Tools for the audit subsystem\",\n      \"PackageId\": \"bottlerocket-audit-4.2.1-1.1797277255.a86c2dc9.br1.x86_64.rpm@sha256:0a2294b76b09bab4f9f1caef789b9a261acc12a4a8fd1daf208a97a689d47d5e\"\n    },\n    {\n      \"Name\": \"audit-rules\",\n      \"Publisher\": \"bottlerocket-core-kit\",\n      \"Version\": \"4.2.1\",\n      \"Release\": \"1.1797277255.a86c2dc9.br1\",\n      \"Epoch\": \"1\",\n      \"InstalledTime\": \"2026-12-14T19:33:51Z\",\n      \"ApplicationType\": \"Unspecified\",\n      \"Architecture\": \"x86_64\",\n      \"Url\": \"https://github.com/linux-audit/audit-userspace/\",\n      \"Summary\": \"Default audit rules for Bottlerocket\",\n      \"PackageId\": \"bottlerocket-audit-rules-4.2.1-1.1797277255.a86c2dc9.br1.x86_64.rpm@sha256:1df151c71a80963b7091a4776544fbe44c400d83693b25aa97c3262f2ea4f82b\"\n    },\n    {\n      \"Name\": \"aws-iam-authenticator\",\n      \"Publisher\": \"bottlerocket-core-kit\",\n      \"Version\": \"0.7.25\",\n      \"Release\": \"1.1797277255.a86c2dc9.br1\",\n      \"Epoch\": \"1\",\n      \"InstalledTime\": \"2026-12-14T19:33:51Z\",\n      \"ApplicationType\": \"Unspecified\",\n      \"Architecture\": \"x86_64\",\n      \"Url\": \"https://github.com/kubernetes-sigs/aws-iam-authenticator\",\n      \"Summary\": \"AWS IAM authenticator\",\n      \"PackageId\": \"bottlerocket-aws-iam-authenticator-0.7.25-1.1797277255.a86c2dc9.br1.x86_64.rpm@sha256:418d771c6ec270256c8156003f6d8984dc43eaf64f28e69df5f6bf398a0c6e4f\"\n    },\n    {\n      \"Name\": \"aws-signer-notation-plugin\",\n      \"Publisher\": \"bottlerocket-core-kit\",\n      \"Version\": \"1.0.2292\",\n      \"Release\": \"1.1797277255.a86c2dc9.br1\",\n      \"Epoch\": \"0\",\n      \"InstalledTime\": \"2026-12-14T19:33:51Z\",\n      \"ApplicationType\": \"Unspecified\",\n      \"Architecture\": \"x86_64\",\n      \"Url\": \"https://github.com/aws/aws-signer-notation-plugin\",\n      \"Summary\": \"AWS Signer plugin for Notation\",\n      \"PackageId\": \"bottlerocket-aws-signer-notation-plugin-1.0.2292-1.1797277255.a86c2dc9.br1.x86_64.rpm@sha256:27c355985bbc4f17e6e85ebde529a986d0b64ba648af5986e0028a5cd1c7b7c1\"\n    },\n    {\n      \"Name\": \"aws-signing-helper\",\n      \"Publisher\": \"bottlerocket-core-kit\",\n      \"Version\": \"1.8.7\",\n      \"Release\": \"1.1797277255.a86c2dc9.br1\",\n      \"Epoch\": \"1\",\n      \"InstalledTime\": \"2026-12-14T19:33:51Z\",\n      \"ApplicationType\": \"Unspecified\",\n      \"Architecture\": \"x86_64\",\n      \"Url\": \"https://github.com/aws/rolesanywhere-credential-helper\",\n      \"Summary\": \"AWS signing helper for IAM Roles Anywhere support\",\n      \"PackageId\": \"bottlerocket-aws-signing-helper-1.8.7-1.1797277255.a86c2dc9.br1.x86_64.rpm@sha256:d68710a8c89e98f64778f6a6c16709100dac11631b63862179223dfbebe287fc\"\n    },\n    {\n      \"Name\": \"binutils\",\n      \"Publisher\": \"bottlerocket-core-kit\",\n      \"Version\": \"2.44\",\n      \"Release\": \"1.1797277255.a86c2dc9.br1\",\n      \"Epoch\": \"1\",\n      \"InstalledTime\": \"2026-12-14T19:33:51Z\",\n      \"ApplicationType\": \"Unspecified\",\n      \"Architecture\": \"x86_64\",\n      \"Url\": \"https://sourceware.org/binutils\",\n      \"Summary\": \"Tools for working with binaries\",\n      \"PackageId\": \"bottlerocket-binutils-2.44-1.1797277255.a86c2dc9.br1.x86_64.rpm@sha256:f560033a60c531ae6f272fe778bcd7c00453bcb5627cd3ee9a4f992ae1e0e1b8\"\n    },\n    {\n      \"Name\": \"bloodhound\",\n      \"Publisher\": \"bottlerocket-core-kit\",\n      \"Version\": \"0.0\",\n      \"Release\": \"1.1797277255.a86c2dc9.br1\",\n      \"Epoch\": \"1\",\n      \"InstalledTime\": \"2026-12-14T19:33:51Z\",\n      \"ApplicationType\": \"Unspecified\",\n      \"Architecture\": \"x86_64\",\n      \"Url\": \"https://github.com/bottlerocket-os/bottlerocket\",\n      \"Summary\": \"Compliance check framework\",\n      \"PackageId\": \"bottlerocket-bloodhound-0.0-1.1797277255.a86c2dc9.br1.x86_64.rpm@sha256:76310cf0e2972028445be6b071cd560835e09b5f8b8a299864c5afc2806ecd38\"\n    },\n    {\n      \"Name\": \"bloodhound-k8s\",\n      \"Publisher\": \"bottlerocket-core-kit\",\n      \"Version\": \"0.0\",\n      \"Release\": \"1.1797277255.a86c2dc9.br1\",\n      \"Epoch\": \"1\",\n      \"InstalledTime\": \"2026-12-14T19:33:51Z\",\n      \"ApplicationType\": \"Unspecified\",\n      \"Architecture\": \"x86_64\",\n      \"Url\": \"https://github.com/bottlerocket-os/bottlerocket\",\n      \"Summary\": \"Compliance checks for Kubernetes\",\n      \"PackageId\": \"bottlerocket-bloodhound-k8s-0.0-1.1797277255.a86c2dc9.br1.x86_64.rpm@sha256:c12622e3f6e02c7014704175bcbee296514ea8ca0b561e3ad4dc0b4b9471e54a\"\n    },\n    {\n      \"Name\": \"bloodhound-k8s-overrides\",\n      \"Publisher\": \"bottlerocket-core-kit\",\n      \"Version\": \"0.0\",\n      \"Release\": \"1.1797277255.a86c2dc9.br1\",\n      \"Epoch\": \"1\",\n      \"InstalledTime\": \"2026-12-14T19:33:51Z\",\n      \"ApplicationType\": \"Unspecified\",\n      \"Architecture\": \"x86_64\",\n      \"Url\": \"https://github.com/bottlerocket-os/bottlerocket\",\n      \"Summary\": \"CIS Test overrides for Kubernetes variants\",\n      \"PackageId\": \"bottlerocket-bloodhound-k8s-overrides-0.0-1.1797277255.a86c2dc9.br1.x86_64.rpm@sha256:1f4aa74ed43a04c56accfa8b2d30a2d425ccb68bffa4224c1c3a015b5c051fa9\"\n    },\n    {\n      \"Name\": \"bootstrap-commands\",\n      \"Publisher\": \"bottlerocket-core-kit\",\n      \"Version\": \"0.0\",\n      \"Release\": \"1.1797277255.a86c2dc9.br1\",\n      \"Epoch\": \"1\",\n      \"InstalledTime\": \"2026-12-14T19:33:51Z\",\n      \"ApplicationType\": \"Unspecified\",\n      \"Architecture\": \"x86_64\",\n      \"Url\": \"https://github.com/bottlerocket-os/bottlerocket\",\n      \"Summary\": \"Manages bootstrap-commands\",\n      \"PackageId\": \"bottlerocket-bootstrap-commands-0.0-1.1797277255.a86c2dc9.br1.x86_64.rpm@sha256:a6d707ab09f5c61b9b9fc01c9c950a9c3c0e85e2203fdb7879dc43718cfcb3b7\"\n    },\n    {\n      \"Name\": \"bootstrap-containers\",\n      \"Publisher\": \"bottlerocket-core-kit\",\n      \"Version\": \"0.0\",\n      \"Release\": \"1.1797277255.a86c2dc9.br1\",\n      \"Epoch\": \"1\",\n      \"InstalledTime\": \"2026-12-14T19:33:51Z\",\n      \"ApplicationType\": \"Unspecified\",\n      \"Architecture\": \"x86_64\",\n      \"Url\": \"https://github.com/bottlerocket-os/bottlerocket\",\n      \"Summary\": \"Manages bootstrap-containers\",\n      \"PackageId\": \"bottlerocket-bootstrap-containers-0.0-1.1797277255.a86c2dc9.br1.x86_64.rpm@sha256:bfdfb4b0b00b2c894034cf8cfd7cd98a20cc80bba28149ba79e11c1ef319a1f4\"\n    },\n    {\n      \"Name\": \"bork\",\n      \"Publisher\": \"bottlerocket-core-kit\",\n      \"Version\": \"0.0\",\n      \"Release\": \"1.1797277255.a86c2dc9.br1\",\n      \"Epoch\": \"1\",\n      \"InstalledTime\": \"2026-12-14T19:33:51Z\",\n      \"ApplicationType\": \"Unspecified\",\n      \"Architecture\": \"x86_64\",\n      \"Url\": \"https://github.com/bottlerocket-os/bottlerocket\",\n      \"Summary\": \"Dynamic setting generator for updog\",\n      \"PackageId\": \"bottlerocket-bork-0.0-1.1797277255.a86c2dc9.br1.x86_64.rpm@sha256:5e668bdd561ae3f1493262b7935ddf12d3e835b75c90f6b42aaacd2fd880b94e\"\n    },\n    {\n      \"Name\": \"brush\",\n      \"Publisher\": \"bottlerocket-core-kit\",\n[... 1801 lines (79028 bytes) omitted; full output in artifacts/C030.stdout ...]\n      \"Summary\": \"Miscellaneous binary format filesystem mount\",\n      \"PackageId\": \"bottlerocket-systemd-257-binfmt-257.13-1.1797301292.83276c3b.br1.x86_64.rpm@sha256:5060b7fb029fc0bfa4113bb4dbc26f1d61a774b8fc59ced21f737cf709aa7e93\"\n    },\n    {\n      \"Name\": \"systemd-257-cgroups-v1\",\n      \"Publisher\": \"bottlerocket-core-kit\",\n      \"Version\": \"257.13\",\n      \"Release\": \"1.1797301292.83276c3b.br1\",\n      \"Epoch\": \"0\",\n      \"InstalledTime\": \"2026-12-14T19:33:51Z\",\n      \"ApplicationType\": \"Unspecified\",\n      \"Architecture\": \"x86_64\",\n      \"Url\": \"https://www.freedesktop.org/wiki/Software/systemd\",\n      \"Summary\": \"Force enable support for cgroups-v1\",\n      \"PackageId\": \"bottlerocket-systemd-257-cgroups-v1-257.13-1.1797301292.83276c3b.br1.x86_64.rpm@sha256:69efba9e6ee4548d1d1304960b244ce5cca9dc40db7cb099c7c4d74335a4a7f4\"\n    },\n    {\n      \"Name\": \"systemd-257-journald-audit\",\n      \"Publisher\": \"bottlerocket-core-kit\",\n      \"Version\": \"257.13\",\n      \"Release\": \"1.1797301292.83276c3b.br1\",\n      \"Epoch\": \"0\",\n      \"InstalledTime\": \"2026-12-14T19:33:51Z\",\n      \"ApplicationType\": \"Unspecified\",\n      \"Architecture\": \"x86_64\",\n      \"Url\": \"https://www.freedesktop.org/wiki/Software/systemd\",\n      \"Summary\": \"Files for journald audit socket\",\n      \"PackageId\": \"bottlerocket-systemd-257-journald-audit-257.13-1.1797301292.83276c3b.br1.x86_64.rpm@sha256:6ec8f143c501654a374e1b45a3875d02d39bac7d29f554645953fed5579af74a\"\n    },\n    {\n      \"Name\": \"systemd-257-networkd\",\n      \"Publisher\": \"bottlerocket-core-kit\",\n      \"Version\": \"257.13\",\n      \"Release\": \"1.1797301292.83276c3b.br1\",\n      \"Epoch\": \"0\",\n      \"InstalledTime\": \"2026-12-14T19:33:51Z\",\n      \"ApplicationType\": \"Unspecified\",\n      \"Architecture\": \"x86_64\",\n      \"Url\": \"https://www.freedesktop.org/wiki/Software/systemd\",\n      \"Summary\": \"Files for networkd\",\n      \"PackageId\": \"bottlerocket-systemd-257-networkd-257.13-1.1797301292.83276c3b.br1.x86_64.rpm@sha256:065226af0367828c450db4fdea60142e5ae6f720451b3d236376c4ae5c94bb7e\"\n    },\n    {\n      \"Name\": \"systemd-257-resolved\",\n      \"Publisher\": \"bottlerocket-core-kit\",\n      \"Version\": \"257.13\",\n      \"Release\": \"1.1797301292.83276c3b.br1\",\n      \"Epoch\": \"0\",\n      \"InstalledTime\": \"2026-12-14T19:33:51Z\",\n      \"ApplicationType\": \"Unspecified\",\n      \"Architecture\": \"x86_64\",\n      \"Url\": \"https://www.freedesktop.org/wiki/Software/systemd\",\n      \"Summary\": \"Files for resolved\",\n      \"PackageId\": \"bottlerocket-systemd-257-resolved-257.13-1.1797301292.83276c3b.br1.x86_64.rpm@sha256:ecb191a7322af1fee76575e84e45321a21b6cc028b99191336aac507188accf5\"\n    },\n    {\n      \"Name\": \"thar-be-image-verifiers\",\n      \"Publisher\": \"bottlerocket-core-kit\",\n      \"Version\": \"0.0\",\n      \"Release\": \"1.1797277255.a86c2dc9.br1\",\n      \"Epoch\": \"1\",\n      \"InstalledTime\": \"2026-12-14T19:33:51Z\",\n      \"ApplicationType\": \"Unspecified\",\n      \"Architecture\": \"x86_64\",\n      \"Url\": \"https://github.com/bottlerocket-os/bottlerocket\",\n      \"Summary\": \"Configure image verifier plugins for containerd\",\n      \"PackageId\": \"bottlerocket-thar-be-image-verifiers-0.0-1.1797277255.a86c2dc9.br1.x86_64.rpm@sha256:1cf632ac7412d72ac7ac3d496f1bc4d42cd7cacd7b553be9aa729cfe9178703a\"\n    },\n    {\n      \"Name\": \"thar-be-registries\",\n      \"Publisher\": \"bottlerocket-core-kit\",\n      \"Version\": \"0.0\",\n      \"Release\": \"1.1797277255.a86c2dc9.br1\",\n      \"Epoch\": \"1\",\n      \"InstalledTime\": \"2026-12-14T19:33:51Z\",\n      \"ApplicationType\": \"Unspecified\",\n      \"Architecture\": \"x86_64\",\n      \"Url\": \"https://github.com/bottlerocket-os/bottlerocket\",\n      \"Summary\": \"Configure registry mirrors and creds for containerd\",\n      \"PackageId\": \"bottlerocket-thar-be-registries-0.0-1.1797277255.a86c2dc9.br1.x86_64.rpm@sha256:e3e5224795e678a2f76d27863e0bb938df2f9d5ed34f8efea94afca4ed751500\"\n    },\n    {\n      \"Name\": \"thar-be-settings\",\n      \"Publisher\": \"bottlerocket-core-kit\",\n      \"Version\": \"0.0\",\n      \"Release\": \"1.1797277255.a86c2dc9.br1\",\n      \"Epoch\": \"1\",\n      \"InstalledTime\": \"2026-12-14T19:33:51Z\",\n      \"ApplicationType\": \"Unspecified\",\n      \"Architecture\": \"x86_64\",\n      \"Url\": \"https://github.com/bottlerocket-os/bottlerocket\",\n      \"Summary\": \"Applies changed settings to a Bottlerocket system\",\n      \"PackageId\": \"bottlerocket-thar-be-settings-0.0-1.1797277255.a86c2dc9.br1.x86_64.rpm@sha256:73eec7daad9b7a3050683c68dfa05e0e4ad764efc06600b1df0f35521c53eee6\"\n    },\n    {\n      \"Name\": \"thar-be-updates\",\n      \"Publisher\": \"bottlerocket-core-kit\",\n      \"Version\": \"0.0\",\n      \"Release\": \"1.1797277255.a86c2dc9.br1\",\n      \"Epoch\": \"1\",\n      \"InstalledTime\": \"2026-12-14T19:33:51Z\",\n      \"ApplicationType\": \"Unspecified\",\n      \"Architecture\": \"x86_64\",\n      \"Url\": \"https://github.com/bottlerocket-os/bottlerocket\",\n      \"Summary\": \"Dispatches Bottlerocket update commands\",\n      \"PackageId\": \"bottlerocket-thar-be-updates-0.0-1.1797277255.a86c2dc9.br1.x86_64.rpm@sha256:6f47bfa012fa38bf63d4f8c023d9013b4417ba7976efc8434244584cbe078042\"\n    },\n    {\n      \"Name\": \"updog\",\n      \"Publisher\": \"bottlerocket-core-kit\",\n      \"Version\": \"0.0\",\n      \"Release\": \"1.1797277255.a86c2dc9.br1\",\n      \"Epoch\": \"1\",\n      \"InstalledTime\": \"2026-12-14T19:33:51Z\",\n      \"ApplicationType\": \"Unspecified\",\n      \"Architecture\": \"x86_64\",\n      \"Url\": \"https://github.com/bottlerocket-os/bottlerocket\",\n      \"Summary\": \"Bottlerocket updater CLI\",\n      \"PackageId\": \"bottlerocket-updog-0.0-1.1797277255.a86c2dc9.br1.x86_64.rpm@sha256:7614937545cd60f86d0a745667862dcdbf5c018fdbdb529e94ae2635003e73a1\"\n    },\n    {\n      \"Name\": \"updog-bin\",\n      \"Publisher\": \"bottlerocket-core-kit\",\n      \"Version\": \"0.0\",\n      \"Release\": \"1.1797277255.a86c2dc9.br1\",\n      \"Epoch\": \"1\",\n      \"InstalledTime\": \"2026-12-14T19:33:51Z\",\n      \"ApplicationType\": \"Unspecified\",\n      \"Architecture\": \"x86_64\",\n      \"Url\": \"https://github.com/bottlerocket-os/bottlerocket\",\n      \"Summary\": \"Bottlerocket updater CLI binaries\",\n      \"PackageId\": \"bottlerocket-updog-bin-0.0-1.1797277255.a86c2dc9.br1.x86_64.rpm@sha256:1f543eaa74b0a85acafeada4c08c312743aa58245a1ef6c6db77ccb16a20789c\"\n    },\n    {\n      \"Name\": \"util-linux\",\n      \"Publisher\": \"bottlerocket-core-kit\",\n      \"Version\": \"2.42.4\",\n      \"Release\": \"1.1797277255.a86c2dc9.br1\",\n      \"Epoch\": \"1\",\n      \"InstalledTime\": \"2026-12-14T19:33:51Z\",\n      \"ApplicationType\": \"Unspecified\",\n      \"Architecture\": \"x86_64\",\n      \"Url\": \"http://en.wikipedia.org/wiki/Util-linux\",\n      \"Summary\": \"A collection of basic system utilities\",\n      \"PackageId\": \"bottlerocket-util-linux-2.42.4-1.1797277255.a86c2dc9.br1.x86_64.rpm@sha256:c1ed58afc9dcd8040fb1d39c4b15e7525a9c6ffee10fb12deec5adf93113c8c8\"\n    },\n    {\n      \"Name\": \"warm-pool-wait\",\n      \"Publisher\": \"bottlerocket-core-kit\",\n      \"Version\": \"0.0\",\n      \"Release\": \"1.1797277255.a86c2dc9.br1\",\n      \"Epoch\": \"1\",\n      \"InstalledTime\": \"2026-12-14T19:33:51Z\",\n      \"ApplicationType\": \"Unspecified\",\n      \"Architecture\": \"x86_64\",\n      \"Url\": \"https://github.com/bottlerocket-os/bottlerocket\",\n      \"Summary\": \"Warm pool wait for aws k8s\",\n      \"PackageId\": \"bottlerocket-warm-pool-wait-0.0-1.1797277255.a86c2dc9.br1.x86_64.rpm@sha256:85b1cfa3fe4b431fc11888c36238eca47280f77f19867d28a94274e753b017d1\"\n    },\n    {\n      \"Name\": \"whippet\",\n      \"Publisher\": \"bottlerocket-core-kit\",\n      \"Version\": \"0.0\",\n      \"Release\": \"1.1797277255.a86c2dc9.br1\",\n      \"Epoch\": \"1\",\n      \"InstalledTime\": \"2026-12-14T19:33:51Z\",\n      \"ApplicationType\": \"Unspecified\",\n      \"Architecture\": \"x86_64\",\n      \"Url\": \"https://github.com/bottlerocket-os/bottlerocket\",\n      \"Summary\": \"Custom launcher for the D-Bus message broker\",\n      \"PackageId\": \"bottlerocket-whippet-0.0-1.1797277255.a86c2dc9.br1.x86_64.rpm@sha256:dbc2525e1019b69398536a0975190723f83ddbe6de18355893fc583046b89325\"\n    },\n    {\n      \"Name\": \"xfscli\",\n      \"Publisher\": \"bottlerocket-core-kit\",\n      \"Version\": \"0.0\",\n      \"Release\": \"1.1797277255.a86c2dc9.br1\",\n      \"Epoch\": \"1\",\n      \"InstalledTime\": \"2026-12-14T19:33:51Z\",\n      \"ApplicationType\": \"Unspecified\",\n      \"Architecture\": \"x86_64\",\n      \"Url\": \"https://github.com/bottlerocket-os/bottlerocket\",\n      \"Summary\": \"XFS progs cli\",\n      \"PackageId\": \"bottlerocket-xfscli-0.0-1.1797277255.a86c2dc9.br1.x86_64.rpm@sha256:985885c2c403034a5a815d2bb79f9aee4fe3378c970caad16eb1da49fb68e30b\"\n    },\n    {\n      \"Name\": \"xfsprogs\",\n      \"Publisher\": \"bottlerocket-core-kit\",\n      \"Version\": \"7.3.0\",\n      \"Release\": \"1.1797301292.83276c3b.br1\",\n      \"Epoch\": \"0\",\n      \"InstalledTime\": \"2026-12-14T19:33:51Z\",\n      \"ApplicationType\": \"Unspecified\",\n      \"Architecture\": \"x86_64\",\n      \"Url\": \"https://xfs.wiki.kernel.org\",\n      \"Summary\": \"Utilities for managing the XFS filesystem\",\n      \"PackageId\": \"bottlerocket-xfsprogs-7.3.0-1.1797301292.83276c3b.br1.x86_64.rpm@sha256:1a2a70d57c69b4a7e86a09faf09665686519839935d360093ea49e30a9dda2c0\"\n    }\n  ]\n}\n",
+        "transport_truncated": false
+      },
+      "timeout_s": 120,
+      "transport": {
+        "kind": "ssm",
+        "sha_verified": true,
+        "ssm_command_id": "aa3a3d9c-049c-43c1-80df-818b923fbd3f",
+        "status": "Success"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "argv": [
+        "systemctl",
+        "list-units",
+        "--failed",
+        "--no-legend",
+        "--plain"
+      ],
+      "attempt": 1,
+      "check_id": "C031",
+      "command": "systemctl list-units --failed --no-legend --plain",
+      "context": "host-sheltie",
+      "ended_at": "2026-12-15T02:47:30Z",
+      "exit_code": 0,
+      "expect": {
+        "type": "clean-host"
+      },
+      "kind": "clean-logs",
+      "node_id": "n1",
+      "plan_item": "failed-units",
+      "purpose": "no systemd unit failed on the host",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "started_at": "2026-12-15T02:47:23Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C031.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C031.stdout",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "timeout_s": 120,
+      "transport": {
+        "kind": "ssm",
+        "sha_verified": true,
+        "ssm_command_id": "df0ad118-6e74-4db3-81c6-f4d765f9897d",
+        "status": "Success"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "argv": [
+        "journalctl",
+        "-b",
+        "-p",
+        "err",
+        "-o",
+        "json",
+        "--no-pager"
+      ],
+      "attempt": 1,
+      "check_id": "C032",
+      "command": "journalctl -b -p err -o json --no-pager",
+      "context": "host-sheltie",
+      "ended_at": "2026-12-15T02:47:37Z",
+      "exit_code": 0,
+      "expect": {
+        "type": "clean-host"
+      },
+      "kind": "clean-logs",
+      "node_id": "n1",
+      "plan_item": "journal-errors",
+      "purpose": "error-level journal lines of this boot",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "started_at": "2026-12-15T02:47:30Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C032.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C032.stdout",
+          "sha256": "85c4033c8904dcf49c2b58e01a10e2da689d636bf0fc8d103af2df8a1349b00f"
+        },
+        "bytes": 2055,
+        "host_bytes": 2055,
+        "host_sha256": "85c4033c8904dcf49c2b58e01a10e2da689d636bf0fc8d103af2df8a1349b00f",
+        "inline_truncated": false,
+        "lines": 3,
+        "sha256": "85c4033c8904dcf49c2b58e01a10e2da689d636bf0fc8d103af2df8a1349b00f",
+        "text": "{\"_TRANSPORT\":\"kernel\",\"_RUNTIME_SCOPE\":\"system\",\"SYSLOG_FACILITY\":\"0\",\"_BOOT_ID\":\"00f3d9b3e32f4df6861bb990e5a6a7df\",\"_MACHINE_ID\":\"ec2dddf27f5b22a50e177b1f8605c178\",\"__MONOTONIC_TIMESTAMP\":\"1890081\",\"__REALTIME_TIMESTAMP\":\"1797302562143702\",\"PRIORITY\":\"3\",\"SYSLOG_IDENTIFIER\":\"kernel\",\"__SEQNUM_ID\":\"b244414a68814adb93ac84f27eaf2bac\",\"__CURSOR\":\"s=b244414a68814adb93ac84f27eaf2bac;i=99d;b=00f3d9b3e32f4df6861bb990e5a6a7df;m=1cd721;t=662a31cc53dd6;x=6e07e9ea43d61647\",\"_SOURCE_BOOTTIME_TIMESTAMP\":\"1889499\",\"_HOSTNAME\":\"localhost\",\"MESSAGE\":\"Module i8042 is blacklisted\",\"_SOURCE_MONOTONIC_TIMESTAMP\":\"1889499\",\"__SEQNUM\":\"2461\"}\n{\"__CURSOR\":\"s=b244414a68814adb93ac84f27eaf2bac;i=9a0;b=00f3d9b3e32f4df6861bb990e5a6a7df;m=1d4c47;t=662a31cc5b2fc;x=113f1f8cafa4e4b9\",\"_KERNEL_SUBSYSTEM\":\"pci\",\"_HOSTNAME\":\"localhost\",\"_MACHINE_ID\":\"ec2dddf27f5b22a50e177b1f8605c178\",\"_UDEV_SYSNAME\":\"0000:00:01.3\",\"_SOURCE_MONOTONIC_TIMESTAMP\":\"1912522\",\"__SEQNUM_ID\":\"b244414a68814adb93ac84f27eaf2bac\",\"_TRANSPORT\":\"kernel\",\"_SOURCE_BOOTTIME_TIMESTAMP\":\"1912522\",\"SYSLOG_IDENTIFIER\":\"kernel\",\"SYSLOG_FACILITY\":\"0\",\"_BOOT_ID\":\"00f3d9b3e32f4df6861bb990e5a6a7df\",\"_KERNEL_DEVICE\":\"+pci:0000:00:01.3\",\"__REALTIME_TIMESTAMP\":\"1797302562173692\",\"_RUNTIME_SCOPE\":\"system\",\"PRIORITY\":\"3\",\"__MONOTONIC_TIMESTAMP\":\"1920071\",\"__SEQNUM\":\"2464\",\"MESSAGE\":\"piix4_smbus 0000:00:01.3: SMBus base address uninitialized - upgrade BIOS or use force_addr=0xaddr\"}\n{\"__MONOTONIC_TIMESTAMP\":\"1951983\",\"_HOSTNAME\":\"localhost\",\"_SOURCE_BOOTTIME_TIMESTAMP\":\"1929330\",\"__REALTIME_TIMESTAMP\":\"1797302562205605\",\"SYSLOG_IDENTIFIER\":\"kernel\",\"_RUNTIME_SCOPE\":\"system\",\"MESSAGE\":\"Module i8042 is blacklisted\",\"__SEQNUM_ID\":\"b244414a68814adb93ac84f27eaf2bac\",\"__SEQNUM\":\"2466\",\"__CURSOR\":\"s=b244414a68814adb93ac84f27eaf2bac;i=9a2;b=00f3d9b3e32f4df6861bb990e5a6a7df;m=1dc8ef;t=662a31cc62fa5;x=fde3de8a5ce1e168\",\"_MACHINE_ID\":\"ec2dddf27f5b22a50e177b1f8605c178\",\"PRIORITY\":\"3\",\"_BOOT_ID\":\"00f3d9b3e32f4df6861bb990e5a6a7df\",\"_SOURCE_MONOTONIC_TIMESTAMP\":\"1929330\",\"_TRANSPORT\":\"kernel\",\"SYSLOG_FACILITY\":\"0\"}\n",
+        "transport_truncated": false
+      },
+      "timeout_s": 120,
+      "transport": {
+        "kind": "ssm",
+        "sha_verified": true,
+        "ssm_command_id": "8be0bdfd-b462-4a30-91ea-8d0ee0a37fa5",
+        "status": "Success"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "argv": [
+        "dmesg",
+        "-r"
+      ],
+      "attempt": 1,
+      "check_id": "C033",
+      "command": "dmesg -r",
+      "context": "host-sheltie",
+      "ended_at": "2026-12-15T02:47:51Z",
+      "exit_code": 0,
+      "expect": {
+        "type": "clean-host"
+      },
+      "kind": "clean-logs",
+      "node_id": "n1",
+      "plan_item": "dmesg",
+      "purpose": "kernel ring buffer lines with their levels",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "started_at": "2026-12-15T02:47:37Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C033.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C033.stdout",
+          "sha256": "ad0554fcdb605bcaddab3db8d6725a49e71e642e314db5bc2410ba3818174ca9"
+        },
+        "bytes": 44431,
+        "host_bytes": 44431,
+        "host_sha256": "ad0554fcdb605bcaddab3db8d6725a49e71e642e314db5bc2410ba3818174ca9",
+        "inline_truncated": false,
+        "lines": 588,
+        "sha256": "ad0554fcdb605bcaddab3db8d6725a49e71e642e314db5bc2410ba3818174ca9",
+        "text": "<5>[    0.000000] Linux version 6.18.62 (builder@buildkitsandbox) (x86_64-bottlerocket-linux-gnu-gcc (Buildroot 2025.05.1) 13.4.0, GNU ld (GNU Binutils) 2.44) #2 SMP PREEMPT_DYNAMIC Mon Dec 14 08:41:43 UTC 2026\n<6>[    0.000000] Command line: BOOT_IMAGE=/vmlinuz console=tty0 console=ttyS0,115200n8 net.ifnames=0 netdog.default-interface=eth0:dhcp4,dhcp6? quiet bootconfig root=/dev/dm-0 rootwait ro raid=noautodetect random.trust_cpu=on selinux=1 enforcing=1 \"dm-mod.create=root,,,ro,0 646520 verity 1 PARTUUID=6d331536-6535-4121-8bc0-78c214b5cac8/PARTNROFF=1 PARTUUID=6d331536-6535-4121-8bc0-78c214b5cac8/PARTNROFF=2 4096 4096 80815 1 sha256 0fa8de44609834f65a4fea66d0d37a5954cb6ee7a5170928383dc5752d5c1017 e70c4e75c82e0f24316c01ec85f76d84da9a2c0095a4ac0bfc7fe5f8ea438d20 2 restart_on_corruption ignore_zero_blocks\" -- systemd.log_target=journal-or-kmsg systemd.log_color=0 systemd.show_status=true\n<6>[    0.000000] KASLR enabled\n<6>[    0.000000] BIOS-provided physical RAM map:\n<6>[    0.000000] BIOS-e820: [mem 0x0000000000000000-0x000000000009ffff] usable\n<6>[    0.000000] BIOS-e820: [mem 0x0000000000100000-0x00000000bbccdfff] usable\n<6>[    0.000000] BIOS-e820: [mem 0x00000000bbcce000-0x00000000bbf4dfff] reserved\n<6>[    0.000000] BIOS-e820: [mem 0x00000000bbf4e000-0x00000000bbf5dfff] ACPI data\n<6>[    0.000000] BIOS-e820: [mem 0x00000000bbf5e000-0x00000000bbfddfff] ACPI NVS\n<6>[    0.000000] BIOS-e820: [mem 0x00000000bbfde000-0x00000000bff7bfff] usable\n<6>[    0.000000] BIOS-e820: [mem 0x00000000bff7c000-0x00000000bfffffff] reserved\n<6>[    0.000000] BIOS-e820: [mem 0x0000000100000000-0x00000002389fffff] usable\n<6>[    0.000000] BIOS-e820: [mem 0x0000000238a00000-0x000000023fffffff] reserved\n<6>[    0.000000] NX (Execute Disable) protection: active\n<6>[    0.000000] APIC: Static calls initialized\n<6>[    0.000000] efi: EFI v2.7 by EDK II\n<6>[    0.000000] efi: SMBIOS=0xbbe6a000 ACPI=0xbbf5d000 ACPI 2.0=0xbbf5d014 MEMATTR=0xba36d018 \n<6>[    0.000000] SMBIOS 2.7 present.\n<6>[    0.000000] DMI: Amazon EC2 m5.large/, BIOS 1.0 10/16/2017\n<6>[    0.000000] DMI: Memory slots populated: 1/1\n<6>[    0.000000] Hypervisor detected: KVM\n<6>[    0.000000] last_pfn = 0xbff7c max_arch_pfn = 0x400000000\n<6>[    0.000000] kvm-clock: Using msrs 4b564d01 and 4b564d00\n<6>[    0.000000] kvm-clock: using sched offset of 1502577578 cycles\n<6>[    0.000002] clocksource: kvm-clock: mask: 0xffffffffffffffff max_cycles: 0x1cd42e4dffb, max_idle_ns: 881590591483 ns\n<6>[    0.000006] tsc: Detected 2499.998 MHz processor\n<7>[    0.000086] e820: update [mem 0x00000000-0x00000fff] usable ==> reserved\n<7>[    0.000089] e820: remove [mem 0x000a0000-0x000fffff] usable\n<6>[    0.000094] last_pfn = 0x238a00 max_arch_pfn = 0x400000000\n<6>[    0.000118] MTRR map: 4 entries (2 fixed + 2 variable; max 18), built from 8 variable MTRRs\n<6>[    0.000121] x86/PAT: Configuration [0-7]: WB  WC  UC- UC  WB  WP  UC- WT  \n<6>[    0.000151] last_pfn = 0xbff7c max_arch_pfn = 0x400000000\n<6>[    0.007077] Using GB pages for direct mapping\n<6>[    0.007212] Secure boot enabled\n<6>[    0.007213] RAMDISK: [mem 0xb9ddf000-0xb9ddffff]\n<6>[    0.007215] ACPI: Early table checksum verification disabled\n<6>[    0.007218] ACPI: RSDP 0x00000000BBF5D014 000024 (v02 AMAZON)\n<6>[    0.007223] ACPI: XSDT 0x00000000BBF5C0E8 00006C (v01 AMAZON AMZNFACP 00000001      01000013)\n<6>[    0.007228] ACPI: FACP 0x00000000BBF55000 000114 (v01 AMAZON AMZNFACP 00000001 AMZN 00000001)\n<6>[    0.007233] ACPI: DSDT 0x00000000BBF56000 00115A (v01 AMAZON AMZNDSDT 00000001 AMZN 00000001)\n<6>[    0.007236] ACPI: FACS 0x00000000BBFD0000 000040\n<6>[    0.007239] ACPI: WAET 0x00000000BBF5B000 000028 (v01 AMAZON AMZNWAET 00000001 AMZN 00000001)\n<6>[    0.007242] ACPI: SLIT 0x00000000BBF5A000 00006C (v01 AMAZON AMZNSLIT 00000001 AMZN 00000001)\n<6>[    0.007244] ACPI: APIC 0x00000000BBF59000 000076 (v01 AMAZON AMZNAPIC 00000001 AMZN 00000001)\n<6>[    0.007247] ACPI: SRAT 0x00000000BBF58000 0000A0 (v01 AMAZON AMZNSRAT 00000001 AMZN 00000001)\n<6>[    0.007249] ACPI: HPET 0x00000000BBF54000 000038 (v01 AMAZON AMZNHPET 00000001 AMZN 00000001)\n<6>[    0.007252] ACPI: SSDT 0x00000000BBF53000 000759 (v01 AMAZON AMZNSSDT 00000001 AMZN 00000001)\n<6>[    0.007255] ACPI: SSDT 0x00000000BBF52000 0000D1 (v01 AMAZON AMZNSSDT 00000001 AMZN 00000001)\n<6>[    0.007257] ACPI: BGRT 0x00000000BBF51000 000038 (v01 AMAZON AMAZON   00000002      01000013)\n<6>[    0.007259] ACPI: Reserving FACP table memory at [mem 0xbbf55000-0xbbf55113]\n<6>[    0.007261] ACPI: Reserving DSDT table memory at [mem 0xbbf56000-0xbbf57159]\n<6>[    0.007262] ACPI: Reserving FACS table memory at [mem 0xbbfd0000-0xbbfd003f]\n<6>[    0.007262] ACPI: Reserving WAET table memory at [mem 0xbbf5b000-0xbbf5b027]\n<6>[    0.007263] ACPI: Reserving SLIT table memory at [mem 0xbbf5a000-0xbbf5a06b]\n<6>[    0.007264] ACPI: Reserving APIC table memory at [mem 0xbbf59000-0xbbf59075]\n<6>[    0.007264] ACPI: Reserving SRAT table memory at [mem 0xbbf58000-0xbbf5809f]\n<6>[    0.007265] ACPI: Reserving HPET table memory at [mem 0xbbf54000-0xbbf54037]\n<6>[    0.007266] ACPI: Reserving SSDT table memory at [mem 0xbbf53000-0xbbf53758]\n<6>[    0.007267] ACPI: Reserving SSDT table memory at [mem 0xbbf52000-0xbbf520d0]\n<6>[    0.007267] ACPI: Reserving BGRT table memory at [mem 0xbbf51000-0xbbf51037]\n<6>[    0.007309] ACPI: SRAT: Node 0 PXM 0 [mem 0x00000000-0xbfffffff]\n<6>[    0.007312] ACPI: SRAT: Node 0 PXM 0 [mem 0x100000000-0x23fffffff]\n<6>[    0.007328] NUMA: Node 0 [mem 0x00001000-0xbfffffff] + [mem 0x100000000-0x2389fffff] -> [mem 0x00001000-0x2389fffff]\n<6>[    0.007337] NODE_DATA(0) allocated [mem 0x2389d4280-0x2389fefff]\n<6>[    0.007517] nitro_enclaves: AWSNitroEnclaves EFI table absent, skipping CMA reservation\n<6>[    0.007544] Zone ranges:\n<6>[    0.007545]   DMA      [mem 0x0000000000001000-0x0000000000ffffff]\n<6>[    0.007546]   DMA32    [mem 0x0000000001000000-0x00000000ffffffff]\n<6>[    0.007548]   Normal   [mem 0x0000000100000000-0x00000002389fffff]\n<6>[    0.007549]   Device   empty\n<6>[    0.007550] Movable zone start for each node\n<6>[    0.007552] Early memory node ranges\n<6>[    0.007553]   node   0: [mem 0x0000000000001000-0x000000000009ffff]\n<6>[    0.007554]   node   0: [mem 0x0000000000100000-0x00000000bbccdfff]\n<6>[    0.007555]   node   0: [mem 0x00000000bbfde000-0x00000000bff7bfff]\n<6>[    0.007556]   node   0: [mem 0x0000000100000000-0x00000002389fffff]\n<6>[    0.007558] Initmem setup node 0 [mem 0x0000000000001000-0x00000002389fffff]\n<6>[    0.007566] On node 0, zone DMA: 1 pages in unavailable ranges\n<6>[    0.007594] On node 0, zone DMA: 96 pages in unavailable ranges\n<6>[    0.012839] On node 0, zone DMA32: 784 pages in unavailable ranges\n<6>[    0.013131] On node 0, zone Normal: 132 pages in unavailable ranges\n<6>[    0.013364] On node 0, zone Normal: 30208 pages in unavailable ranges\n<6>[    0.013793] ACPI: PM-Timer IO Port: 0xb008\n<6>[    0.013803] ACPI: LAPIC_NMI (acpi_id[0xff] dfl dfl lint[0x1])\n<6>[    0.013861] IOAPIC[0]: apic_id 0, version 32, address 0xfec00000, GSI 0-23\n<6>[    0.013864] ACPI: INT_SRC_OVR (bus 0 bus_irq 5 global_irq 5 high level)\n<6>[    0.013866] ACPI: INT_SRC_OVR (bus 0 bus_irq 9 global_irq 9 high level)\n<6>[    0.013868] ACPI: INT_SRC_OVR (bus 0 bus_irq 10 global_irq 10 high level)\n<6>[    0.013869] ACPI: INT_SRC_OVR (bus 0 bus_irq 11 global_irq 11 high level)\n<6>[    0.013872] ACPI: Using ACPI (MADT) for SMP configuration information\n<6>[    0.013874] ACPI: HPET id: 0x8086a201 base: 0xfed00000\n<6>[    0.013877] TSC deadline timer available\n<6>[    0.013882] CPU topo: Max. logical packages:   1\n<6>[    0.013883] CPU topo: Max. logical dies:       1\n<6>[    0.013883] CPU topo: Max. dies per package:   1\n<6>[    0.013888] CPU topo: Max. threads per core:   2\n<6>[    0.013889] CPU topo: Num. cores per package:     1\n<6>[    0.013890] CPU topo: Num. threads per package:   2\n<6>[    0.013890] CPU topo: Allowing 2 present CPUs plus 0 hotplug CPUs\n<6>[    0.013907] kvm-guest: APIC: eoi() replaced with kvm_guest_apic_eoi_write()\n<6>[    0.013922] [mem 0xc0000000-0xffffffff] available for PCI devices\n<6>[    0.013924] Booting paravirtualized kernel on KVM\n<6>[    0.013926] clocksource: refined-jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns\n<6>[    0.019077] Load bootconfig: 128 bytes 7 nodes\n<6>[    0.019087] setup_percpu: NR_CPUS:8192 nr_cpumask_bits:2 nr_cpu_ids:2 nr_node_ids:1\n<6>[    0.019350] percpu: Embedded 60 pages/cpu s208896 r8192 d28672 u1048576\n<7>[    0.019355] pcpu-alloc: s208896 r8192 d28672 u1048576 alloc=1*2097152\n<7>[    0.019358] pcpu-alloc: [0] 0 1 \n<6>[    0.019845] kvm-guest: PV spinlocks disabled, no host support\n<5>[    0.019846] Kernel command line: SYSTEMD_CGROUP_ENABLE_LEGACY_FORCE=1 SYSTEMD_DEFAULT_MOUNT_RATE_LIMIT_BURST=25 module_blacklist=i8042 BOOT_IMAGE=/vmlinuz console=tty0 console=ttyS0,115200n8 net.ifnames=0 netdog.default-interface=eth0:dhcp4,dhcp6? quiet bootconfig root=/dev/dm-0 rootwait ro raid=noautodetect random.trust_cpu=on selinux=1 enforcing=1 \"dm-mod.create=root,,,ro,0 646520 verity 1 PARTUUID=6d331536-6535-4121-8bc0-78c214b5cac8/PARTNROFF=1 PARTUUID=6d331536-6535-4121-8bc0-78c214b5cac8/PARTNROFF=2 4096 4096 80815 1 sha256 0fa8de44609834f65a4fea66d0d37a5954cb6ee7a5170928383dc5752d5c1017 e70c4e75c82e0f24316c01ec85f76d84da9a2c0095a4ac0bfc7fe5f8ea438d20 2 restart_on_corruption ignore_zero_blocks\" -- systemd.log_target=journal-or-kmsg systemd.log_color=0 systemd.show_status=true\n<5>[    0.020036] Unknown kernel command line parameters \"SYSTEMD_CGROUP_ENABLE_LEGACY_FORCE=1 SYSTEMD_DEFAULT_MOUNT_RATE_LIMIT_BURST=25 selinux=1 enforcing=1\", will be passed to user space.\n<5>[    0.020047] random: crng init done\n<6>[    0.020048] printk: log buffer data + meta data: 2097152 + 7340032 = 9437184 bytes\n<6>[    0.020878] Dentry cache hash table entries: 1048576 (order: 11, 8388608 bytes, linear)\n<6>[    0.021308] Inode-cache hash table entries: 524288 (order: 10, 4194304 bytes, linear)\n<6>[    0.021355] software IO TLB: area num 2.\n<6>[    0.034496] Fallback order for Node 0: 0 \n<6>[    0.034500] Built 1 zonelists, mobility grouping on.  Total pages: 2065931\n<6>[    0.034501] Policy zone: Normal\n<6>[    0.034502] mem auto-init: stack:off, heap alloc:off, heap free:off\n<6>[    0.041578] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=2, Nodes=1\n<6>[    0.041591] Kernel/User page tables isolation: enabled\n<6>[    0.050632] ftrace: allocating 48067 entries in 188 pages\n<6>[    0.050634] ftrace: allocated 188 pages with 5 groups\n<6>[    0.051659] Dynamic Preempt: none\n<6>[    0.051690] rcu: Preemptible hierarchical RCU implementation.\n<6>[    0.051691] rcu: \tRCU restricting CPUs from NR_CPUS=8192 to nr_cpu_ids=2.\n<6>[    0.051692] \tTrampoline variant of Tasks RCU enabled.\n<6>[    0.051693] \tRude variant of Tasks RCU enabled.\n<6>[    0.051693] \tTracing variant of Tasks RCU enabled.\n<6>[    0.051694] rcu: RCU calculated value of scheduler-enlistment delay is 10 jiffies.\n<6>[    0.051695] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=2\n<6>[    0.051702] RCU Tasks: Setting shift to 1 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=2.\n<6>[    0.051703] RCU Tasks Rude: Setting shift to 1 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=2.\n<6>[    0.051704] RCU Tasks Trace: Setting shift to 1 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=2.\n<6>[    0.055886] NR_IRQS: 524544, nr_irqs: 440, preallocated irqs: 16\n<6>[    0.056108] rcu: srcu_init: Setting srcu_struct sizes based on contention.\n<6>[    0.056114] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns\n<6>[    0.056166] Console: colour dummy device 80x25\n<6>[    0.056169] printk: legacy console [tty0] enabled\n<6>[    0.056241] printk: legacy console [ttyS0] enabled\n<6>[    0.056278] ACPI: Core revision 20250807\n<6>[    0.056452] clocksource: hpet: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 30580167144 ns\n<6>[    0.056469] APIC: Switch to symmetric I/O mode setup\n<6>[    0.056870] x2apic enabled\n<6>[    0.057293] APIC: Switched APIC routing to: physical x2apic\n<6>[    0.058883] clocksource: tsc-early: mask: 0xffffffffffffffff max_cycles: 0x240937b9988, max_idle_ns: 440795218083 ns\n<6>[    0.058887] Calibrating delay loop (skipped) preset value.. 4999.99 BogoMIPS (lpj=24999980)\n<6>[    0.059105] Last level iTLB entries: 4KB 64, 2MB 8, 4MB 8\n<6>[    0.059106] Last level dTLB entries: 4KB 64, 2MB 32, 4MB 32, 1GB 4\n<6>[    0.059110] mitigations: Enabled attack vectors: user_kernel, user_user, guest_host, guest_guest, SMT mitigations: auto\n<6>[    0.059115] Speculative Store Bypass: Vulnerable\n<6>[    0.059117] Spectre V2 : Mitigation: Retpolines\n<6>[    0.059118] RETBleed: Vulnerable\n<6>[    0.059119] ITS: Mitigation: Aligned branch/return thunks\n<6>[    0.059121] MDS: Vulnerable: Clear CPU buffers attempted, no microcode\n<6>[    0.059121] MMIO Stale Data: Vulnerable: Clear CPU buffers attempted, no microcode\n<6>[    0.059123] Spectre V1 : Mitigation: usercopy/swapgs barriers and __user pointer sanitization\n<6>[    0.059124] Spectre V2 : Spectre v2 / SpectreRSB: Filling RSB on context switch and VMEXIT\n<6>[    0.059130] GDS: Unknown: Dependent on hypervisor status\n<6>[    0.059131] active return thunk: its_return_thunk\n<6>[    0.059158] x86/fpu: Supporting XSAVE feature 0x001: 'x87 floating point registers'\n<6>[    0.059160] x86/fpu: Supporting XSAVE feature 0x002: 'SSE registers'\n<6>[    0.059161] x86/fpu: Supporting XSAVE feature 0x004: 'AVX registers'\n<6>[    0.059162] x86/fpu: Supporting XSAVE feature 0x008: 'MPX bounds registers'\n<6>[    0.059163] x86/fpu: Supporting XSAVE feature 0x010: 'MPX CSR'\n<6>[    0.059165] x86/fpu: Supporting XSAVE feature 0x020: 'AVX-512 opmask'\n<6>[    0.059165] x86/fpu: Supporting XSAVE feature 0x040: 'AVX-512 Hi256'\n<6>[    0.059166] x86/fpu: Supporting XSAVE feature 0x080: 'AVX-512 ZMM_Hi256'\n<6>[    0.059167] x86/fpu: Supporting XSAVE feature 0x200: 'Protection Keys User registers'\n<6>[    0.059169] x86/fpu: xstate_offset[2]:  576, xstate_sizes[2]:  256\n<6>[    0.059171] x86/fpu: xstate_offset[3]:  832, xstate_sizes[3]:   64\n<6>[    0.059172] x86/fpu: xstate_offset[4]:  896, xstate_sizes[4]:   64\n<6>[    0.059173] x86/fpu: xstate_offset[5]:  960, xstate_sizes[5]:   64\n<6>[    0.059174] x86/fpu: xstate_offset[6]: 1024, xstate_sizes[6]:  512\n<6>[    0.059176] x86/fpu: xstate_offset[7]: 1536, xstate_sizes[7]: 1024\n<6>[    0.059177] x86/fpu: xstate_offset[9]: 2560, xstate_sizes[9]:    8\n<6>[    0.059178] x86/fpu: Enabled xstate features 0x2ff, context size is 2568 bytes, using 'compacted' format.\n<6>[    0.068885] Freeing SMP alternatives memory: 44K\n<6>[    0.068885] pid_max: default: 32768 minimum: 301\n<6>[    0.068885] LSM: initializing lsm=lockdown,capability,landlock,yama,selinux,bpf\n<6>[    0.068885] landlock: Up and running.\n<6>[    0.068885] Yama: becoming mindful.\n<6>[    0.068885] SELinux:  Initializing.\n<6>[    0.068885] LSM support for eBPF active\n<6>[    0.068885] Mount-cache hash table entries: 16384 (order: 5, 131072 bytes, linear)\n<6>[    0.068885] Mountpoint-cache hash table entries: 16384 (order: 5, 131072 bytes, linear)\n<6>[    0.068885] smpboot: CPU0: Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz (family: 0x6, model: 0x55, stepping: 0x7)\n<6>[    0.068885] Performance Events: unsupported CPU family 6 model 85 no PMU driver, software events only.\n<6>[    0.068885] signal: max sigframe size: 3632\n<6>[    0.068885] Estimated ratio of average max frequency by base frequency (times 1024): 1351\n<6>[    0.068885] rcu: Hierarchical SRCU implementation.\n<6>[    0.068885] rcu: \tMax phase no-delay instances is 1000.\n<6>[    0.068885] Timer migration: 1 hierarchy levels; 8 children per group; 1 crossnode level\n<6>[    0.068885] smp: Bringing up secondary CPUs ...\n<6>[    0.068885] smpboot: x86: Booting SMP configuration:\n<6>[    0.068885] .... node  #0, CPUs:      #1\n<4>[    0.068885] MDS CPU bug present and SMT on, data leak possible. See https://www.kernel.org/doc/html/latest/admin-guide/hw-vuln/mds.html for more details.\n<4>[    0.068885] MMIO Stale Data CPU bug present and SMT on, data leak possible. See https://www.kernel.org/doc/html/latest/admin-guide/hw-vuln/processor_mmio_stale_data.html for more details.\n<6>[    0.068885] smp: Brought up 1 node, 2 CPUs\n<6>[    0.068885] smpboot: Total of 2 processors activated (9999.99 BogoMIPS)\n<6>[    0.073393] node 0 deferred pages initialised in 10ms\n<6>[    0.073393] Memory: 7940200K/8263724K available (15015K kernel code, 9473K rwdata, 13896K rodata, 3956K init, 6104K bss, 318924K reserved, 0K cma-reserved)\n<6>[    0.073393] devtmpfs: initialized\n<6>[    0.073393] x86/mm: Memory block size: 128MB\n<6>[    0.073393] posixtimers hash table entries: 1024 (order: 2, 16384 bytes, linear)\n<6>[    0.073393] futex hash table entries: 512 (32768 bytes on 1 NUMA nodes, total 32 KiB, linear).\n<6>[    0.073393] NET: Registered PF_NETLINK/PF_ROUTE protocol family\n<6>[    0.073393] DMA: preallocated 1024 KiB GFP_KERNEL pool for atomic allocations\n<6>[    0.073393] DMA: preallocated 1024 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations\n<6>[    0.073393] DMA: preallocated 1024 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations\n<6>[    0.073393] audit: initializing netlink subsys (disabled)\n<5>[    0.073393] audit: type=2000 audit(1797302560.950:1): state=initialized audit_enabled=0 res=1\n<6>[    0.073393] thermal_sys: Registered thermal governor 'fair_share'\n<6>[    0.073393] thermal_sys: Registered thermal governor 'step_wise'\n<6>[    0.073393] thermal_sys: Registered thermal governor 'user_space'\n<6>[    0.073393] cpuidle: using governor ladder\n<6>[    0.073393] cpuidle: using governor menu\n<6>[    0.073393] efi: Freeing EFI boot services memory: 50432K\n<6>[    0.073393] acpiphp: ACPI Hot Plug PCI Controller Driver version: 0.5\n<6>[    0.073393] PCI: Using configuration type 1 for base access\n<6>[    0.080043] FIPS140: Attempting BTF injection, btf_size=91305\n<6>[    0.080046] FIPS140: Injected embedded BTF data, size 91305\n<6>[    0.099524] FIPS140 BTF MODULE_STATE_COMING: processing BTF registration\n<6>[    0.099573] loading FIPS 140 Kernel Cryptographic Module\n<6>[    0.099575] FIPS 140: run_initcalls starting\n<6>[    0.099772] kprobes: kprobe jump-optimization is enabled. All kprobes are optimized if possible.\n<6>[    0.170563] HugeTLB: registered 1.00 GiB page size, pre-allocated 0 pages\n<6>[    0.170567] HugeTLB: 16380 KiB vmemmap can be freed for a 1.00 GiB page\n<6>[    0.170570] HugeTLB: registered 2.00 MiB page size, pre-allocated 0 pages\n<6>[    0.170572] HugeTLB: 28 KiB vmemmap can be freed for a 2.00 MiB page\n<6>[    0.171119] ACPI: Added _OSI(Module Device)\n<6>[    0.171121] ACPI: Added _OSI(Processor Device)\n<6>[    0.171123] ACPI: Added _OSI(Processor Aggregator Device)\n<6>[    0.172185] ACPI: 3 ACPI AML tables successfully acquired and loaded\n<6>[    0.172783] ACPI: Interpreter enabled\n<6>[    0.172783] ACPI: PM: (supports S0 S5)\n<6>[    0.172783] ACPI: Using IOAPIC for interrupt routing\n<6>[    0.172783] PCI: Using host bridge windows from ACPI; if necessary, use \"pci=nocrs\" and report a bug\n<6>[    0.172783] PCI: Using E820 reservations for host bridge windows\n<6>[    0.172783] ACPI: Enabled 2 GPEs in block 00 to 0F\n<6>[    0.172783] ACPI: PCI Root Bridge [PCI0] (domain 0000 [bus 00-ff])\n<6>[    0.172783] acpi PNP0A03:00: _OSC: OS supports [ASPM ClockPM Segments MSI HPX-Type3]\n<6>[    0.172783] acpi PNP0A03:00: _OSC: not requesting OS control; OS requires [ExtendedConfig ASPM ClockPM MSI]\n<4>[    0.172783] acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge\n<6>[    0.172783] acpiphp: Slot [3] registered\n<6>[    0.172783] acpiphp: Slot [4] registered\n<6>[    0.172783] acpiphp: Slot [5] registered\n<6>[    0.172783] acpiphp: Slot [6] registered\n<6>[    0.172783] acpiphp: Slot [7] registered\n<6>[    0.172783] acpiphp: Slot [8] registered\n<6>[    0.172783] acpiphp: Slot [9] registered\n<6>[    0.172783] acpiphp: Slot [10] registered\n<6>[    0.172783] acpiphp: Slot [11] registered\n<6>[    0.172783] acpiphp: Slot [12] registered\n<6>[    0.172783] acpiphp: Slot [13] registered\n<6>[    0.172783] acpiphp: Slot [14] registered\n<6>[    0.172788] acpiphp: Slot [15] registered\n<6>[    0.172809] acpiphp: Slot [16] registered\n<6>[    0.172827] acpiphp: Slot [17] registered\n<6>[    0.172845] acpiphp: Slot [18] registered\n<6>[    0.172863] acpiphp: Slot [19] registered\n<6>[    0.172881] acpiphp: Slot [20] registered\n<6>[    0.172899] acpiphp: Slot [21] registered\n<6>[    0.172917] acpiphp: Slot [22] registered\n<6>[    0.172936] acpiphp: Slot [23] registered\n<6>[    0.172954] acpiphp: Slot [24] registered\n<6>[    0.172972] acpiphp: Slot [25] registered\n<6>[    0.172990] acpiphp: Slot [26] registered\n<6>[    0.173008] acpiphp: Slot [27] registered\n<6>[    0.173026] acpiphp: Slot [28] registered\n<6>[    0.173044] acpiphp: Slot [29] registered\n<6>[    0.173063] acpiphp: Slot [30] registered\n<6>[    0.173082] acpiphp: Slot [31] registered\n<6>[    0.173095] PCI host bridge to bus 0000:00\n<6>[    0.173098] pci_bus 0000:00: root bus resource [io  0x0000-0x0cf7 window]\n<6>[    0.173101] pci_bus 0000:00: root bus resource [io  0x0d00-0xffff window]\n<6>[    0.173104] pci_bus 0000:00: root bus resource [mem 0x000a0000-0x000bffff window]\n<6>[    0.173107] pci_bus 0000:00: root bus resource [mem 0xc0000000-0xfebfffff window]\n<6>[    0.173110] pci_bus 0000:00: root bus resource [mem 0x240000000-0x20023fffffff window]\n<6>[    0.173113] pci_bus 0000:00: root bus resource [bus 00-ff]\n<6>[    0.173161] pci 0000:00:00.0: [8086:1237] type 00 class 0x060000 conventional PCI endpoint\n<6>[    0.173719] pci 0000:00:01.0: [8086:7000] type 00 class 0x060100 conventional PCI endpoint\n<6>[    0.174705] pci 0000:00:01.3: [8086:7113] type 00 class 0x000000 conventional PCI endpoint\n<6>[    0.179399] pci 0000:00:01.3: quirk: [io  0xb000-0xb03f] claimed by PIIX4 ACPI\n<6>[    0.179476] pci 0000:00:01.3: PIIX4 devres E PIO at fff0-ffff\n<6>[    0.179494] pci 0000:00:01.3: PIIX4 devres F MMIO at ffc00000-ffffffff\n<6>[    0.179511] pci 0000:00:01.3: PIIX4 devres G PIO at fff0-ffff\n<6>[    0.179529] pci 0000:00:01.3: PIIX4 devres H MMIO at ffc00000-ffffffff\n<6>[    0.179546] pci 0000:00:01.3: PIIX4 devres I PIO at fff0-ffff\n<6>[    0.179564] pci 0000:00:01.3: PIIX4 devres J PIO at fff0-ffff\n<6>[    0.179884] pci 0000:00:03.0: [1d0f:1111] type 00 class 0x030000 conventional PCI endpoint\n<6>[    0.180747] pci 0000:00:03.0: BAR 0 [mem 0xc0000000-0xc03fffff pref]\n<6>[    0.180843] pci 0000:00:03.0: ROM [mem 0xffff0000-0xffffffff pref]\n<6>[    0.180935] pci 0000:00:03.0: Video device with shadowed ROM at [mem 0x000c0000-0x000dffff]\n<6>[    0.181276] pci 0000:00:04.0: [1d0f:8061] type 00 class 0x010802 PCIe Endpoint\n<6>[    0.182238] pci 0000:00:04.0: BAR 0 [mem 0xc0518000-0xc051bfff]\n<6>[    0.182914] pci 0000:00:05.0: [1d0f:ec20] type 00 class 0x020000 PCIe Endpoint\n<6>[    0.184078] pci 0000:00:05.0: BAR 0 [mem 0xc0514000-0xc0517fff]\n<6>[    0.184100] pci 0000:00:05.0: BAR 2 [mem 0xc0400000-0xc04fffff pref]\n<6>[    0.184120] pci 0000:00:05.0: BAR 4 [mem 0xc0500000-0xc050ffff]\n<6>[    0.184958] pci 0000:00:1f.0: [1d0f:8061] type 00 class 0x010802 PCIe Endpoint\n<6>[    0.185878] pci 0000:00:1f.0: BAR 0 [mem 0xc0510000-0xc0513fff]\n<6>[    0.188270] ACPI: PCI: Interrupt link LNKA configured for IRQ 10\n<6>[    0.188351] ACPI: PCI: Interrupt link LNKB configured for IRQ 10\n<6>[    0.188430] ACPI: PCI: Interrupt link LNKC configured for IRQ 11\n<6>[    0.188508] ACPI: PCI: Interrupt link LNKD configured for IRQ 11\n<6>[    0.188548] ACPI: PCI: Interrupt link LNKS configured for IRQ 9\n<6>[    0.188796] iommu: Default domain type: Translated\n<6>[    0.188796] iommu: DMA domain TLB invalidation policy: lazy mode\n<6>[    0.188796] pps_core: LinuxPPS API ver. 1 registered\n<6>[    0.188796] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>\n<6>[    0.188796] PTP clock support registered\n<6>[    0.188905] EDAC MC: Ver: 3.0.0\n<6>[    0.189072] efivars: Registered efivars operations\n<6>[    0.189072] NetLabel: Initializing\n<6>[    0.189072] NetLabel:  domain hash size = 128\n<6>[    0.189072] NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO\n<6>[    0.189081] NetLabel:  unlabeled traffic allowed by default\n<6>[    0.189084] PCI: Using ACPI for IRQ routing\n<7>[    0.189086] PCI: pci_cache_line_size set to 64 bytes\n<7>[    0.189222] e820: reserve RAM buffer [mem 0xbbcce000-0xbbffffff]\n<7>[    0.189224] e820: reserve RAM buffer [mem 0xbff7c000-0xbfffffff]\n<7>[    0.189226] e820: reserve RAM buffer [mem 0x238a00000-0x23bffffff]\n<6>[    0.189253] hpet0: at MMIO 0xfed00000, IRQs 2, 8, 0, 0, 0, 0, 0, 0\n<6>[    0.189253] hpet0: 8 comparators, 32-bit 62.500000 MHz counter\n<6>[    0.191053] clocksource: Switched to clocksource kvm-clock\n<5>[    0.191805] VFS: Disk quotas dquot_6.6.0\n<6>[    0.191815] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)\n<6>[    0.191829] pnp: PnP ACPI init\n<6>[    0.191829] pnp: PnP ACPI: found 4 devices\n<6>[    0.196412] clocksource: acpi_pm: mask: 0xffffff max_cycles: 0xffffff, max_idle_ns: 2085701024 ns\n<6>[    0.196450] NET: Registered PF_INET protocol family\n<6>[    0.196637] IP idents hash table entries: 131072 (order: 8, 1048576 bytes, linear)\n<6>[    0.208902] tcp_listen_portaddr_hash hash table entries: 4096 (order: 4, 65536 bytes, linear)\n<6>[    0.208910] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)\n<6>[    0.208916] TCP established hash table entries: 65536 (order: 7, 524288 bytes, linear)\n<6>[    0.208966] TCP bind hash table entries: 65536 (order: 9, 2097152 bytes, linear)\n<6>[    0.209248] TCP: Hash tables configured (established 65536 bind 65536)\n<6>[    0.209326] MPTCP token hash table entries: 8192 (order: 6, 196608 bytes, linear)\n<6>[    0.209347] UDP hash table entries: 4096 (order: 6, 262144 bytes, linear)\n<6>[    0.209381] UDP-Lite hash table entries: 4096 (order: 6, 262144 bytes, linear)\n<6>[    0.209444] NET: Registered PF_UNIX/PF_LOCAL protocol family\n<6>[    0.209451] NET: Registered PF_XDP protocol family\n<6>[    0.209459] pci_bus 0000:00: resource 4 [io  0x0000-0x0cf7 window]\n<6>[    0.209462] pci_bus 0000:00: resource 5 [io  0x0d00-0xffff window]\n<6>[    0.209464] pci_bus 0000:00: resource 6 [mem 0x000a0000-0x000bffff window]\n<6>[    0.209465] pci_bus 0000:00: resource 7 [mem 0xc0000000-0xfebfffff window]\n<6>[    0.209467] pci_bus 0000:00: resource 8 [mem 0x240000000-0x20023fffffff window]\n<6>[    0.209521] pci 0000:00:00.0: Limiting direct PCI/PCI transfers\n<6>[    0.209615] PCI: CLS 0 bytes, default 64\n<6>[    0.209656] PCI-DMA: Using software bounce buffering for IO (SWIOTLB)\n<6>[    0.209657] software IO TLB: mapped [mem 0x00000000b5daf000-0x00000000b9daf000] (64MB)\n<5>[    0.209711] Initialise system trusted keyrings\n<5>[    0.229834] Key type asymmetric registered\n<5>[    0.229836] Asymmetric key parser 'x509' registered\n<6>[    0.229869] clocksource: tsc: mask: 0xffffffffffffffff max_cycles: 0x240937b9988, max_idle_ns: 440795218083 ns\n<6>[    0.229883] clocksource: Switched to clocksource tsc\n<5>[    0.244967] Key type blacklist registered\n<6>[    0.245031] workingset: timestamp_bits=36 max_order=21 bucket_order=0\n<6>[    0.245229] SGI XFS with ACLs, security attributes, quota, no debug enabled\n<6>[    0.245683] cryptd: max_cpu_qlen set to 1000\n<6>[    0.245694] NET: Registered PF_ALG protocol family\n<6>[    0.245710] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 248)\n<6>[    0.245749] io scheduler mq-deadline registered\n<6>[    0.245751] io scheduler kyber registered\n<6>[    0.245765] io scheduler bfq registered\n<6>[    0.246269] Serial: 8250/16550 driver, 4 ports, IRQ sharing disabled\n<6>[    0.246535] 00:03: ttyS0 at I/O 0x3f8 (irq = 4, base_baud = 115200) is a 16550A\n<6>[    0.247653] rtc_cmos PNP0B00:00: RTC can wake from S4\n<6>[    0.247708] nvme nvme0: pci function 0000:00:04.0\n<6>[    0.247783] nvme nvme1: pci function 0000:00:1f.0\n<6>[    0.248082] ACPI: \\_SB_.LNKD: Enabled at IRQ 11\n<6>[    0.249012] rtc_cmos PNP0B00:00: registered as rtc0\n<6>[    0.249154] rtc_cmos PNP0B00:00: setting system clock to 2026-12-15T02:42:40 UTC (1797302560)\n<6>[    0.249213] rtc_cmos PNP0B00:00: alarms up to one day, 114 bytes nvram\n<6>[    0.249485] vmclock AMZNC10C:00: vmclock0: registered miscdev\n<6>[    0.249511] device-mapper: uevent: version 1.0.3\n<6>[    0.249616] device-mapper: ioctl: 4.50.0-ioctl (2025-04-28) initialised: dm-devel@lists.linux.dev\n<6>[    0.249661] intel_pstate: P-states controlled by the platform\n<6>[    0.249707] efifb: probing for efifb\n<6>[    0.249723] ACPI: \\_SB_.LNKC: Enabled at IRQ 10\n<6>[    0.249741] efifb: framebuffer at 0xc0000000, using 1876k, total 1875k\n<6>[    0.249744] efifb: mode is 800x600x32, linelength=3200, pages=1\n<6>[    0.249746] efifb: scrolling: redraw\n<6>[    0.249747] efifb: Truecolor: size=8:8:8:8, shift=24:16:8:0\n<6>[    0.249793] fbcon: Deferring console take-over\n<6>[    0.249807] fb0: EFI VGA frame buffer device\n<6>[    0.249843] pstore: Using crash dump compression: deflate\n<6>[    0.249845] pstore: Registered efi_pstore as persistent store backend\n<6>[    0.249877] hid: raw HID events driver (C) Jiri Kosina\n<6>[    0.250103] NET: Registered PF_INET6 protocol family\n<6>[    0.250455] Segment Routing with IPv6\n<6>[    0.250467] In-situ OAM (IOAM) with IPv6\n<6>[    0.250495] NET: Registered PF_PACKET protocol family\n<5>[    0.250613] Loading compiled-in X.509 certificates\n<5>[    0.260714] Loaded X.509 cert 'Bottlerocket module signing key: 4ae7ab914eab79b96c773bcb40b98fcb4fd0a9eb'\n<6>[    0.261257] nvme nvme0: 2/0/0 default/read/poll queues\n<6>[    0.261413] nvme nvme1: 2/0/0 default/read/poll queues\n<6>[    0.340592]  nvme1n1: p1\n<6>[    0.341273] FIPS 140: run_initcalls finished\n<6>[    0.341460] IPI shorthand broadcast: enabled\n<6>[    0.343692] sched_clock: Marking stable (340006916, 2771975)->(361628283, -18849392)\n<6>[    0.348037] registered taskstats version 1\n<6>[    0.348522]  nvme0n1: p1 p2 p3 p4 p5 p6 p7 p8 p9 p10 p11 p12 p13\n<6>[    0.349351] FIPS140 BTF registration completed\n<6>[    0.353296] Demotion targets for Node 0: null\n<5>[    0.353347] Key type .fscrypt registered\n<5>[    0.353349] Key type fscrypt-provisioning registered\n<6>[    0.353636] device-mapper: init: waiting for all devices to be available before creating mapped devices\n<6>[    0.353734] device-mapper: verity: sha256 using \"sha256-lib\"\n<6>[    0.354009] device-mapper: ioctl: dm-0 (root) is ready\n<6>[    0.358908] clk: Disabling unused clocks\n<4>[    0.359799] check access for rdinit=/init failed: -2, ignoring\n<6>[    0.359803] md: Skipping autodetection of RAID arrays. (raid=autodetect will force)\n<6>[    0.362179] erofs (device dm-0): mounted with root inode @ nid 43.\n<6>[    0.362192] VFS: Mounted root (erofs filesystem) readonly on device 252:0.\n<6>[    0.362208] devtmpfs: mounted\n<6>[    0.363895] Freeing unused decrypted memory: 2028K\n<6>[    0.365260] Freeing unused kernel image (initmem) memory: 3956K\n<6>[    0.365387] Write protecting the kernel read-only data: 32768k\n<6>[    0.366286] Freeing unused kernel image (text/rodata gap) memory: 1368K\n<6>[    0.367005] Freeing unused kernel image (rodata/data gap) memory: 2488K\n<6>[    0.367029] Run /sbin/init as init process\n<7>[    0.367031]   with arguments:\n<7>[    0.367033]     /sbin/init\n<7>[    0.367035]     systemd.log_target=journal-or-kmsg\n<7>[    0.367037]     systemd.log_color=0\n<7>[    0.367039]     systemd.show_status=true\n<7>[    0.367040]   with environment:\n<7>[    0.367042]     HOME=/\n<7>[    0.367043]     TERM=linux\n<7>[    0.367045]     SYSTEMD_CGROUP_ENABLE_LEGACY_FORCE=1\n<7>[    0.367047]     SYSTEMD_DEFAULT_MOUNT_RATE_LIMIT_BURST=25\n<7>[    0.367049]     selinux=1\n<7>[    0.367050]     enforcing=1\n<6>[    0.502321] SELinux:  policy capability network_peer_controls=1\n<6>[    0.502325] SELinux:  policy capability open_perms=1\n<6>[    0.502326] SELinux:  policy capability extended_socket_class=1\n<6>[    0.502327] SELinux:  policy capability always_check_network=0\n<6>[    0.502328] SELinux:  policy capability cgroup_seclabel=1\n<6>[    0.502329] SELinux:  policy capability nnp_nosuid_transition=1\n<6>[    0.502330] SELinux:  policy capability genfs_seclabel_symlinks=1\n<6>[    0.502332] SELinux:  policy capability ioctl_skip_cloexec=1\n<6>[    0.502332] SELinux:  policy capability userspace_initial_context=1\n<6>[    0.502333] SELinux:  policy capability netlink_xperm=0\n<6>[    0.502334] SELinux:  policy capability netif_wildcard=0\n<6>[    0.502335] SELinux:  policy capability genfs_seclabel_wildcard=0\n<6>[    0.502336] SELinux:  policy capability functionfs_seclabel=0\n<5>[    0.552810] audit: type=1403 audit(1797302560.799:2): auid=4294967295 ses=4294967295 lsm=selinux res=1\n<30>[    0.553148] systemd[1]: Successfully loaded SELinux policy in 58.480ms.\n<30>[    0.661737] systemd[1]: Relabeled /dev/, /dev/shm/, /run/ in 436us.\n<30>[    0.664161] systemd[1]: systemd 257.13 running in system mode (-PAM -AUDIT +SELINUX -APPARMOR -IMA +IPE -SMACK +SECCOMP -GCRYPT -GNUTLS +OPENSSL +ACL +BLKID -CURL -ELFUTILS -FIDO2 -IDN2 -IDN -IPTC +KMOD +LIBCRYPTSETUP +LIBCRYPTSETUP_PLUGINS +LIBFDISK -PCRE2 -PWQUALITY -P11KIT -QRENCODE +TPM2 -BZIP2 -LZ4 -XZ -ZLIB -ZSTD -BPF_FRAMEWORK -BTF -XKBCOMMON -UTMP -SYSVINIT -LIBARCHIVE)\n<30>[    0.664166] systemd[1]: Detected virtualization amazon.\n<30>[    0.664175] systemd[1]: Detected architecture x86-64.\n<30>[    0.664212] systemd[1]: Detected first boot.\n<30>[    0.665519] systemd[1]: No hostname configured, using default hostname.\n<30>[    0.665584] systemd[1]: Hostname set to <localhost>.\n<30>[    0.665894] systemd[1]: Initializing machine ID from SMBIOS/DMI UUID.\n<30>[    0.844573] systemd[1]: Populated /etc with preset unit settings.\n<30>[    0.910536] systemd[1]: Queued start job for default target Bottlerocket initial configuration complete.\n<30>[    0.944343] systemd[1]: Created slice Slice /system/modprobe.\n<30>[    0.945812] systemd[1]: Created slice Slice /user.\n<30>[    0.946708] systemd[1]: Expecting device /dev/disk/by-partlabel/BOTTLEROCKET-DATA...\n<30>[    0.947767] systemd[1]: Expecting device /dev/disk/by-partlabel/BOTTLEROCKET-PRIVATE...\n<30>[    0.949202] systemd[1]: Expecting device /dev/disk/by-partuuid/5b94e8df-28b8-485c-9d19-362263b5944c...\n<30>[    0.950427] systemd[1]: Expecting device /dev/disk/by-partuuid/69040874-417d-4e26-a764-7885f22007ea...\n<30>[    0.952060] systemd[1]: Reached target Path Units.\n<30>[    0.952838] systemd[1]: Reached target Slice Units.\n<30>[    0.953614] systemd[1]: Reached target Swaps.\n<30>[    0.955143] systemd[1]: Listening on D-Bus System Message Bus Socket.\n<30>[    0.962280] systemd[1]: Listening on Credential Encryption/Decryption.\n<30>[    0.963931] systemd[1]: Listening on Journal Audit Socket.\n<30>[    0.965115] systemd[1]: Listening on Journal Socket (/dev/log).\n<30>[    0.966387] systemd[1]: Listening on Journal Sockets.\n<30>[    0.968152] systemd[1]: Listening on Network Service Netlink Socket.\n<30>[    0.970205] systemd[1]: Listening on udev Control Socket.\n<30>[    0.971310] systemd[1]: Listening on udev Kernel Socket.\n<30>[    0.974407] systemd[1]: Mounting Huge Pages File System...\n<30>[    0.982886] systemd[1]: Mounting POSIX Message Queue File System...\n<30>[    0.988203] systemd[1]: Mounting CNI Configuration Directory (/etc/cni)...\n<30>[    1.002888] systemd[1]: Mounting Arbitrary Executable File Formats File System...\n<30>[    1.010851] systemd[1]: Mounting Kernel Debug File System...\n<30>[    1.022884] systemd[1]: Mounting Kernel Trace File System...\n<30>[    1.028303] systemd[1]: Mounting Temporary Directory /tmp...\n<30>[    1.029752] systemd[1]: Binaries skipped, unmet condition check ConditionKernelCommandLine=fips=1\n<30>[    1.029820] systemd[1]: Program Binaries skipped, unmet condition check ConditionKernelCommandLine=fips=1\n<30>[    1.033998] systemd[1]: Starting Load audit rules...\n<30>[    1.035405] systemd[1]: Create FIPS system marker file skipped, unmet condition check ConditionKernelCommandLine=fips=1\n<30>[    1.035491] systemd[1]: Generate FIPS Go environment skipped, unmet condition check ConditionKernelCommandLine=fips=1\n<30>[    1.035548] systemd[1]: Determine FIPS HMAC in UKI image skipped, unmet condition check ConditionKernelCommandLine=fips=1\n<30>[    1.035614] systemd[1]: Determine FIPS HMAC in vmlinuz image skipped, unmet condition check ConditionKernelCommandLine=fips=1\n<30>[    1.042977] systemd[1]: Starting Checks and marks if boot has ever succeeded before...\n<30>[    1.053142] systemd[1]: Starting Create List of Static Device Nodes...\n<30>[    1.062937] systemd[1]: Starting Load Kernel Module configfs...\n<30>[    1.096864] systemd[1]: Starting Load Kernel Module drm...\n<30>[    1.100478] systemd[1]: Starting Load Kernel Module efi_pstore...\n<30>[    1.104726] systemd[1]: Starting Load Kernel Module fuse...\n<30>[    1.131588] systemd[1]: Starting Prepare Boot Directory (/boot)...\n<30>[    1.134292] systemd[1]: Starting Copy SELinux policy files...\n<30>[    1.138207] systemd[1]: Mounted Huge Pages File System.\n<30>[    1.139681] systemd[1]: Mounted POSIX Message Queue File System.\n<30>[    1.141182] systemd[1]: Mounted CNI Configuration Directory (/etc/cni).\n<30>[    1.145637] systemd[1]: Mounted Arbitrary Executable File Formats File System.\n<30>[    1.147560] systemd[1]: Mounted Kernel Debug File System.\n<30>[    1.148926] systemd[1]: Mounted Kernel Trace File System.\n<30>[    1.150314] systemd[1]: Mounted Temporary Directory /tmp.\n<30>[    1.151889] systemd[1]: Finished Load audit rules.\n<30>[    1.153295] systemd[1]: Finished Create List of Static Device Nodes.\n<30>[    1.158124] systemd[1]: Finished Load Kernel Module configfs.\n<30>[    1.159932] systemd[1]: Finished Load Kernel Module efi_pstore.\n<30>[    1.164681] systemd[1]: Mounting Kernel Configuration File System...\n<30>[    1.166707] systemd[1]: Finished Checks and marks if boot has ever succeeded before.\n<30>[    1.195742] systemd[1]: Mounted Kernel Configuration File System.\n<30>[    1.206914] systemd[1]: Finished Copy SELinux policy files.\n<30>[    1.223062] systemd[1]: Mounting Containerd Configuration Directory (/etc/containerd)...\n<6>[    1.223616] fuse: init (API version 7.45)\n<30>[    1.242914] systemd[1]: Mounting Host container image verifier trust policy drop-ins (/etc/host-containerd/image-verifiers/digestion/trustpolicy.d)...\n<30>[    1.253000] systemd[1]: Mounting Host containers Configuration Directory (/etc/host-containers)...\n<30>[    1.262886] systemd[1]: Mounting Kubernetes PKI private directory (/etc/kubernetes/pki/private)...\n<6>[    1.266125] ACPI: bus type drm_connector registered\n<30>[    1.275530] systemd[1]: Mounting SOCI Snapshotter GRPC Configuration Directory (/etc/soci-snapshotter)...\n<30>[    1.289622] systemd[1]: Mounting AWS configuration directory (/root/.aws)...\n<30>[    1.308451] systemd[1]: Mounting Docker configuration directory (/root/.docker)...\n<30>[    1.313136] systemd[1]: Mounting ECR cache directory (/root/.ecr)...\n<30>[    1.332892] systemd[1]: Mounting Ephemeral netdog configuration directory...\n<30>[    1.345960] systemd[1]: Starting Journal Service...\n<30>[    1.362997] systemd[1]: Starting Load Kernel Modules...\n<30>[    1.383428] systemd[1]: Starting Generate Network Units from Kernel Command Line...\n<30>[    1.396662] systemd[1]: Starting Remount Root and Kernel File Systems...\n<30>[    1.404198] systemd[1]: Starting Create Static Device Nodes in /dev gracefully...\n<6>[    1.406169] EXT4-fs (nvme0n1p3): mounted filesystem ea31de87-210e-48e6-89e8-d8832d73a06e ro without journal. Quota mode: none.\n<30>[    1.412278] systemd[1]: Starting Load udev Rules from Credentials...\n<30>[    1.436565] systemd[1]: Starting Coldplug All udev Devices...\n<30>[    1.440513] systemd[1]: Finished Load Kernel Module drm.\n<30>[    1.441625] systemd[1]: Finished Load Kernel Module fuse.\n<30>[    1.446332] systemd[1]: Finished Prepare Boot Directory (/boot).\n<30>[    1.447973] systemd[1]: Mounted Containerd Configuration Directory (/etc/containerd).\n<30>[    1.450055] systemd[1]: Mounted Host container image verifier trust policy drop-ins (/etc/host-containerd/image-verifiers/digestion/trustpolicy.d).\n<30>[    1.452461] systemd[1]: Mounted Host containers Configuration Directory (/etc/host-containers).\n<30>[    1.456510] systemd[1]: Mounted Kubernetes PKI private directory (/etc/kubernetes/pki/private).\n<30>[    1.461089] systemd[1]: Mounted SOCI Snapshotter GRPC Configuration Directory (/etc/soci-snapshotter).\n<30>[    1.483450] systemd[1]: Mounted AWS configuration directory (/root/.aws).\n<30>[    1.485313] systemd[1]: Mounted Docker configuration directory (/root/.docker).\n<30>[    1.490182] systemd[1]: Mounted ECR cache directory (/root/.ecr).\n<30>[    1.491648] systemd[1]: Mounted Ephemeral netdog configuration directory.\n<46>[    1.517757] systemd-journald[641]: Collecting audit messages is enabled.\n<30>[    1.523147] systemd[1]: Finished Generate Network Units from Kernel Command Line.\n<30>[    1.526067] systemd[1]: Finished Load Kernel Modules.\n<30>[    1.527349] systemd[1]: Finished Remount Root and Kernel File Systems.\n<30>[    1.533335] systemd[1]: Finished Create Static Device Nodes in /dev gracefully.\n<30>[    1.536309] systemd[1]: Finished Load udev Rules from Credentials.\n<30>[    1.551508] systemd[1]: Mounting FUSE Control File System...\n<30>[    1.552978] systemd[1]: Run FIPS kernel integrity check skipped, unmet condition check ConditionKernelCommandLine=fips=1\n<30>[    1.553045] systemd[1]: Run FIPS crypto module check skipped, unmet condition check ConditionKernelCommandLine=fips=1\n<30>[    1.553095] systemd[1]: FIPS integrity check skipped, unmet condition check ConditionKernelCommandLine=fips=1\n<30>[    1.553149] systemd[1]: Activate preconfigured.target skipped, unmet condition check ConditionKernelCommandLine=fips=1\n<30>[    1.554524] systemd[1]: Starting Apply Kernel Variables...\n<30>[    1.572941] systemd[1]: Starting Create System Users...\n<30>[    1.574715] systemd[1]: Started Journal Service.\n<3>[    1.889499] Module i8042 is blacklisted\n<6>[    1.890021] fbcon: Taking over console\n<6>[    1.890145] Console: switching to colour frame buffer device 100x37\n<3>[    1.912522] piix4_smbus 0000:00:01.3: SMBus base address uninitialized - upgrade BIOS or use force_addr=0xaddr\n<6>[    1.918144] ena 0000:00:05.0: Elastic Network Adapter (ENA) v2.17.4g\n<3>[    1.929330] Module i8042 is blacklisted\n<6>[    1.930168] ena 0000:00:05.0: ENA device version: 0.10\n<6>[    1.930173] ena 0000:00:05.0: ENA controller version: 0.0.1 implementation version 1\n<4>[    1.931254] nvme nvme0: using unchecked data buffer\n<6>[    1.931309] input: Power Button as /devices/platform/LNXPWRBN:00/input/input0\n<6>[    1.931489] ACPI: button: Power Button [PWRF]\n<6>[    1.931557] input: Sleep Button as /devices/platform/LNXSLPBN:00/input/input1\n<6>[    1.931932] ACPI: button: Sleep Button [SLPF]\n<6>[    2.033147] ena 0000:00:05.0: ENA Large LLQ is disabled\n<6>[    2.045589] ena 0000:00:05.0: Elastic Network Adapter (ENA) found at mem c0514000, mac addr 06:ff:e8:cb:7c:d1\n<6>[    2.200264] EXT4-fs (nvme0n1p12): mounted filesystem eb0e3dc3-da58-4a31-8350-1ce6b10c6de9 r/w with ordered data mode. Quota mode: none.\n<5>[    2.298886] XFS (nvme1n1p1): Mounting V5 Filesystem 16456e06-e25d-4adf-9ec0-2bb2fb822b45\n<6>[    2.346899] XFS (nvme1n1p1): Ending clean mount\n<46>[    2.541126] systemd-journald[641]: Received client request to flush runtime journal.\n<5>[    4.515691] Kernel is locked down from securityfs; see man kernel_lockdown.7\n<6>[    4.671079] zram: Added device: zram0\n<6>[    4.673131] zram0: detected capacity change from 0 to 2097152\n<6>[    4.691981] Adding 1048572k swap on /dev/zram0.  Priority:1024 extents:1 across:1048572k SSDsc\n<6>[   84.176221] loop: module loaded\n<6>[   84.176594] loop0: detected capacity change from 0 to 1048576\n<5>[  124.328561] XFS (loop0): Mounting V5 Filesystem afe3cb85-84e9-4fb7-b5d2-a9f4cbf8e6cf\n<6>[  124.329964] XFS (loop0): Ending clean mount\n<5>[  153.190082] XFS (loop0): Unmounting Filesystem afe3cb85-84e9-4fb7-b5d2-a9f4cbf8e6cf\n",
+        "transport_truncated": false
+      },
+      "timeout_s": 120,
+      "transport": {
+        "kind": "ssm",
+        "sha_verified": true,
+        "ssm_command_id": "7f7bfe84-8966-472b-acf3-20f870667409",
+        "status": "Success"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "attempt": 1,
+      "check_id": "C034",
+      "command": "ec2:DescribeInstances --instance-ids i-073e6e0199bd4070c",
+      "context": "aws-cli-runner",
+      "ended_at": "2026-12-15T02:47:51Z",
+      "exit_code": 0,
+      "expect": {
+        "type": "none"
+      },
+      "kind": "info",
+      "node_id": "n1",
+      "plan_item": "instance",
+      "purpose": "the instance as EC2 describes it",
+      "recorded_by": {
+        "tool": "brtest",
+        "version": "0.1.0"
+      },
+      "started_at": "2026-12-15T02:47:51Z",
+      "stderr": {
+        "artifact": {
+          "path": "artifacts/C034.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "bytes": 0,
+        "host_bytes": 0,
+        "host_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inline_truncated": false,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text": "",
+        "transport_truncated": false
+      },
+      "stdout": {
+        "artifact": {
+          "path": "artifacts/C034.stdout",
+          "sha256": "a3898537f66201efe098004983fd7662520a0e95aa5dad4a05b4c2d3082a9551"
+        },
+        "bytes": 138,
+        "host_bytes": 138,
+        "host_sha256": "a3898537f66201efe098004983fd7662520a0e95aa5dad4a05b4c2d3082a9551",
+        "inline_truncated": false,
+        "lines": 1,
+        "sha256": "a3898537f66201efe098004983fd7662520a0e95aa5dad4a05b4c2d3082a9551",
+        "text": "{\"Architecture\":\"x86_64\",\"BootMode\":\"uefi\",\"ImageId\":\"ami-0393748551873fc42\",\"InstanceId\":\"i-073e6e0199bd4070c\",\"InstanceType\":\"m5.large\"}",
+        "transport_truncated": false
+      },
+      "timeout_s": 120,
+      "transport": {
+        "kind": "aws-sdk",
+        "sha_verified": true
+      },
+      "verdict": "INFO"
+    }
+  ],
+  "nodes": [
+    {
+      "ami_id": "ami-0393748551873fc42",
+      "arch": "x86_64",
+      "clean_logs": {
+        "dmesg": {
+          "allowlisted": [
+            {
+              "entry_id": "i8042-blacklisted",
+              "link": "docs/noise/i8042-blacklisted.md",
+              "reason": "Bottlerocket's AWS kernels set kernel.module_blacklist = i8042 (bootconfig-aws.conf)",
+              "signature": "kernel: Module i8042 is blacklisted"
+            },
+            {
+              "entry_id": "piix4-smbus-uninitialized",
+              "link": "docs/noise/piix4-smbus-uninitialized.md",
+              "reason": "the EC2 x86_64 virtual chipset exposes a PIIX4 SMBus with no base address",
+              "signature": "kernel: piix4_smbus 0000:00:01.3: SMBus base address uninitialized - upgrade BIOS or use force_addr=0xaddr"
+            },
+            {
+              "entry_id": "i8042-blacklisted",
+              "link": "docs/noise/i8042-blacklisted.md",
+              "reason": "Bottlerocket's AWS kernels set kernel.module_blacklist = i8042 (bootconfig-aws.conf)",
+              "signature": "kernel: Module i8042 is blacklisted"
+            }
+          ],
+          "check_id": "C033",
+          "count": 3,
+          "unexplained": []
+        },
+        "failed_units": {
+          "check_id": "C031",
+          "units": []
+        },
+        "journal_errors": {
+          "allowlisted": [
+            {
+              "entry_id": "i8042-blacklisted",
+              "link": "docs/noise/i8042-blacklisted.md",
+              "reason": "Bottlerocket's AWS kernels set kernel.module_blacklist = i8042 (bootconfig-aws.conf)",
+              "signature": "kernel: Module i8042 is blacklisted"
+            },
+            {
+              "entry_id": "piix4-smbus-uninitialized",
+              "link": "docs/noise/piix4-smbus-uninitialized.md",
+              "reason": "the EC2 x86_64 virtual chipset exposes a PIIX4 SMBus with no base address",
+              "signature": "kernel: piix4_smbus 0000:00:01.3: SMBus base address uninitialized - upgrade BIOS or use force_addr=0xaddr"
+            },
+            {
+              "entry_id": "i8042-blacklisted",
+              "link": "docs/noise/i8042-blacklisted.md",
+              "reason": "Bottlerocket's AWS kernels set kernel.module_blacklist = i8042 (bootconfig-aws.conf)",
+              "signature": "kernel: Module i8042 is blacklisted"
+            }
+          ],
+          "check_id": "C032",
+          "count": 3,
+          "unexplained": []
+        },
+        "unused_entries": [
+          "kubelet-unjoined",
+          "piix4-smbus-bios-probe",
+          "ipmi-si-no-bmc",
+          "spcr-access-width",
+          "amd-vi-acpihid-uid",
+          "aws-dev-crypt-resize",
+          "aws-dev-agetty-tty1-eio",
+          "aws-ecs-3-crypt-resize",
+          "efivarfs-blacklisted",
+          "retbleed-retpoline-warning",
+          "nvidia-nvlink-empty-line"
+        ],
+        "verdict": "PASS"
+      },
+      "instance_id": "i-073e6e0199bd4070c",
+      "instance_type": "m5.large",
+      "kernel": {
+        "check_id": "C029",
+        "uname_r": "6.18.62"
+      },
+      "node_id": "n1",
+      "os": {
+        "apiclient_get_os": {
+          "arch": "x86_64",
+          "build_id": "hostupdates20261215",
+          "pretty_name": "Bottlerocket OS 1.71.0 (aws-k8s-1.37)",
+          "variant_id": "aws-k8s-1.37",
+          "version_id": "1.71.0"
+        },
+        "check_id": "C002"
+      },
+      "platform": "aws-ec2",
+      "region": "us-west-2",
+      "role": "test",
+      "teardown": {
+        "action": "terminated",
+        "verdict": "PASS"
+      },
+      "user_data_sha256": "3c153e66534338febfed672441be123889f25a3befc36d1f89659576a09acf42",
+      "variant": "aws-k8s-1.37"
+    }
+  ],
+  "packages": [
+    {
+      "name": "xfsprogs",
+      "observed": [
+        {
+          "check_id": "C030",
+          "node_id": "n1",
+          "version": "7.3.0"
+        }
+      ],
+      "observed_only": false,
+      "results": [
+        {
+          "check_ids": [
+            "C030"
+          ],
+          "node_id": "n1",
+          "verdict": "PASS",
+          "version_proof": {
+            "expected_version": "7.3.0",
+            "methods": [
+              {
+                "check_id": "C030",
+                "matches": true,
+                "method": "inventory",
+                "observed": "7.3.0"
+              }
+            ],
+            "verdict": "PASS"
+          }
+        }
+      ],
+      "to_version": "7.3.0",
+      "verdict": "PASS"
+    }
+  ],
+  "redaction": {
+    "post_scan_clean": true,
+    "post_scan_tool": "brtest brtest-3",
+    "rules": [
+      {
+        "count": 0,
+        "replacement": "<redacted:cluster-certificate>",
+        "rule": "cluster-certificate"
+      },
+      {
+        "count": 0,
+        "replacement": "<redacted:aws-access-key>",
+        "rule": "aws-access-key"
+      },
+      {
+        "count": 0,
+        "replacement": "<redacted:bearer-token>",
+        "rule": "bearer-token"
+      },
+      {
+        "count": 0,
+        "replacement": "~",
+        "rule": "user-home-path"
+      },
+      {
+        "count": 0,
+        "replacement": "<redacted:secret>",
+        "rule": "credential-secret"
+      },
+      {
+        "count": 0,
+        "replacement": "<redacted:ecr-token>",
+        "rule": "ecr-token"
+      },
+      {
+        "count": 0,
+        "replacement": "<redacted:session-token>",
+        "rule": "session-token"
+      },
+      {
+        "count": 0,
+        "replacement": "Bearer <redacted>",
+        "rule": "http-bearer"
+      },
+      {
+        "count": 0,
+        "replacement": "<redacted:amz-security-token>",
+        "rule": "amz-security-token"
+      },
+      {
+        "count": 0,
+        "replacement": "<redacted:secret-data>",
+        "rule": "secret-data"
+      }
+    ],
+    "ruleset_version": "brtest-3"
+  },
+  "run": {
+    "abandoned": false,
+    "env_failures": [],
+    "finished_at": "2026-12-15T02:48:40Z",
+    "inputs": {
+      "allowlist": {
+        "sha256": "1e8c8419b6ce6a4f6d6ca73c50066d710d14f58e3613245faea065adff816122",
+        "toml": "format = 1\n\n[[entry]]\nid = \"kubelet-unjoined\"\nmessage-regex = '^Failed to start Kubelet\\.$'\nunit = \"kubelet.service\"\nvariants = [\"aws-k8s-*\"]\nwhen = [\n    { fact = \"settings.kubernetes.api-server\", absent = true },\n    { fact = \"settings.kubernetes.standalone-mode\", not-equals = \"true\" }\n]\nnot-proven = \"kubelet start\"\nreason = \"an aws-k8s host with no cluster settings and no standalone mode retries kubelet every 5 s\"\nlink = \"docs/noise/kubelet-unjoined.md\"\n\n[[entry]]\nid = \"piix4-smbus-uninitialized\"\nmessage-regex = '^piix4_smbus [0-9a-f]{4}:[0-9a-f]{2}:[0-9a-f]{2}\\.[0-7]: SMBus base address uninitialized - upgrade BIOS or use force_addr=0xaddr$'\nvariants = [\"aws-k8s-*\", \"aws-ecs-*\", \"aws-mantle-1*\", \"aws-dev\"]\nwhen = [{ fact = \"os.arch\", equals = \"x86_64\" }]\nreason = \"the EC2 x86_64 virtual chipset exposes a PIIX4 SMBus with no base address\"\nlink = \"docs/noise/piix4-smbus-uninitialized.md\"\n\n[[entry]]\nid = \"piix4-smbus-bios-probe\"\nmessage-regex = '^i2c i2c-0: Failed! \\(ff\\)$'\nvariants = [\"aws-k8s-*\"]\nwhen = [\n    { fact = \"os.arch\", equals = \"x86_64\" },\n    { fact = \"instance.boot-mode\", equals = \"legacy-bios\" }\n]\nreason = \"under legacy BIOS the EC2 x86_64 virtual chipset's PIIX4 SMBus gets a base address, and its first transaction reads 0xff\"\nlink = \"docs/noise/piix4-smbus-bios-probe.md\"\n\n[[entry]]\nid = \"ipmi-si-no-bmc\"\nmessage-regex = '^ipmi_si dmi-ipmi-si\\.0: Interface detection failed$'\nvariants = [\"aws-k8s-*\", \"aws-ecs-*\"]\nwhen = [\n    { fact = \"os.arch\", equals = \"x86_64\" },\n    { fact = \"instance.boot-mode\", equals = \"legacy-bios\" }\n]\nreason = \"EC2 x86_64 metal SMBIOS advertises an IPMI KCS interface at io 0xca2 with no BMC behind it, so ipmi_si's probe fails\"\nlink = \"docs/noise/ipmi-si-no-bmc.md\"\n\n[[entry]]\nid = \"spcr-access-width\"\nmessage-regex = '^ACPI: SPCR: (?:\\[Firmware Bug\\]: )?Unexpected SPCR Access Width\\. {1,2}Defaulting to byte size$'\nvariants = [\"aws-k8s-*\", \"aws-ecs-*\"]\nwhen = [\n    { fact = \"os.arch\", equals = \"x86_64\" },\n    { fact = \"instance.boot-mode\", equals = \"legacy-bios\" }\n]\nreason = \"the AMI APTIO firmware on EC2 Intel metal writes an SPCR table with an access width the kernel does not expect; the kernel uses byte access\"\nlink = \"docs/noise/spcr-access-width.md\"\n\n[[entry]]\nid = \"amd-vi-acpihid-uid\"\nmessage-regex = '^platform AMDI0020:[0-9a-f]{2}: AMD-Vi: \\[Firmware Bug\\]: No ACPI device matched UID, but [0-9]+ devices matched HID\\.$'\nvariants = [\"aws-k8s-1.37*\", \"aws-k8s-1.35*\"]\nwhen = [\n    { fact = \"os.arch\", equals = \"x86_64\" },\n    { fact = \"instance.boot-mode\", equals = \"legacy-bios\" }\n]\nreason = \"the EC2 AMD metal IVRS table lists the AMDI0020 UARTs once per IOMMU, so the UID match of kernel 6.12 (aws-k8s-1.35) and kernel 6.18 (aws-k8s-1.37) finds the HID many times and no UID; IOMMU setup goes on\"\nlink = \"docs/noise/amd-vi-acpihid-uid.md\"\n\n[[entry]]\nid = \"i8042-blacklisted\"\nmessage-regex = '^Module i8042 is blacklisted$'\nvariants = [\"aws-k8s-*\", \"aws-ecs-*\", \"aws-mantle-1*\", \"aws-dev\"]\nwhen = [{ fact = \"os.arch\", equals = \"x86_64\" }]\nreason = \"Bottlerocket's AWS kernels set kernel.module_blacklist = i8042 (bootconfig-aws.conf)\"\nlink = \"docs/noise/i8042-blacklisted.md\"\n\n[[entry]]\nid = \"aws-dev-crypt-resize\"\nmessage-regex = '^crypt_resize\\(\\) of /dev/nvme[0-9]+n1p1 failed: Operation not permitted$'\nvariants = [\"aws-dev\", \"aws-ecs-4*\"]\nreason = \"systemd-growfs cannot resize the dm-crypt mapping of a LUKS-encrypted data partition at boot\"\nlink = \"docs/noise/aws-dev-crypt-resize.md\"\n\n[[entry]]\nid = \"aws-dev-agetty-tty1-eio\"\nmessage-regex = '^tty1: failed to get terminal attributes: Input/output error$'\nunit = \"getty@tty1.service\"\nvariants = [\"aws-dev\"]\nwhen = [{ fact = \"os.arch\", equals = \"aarch64\" }]\nreason = \"getty@tty1 on aws-dev (pulled in by the login package) intermittently opens a hung-up tty1 on Graviton at boot\"\nlink = \"docs/noise/aws-dev-agetty-tty1-eio.md\"\n\n[[entry]]\nid = \"aws-ecs-3-crypt-resize\"\nmessage-regex = '^crypt_resize\\(\\) of /dev/nvme[0-9]+n1p1 failed: Operation not permitted$'\nvariants = [\"aws-ecs-3*\"]\nreason = \"systemd-growfs cannot resize the dm-crypt mapping of a LUKS-encrypted data partition at boot\"\nlink = \"docs/noise/aws-ecs-3-crypt-resize.md\"\n\n[[entry]]\nid = \"efivarfs-blacklisted\"\nmessage-regex = '^Module efivarfs is blacklisted$'\nvariants = [\"aws-mantle-1*\"]\nreason = \"the uki image's module-integrity bootconfig sets kernel.module_blacklist = binfmt_misc,efivarfs,i8042\"\nlink = \"docs/noise/efivarfs-blacklisted.md\"\n\n[[entry]]\nid = \"retbleed-retpoline-warning\"\nmessage-regex = '^RETBleed: WARNING: Spectre v2 mitigation leaves CPU vulnerable to RETBleed attacks, data leaks possible!$'\nvariants = [\"aws-ecs-2*\", \"aws-ecs-3*\", \"aws-k8s-1.31\", \"aws-k8s-1.32\", \"aws-k8s-1.33\", \"aws-k8s-1.34\", \"aws-k8s-1.35\"]\nwhen = [{ fact = \"os.arch\", equals = \"x86_64\" }]\nreason = \"kernels 6.1 and 6.12 log this at err level on an Intel CPU whose Spectre v2 mitigation is retpolines\"\nlink = \"docs/noise/retbleed-retpoline-warning.md\"\n\n[[entry]]\nid = \"nvidia-nvlink-empty-line\"\nmessage-regex = '^$'\nidentifier = \"kernel\"\nvariants = [\"aws-k8s-*-nvidia\", \"aws-ecs-*-nvidia\"]\nreason = \"the NVIDIA r580 driver's nvlink core logs a lone newline as its own kernel record, at the default (err) level, right after 'Nvlink Core is being initialized'\"\nlink = \"docs/noise/nvidia-nvlink-empty-line.md\"\n"
+      },
+      "expect_versions": {
+        "xfsprogs": "7.3.0"
+      },
+      "judge": {
+        "version": "6"
+      },
+      "test": {
+        "name": "xfsprogs",
+        "sha256": "05fdf86746dc1ea49acca6781af31157dfaf2034485662c34ecaa4b656a1b915",
+        "toml": "format = 1\nname = \"xfsprogs\"\nsummary = \"xfsprogs makes, mounts, writes, inspects and checks an XFS filesystem on a loop device.\"\ncovers = [\"xfsprogs\"]\nvariants = [\"aws-k8s-1.37\"]\nhost = \"changes-host\"\nbaseline = false\n\n[[fixture]]\nid = \"work\"\nkind = \"scratch\"\ndirs = [\"mnt\"]\n\n[[fixture]]\nid = \"disk\"\nkind = \"loop\"\ncount = 1\nsize-mib = 512\n\n[[check]]\nid = \"mkfs\"\nkind = \"functional\"\npurpose = \"mkfs.xfs makes a labelled XFS filesystem on the 512 MiB device\"\ncontext = \"host\"\nargv = [\"mkfs.xfs\", \"-f\", \"-L\", \"brtest\", \"${disk.dev0}\"]\nexpect = { exit = 0, stdout-matches = '(?m)^data\\s+=\\s+bsize=4096\\s+blocks=131072, imaxpct=25$' }\n\n[[check]]\nid = \"version\"\nkind = \"version-proof\"\npurpose = \"mkfs.xfs reports the xfsprogs version in the host inventory\"\ncontext = \"host\"\nargv = [\"mkfs.xfs\", \"-V\"]\nexpect = { exit = 0, stdout-has-version-of = \"xfsprogs\" }\n\n[[check]]\nid = \"db-superblock\"\nkind = \"functional\"\npurpose = \"xfs_db reads the label and the data block count from the superblock\"\ncontext = \"host\"\nargv = [\"xfs_db\", \"-r\", \"-c\", \"sb 0\", \"-c\", \"p dblocks\", \"-c\", \"p fname\", \"${disk.dev0}\"]\nexpect = { exit = 0, stdout-matches = '^dblocks = 131072\\nfname = \"brtest(\\\\000)*\"\\n$' }\n\n[[check]]\nid = \"mount\"\nkind = \"functional\"\npurpose = \"the kernel mounts the new XFS filesystem in scratch\"\ncontext = \"host\"\nargv = [\"mount\", \"-t\", \"xfs\", \"${disk.dev0}\", \"${work.path}/mnt\"]\nexpect = { exit = 0 }\n\n[[check]]\nid = \"io-write\"\nkind = \"functional\"\npurpose = \"xfs_io writes 1 MiB to a new file and fsyncs it\"\ncontext = \"host\"\nargv = [\"xfs_io\", \"-f\", \"-c\", \"pwrite -S 0x62 0 1m\", \"-c\", \"fsync\", \"${work.path}/mnt/brtest\"]\nexpect = { exit = 0, stdout-matches = '(?m)^wrote 1048576/1048576 bytes at offset 0$' }\n\n[[check]]\nid = \"io-stat\"\nkind = \"functional\"\npurpose = \"xfs_io stat reads the file's size and extent count through XFS ioctls\"\ncontext = \"host\"\nargv = [\"xfs_io\", \"-r\", \"-c\", \"stat\", \"${work.path}/mnt/brtest\"]\nexpect = { exit = 0, stdout-matches = '(?m)^stat\\.size = 1048576$' }\n\n[[check]]\nid = \"spaceman-info\"\nkind = \"functional\"\npurpose = \"xfs_spaceman info reads the mounted filesystem's geometry\"\ncontext = \"host\"\nargv = [\"xfs_spaceman\", \"-c\", \"info\", \"${work.path}/mnt\"]\nexpect = { exit = 0, stdout-matches = '(?m)^data\\s+=\\s+bsize=4096\\s+blocks=131072, imaxpct=25$' }\n\n[[check]]\nid = \"umount\"\nkind = \"functional\"\npurpose = \"the filesystem unmounts cleanly\"\ncontext = \"host\"\nargv = [\"umount\", \"${work.path}/mnt\"]\nexpect = { exit = 0 }\n\n[[check]]\nid = \"repair-check\"\nkind = \"functional\"\npurpose = \"xfs_repair -n checks the used filesystem without changing it and finds no damage\"\ncontext = \"host\"\nargv = [\"xfs_repair\", \"-n\", \"${disk.dev0}\"]\nexpect = { exit = 0, stdout-matches = '(?m)^No modify flag set, skipping phase 5$' }\n\n[[check]]\nid = \"xfsprogs-artifact-0\"\nkind = \"version-proof\"\npurpose = \"the running xfsprogs file matches the exact built RPM bytes\"\ncontext = \"host\"\nargv = [\"sha256sum\", \"/usr/sbin/mkfs.xfs\"]\nexpect = { exit = 0, stdout-trimmed-equals = \"50124c3f11e6a9cf59cf402b73b56feffab1026c1b6ce941ad6da4f6deaf468c  /usr/sbin/mkfs.xfs\" }\n\n[[check]]\nid = \"xfsprogs-artifact-1\"\nkind = \"version-proof\"\npurpose = \"the running xfsprogs file matches the exact built RPM bytes\"\ncontext = \"host\"\nargv = [\"sha256sum\", \"/usr/sbin/xfs_db\"]\nexpect = { exit = 0, stdout-trimmed-equals = \"22e03cd67563c638382caed8fbea2b6ccb31c912bb4643d3a5b95a559cec961f  /usr/sbin/xfs_db\" }\n\n[[check]]\nid = \"xfsprogs-artifact-2\"\nkind = \"version-proof\"\npurpose = \"the running xfsprogs file matches the exact built RPM bytes\"\ncontext = \"host\"\nargv = [\"sha256sum\", \"/usr/sbin/xfs_io\"]\nexpect = { exit = 0, stdout-trimmed-equals = \"29407ccefff9a7abb1dfc48e99c38a76d96ff1b34c1505a8522cd78e0d4729c7  /usr/sbin/xfs_io\" }\n\n[[check]]\nid = \"xfsprogs-artifact-3\"\nkind = \"version-proof\"\npurpose = \"the running xfsprogs file matches the exact built RPM bytes\"\ncontext = \"host\"\nargv = [\"sha256sum\", \"/usr/sbin/xfs_repair\"]\nexpect = { exit = 0, stdout-trimmed-equals = \"cf1cb60507735b1d7b0f5dcb82b685c6bff05f9b35dbc603d154ccb934b8530e  /usr/sbin/xfs_repair\" }\n\n[[check]]\nid = \"xfsprogs-artifact-4\"\nkind = \"version-proof\"\npurpose = \"the running xfsprogs file matches the exact built RPM bytes\"\ncontext = \"host\"\nargv = [\"sha256sum\", \"/usr/sbin/xfs_spaceman\"]\nexpect = { exit = 0, stdout-trimmed-equals = \"318f799bb77d1bee83ad3d34990c63e859e8e917967416d968cb510a95b50d03  /usr/sbin/xfs_spaceman\" }\n"
+      },
+      "user_data_sha256": "3c153e66534338febfed672441be123889f25a3befc36d1f89659576a09acf42"
+    },
+    "not_proven": [],
+    "recorder": {
+      "sha256": "dd551e196de075265c5962d48723e8357228fa72f90c712c1397719282f2670b",
+      "tool": "brtest",
+      "version": "0.1.0"
+    },
+    "residue": {
+      "clean": true,
+      "resources": []
+    },
+    "resources": {
+      "created": [
+        {
+          "id": "sg-032ab2d0fd223b115",
+          "kind": "SecurityGroup"
+        },
+        {
+          "id": "i-073e6e0199bd4070c",
+          "kind": "Instance"
+        }
+      ],
+      "deleted": [
+        {
+          "id": "i-073e6e0199bd4070c",
+          "kind": "Instance"
+        },
+        {
+          "id": "sg-032ab2d0fd223b115",
+          "kind": "SecurityGroup"
+        }
+      ]
+    },
+    "result": {
+      "reasons": [
+        "version: xfsprogs expected 7.3.0 observed 7.3.0"
+      ],
+      "verdict": "PASS"
+    },
+    "run_id": "host-20261215-xfsprogs",
+    "skipped": [],
+    "started_at": "2026-12-15T02:38:13Z",
+    "target": {
+      "ami_id": "ami-0393748551873fc42",
+      "kind": "ami",
+      "region": "us-west-2"
+    },
+    "workflow": {
+      "name": "brtest run xfsprogs",
+      "version": "0.1.0"
+    }
+  },
+  "schema_version": "2.4"
+}

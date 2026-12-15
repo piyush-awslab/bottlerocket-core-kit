@@ -1,0 +1,41 @@
+{
+  "run_id": "host-20261215-strace",
+  "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/strace/runs/host-20261215-strace",
+  "run_exit": 0,
+  "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+  "verdict": "PASS",
+  "evidence_sha256": "a61ae77f9aaab4112c755ef8159379862c9b97fe2e3b8c59e672cb3157c1392b",
+  "audits": {},
+  "reasons": [
+    "version: strace expected 7.3 observed 7.3"
+  ],
+  "target": {
+    "ami_id": "ami-0c1d6a95bdebee438",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "sg-011d1c34828feee95",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-066f06257e9b57c71",
+        "kind": "Instance"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "i-066f06257e9b57c71",
+        "kind": "Instance"
+      },
+      {
+        "id": "sg-011d1c34828feee95",
+        "kind": "SecurityGroup"
+      }
+    ]
+  }
+}

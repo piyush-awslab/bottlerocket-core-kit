@@ -1,0 +1,66 @@
+{
+  "variant": "aws-dev",
+  "ami_output_file": "/home/fedora/Repositories/runs/host-package-updates-20261215/variants/aws-dev/build/images/x86_64-aws-dev/1.71.0-hostupdates20261215/bottlerocket-aws-dev-x86_64-1.71.0-hostupdates20261215-amis.json",
+  "images": {
+    "us-west-2": {
+      "id": "ami-0c1d6a95bdebee438",
+      "name": "bottlerocket-aws-dev-hostupdates20261215-34b933598f6c0dff0bcbf4f15c8f102f96efdc25aabc27d346d01e53fd051771",
+      "public": false,
+      "launch_permissions": []
+    }
+  },
+  "disk_identity": {
+    "variant": "aws-dev",
+    "disks": {
+      "bottlerocket-aws-dev-x86_64-1.71.0-hostupdates20261215.img.lz4": "102505e5a2b0eb8be670feb73076507dcfe27a44a6ca7c2eab8aba47c609161f",
+      "bottlerocket-aws-dev-x86_64-1.71.0-hostupdates20261215-data.img.lz4": "9c241be0cabd8978777092d140f551dcbcc6caa22332a70b031f28ea3c8343df"
+    },
+    "combined_sha256": "34b933598f6c0dff0bcbf4f15c8f102f96efdc25aabc27d346d01e53fd051771",
+    "ami_name": "bottlerocket-aws-dev-hostupdates20261215-34b933598f6c0dff0bcbf4f15c8f102f96efdc25aabc27d346d01e53fd051771"
+  },
+  "aws_image": {
+    "PlatformDetails": "Linux/UNIX",
+    "UsageOperation": "RunInstances",
+    "BlockDeviceMappings": [
+      {
+        "Ebs": {
+          "DeleteOnTermination": true,
+          "SnapshotId": "snap-02537eda2dd4af2e8",
+          "VolumeSize": 2,
+          "VolumeType": "gp2",
+          "Encrypted": false
+        },
+        "DeviceName": "/dev/xvda"
+      },
+      {
+        "Ebs": {
+          "DeleteOnTermination": true,
+          "SnapshotId": "snap-0671e20d03958f157",
+          "VolumeSize": 20,
+          "VolumeType": "gp2",
+          "Encrypted": false
+        },
+        "DeviceName": "/dev/xvdb"
+      }
+    ],
+    "Description": "bottlerocket-aws-dev-hostupdates20261215-34b933598f6c0dff0bcbf4f15c8f102f96efdc25aabc27d346d01e53fd051771",
+    "EnaSupport": true,
+    "Hypervisor": "xen",
+    "Name": "bottlerocket-aws-dev-hostupdates20261215-34b933598f6c0dff0bcbf4f15c8f102f96efdc25aabc27d346d01e53fd051771",
+    "RootDeviceName": "/dev/xvda",
+    "RootDeviceType": "ebs",
+    "SriovNetSupport": "simple",
+    "VirtualizationType": "hvm",
+    "BootMode": "uefi-preferred",
+    "DeregistrationProtection": "disabled",
+    "FreeTierEligible": true,
+    "ImageId": "ami-0c1d6a95bdebee438",
+    "ImageLocation": "858688938258/bottlerocket-aws-dev-hostupdates20261215-34b933598f6c0dff0bcbf4f15c8f102f96efdc25aabc27d346d01e53fd051771",
+    "State": "available",
+    "OwnerId": "858688938258",
+    "CreationDate": "2026-12-15T02:38:05.000Z",
+    "Public": false,
+    "Architecture": "x86_64",
+    "ImageType": "machine"
+  }
+}

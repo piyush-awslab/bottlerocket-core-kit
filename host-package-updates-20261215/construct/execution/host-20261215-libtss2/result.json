@@ -1,0 +1,125 @@
+{
+  "run_id": "host-20261215-libtss2",
+  "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libtss2/runs/host-20261215-libtss2",
+  "run_exit": 0,
+  "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+  "verdict": "PASS",
+  "evidence_sha256": "418f931407846184c15303bf0c67e7e093d2962d0a2fbee207b28203d76ee910",
+  "audits": {
+    "validate": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libtss2",
+        "validate",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libtss2/runs/host-20261215-libtss2/evidence.json"
+      ],
+      "started_at": "2026-12-15T02:42:51Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:42:51Z",
+      "stdout_sha256": "15546f5dac35877523448508ca1dcbe1ecb89bbdda85711489cf1f1ea0debbfc",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "judge-verify": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libtss2",
+        "judge",
+        "--verify",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libtss2/runs/host-20261215-libtss2/evidence.json"
+      ],
+      "started_at": "2026-12-15T02:42:51Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:42:51Z",
+      "stdout_sha256": "aaf21ae8c1e2749d0385165710d8cc671d0aea32dd1ae6c060168b16179f25ce",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "residue-before": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libtss2",
+        "residue",
+        "--run-id",
+        "host-20261215-libtss2",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-15T02:42:51Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:43:08Z",
+      "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "cleanup": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libtss2",
+        "cleanup",
+        "--run-id",
+        "host-20261215-libtss2",
+        "--region",
+        "us-west-2",
+        "--runs-dir",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libtss2/runs"
+      ],
+      "started_at": "2026-12-15T02:43:08Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:43:26Z",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "residue-after": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libtss2",
+        "residue",
+        "--run-id",
+        "host-20261215-libtss2",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-15T02:43:26Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:43:43Z",
+      "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "reasons": [
+    "version: libtss2 expected 4.2.3 observed 4.2.3"
+  ],
+  "target": {
+    "ami_id": "ami-0b5dcfbfa9dc43a73",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "sg-0a8e82e3710e2ebbf",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-0cc333ac595e9eec6",
+        "kind": "Instance"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "i-0cc333ac595e9eec6",
+        "kind": "Instance"
+      },
+      {
+        "id": "sg-0a8e82e3710e2ebbf",
+        "kind": "SecurityGroup"
+      }
+    ]
+  },
+  "finished_at": "2026-12-15T02:43:43Z"
+}

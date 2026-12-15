@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/iproute",
+    "validate",
+    "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/iproute/runs/host-20261215-iproute/evidence.json"
+  ],
+  "started_at": "2026-12-15T02:49:04Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T02:49:04Z",
+  "stdout_sha256": "2cd0f6d12a4433799719cfde7a90076ba783b97ee2d06e81b8ec2b438f66d02d",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

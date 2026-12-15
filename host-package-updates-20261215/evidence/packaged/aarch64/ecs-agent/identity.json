@@ -1,0 +1,21 @@
+{
+  "package": "ecs-agent",
+  "architecture": "aarch64",
+  "version": "1.108.3",
+  "requested": "1.108.3",
+  "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/ecs-agent/bottlerocket-ecs-agent-1.108.3-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+  "rpm_identity": [
+    "bottlerocket-ecs-agent",
+    "1.108.3",
+    "1.1797277255.a86c2dc9.br1",
+    "aarch64"
+  ],
+  "rpm_sha256": "0fe39db5255a31d32bfda0e3e207227a9e62041a3e5a33968aff9debd55a7758",
+  "files": [
+    {
+      "host_path": "/usr/bin/amazon-ecs-agent",
+      "sha256": "b19f9739af9c5859786a68e713ee9f7f8c288c056ede57fd31bba8d1ca322c2f",
+      "elf_machine": "AArch64"
+    }
+  ]
+}

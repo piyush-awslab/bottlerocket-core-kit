@@ -1,0 +1,125 @@
+{
+  "run_id": "host-20261215-nvme-cli-v3",
+  "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli-v3/runs/host-20261215-nvme-cli-v3",
+  "run_exit": 0,
+  "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+  "verdict": "PASS",
+  "evidence_sha256": "09de437c200d700dcc81b78e8bb67024df6daeb84750f66ee8bd551558fcc5c1",
+  "audits": {
+    "validate": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli-v3",
+        "validate",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli-v3/runs/host-20261215-nvme-cli-v3/evidence.json"
+      ],
+      "started_at": "2026-12-15T02:50:52Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:50:52Z",
+      "stdout_sha256": "28de62f190dd45f9758d4b1f909ac34dfedf1773039cfee9a297958194144a7d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "judge-verify": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli-v3",
+        "judge",
+        "--verify",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli-v3/runs/host-20261215-nvme-cli-v3/evidence.json"
+      ],
+      "started_at": "2026-12-15T02:50:52Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:50:52Z",
+      "stdout_sha256": "4d7dee485ff185b103cdea44b3ef5e2a61480cb1cc30d6c0ff88b3cbb244487f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "residue-before": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli-v3",
+        "residue",
+        "--run-id",
+        "host-20261215-nvme-cli-v3",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-15T02:50:52Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:51:10Z",
+      "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "cleanup": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli-v3",
+        "cleanup",
+        "--run-id",
+        "host-20261215-nvme-cli-v3",
+        "--region",
+        "us-west-2",
+        "--runs-dir",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli-v3/runs"
+      ],
+      "started_at": "2026-12-15T02:51:10Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:51:28Z",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "residue-after": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli-v3",
+        "residue",
+        "--run-id",
+        "host-20261215-nvme-cli-v3",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-15T02:51:28Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:51:46Z",
+      "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "reasons": [
+    "version: nvme-cli expected 3.3 observed 3.3"
+  ],
+  "target": {
+    "ami_id": "ami-0393748551873fc42",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "sg-066851b0582c09f65",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-027b5ab5b982f2b47",
+        "kind": "Instance"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "i-027b5ab5b982f2b47",
+        "kind": "Instance"
+      },
+      {
+        "id": "sg-066851b0582c09f65",
+        "kind": "SecurityGroup"
+      }
+    ]
+  },
+  "finished_at": "2026-12-15T02:51:46Z"
+}

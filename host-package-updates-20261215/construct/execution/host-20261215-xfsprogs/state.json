@@ -1,0 +1,28 @@
+{
+  "state": "complete",
+  "pid": 3681643,
+  "started_at": "2026-12-15T02:38:13Z",
+  "run_id": "host-20261215-xfsprogs",
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/xfsprogs",
+    "run",
+    "xfsprogs",
+    "--ami",
+    "ami-0393748551873fc42",
+    "--region",
+    "us-west-2",
+    "--run-id",
+    "host-20261215-xfsprogs",
+    "--expect",
+    "xfsprogs=7.3.0",
+    "--instance-profile",
+    "construct-ecs-node"
+  ],
+  "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/xfsprogs/runs/host-20261215-xfsprogs",
+  "run_exit": 0,
+  "run_finished_at": "2026-12-15T02:48:40Z",
+  "verdict": "PASS",
+  "finished_at": "2026-12-15T02:49:32Z"
+}

@@ -1,0 +1,311 @@
+[
+  {
+    "package": "libffi",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "libffi"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit",
+    "started": "2026-12-15T02:05:53.688473+00:00",
+    "finished": "2026-12-15T02:06:34.007453+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/build-aarch64/libffi.log"
+  },
+  {
+    "package": "libinih",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "libinih"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit",
+    "started": "2026-12-15T02:06:34.007817+00:00",
+    "finished": "2026-12-15T02:07:03.415012+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/build-aarch64/libinih.log"
+  },
+  {
+    "package": "libtss2",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "libtss2"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit",
+    "started": "2026-12-15T02:07:03.415327+00:00",
+    "finished": "2026-12-15T02:09:36.421180+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/build-aarch64/libtss2.log"
+  },
+  {
+    "package": "readline",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "readline"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit",
+    "started": "2026-12-15T02:09:36.421479+00:00",
+    "finished": "2026-12-15T02:11:14.008865+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/build-aarch64/readline.log"
+  },
+  {
+    "package": "ethtool",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "ethtool"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit",
+    "started": "2026-12-15T02:11:14.009181+00:00",
+    "finished": "2026-12-15T02:12:11.887701+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/build-aarch64/ethtool.log"
+  },
+  {
+    "package": "iproute",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "iproute"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit",
+    "started": "2026-12-15T02:12:11.888000+00:00",
+    "finished": "2026-12-15T02:14:44.343148+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/build-aarch64/iproute.log"
+  },
+  {
+    "package": "kmod",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "kmod"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit",
+    "started": "2026-12-15T02:14:44.343450+00:00",
+    "finished": "2026-12-15T02:15:53.590444+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/build-aarch64/kmod.log"
+  },
+  {
+    "package": "makedumpfile",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "makedumpfile"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit",
+    "started": "2026-12-15T02:15:53.590814+00:00",
+    "finished": "2026-12-15T02:17:32.546607+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/build-aarch64/makedumpfile.log"
+  },
+  {
+    "package": "nvme-cli",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "nvme-cli"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit",
+    "started": "2026-12-15T02:28:00.325192+00:00",
+    "finished": "2026-12-15T02:34:19.074090+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/build-aarch64-retry/nvme-cli.log",
+    "retry_of": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/build-aarch64/nvme-cli.log"
+  },
+  {
+    "package": "strace",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "strace"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit",
+    "started": "2026-12-15T02:18:30.932977+00:00",
+    "finished": "2026-12-15T02:19:20.912173+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/build-aarch64/strace.log"
+  },
+  {
+    "package": "xfsprogs",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "xfsprogs"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit",
+    "started": "2026-12-15T02:19:20.912467+00:00",
+    "finished": "2026-12-15T02:22:24.424346+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/build-aarch64/xfsprogs.log"
+  },
+  {
+    "package": "rdma-core",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "rdma-core"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit",
+    "started": "2026-12-15T02:22:24.424804+00:00",
+    "finished": "2026-12-15T02:24:08.825166+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/build-aarch64/rdma-core.log"
+  },
+  {
+    "package": "ecs-agent",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "ecs-agent"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit",
+    "started": "2026-12-15T02:24:08.825495+00:00",
+    "finished": "2026-12-15T02:25:27.206606+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/build-aarch64/ecs-agent.log"
+  },
+  {
+    "package": "aws-otel-collector",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "aws-otel-collector"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit",
+    "started": "2026-12-15T02:25:27.207118+00:00",
+    "finished": "2026-12-15T02:27:58.783415+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/build-aarch64/aws-otel-collector.log"
+  }
+]

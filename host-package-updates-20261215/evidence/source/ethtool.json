@@ -1,0 +1,23 @@
+{
+  "package": "ethtool",
+  "from_version": "7.1",
+  "target_version": "7.2",
+  "already_in_base": false,
+  "source": "/home/fedora/Repositories/runs/host-package-updates-20261215/sources/ethtool/unpacked/ethtool-7.2",
+  "files": [
+    {
+      "old_url": "https://mirrors.edge.kernel.org/pub/software/network/ethtool/ethtool-7.1.tar.xz",
+      "url": "https://mirrors.edge.kernel.org/pub/software/network/ethtool/ethtool-7.2.tar.xz",
+      "filename": "ethtool-7.2.tar.xz",
+      "sha512": "0962786475bb18da5e24315457ace8fe9caa9fb8957c78a10348e1f8411ca7eb910301732dcd31641ef1d3ff1edd42a114700b713fea4bb53888bb77fd8146ff",
+      "bytes": 458136
+    },
+    {
+      "old_url": "https://mirrors.edge.kernel.org/pub/software/network/ethtool/ethtool-7.1.tar.sign",
+      "url": "https://mirrors.edge.kernel.org/pub/software/network/ethtool/ethtool-7.2.tar.sign",
+      "filename": "ethtool-7.2.tar.sign",
+      "sha512": "1b7d2d1743bf4c765209459a7ce6e04c16080884483db3bda06090ef6c92ac0622264315947f5d0c8db291a07d0cfca3dc93fe0f0a6bcc16db1e99798f23aca4",
+      "bytes": 488
+    }
+  ]
+}

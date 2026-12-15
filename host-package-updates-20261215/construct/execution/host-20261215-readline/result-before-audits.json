@@ -1,0 +1,41 @@
+{
+  "run_id": "host-20261215-readline",
+  "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/readline/runs/host-20261215-readline",
+  "run_exit": 0,
+  "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+  "verdict": "PASS",
+  "evidence_sha256": "fc0132b9048c24a13165f49a75fb861ff0e453e3529b6665abdd0b9f99fd8c39",
+  "audits": {},
+  "reasons": [
+    "version: readline expected 8.3 observed 8.3"
+  ],
+  "target": {
+    "ami_id": "ami-0393748551873fc42",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "sg-0d356ec9713950dbb",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-0481e8bac59593e73",
+        "kind": "Instance"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "i-0481e8bac59593e73",
+        "kind": "Instance"
+      },
+      {
+        "id": "sg-0d356ec9713950dbb",
+        "kind": "SecurityGroup"
+      }
+    ]
+  }
+}

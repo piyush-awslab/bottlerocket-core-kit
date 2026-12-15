@@ -1,0 +1,16 @@
+{
+  "package": "libinih",
+  "from_version": "62",
+  "target_version": "63",
+  "already_in_base": false,
+  "source": "/home/fedora/Repositories/runs/host-package-updates-20261215/sources/libinih/unpacked/inih-r63",
+  "files": [
+    {
+      "old_url": "https://github.com/benhoyt/inih/archive/refs/tags/r62.tar.gz",
+      "url": "https://github.com/benhoyt/inih/archive/refs/tags/r63.tar.gz",
+      "filename": "inih-r63.tar.gz",
+      "sha512": "0aede2f2dbb70e6ee855743045d423a0f399c6361f84813be5b912ca84b4dfe40013857b91390d9b156f8bc53067582ea66e6c7de339f4b0fb7436b10143a059",
+      "bytes": 23021
+    }
+  ]
+}

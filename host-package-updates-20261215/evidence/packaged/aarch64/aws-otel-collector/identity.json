@@ -1,0 +1,21 @@
+{
+  "package": "aws-otel-collector",
+  "architecture": "aarch64",
+  "version": "0.51.0",
+  "requested": "0.51.0",
+  "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/aws-otel-collector/bottlerocket-aws-otel-collector-0.51.0-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+  "rpm_identity": [
+    "bottlerocket-aws-otel-collector",
+    "0.51.0",
+    "1.1797277255.a86c2dc9.br1",
+    "aarch64"
+  ],
+  "rpm_sha256": "d28b47bd89b96d04a2685946fa42c488f24acc0f0cd0ac453827a71456b2bb32",
+  "files": [
+    {
+      "host_path": "/usr/bin/aws-otel-collector",
+      "sha256": "e9b469924ce302ecb72911b98f91de2693f1dc7ea090edc1b242a1fc8f5edd28",
+      "elf_machine": "AArch64"
+    }
+  ]
+}

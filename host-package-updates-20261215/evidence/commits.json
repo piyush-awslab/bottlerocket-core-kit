@@ -1,0 +1,62 @@
+[
+  {
+    "package": "libffi",
+    "version": "3.8.3",
+    "commit": "3d4c5a4ec9e95509578d8b17d0c3c400887de759"
+  },
+  {
+    "package": "libinih",
+    "version": "63",
+    "commit": "280d8615a723c801f9455deb308601f0bf926c6a"
+  },
+  {
+    "package": "libtss2",
+    "version": "4.2.3",
+    "commit": "119e67d2f574188166e58221f7c222e4fa1fe6d0"
+  },
+  {
+    "package": "ethtool",
+    "version": "7.2",
+    "commit": "faa9e09118691e20d8b186bf7b53e1dcaf59e310"
+  },
+  {
+    "package": "iproute",
+    "version": "7.3.0",
+    "commit": "0db3d4f8105499b4275cd30b3b175bd03279b6ce"
+  },
+  {
+    "package": "kmod",
+    "version": "34.4",
+    "commit": "ae5cdd220a44135b578f874df5cdbbc8e4817c55"
+  },
+  {
+    "package": "makedumpfile",
+    "version": "1.8.0",
+    "commit": "e5bee05e7d1382ecf829fff4c4fd5d94874ed392"
+  },
+  {
+    "package": "nvme-cli",
+    "version": "3.3",
+    "commit": "9d5c0d51f2c8699e03be4eb0c91bce493e21df5a"
+  },
+  {
+    "package": "strace",
+    "version": "7.3",
+    "commit": "da80f7c4c57a1bffe13490a4e4ea9997a7a6dd2b"
+  },
+  {
+    "package": "xfsprogs",
+    "version": "7.3.0",
+    "commit": "5384f248cd114e5c1d5f43d782ad63aa64809c4d"
+  },
+  {
+    "package": "rdma-core",
+    "version": "66.0",
+    "commit": "f0968f3d0ec824b39509a2374c1933b5bf6edae6"
+  },
+  {
+    "package": "ecs-agent",
+    "version": "1.108.3",
+    "commit": "83276c3bccdd9c49218a2c0faf9770860e221a1b"
+  }
+]

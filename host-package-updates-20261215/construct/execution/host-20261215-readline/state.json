@@ -1,0 +1,28 @@
+{
+  "state": "complete",
+  "pid": 3681643,
+  "started_at": "2026-12-15T02:38:13Z",
+  "run_id": "host-20261215-readline",
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/readline",
+    "run",
+    "readline",
+    "--ami",
+    "ami-0393748551873fc42",
+    "--region",
+    "us-west-2",
+    "--run-id",
+    "host-20261215-readline",
+    "--expect",
+    "readline=8.3",
+    "--instance-profile",
+    "construct-ecs-node"
+  ],
+  "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/readline/runs/host-20261215-readline",
+  "run_exit": 0,
+  "run_finished_at": "2026-12-15T02:48:00Z",
+  "verdict": "PASS",
+  "finished_at": "2026-12-15T02:48:52Z"
+}

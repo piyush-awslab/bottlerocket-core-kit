@@ -1,0 +1,3 @@
+verdict: Pass
+  version: aws-otel-collector expected 0.51.0 observed 0.51.0
+verify: identical to the recorded judgement

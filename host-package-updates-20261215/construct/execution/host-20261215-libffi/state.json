@@ -1,0 +1,28 @@
+{
+  "state": "complete",
+  "pid": 3681643,
+  "started_at": "2026-12-15T02:38:13Z",
+  "run_id": "host-20261215-libffi",
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libffi",
+    "run",
+    "libffi",
+    "--ami",
+    "ami-0c1d6a95bdebee438",
+    "--region",
+    "us-west-2",
+    "--run-id",
+    "host-20261215-libffi",
+    "--expect",
+    "libffi=3.8.3",
+    "--instance-profile",
+    "construct-ecs-node"
+  ],
+  "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libffi/runs/host-20261215-libffi",
+  "run_exit": 0,
+  "run_finished_at": "2026-12-15T02:41:34Z",
+  "verdict": "PASS",
+  "finished_at": "2026-12-15T02:42:27Z"
+}

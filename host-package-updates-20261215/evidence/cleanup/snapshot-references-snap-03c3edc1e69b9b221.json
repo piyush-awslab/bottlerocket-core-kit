@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "aws",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json",
+    "ec2",
+    "describe-images",
+    "--owners",
+    "self",
+    "--filters",
+    "Name=block-device-mapping.snapshot-id,Values=snap-03c3edc1e69b9b221"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n    \"Images\": [\n        {\n            \"PlatformDetails\": \"Linux/UNIX\",\n            \"UsageOperation\": \"RunInstances\",\n            \"BlockDeviceMappings\": [\n                {\n                    \"Ebs\": {\n                        \"DeleteOnTermination\": true,\n                        \"SnapshotId\": \"snap-036b5f87ef4a383b7\",\n                        \"VolumeSize\": 2,\n                        \"VolumeType\": \"gp3\",\n                        \"Encrypted\": false\n                    },\n                    \"DeviceName\": \"/dev/xvda\"\n                },\n                {\n                    \"Ebs\": {\n                        \"DeleteOnTermination\": true,\n                        \"SnapshotId\": \"snap-03c3edc1e69b9b221\",\n                        \"VolumeSize\": 20,\n                        \"VolumeType\": \"gp3\",\n                        \"Encrypted\": false\n                    },\n                    \"DeviceName\": \"/dev/xvdb\"\n                }\n            ],\n            \"Description\": \"bottlerocket-aws-k8s-1.37-hostupdates20261215-a64039bb19052b09e1de0ca4330882c1c379f5851fd861e95bda08b27cf8dead\",\n            \"EnaSupport\": true,\n            \"Hypervisor\": \"xen\",\n            \"Name\": \"bottlerocket-aws-k8s-1.37-hostupdates20261215-a64039bb19052b09e1de0ca4330882c1c379f5851fd861e95bda08b27cf8dead\",\n            \"RootDeviceName\": \"/dev/xvda\",\n            \"RootDeviceType\": \"ebs\",\n            \"SriovNetSupport\": \"simple\",\n            \"VirtualizationType\": \"hvm\",\n            \"BootMode\": \"uefi-preferred\",\n            \"ImdsSupport\": \"v2.0\",\n            \"DeregistrationProtection\": \"disabled\",\n            \"FreeTierEligible\": true,\n            \"ImageId\": \"ami-0393748551873fc42\",\n            \"ImageLocation\": \"858688938258/bottlerocket-aws-k8s-1.37-hostupdates20261215-a64039bb19052b09e1de0ca4330882c1c379f5851fd861e95bda08b27cf8dead\",\n            \"State\": \"available\",\n            \"OwnerId\": \"858688938258\",\n            \"CreationDate\": \"2026-12-15T02:38:04.000Z\",\n            \"Public\": false,\n            \"Architecture\": \"x86_64\",\n            \"ImageType\": \"machine\"\n        }\n    ]\n}\n",
+  "stderr": ""
+}

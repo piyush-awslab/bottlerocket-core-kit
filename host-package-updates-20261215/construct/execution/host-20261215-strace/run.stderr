@@ -1,0 +1,5 @@
+2026-12-15T02:38:13.696642Z  INFO run started run=host-20261215-strace dir=~/Repositories/runs/host-package-updates-20261215/construct/lanes/strace/runs/host-20261215-strace
+2026-12-15T02:38:15.244176Z  INFO launched instance=i-066f06257e9b57c71
+2026-12-15T02:38:15.244291Z  INFO waiting for SSM Online
+2026-12-15T02:41:01.163733Z  INFO deleting resource=Instance i-066f06257e9b57c71
+2026-12-15T02:41:27.161068Z  INFO deleting resource=SecurityGroup sg-011d1c34828feee95

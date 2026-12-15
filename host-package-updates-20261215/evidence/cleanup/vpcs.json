@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "aws",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json",
+    "ec2",
+    "describe-vpcs",
+    "--filters",
+    "Name=tag:play-run,Values=host-20261215-ethtool,host-20261215-iproute,host-20261215-kmod,host-20261215-kdump,host-20261215-nvme-cli,host-20261215-strace,host-20261215-xfsprogs,host-20261215-libtss2,host-20261215-readline,host-20261215-libffi,host-20261215-libinih,host-20261215-rdma-core,host-20261215-ecs,host-20261215-aws-otel-collector,host-20261215-ephemeral-storage,host-20261215-kubernetes,host-20261215-nvme-cli-v3"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n    \"Vpcs\": []\n}\n",
+  "stderr": ""
+}

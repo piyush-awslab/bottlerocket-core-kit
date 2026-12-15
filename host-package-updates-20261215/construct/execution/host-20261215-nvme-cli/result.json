@@ -1,0 +1,125 @@
+{
+  "run_id": "host-20261215-nvme-cli",
+  "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli/runs/host-20261215-nvme-cli",
+  "run_exit": 1,
+  "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+  "verdict": "FAIL",
+  "evidence_sha256": "f58c6bd92f46de54737a4e4aaaded5a0ac777ce2d1d435dc0965d8334bc9d6ca",
+  "audits": {
+    "validate": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli",
+        "validate",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli/runs/host-20261215-nvme-cli/evidence.json"
+      ],
+      "started_at": "2026-12-15T02:46:22Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:46:22Z",
+      "stdout_sha256": "c0dc32e2143065628158fb1ffe780b0f1a221fea31c9bd3f8ec4f01010a128af",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "judge-verify": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli",
+        "judge",
+        "--verify",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli/runs/host-20261215-nvme-cli/evidence.json"
+      ],
+      "started_at": "2026-12-15T02:46:22Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:46:22Z",
+      "stdout_sha256": "e76d8c496a8d37bec6352e6aea5ce00886a337f9438c26acd51d721d9314019e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "residue-before": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli",
+        "residue",
+        "--run-id",
+        "host-20261215-nvme-cli",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-15T02:46:22Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:46:40Z",
+      "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "cleanup": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli",
+        "cleanup",
+        "--run-id",
+        "host-20261215-nvme-cli",
+        "--region",
+        "us-west-2",
+        "--runs-dir",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli/runs"
+      ],
+      "started_at": "2026-12-15T02:46:40Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:46:57Z",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "residue-after": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli",
+        "residue",
+        "--run-id",
+        "host-20261215-nvme-cli",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-15T02:46:57Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:47:15Z",
+      "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "reasons": [
+    "id-ctrl: stdout is not JSON"
+  ],
+  "target": {
+    "ami_id": "ami-0393748551873fc42",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "sg-02ebc5d25320a3036",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-0824e0f48c8f5f1bd",
+        "kind": "Instance"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "i-0824e0f48c8f5f1bd",
+        "kind": "Instance"
+      },
+      {
+        "id": "sg-02ebc5d25320a3036",
+        "kind": "SecurityGroup"
+      }
+    ]
+  },
+  "finished_at": "2026-12-15T02:47:15Z"
+}

@@ -1,0 +1,36 @@
+{
+  "package": "iproute",
+  "architecture": "aarch64",
+  "version": "7.3.0",
+  "requested": "7.3.0",
+  "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/iproute/bottlerocket-iproute-7.3.0-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+  "rpm_identity": [
+    "bottlerocket-iproute",
+    "7.3.0",
+    "1.1797277255.a86c2dc9.br1",
+    "aarch64"
+  ],
+  "rpm_sha256": "9a14c3d0dd0dd599c37bd46694317e2c2d621f375472344b6e96a3b04f6bef4a",
+  "files": [
+    {
+      "host_path": "/usr/sbin/ip",
+      "sha256": "e1d96dcc96bde2bc7c6ff47ebca50e1266a7ce443dcc67b2b4f520a1a2eb1368",
+      "elf_machine": "AArch64"
+    },
+    {
+      "host_path": "/usr/sbin/rdma",
+      "sha256": "87a41900da27fbec07126341665a5032e8ed60da6ddaf5988b48309ca7f25a49",
+      "elf_machine": "AArch64"
+    },
+    {
+      "host_path": "/usr/sbin/ss",
+      "sha256": "f9c9c841632f9863c199100787fd02a85716a04359df6863cda7a15915c208e1",
+      "elf_machine": "AArch64"
+    },
+    {
+      "host_path": "/usr/sbin/tc",
+      "sha256": "1364c6f591802118f3d7bc618b0f8be34a43b1b000fd5a22f93d6bb6d59cd6cc",
+      "elf_machine": "AArch64"
+    }
+  ]
+}

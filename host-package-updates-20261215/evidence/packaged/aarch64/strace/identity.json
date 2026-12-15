@@ -1,0 +1,21 @@
+{
+  "package": "strace",
+  "architecture": "aarch64",
+  "version": "7.3",
+  "requested": "7.3",
+  "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/strace/bottlerocket-strace-7.3-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+  "rpm_identity": [
+    "bottlerocket-strace",
+    "7.3",
+    "1.1797277255.a86c2dc9.br1",
+    "aarch64"
+  ],
+  "rpm_sha256": "323ae30551d2a696ad132a47863b5cef9e8f0b8e955d75bd300ff873f0a42a21",
+  "files": [
+    {
+      "host_path": "/usr/bin/strace",
+      "sha256": "f24ff1c682443c492f41f47eae1cf6a7fdeb886fa64d1d38bace7dbd35625a04",
+      "elf_machine": "AArch64"
+    }
+  ]
+}

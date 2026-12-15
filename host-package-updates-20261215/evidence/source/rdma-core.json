@@ -1,0 +1,16 @@
+{
+  "package": "rdma-core",
+  "from_version": "65.0",
+  "target_version": "66.0",
+  "already_in_base": false,
+  "source": "/home/fedora/Repositories/runs/host-package-updates-20261215/sources/rdma-core/unpacked/rdma-core-66.0",
+  "files": [
+    {
+      "old_url": "https://github.com/linux-rdma/rdma-core/releases/download/v65.0/rdma-core-65.0.tar.gz",
+      "url": "https://github.com/linux-rdma/rdma-core/releases/download/v66.0/rdma-core-66.0.tar.gz",
+      "filename": "rdma-core-66.0.tar.gz",
+      "sha512": "bc7a4940218b9665cc1299e5d9dd8ef9f0e9f078ebe77bbce607a7439054400863e7d7d2ac005404e6bba96f13da5920bac09ec555958b15a2bb6203bfb89f4f",
+      "bytes": 2218102
+    }
+  ]
+}

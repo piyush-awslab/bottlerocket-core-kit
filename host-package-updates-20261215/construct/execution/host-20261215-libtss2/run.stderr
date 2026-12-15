@@ -1,0 +1,5 @@
+2026-12-15T02:38:13.696830Z  INFO run started run=host-20261215-libtss2 dir=~/Repositories/runs/host-package-updates-20261215/construct/lanes/libtss2/runs/host-20261215-libtss2
+2026-12-15T02:38:15.250490Z  INFO launched instance=i-0cc333ac595e9eec6
+2026-12-15T02:38:15.250600Z  INFO waiting for SSM Online
+2026-12-15T02:42:07.402837Z  INFO deleting resource=Instance i-0cc333ac595e9eec6
+2026-12-15T02:42:33.372625Z  INFO deleting resource=SecurityGroup sg-0a8e82e3710e2ebbf

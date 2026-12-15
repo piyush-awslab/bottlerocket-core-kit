@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "aws",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json",
+    "ec2",
+    "describe-images",
+    "--owners",
+    "self",
+    "--filters",
+    "Name=block-device-mapping.snapshot-id,Values=snap-0c9502b8818de4dfc"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n    \"Images\": [\n        {\n            \"PlatformDetails\": \"Linux/UNIX\",\n            \"UsageOperation\": \"RunInstances\",\n            \"BlockDeviceMappings\": [\n                {\n                    \"Ebs\": {\n                        \"DeleteOnTermination\": true,\n                        \"SnapshotId\": \"snap-0e01b55b1bd2a0bef\",\n                        \"VolumeSize\": 2,\n                        \"VolumeType\": \"gp3\",\n                        \"Encrypted\": false\n                    },\n                    \"DeviceName\": \"/dev/xvda\"\n                },\n                {\n                    \"Ebs\": {\n                        \"DeleteOnTermination\": true,\n                        \"SnapshotId\": \"snap-0c9502b8818de4dfc\",\n                        \"VolumeSize\": 20,\n                        \"VolumeType\": \"gp3\",\n                        \"Encrypted\": false\n                    },\n                    \"DeviceName\": \"/dev/xvdb\"\n                }\n            ],\n            \"Description\": \"This variant is in preview. It contains the newly released Docker v29.0.0 along with features related to image verification and encrypted storage.\",\n            \"EnaSupport\": true,\n            \"Hypervisor\": \"xen\",\n            \"Name\": \"bottlerocket-aws-ecs-4-hostupdates20261215-1c2e6eb3e817763cafe3388547d0c5cfe76c0f7a8181342e369af78bbfadade3\",\n            \"RootDeviceName\": \"/dev/xvda\",\n            \"RootDeviceType\": \"ebs\",\n            \"SriovNetSupport\": \"simple\",\n            \"VirtualizationType\": \"hvm\",\n            \"BootMode\": \"uefi\",\n            \"TpmSupport\": \"v2.0\",\n            \"ImdsSupport\": \"v2.0\",\n            \"DeregistrationProtection\": \"disabled\",\n            \"FreeTierEligible\": true,\n            \"ImageId\": \"ami-02f42bad6d260b12a\",\n            \"ImageLocation\": \"858688938258/bottlerocket-aws-ecs-4-hostupdates20261215-1c2e6eb3e817763cafe3388547d0c5cfe76c0f7a8181342e369af78bbfadade3\",\n            \"State\": \"available\",\n            \"OwnerId\": \"858688938258\",\n            \"CreationDate\": \"2026-12-15T02:38:05.000Z\",\n            \"Public\": false,\n            \"Architecture\": \"x86_64\",\n            \"ImageType\": \"machine\"\n        }\n    ]\n}\n",
+  "stderr": ""
+}

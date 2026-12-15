@@ -1,0 +1,32 @@
+{
+  "package": "nvme-cli",
+  "architecture": "x86_64",
+  "version": "3.3",
+  "requested": "3.3",
+  "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/nvme-cli/bottlerocket-nvme-cli-3.3-1.1797301292.83276c3b.br1.x86_64.rpm",
+  "rpm_identity": [
+    "bottlerocket-nvme-cli",
+    "3.3",
+    "1.1797301292.83276c3b.br1",
+    "x86_64"
+  ],
+  "rpm_sha256": "396afce0d43c49193049cfa01cebfeb64a6ce61d8f1c89ef68a26895b5b40e4f",
+  "files": [
+    {
+      "host_path": "/usr/lib/libnvme3.so.1.0.0",
+      "sha256": "05be673dcbc41d406390e461a94577735d617f18fb47b329147bfa38a6ccc1fc",
+      "elf_machine": "Advanced Micro Devices X86-64"
+    },
+    {
+      "host_path": "/usr/sbin/nvme",
+      "sha256": "7c8268643c03ff92ea2b2def7431eec2a331fc5c1e839d140b2faa114b159c31",
+      "elf_machine": "Advanced Micro Devices X86-64"
+    }
+  ],
+  "dynamic_dependencies": [
+    "0x0000000000000001 (NEEDED)             Shared library: [libnvme3.so.1]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libjson-c.so.5]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]"
+  ]
+}

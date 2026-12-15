@@ -1,0 +1,21 @@
+{
+  "package": "kmod",
+  "architecture": "aarch64",
+  "version": "34.4",
+  "requested": "34.4",
+  "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/kmod/bottlerocket-kmod-34.4-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+  "rpm_identity": [
+    "bottlerocket-kmod",
+    "34.4",
+    "1.1797277255.a86c2dc9.br1",
+    "aarch64"
+  ],
+  "rpm_sha256": "f0ec4417e41134849649bda9306a996db9fef817315fc0fe9692ce51437373af",
+  "files": [
+    {
+      "host_path": "/usr/bin/kmod",
+      "sha256": "6854629f9da926574e96a49a63d528bf22cf719ebed953ca89320acdf4322a7e",
+      "elf_machine": "AArch64"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "package": "libffi",
+  "architecture": "aarch64",
+  "version": "3.8.3",
+  "requested": "3.8.3",
+  "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/libffi/bottlerocket-libffi-3.8.3-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+  "rpm_identity": [
+    "bottlerocket-libffi",
+    "3.8.3",
+    "1.1797277255.a86c2dc9.br1",
+    "aarch64"
+  ],
+  "rpm_sha256": "3ffcbb04421f834fa673af29b806c9c424721f8674ddb76a08578e0bb0dd949b",
+  "files": [
+    {
+      "host_path": "/usr/lib/libffi.so.8.5.3",
+      "sha256": "3c48ee06b520e4382e5ee7304bed050123c093fa34b82b83c69190ef04b380b3",
+      "elf_machine": "AArch64"
+    }
+  ]
+}

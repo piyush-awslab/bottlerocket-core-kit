@@ -1,0 +1,5 @@
+2026-12-15T02:38:13.693021Z  INFO run started run=host-20261215-ethtool dir=~/Repositories/runs/host-package-updates-20261215/construct/lanes/ethtool/runs/host-20261215-ethtool
+2026-12-15T02:38:15.286260Z  INFO launched instance=i-0b4ed563537b14350
+2026-12-15T02:38:15.286376Z  INFO waiting for SSM Online
+2026-12-15T02:45:24.521999Z  INFO deleting resource=Instance i-0b4ed563537b14350
+2026-12-15T02:45:50.485054Z  INFO deleting resource=SecurityGroup sg-0c1622c5a3a203095

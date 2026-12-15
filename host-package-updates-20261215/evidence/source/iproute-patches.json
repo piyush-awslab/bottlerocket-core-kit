@@ -1,0 +1,8 @@
+[
+  {
+    "patch": "0001-skip-libelf-check.patch",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+]

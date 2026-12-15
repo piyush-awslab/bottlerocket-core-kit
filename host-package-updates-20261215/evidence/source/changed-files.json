@@ -1,0 +1,114 @@
+[
+  {
+    "path": "Cargo.lock",
+    "sha256": "f8c9ba663cbcadba607f32f4f0fa2169ae5bc41ec4269ba97042e8d050cdfed2"
+  },
+  {
+    "path": "packages/ecs-agent/Cargo.toml",
+    "sha256": "49b86afe741fe05dd14cd98338cb601f288fa65ce52183e4e5f907dcbc99fd17"
+  },
+  {
+    "path": "packages/ecs-agent/ecs-agent.spec",
+    "sha256": "577d264b094e817a4a98f51214dbb24176de585a008d54aaf3659c81539430d1"
+  },
+  {
+    "path": "packages/ethtool/Cargo.toml",
+    "sha256": "ea1a0e4a7d3b73dba8faff4f529155f47fa873a206f6c8b29500ea07878be9d6"
+  },
+  {
+    "path": "packages/ethtool/ethtool.spec",
+    "sha256": "570bb33cc2c79ef274059feb531bcf6390e237c4d517b297d175eecf056783d6"
+  },
+  {
+    "path": "packages/iproute/Cargo.toml",
+    "sha256": "28127e5b82d8555c7d8850f111d0da5b47357205505b935cc23b25c394586d8d"
+  },
+  {
+    "path": "packages/iproute/gpgkey-9F6FC345B05BE7E766B83C8F80A77F6095CDE47E.asc",
+    "sha256": "65cc82f52fe33317771c3b99f4949bcbd5bafd390270d61656dbf0efc56deaf9"
+  },
+  {
+    "path": "packages/iproute/iproute.spec",
+    "sha256": "1180021ffc4cc86d9ce20ce59d4d8508366884a3c9ef8643668d0ce5b5dbff88"
+  },
+  {
+    "path": "packages/kmod/Cargo.toml",
+    "sha256": "b67ae9f621b54a62f553119a95d5d0155cd0f6f505fea3cfd8c9d6e56a131bd1"
+  },
+  {
+    "path": "packages/kmod/kmod.spec",
+    "sha256": "4aea52e2c68e608171b204bb411fe6b7a721dcb672f1d80868547f052e64a28a"
+  },
+  {
+    "path": "packages/libffi/Cargo.toml",
+    "sha256": "1e79527b92577f7315eb4e0948c6ea5267fd9aaf8da3ff53f9a933ba1637e5f2"
+  },
+  {
+    "path": "packages/libffi/libffi.spec",
+    "sha256": "5f2eeb1e65b96cdeac5baed25a22ec3ec7960cf852b9a46a6519fd70d45405f9"
+  },
+  {
+    "path": "packages/libinih/Cargo.toml",
+    "sha256": "5dc0c3d896a06b3764da91a0bbc67853c39b64e2a398dd069ce47363018c1d7b"
+  },
+  {
+    "path": "packages/libinih/libinih.spec",
+    "sha256": "f87d34a4aaef366e2dff254385faa6b849aa6a059719d3782dfdbd3d92890cd3"
+  },
+  {
+    "path": "packages/libtss2/Cargo.toml",
+    "sha256": "a6a9ff11ac87ff5412295344162c2e2d110d617982b1b4357940c1c86793bf5b"
+  },
+  {
+    "path": "packages/libtss2/gpgkey-D533275B0123D0A679F51FF48F4F9A45D7FFEE74.asc",
+    "deleted": true
+  },
+  {
+    "path": "packages/libtss2/libtss2.spec",
+    "sha256": "3cdc86e245f710fd78cf4c28b198688c6788c68d1618129455d3a892dbafdc14"
+  },
+  {
+    "path": "packages/makedumpfile/Cargo.toml",
+    "sha256": "b7cc3f60557e002989c5af230c3640ba1775c519ebbc6332757cd420e18f9e4b"
+  },
+  {
+    "path": "packages/makedumpfile/makedumpfile.spec",
+    "sha256": "33f7895da360dbb2041b365398d841befcb9868828f80387cc8cbaa6d95499f3"
+  },
+  {
+    "path": "packages/nvme-cli/Cargo.toml",
+    "sha256": "fedb2818a2a374e20bdfbcf86a0f6a8c0c73bd04b3df4aa02c039e5608ace65f"
+  },
+  {
+    "path": "packages/nvme-cli/nvme-cli.spec",
+    "sha256": "bc62fcc1c77bdef9692e38c26c9e7498ec89779d7f587ac06af2a0875866d076"
+  },
+  {
+    "path": "packages/rdma-core/Cargo.toml",
+    "sha256": "faadd03406c9836d17f1a0eb2577238b30d8b3803fc1dac09ea2d7d8a8f06416"
+  },
+  {
+    "path": "packages/rdma-core/rdma-core.spec",
+    "sha256": "f5bc9e9c392dcc35f667e8168791f64a36d6f4e9f8fcf3ec1bdf27445029e4bc"
+  },
+  {
+    "path": "packages/strace/Cargo.toml",
+    "sha256": "c8c1fa47d7137a261941bfbbd76d26a8e9985f01192669dde3140aa112bca494"
+  },
+  {
+    "path": "packages/strace/strace.spec",
+    "sha256": "e46480f6517f81ff9ccb3e8eacbddfacf5820e4f06669dedebe3b2da0e0c5289"
+  },
+  {
+    "path": "packages/xfsprogs/Cargo.toml",
+    "sha256": "81c94ac091de0c24b9eb466169a94fd518cc2c511ac1a2e6c2350a18ae1a3fb3"
+  },
+  {
+    "path": "packages/xfsprogs/xfsprogs.spec",
+    "sha256": "d0e458c004a3f71290e44411171133e616a34be2d898f8deef6923283af032f1"
+  },
+  {
+    "path": "packages/libtss2/gpgkey-7A8F470DA9C8B2CACED1DBAAF1B152D9441A2563.asc",
+    "sha256": "c906ac6fd6a70e95d8e9ebe146bd4b459723f035d9da6f04838ccc1ebcf6ceb4"
+  }
+]

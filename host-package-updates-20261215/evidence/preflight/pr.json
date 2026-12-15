@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "gh",
+    "pr",
+    "view",
+    "12",
+    "--repo",
+    "piyush-awslab/bottlerocket-core-kit",
+    "--json",
+    "title,body,headRefOid,headRefName,url"
+  ],
+  "exit_code": 0,
+  "checked_at": "2026-12-15T02:07:40.442432+00:00"
+}

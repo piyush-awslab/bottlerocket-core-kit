@@ -1,0 +1,9 @@
+2026/12/15 02:39:49 ADOT Collector version: latest
+2026/12/15 02:39:49 found no extra config, skip it, err: open /etc/aws-otel-collector/extracfg.txt: no such file or directory
+2026/12/15 02:39:49 attn: users of the `datadog`, `logzio`, `sapm`, `signalfx` exporter components. please refer to https://github.com/aws-observability/aws-otel-collector/issues/2734 in regards to an upcoming ADOT Collector breaking change
+Error: failed to get config: cannot unmarshal the configuration: decoding failed due to the following error(s):
+
+'exporters' unknown type: "brtestnone" for id: "brtestnone" (valid values: [otlp datadog logzio loadbalancing prometheus_remote_write kafka otlp_http otlphttp awscloudwatchlogs signalfx file load_balancing awsemf debug otlp_grpc awsxray prometheusremotewrite prometheus])
+2026/12/15 02:39:49 application run finished with error: failed to get config: cannot unmarshal the configuration: decoding failed due to the following error(s):
+
+'exporters' unknown type: "brtestnone" for id: "brtestnone" (valid values: [otlp datadog logzio loadbalancing prometheus_remote_write kafka otlp_http otlphttp awscloudwatchlogs signalfx file load_balancing awsemf debug otlp_grpc awsxray prometheusremotewrite prometheus])

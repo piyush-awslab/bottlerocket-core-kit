@@ -1,0 +1,30 @@
+{
+  "state": "complete",
+  "pid": 3681643,
+  "started_at": "2026-12-15T02:38:13Z",
+  "run_id": "host-20261215-kubernetes",
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kubernetes",
+    "run",
+    "kubernetes",
+    "--ami",
+    "ami-0393748551873fc42",
+    "--region",
+    "us-west-2",
+    "--run-id",
+    "host-20261215-kubernetes",
+    "--cluster",
+    "construct-warm-1-37",
+    "--expect",
+    "kubernetes-1.37=1.37.1",
+    "--expect",
+    "ecr-credential-provider-1.37=1.37.1"
+  ],
+  "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kubernetes/runs/host-20261215-kubernetes",
+  "run_exit": 0,
+  "run_finished_at": "2026-12-15T02:42:32Z",
+  "verdict": "PASS",
+  "finished_at": "2026-12-15T02:43:29Z"
+}

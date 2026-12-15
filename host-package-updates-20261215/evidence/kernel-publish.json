@@ -1,0 +1,8 @@
+{
+  "argv": [
+    "make",
+    "publish",
+    "VENDOR=local"
+  ],
+  "exit_code": 0
+}

@@ -1,0 +1,26 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kubernetes",
+    "run",
+    "kubernetes",
+    "--ami",
+    "ami-0393748551873fc42",
+    "--region",
+    "us-west-2",
+    "--run-id",
+    "host-20261215-kubernetes",
+    "--cluster",
+    "construct-warm-1-37",
+    "--expect",
+    "kubernetes-1.37=1.37.1",
+    "--expect",
+    "ecr-credential-provider-1.37=1.37.1"
+  ],
+  "started_at": "2026-12-15T02:38:13Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T02:42:32Z",
+  "stdout_sha256": "8739282f99edd5d16e37f09ce4888330ad77094eaa42bc61eea079e0fdbcb346",
+  "stderr_sha256": "aba0f2c2d98edc437f87d6a2163952784269473906d2bc8c7848b0e41a406804"
+}

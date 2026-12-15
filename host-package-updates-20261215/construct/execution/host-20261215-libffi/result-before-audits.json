@@ -1,0 +1,41 @@
+{
+  "run_id": "host-20261215-libffi",
+  "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libffi/runs/host-20261215-libffi",
+  "run_exit": 0,
+  "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+  "verdict": "PASS",
+  "evidence_sha256": "178cce4ddafd56e0b1c7f82748932171fedf5557d5cb6e1652fddc394adc21b9",
+  "audits": {},
+  "reasons": [
+    "version: libffi expected 3.8.3 observed 3.8.3"
+  ],
+  "target": {
+    "ami_id": "ami-0c1d6a95bdebee438",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "sg-0a3c0d1d920bf817a",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-0927573a9f7e9a9c0",
+        "kind": "Instance"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "i-0927573a9f7e9a9c0",
+        "kind": "Instance"
+      },
+      {
+        "id": "sg-0a3c0d1d920bf817a",
+        "kind": "SecurityGroup"
+      }
+    ]
+  }
+}

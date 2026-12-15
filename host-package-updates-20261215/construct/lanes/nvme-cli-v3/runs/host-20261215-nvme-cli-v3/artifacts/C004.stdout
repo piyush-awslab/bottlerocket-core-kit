@@ -1,0 +1,28 @@
+{
+  "Devices":[
+    {
+      "NameSpace":1,
+      "DevicePath":"/dev/nvme0n1",
+      "GenericPath":"/dev/ng0n1",
+      "Firmware":"1.0",
+      "ModelNumber":"Amazon Elastic Block Store",
+      "SerialNumber":"vol0d9f9cfbaf3aafcd5",
+      "UsedBytes":2147483648,
+      "MaximumLBA":4194304,
+      "PhysicalSize":2147483648,
+      "SectorSize":512
+    },
+    {
+      "NameSpace":1,
+      "DevicePath":"/dev/nvme1n1",
+      "GenericPath":"/dev/ng1n1",
+      "Firmware":"1.0",
+      "ModelNumber":"Amazon Elastic Block Store",
+      "SerialNumber":"vol0303519a72745f88d",
+      "UsedBytes":21474836480,
+      "MaximumLBA":41943040,
+      "PhysicalSize":21474836480,
+      "SectorSize":512
+    }
+  ]
+}

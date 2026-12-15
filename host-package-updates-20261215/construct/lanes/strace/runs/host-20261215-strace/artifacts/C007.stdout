@@ -1,0 +1,2 @@
+2695  execve("/usr/bin/true", ["true"], 0x7fff1dba5e98 /* 6 vars */) = 0
+2695  +++ exited with 0 +++

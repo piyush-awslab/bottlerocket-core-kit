@@ -1,0 +1,9 @@
+{
+  "argv": [
+    "bash",
+    "-c",
+    "command -v aws gh docker session-manager-plugin kubectl cargo; df -h /home/fedora; free -h"
+  ],
+  "exit_code": 0,
+  "checked_at": "2026-12-15T02:07:40.037091+00:00"
+}

@@ -1,0 +1,125 @@
+{
+  "run_id": "host-20261215-ethtool",
+  "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ethtool/runs/host-20261215-ethtool",
+  "run_exit": 0,
+  "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+  "verdict": "PASS",
+  "evidence_sha256": "d9ae85b475607cb732b3aeee2e2fa5699d0b7e2e6e85548cfae910c8d5c6285b",
+  "audits": {
+    "validate": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ethtool",
+        "validate",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ethtool/runs/host-20261215-ethtool/evidence.json"
+      ],
+      "started_at": "2026-12-15T02:46:09Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:46:09Z",
+      "stdout_sha256": "a02a99acf45db695f13a43afc2b91db5fb2e78f3cbee295860ea993ae96735ab",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "judge-verify": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ethtool",
+        "judge",
+        "--verify",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ethtool/runs/host-20261215-ethtool/evidence.json"
+      ],
+      "started_at": "2026-12-15T02:46:09Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:46:09Z",
+      "stdout_sha256": "6082ea18953688a470c1501470784758e0ac47cbe2506fb377b4c5d9c54602d7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "residue-before": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ethtool",
+        "residue",
+        "--run-id",
+        "host-20261215-ethtool",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-15T02:46:09Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:46:27Z",
+      "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "cleanup": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ethtool",
+        "cleanup",
+        "--run-id",
+        "host-20261215-ethtool",
+        "--region",
+        "us-west-2",
+        "--runs-dir",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ethtool/runs"
+      ],
+      "started_at": "2026-12-15T02:46:27Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:46:45Z",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "residue-after": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ethtool",
+        "residue",
+        "--run-id",
+        "host-20261215-ethtool",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-15T02:46:45Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:47:02Z",
+      "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "reasons": [
+    "version: ethtool expected 7.2 observed 7.2"
+  ],
+  "target": {
+    "ami_id": "ami-0393748551873fc42",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "sg-0c1622c5a3a203095",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-0b4ed563537b14350",
+        "kind": "Instance"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "i-0b4ed563537b14350",
+        "kind": "Instance"
+      },
+      {
+        "id": "sg-0c1622c5a3a203095",
+        "kind": "SecurityGroup"
+      }
+    ]
+  },
+  "finished_at": "2026-12-15T02:47:02Z"
+}

@@ -1,0 +1,5 @@
+2026-12-15T02:38:13.696849Z  INFO run started run=host-20261215-nvme-cli dir=~/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli/runs/host-20261215-nvme-cli
+2026-12-15T02:38:15.390279Z  INFO launched instance=i-0824e0f48c8f5f1bd
+2026-12-15T02:38:15.390394Z  INFO waiting for SSM Online
+2026-12-15T02:45:28.243584Z  INFO deleting resource=Instance i-0824e0f48c8f5f1bd
+2026-12-15T02:46:04.537421Z  INFO deleting resource=SecurityGroup sg-02ebc5d25320a3036

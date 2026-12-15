@@ -1,0 +1,9 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "run",
+    "--help"
+  ],
+  "exit_code": 0,
+  "checked_at": "2026-12-15T02:07:40.034309+00:00"
+}

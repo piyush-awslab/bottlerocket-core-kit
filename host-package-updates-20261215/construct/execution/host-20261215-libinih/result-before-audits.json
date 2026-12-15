@@ -1,0 +1,41 @@
+{
+  "run_id": "host-20261215-libinih",
+  "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libinih/runs/host-20261215-libinih",
+  "run_exit": 0,
+  "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+  "verdict": "PASS",
+  "evidence_sha256": "fade1754a41cd43e50a73a1f02764c8e6ccc851e91bbb83df93185fbe6c5e7a7",
+  "audits": {},
+  "reasons": [
+    "version: libinih expected 63 observed 63"
+  ],
+  "target": {
+    "ami_id": "ami-0393748551873fc42",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "sg-030640892118f13ae",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-0aca1220c34024cb0",
+        "kind": "Instance"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "i-0aca1220c34024cb0",
+        "kind": "Instance"
+      },
+      {
+        "id": "sg-030640892118f13ae",
+        "kind": "SecurityGroup"
+      }
+    ]
+  }
+}

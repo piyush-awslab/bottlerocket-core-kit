@@ -1,0 +1,5 @@
+2026-12-15T02:38:13.691510Z  INFO run started run=host-20261215-iproute dir=~/Repositories/runs/host-package-updates-20261215/construct/lanes/iproute/runs/host-20261215-iproute
+2026-12-15T02:38:15.295466Z  INFO launched instance=i-0c32f8e02c12d21d1
+2026-12-15T02:38:15.295495Z  INFO waiting for SSM Online
+2026-12-15T02:48:19.924828Z  INFO deleting resource=Instance i-0c32f8e02c12d21d1
+2026-12-15T02:48:45.897448Z  INFO deleting resource=SecurityGroup sg-08085b399c30c260c

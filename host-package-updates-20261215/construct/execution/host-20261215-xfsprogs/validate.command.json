@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/xfsprogs",
+    "validate",
+    "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/xfsprogs/runs/host-20261215-xfsprogs/evidence.json"
+  ],
+  "started_at": "2026-12-15T02:48:40Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T02:48:40Z",
+  "stdout_sha256": "2d71054b2a00d21a228816ea183c9ca472ac38788a27b503943f9196c7453a57",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

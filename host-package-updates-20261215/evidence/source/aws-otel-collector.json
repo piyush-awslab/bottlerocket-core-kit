@@ -1,0 +1,16 @@
+{
+  "package": "aws-otel-collector",
+  "from_version": "0.51.0",
+  "target_version": "0.51.0",
+  "already_in_base": true,
+  "source": "/home/fedora/Repositories/runs/host-package-updates-20261215/sources/aws-otel-collector/unpacked/aws-otel-collector-0.51.0",
+  "files": [
+    {
+      "old_url": "https://github.com/aws-observability/aws-otel-collector/archive/v0.51.0/aws-otel-collector-v0.51.0.tar.gz",
+      "url": "https://github.com/aws-observability/aws-otel-collector/archive/v0.51.0/aws-otel-collector-v0.51.0.tar.gz",
+      "filename": "aws-otel-collector-v0.51.0.tar.gz",
+      "sha512": "5d1695991b9d71dbd3c2006bbdc3c7e043eb4078c0550c4b5acfab1e7018da3ce19db4e8bda4bbcc60a5874123423fb9c137a8ed85563f46537538f00704dd10",
+      "bytes": 37945387
+    }
+  ]
+}

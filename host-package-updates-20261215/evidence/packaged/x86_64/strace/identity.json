@@ -1,0 +1,21 @@
+{
+  "package": "strace",
+  "architecture": "x86_64",
+  "version": "7.3",
+  "requested": "7.3",
+  "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/strace/bottlerocket-strace-7.3-1.1797301292.83276c3b.br1.x86_64.rpm",
+  "rpm_identity": [
+    "bottlerocket-strace",
+    "7.3",
+    "1.1797301292.83276c3b.br1",
+    "x86_64"
+  ],
+  "rpm_sha256": "f0d753ef7d9cc65242fa1343f2df0a42e7df1b6533629b49d2f1929281d506bd",
+  "files": [
+    {
+      "host_path": "/usr/bin/strace",
+      "sha256": "313724199169aa87b1d48f2b8ae024a9eba69d82db7198a21d7e2266c9d5da5a",
+      "elf_machine": "Advanced Micro Devices X86-64"
+    }
+  ]
+}

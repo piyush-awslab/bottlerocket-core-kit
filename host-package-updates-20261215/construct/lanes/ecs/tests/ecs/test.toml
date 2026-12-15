@@ -1,0 +1,149 @@
+format = 1
+name = "ecs"
+summary = "A node from the AMI joins construct-ecs-warm, runs a bridge task, an ECS Exec session and an awsvpc task, and its docker runs a container under docker-init."
+covers = [
+    "ecs-agent",
+    { package = "docker-cli-25", variants = ["aws-ecs-2*"] },
+    { package = "docker-engine-25", variants = ["aws-ecs-2*"] },
+    { package = "docker-cli-29", variants = ["aws-ecs-3*", "aws-ecs-4*"] },
+    { package = "docker-engine-29", variants = ["aws-ecs-3*", "aws-ecs-4*"] },
+    "docker-init",
+    { package = "amazon-ssm-agent", inventory = "amazon-ssm-agent-plugin" },
+    "amazon-vpc-cni-plugins",
+    "amazon-ecs-cni-plugins",
+]
+variants = ["aws-ecs-2", "aws-ecs-3", "aws-ecs-4"]
+host = "needs-user-data"
+needs = ["ecs-cluster"]
+logic = "ecs-join"
+baseline = false
+dont-test-parts = [
+    { what = "vpc-branch-eni", reason = "needs the account-wide awsvpcTrunking setting, which brtest leaves off (A3)" },
+    { what = "ecs-eni", reason = "only the ECS agent's netlib platforms call it, and the EC2 agent never uses them (ecs-agent netlib/platform/common_linux.go:819, A4)" },
+    { what = "vpc-tunnel", reason = "only the ECS agent's netlib platforms call it, and the EC2 agent never uses them (ecs-agent netlib/platform/common_linux.go:893-897, A4)" },
+    { what = "vpc-bridge", reason = "the EC2 ECS agent never calls it: no agent Go file names it, and awsvpc tasks use vpc-eni or vpc-branch-eni (ecs-agent task_linux.go:322-335, A4)" },
+]
+
+[[workload]]
+id = "bridge"
+kind = "task"
+file = "bridge-task.json"
+network = "bridge"
+
+[[workload]]
+id = "exec"
+kind = "task"
+file = "exec-task.json"
+exec = true
+network = "bridge"
+
+[[workload]]
+id = "awsvpc"
+kind = "task"
+file = "awsvpc-task.json"
+network = "awsvpc"
+
+[[check]]
+id = "container-instance"
+kind = "provision"
+purpose = "exactly one ACTIVE container instance in the cluster has this instance's EC2 ID"
+context = "aws"
+filled-by = "ecs-join"
+poll = { every-s = 10, within-s = 300 }
+expect = { json-path = '$.containerInstanceArns[*]', matches = '^arn:aws:ecs:[a-z0-9-]+:[0-9]{12}:container-instance/[A-Za-z0-9_-]+/[0-9a-f]{32}$' }
+
+[[check]]
+id = "task-exit"
+kind = "functional"
+purpose = "the bridge task runs on this container instance and its container exits 0"
+context = "aws"
+argv = ["aws", "ecs", "describe-tasks", "--cluster", "${ecs.cluster}", "--tasks", "${workload.bridge.arn}"]
+poll = { every-s = 5, within-s = 300 }
+expect = { json-path = '$.tasks[0].containers[0].exitCode', equals = "0" }
+
+[[check]]
+id = "ecs-exec"
+kind = "functional"
+purpose = "ECS Exec runs a command in the exec task through the ECS Exec managed agent (amazon-ssm-agent-plugin), and only the remote shell can print the marker"
+context = "aws"
+argv = ["aws", "ecs", "execute-command", "--cluster", "${ecs.cluster}", "--task", "${workload.exec.arn}", "--interactive", "--command", "sh -c 'echo brtest-exec-$(echo ${run.short})'"]
+poll = { every-s = 10, within-s = 300 }
+expect = { exit = 0, stdout-matches = '(?m)^brtest-exec-${run.short}\r?$' }
+
+[[check]]
+id = "awsvpc-eni"
+kind = "functional"
+purpose = "the awsvpc task's elastic network interface is attached while the task runs"
+context = "aws"
+argv = ["aws", "ecs", "describe-tasks", "--cluster", "${ecs.cluster}", "--tasks", "${workload.awsvpc.arn}"]
+poll = { every-s = 5, within-s = 300 }
+expect = { json-path = '$.tasks[0].attachments[?(@.type=="ElasticNetworkInterface")].status', equals = "ATTACHED" }
+
+[[check]]
+id = "awsvpc-task"
+kind = "functional"
+purpose = "a container in the awsvpc task reads its own task metadata through ecs-bridge and ecs-ipam, sees NetworkMode awsvpc, and exits 0"
+context = "aws"
+argv = ["aws", "ecs", "describe-tasks", "--cluster", "${ecs.cluster}", "--tasks", "${workload.awsvpc.arn}"]
+poll = { every-s = 5, within-s = 300 }
+expect = { json-path = '$.tasks[0].containers[?(@.name=="metadata")].exitCode', equals = "0" }
+
+[[check]]
+id = "docker-engine-version-25"
+kind = "version-proof"
+applies-to-variants = ["aws-ecs-2*"]
+purpose = "dockerd reports the docker-engine-25 version from the inventory"
+context = "host"
+argv = ["docker", "version", "--format", "{{.Server.Version}}"]
+expect = { exit = 0, stdout-has-version-of = "docker-engine-25" }
+
+[[check]]
+id = "docker-engine-version-29"
+kind = "version-proof"
+applies-to-variants = ["aws-ecs-3*", "aws-ecs-4*"]
+purpose = "dockerd reports the docker-engine-29 version from the inventory"
+context = "host"
+argv = ["docker", "version", "--format", "{{.Server.Version}}"]
+expect = { exit = 0, stdout-has-version-of = "docker-engine-29" }
+
+[[check]]
+id = "docker-cli-version-25"
+kind = "version-proof"
+applies-to-variants = ["aws-ecs-2*"]
+purpose = "the docker CLI reports the docker-cli-25 version from the inventory"
+context = "host"
+argv = ["docker", "--version"]
+expect = { exit = 0, stdout-has-version-of = "docker-cli-25" }
+
+[[check]]
+id = "docker-cli-version-29"
+kind = "version-proof"
+applies-to-variants = ["aws-ecs-3*", "aws-ecs-4*"]
+purpose = "the docker CLI reports the docker-cli-29 version from the inventory"
+context = "host"
+argv = ["docker", "--version"]
+expect = { exit = 0, stdout-has-version-of = "docker-cli-29" }
+
+[[check]]
+id = "docker-ps"
+kind = "functional"
+purpose = "docker ps lists the running exec task's container by its ECS task ARN label"
+context = "host"
+argv = ["docker", "ps", "--format", "{{.Label \"com.amazonaws.ecs.task-arn\"}}"]
+expect = { exit = 0, stdout-matches = '(?m)^${workload.exec.arn}$' }
+
+[[check]]
+id = "docker-init"
+kind = "functional"
+purpose = "docker run --init starts docker-init as PID 1 of a container from the probe image the tasks pulled"
+context = "host"
+argv = ["docker", "run", "--rm", "--pull", "never", "--init", "${probe.image}", "cat", "/proc/1/comm"]
+expect = { exit = 0, stdout-trimmed-equals = "docker-init" }
+
+[[check]]
+id = "ecs-agent-artifact-0"
+kind = "version-proof"
+purpose = "the running ecs-agent file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/bin/amazon-ecs-agent"]
+expect = { exit = 0, stdout-trimmed-equals = "aa98ec75bd2f56070ab30659f9be0c10e8557e64dfc011f7b344e8b9b40ef25b  /usr/bin/amazon-ecs-agent" }

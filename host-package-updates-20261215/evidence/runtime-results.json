@@ -1,0 +1,2230 @@
+[
+  {
+    "run_id": "host-20261215-ethtool",
+    "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ethtool/runs/host-20261215-ethtool",
+    "run_exit": 0,
+    "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+    "verdict": "PASS",
+    "evidence_sha256": "d9ae85b475607cb732b3aeee2e2fa5699d0b7e2e6e85548cfae910c8d5c6285b",
+    "audits": {
+      "validate": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ethtool",
+          "validate",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ethtool/runs/host-20261215-ethtool/evidence.json"
+        ],
+        "started_at": "2026-12-15T02:46:09Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:46:09Z",
+        "stdout_sha256": "a02a99acf45db695f13a43afc2b91db5fb2e78f3cbee295860ea993ae96735ab",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "judge-verify": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ethtool",
+          "judge",
+          "--verify",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ethtool/runs/host-20261215-ethtool/evidence.json"
+        ],
+        "started_at": "2026-12-15T02:46:09Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:46:09Z",
+        "stdout_sha256": "6082ea18953688a470c1501470784758e0ac47cbe2506fb377b4c5d9c54602d7",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "residue-before": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ethtool",
+          "residue",
+          "--run-id",
+          "host-20261215-ethtool",
+          "--region",
+          "us-west-2"
+        ],
+        "started_at": "2026-12-15T02:46:09Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:46:27Z",
+        "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "cleanup": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ethtool",
+          "cleanup",
+          "--run-id",
+          "host-20261215-ethtool",
+          "--region",
+          "us-west-2",
+          "--runs-dir",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ethtool/runs"
+        ],
+        "started_at": "2026-12-15T02:46:27Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:46:45Z",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "residue-after": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ethtool",
+          "residue",
+          "--run-id",
+          "host-20261215-ethtool",
+          "--region",
+          "us-west-2"
+        ],
+        "started_at": "2026-12-15T02:46:45Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:47:02Z",
+        "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "reasons": [
+      "version: ethtool expected 7.2 observed 7.2"
+    ],
+    "target": {
+      "ami_id": "ami-0393748551873fc42",
+      "kind": "ami",
+      "region": "us-west-2"
+    },
+    "not_proven": [],
+    "env_failures": [],
+    "resource_changes": {
+      "created": [
+        {
+          "id": "sg-0c1622c5a3a203095",
+          "kind": "SecurityGroup"
+        },
+        {
+          "id": "i-0b4ed563537b14350",
+          "kind": "Instance"
+        }
+      ],
+      "deleted": [
+        {
+          "id": "i-0b4ed563537b14350",
+          "kind": "Instance"
+        },
+        {
+          "id": "sg-0c1622c5a3a203095",
+          "kind": "SecurityGroup"
+        }
+      ]
+    },
+    "finished_at": "2026-12-15T02:47:02Z",
+    "test": "ethtool",
+    "packages": [
+      "ethtool"
+    ],
+    "variant": "aws-k8s-1.37",
+    "hash_checks_passed": true,
+    "artifact_hashes_valid": true
+  },
+  {
+    "run_id": "host-20261215-iproute",
+    "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/iproute/runs/host-20261215-iproute",
+    "run_exit": 0,
+    "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+    "verdict": "PASS",
+    "evidence_sha256": "4957f38c7aa1e2bbaf1a9a765954cd9c995c2babc7ab674bdb7b149bde879de6",
+    "audits": {
+      "validate": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/iproute",
+          "validate",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/iproute/runs/host-20261215-iproute/evidence.json"
+        ],
+        "started_at": "2026-12-15T02:49:04Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:49:04Z",
+        "stdout_sha256": "2cd0f6d12a4433799719cfde7a90076ba783b97ee2d06e81b8ec2b438f66d02d",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "judge-verify": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/iproute",
+          "judge",
+          "--verify",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/iproute/runs/host-20261215-iproute/evidence.json"
+        ],
+        "started_at": "2026-12-15T02:49:04Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:49:04Z",
+        "stdout_sha256": "0e0e84c5730405af2d5284371db427a73e133ba52fbf90f2b831cea8e76e2e9c",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "residue-before": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/iproute",
+          "residue",
+          "--run-id",
+          "host-20261215-iproute",
+          "--region",
+          "us-west-2"
+        ],
+        "started_at": "2026-12-15T02:49:04Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:49:21Z",
+        "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "cleanup": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/iproute",
+          "cleanup",
+          "--run-id",
+          "host-20261215-iproute",
+          "--region",
+          "us-west-2",
+          "--runs-dir",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/iproute/runs"
+        ],
+        "started_at": "2026-12-15T02:49:21Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:49:38Z",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "residue-after": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/iproute",
+          "residue",
+          "--run-id",
+          "host-20261215-iproute",
+          "--region",
+          "us-west-2"
+        ],
+        "started_at": "2026-12-15T02:49:38Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:49:56Z",
+        "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "reasons": [
+      "version: iproute expected 7.3.0 observed 7.3.0"
+    ],
+    "target": {
+      "ami_id": "ami-0393748551873fc42",
+      "kind": "ami",
+      "region": "us-west-2"
+    },
+    "not_proven": [],
+    "env_failures": [],
+    "resource_changes": {
+      "created": [
+        {
+          "id": "sg-08085b399c30c260c",
+          "kind": "SecurityGroup"
+        },
+        {
+          "id": "i-0c32f8e02c12d21d1",
+          "kind": "Instance"
+        }
+      ],
+      "deleted": [
+        {
+          "id": "i-0c32f8e02c12d21d1",
+          "kind": "Instance"
+        },
+        {
+          "id": "sg-08085b399c30c260c",
+          "kind": "SecurityGroup"
+        }
+      ]
+    },
+    "finished_at": "2026-12-15T02:49:56Z",
+    "test": "iproute",
+    "packages": [
+      "iproute"
+    ],
+    "variant": "aws-k8s-1.37",
+    "hash_checks_passed": true,
+    "artifact_hashes_valid": true
+  },
+  {
+    "run_id": "host-20261215-kmod",
+    "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kmod/runs/host-20261215-kmod",
+    "run_exit": 0,
+    "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+    "verdict": "PASS",
+    "evidence_sha256": "3af7d760bafa09e88be202dfdbf428fb543d988eb71e5b85e8ee9c3bde05997c",
+    "audits": {
+      "validate": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kmod",
+          "validate",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kmod/runs/host-20261215-kmod/evidence.json"
+        ],
+        "started_at": "2026-12-15T02:46:35Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:46:35Z",
+        "stdout_sha256": "c59ce2dcb4f6088c32fb78ea2a9e2ce742f8bcaa33da2cae29d960cece030810",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "judge-verify": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kmod",
+          "judge",
+          "--verify",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kmod/runs/host-20261215-kmod/evidence.json"
+        ],
+        "started_at": "2026-12-15T02:46:35Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:46:35Z",
+        "stdout_sha256": "24b8d1aa65e80b9a4c8ccae08edfc54c7db39503527a58176692b57745804271",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "residue-before": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kmod",
+          "residue",
+          "--run-id",
+          "host-20261215-kmod",
+          "--region",
+          "us-west-2"
+        ],
+        "started_at": "2026-12-15T02:46:35Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:46:53Z",
+        "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "cleanup": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kmod",
+          "cleanup",
+          "--run-id",
+          "host-20261215-kmod",
+          "--region",
+          "us-west-2",
+          "--runs-dir",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kmod/runs"
+        ],
+        "started_at": "2026-12-15T02:46:53Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:47:10Z",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "residue-after": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kmod",
+          "residue",
+          "--run-id",
+          "host-20261215-kmod",
+          "--region",
+          "us-west-2"
+        ],
+        "started_at": "2026-12-15T02:47:10Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:47:28Z",
+        "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "reasons": [
+      "version: kmod expected 34.4 observed 34.4"
+    ],
+    "target": {
+      "ami_id": "ami-0393748551873fc42",
+      "kind": "ami",
+      "region": "us-west-2"
+    },
+    "not_proven": [],
+    "env_failures": [],
+    "resource_changes": {
+      "created": [
+        {
+          "id": "sg-0b1b9d826641f1351",
+          "kind": "SecurityGroup"
+        },
+        {
+          "id": "i-0bb699f322cd314f5",
+          "kind": "Instance"
+        }
+      ],
+      "deleted": [
+        {
+          "id": "i-0bb699f322cd314f5",
+          "kind": "Instance"
+        },
+        {
+          "id": "sg-0b1b9d826641f1351",
+          "kind": "SecurityGroup"
+        }
+      ]
+    },
+    "finished_at": "2026-12-15T02:47:28Z",
+    "test": "kmod",
+    "packages": [
+      "kmod"
+    ],
+    "variant": "aws-k8s-1.37",
+    "hash_checks_passed": true,
+    "artifact_hashes_valid": true
+  },
+  {
+    "run_id": "host-20261215-kdump",
+    "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kdump/runs/host-20261215-kdump",
+    "run_exit": 0,
+    "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+    "verdict": "PASS",
+    "evidence_sha256": "d9cc12647cca1859828b1639f713ee309967c509b8a985ebb85de36393bf99b9",
+    "audits": {
+      "validate": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kdump",
+          "validate",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kdump/runs/host-20261215-kdump/evidence.json"
+        ],
+        "started_at": "2026-12-15T02:52:02Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:52:02Z",
+        "stdout_sha256": "bff8d28b89a0a66f78964d895988e845d0b74e456eaa68c54f6f051cd36fee3a",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "judge-verify": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kdump",
+          "judge",
+          "--verify",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kdump/runs/host-20261215-kdump/evidence.json"
+        ],
+        "started_at": "2026-12-15T02:52:02Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:52:02Z",
+        "stdout_sha256": "c5ffa3429e6a4350d29d721f69398b9c30dd2ccae338f71b48cb2c437e900afd",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "residue-before": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kdump",
+          "residue",
+          "--run-id",
+          "host-20261215-kdump",
+          "--region",
+          "us-west-2"
+        ],
+        "started_at": "2026-12-15T02:52:02Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:52:20Z",
+        "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "cleanup": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kdump",
+          "cleanup",
+          "--run-id",
+          "host-20261215-kdump",
+          "--region",
+          "us-west-2",
+          "--runs-dir",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kdump/runs"
+        ],
+        "started_at": "2026-12-15T02:52:20Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:52:38Z",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "residue-after": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kdump",
+          "residue",
+          "--run-id",
+          "host-20261215-kdump",
+          "--region",
+          "us-west-2"
+        ],
+        "started_at": "2026-12-15T02:52:38Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:52:55Z",
+        "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "reasons": [
+      "version: makedumpfile expected 1.8.0 observed 1.8.0"
+    ],
+    "target": {
+      "ami_id": "ami-0c1d6a95bdebee438",
+      "kind": "ami",
+      "region": "us-west-2"
+    },
+    "not_proven": [
+      "version of kexec-tools (2.0.32): observed, not asserted",
+      "version of libelf (0.197): observed, not asserted"
+    ],
+    "env_failures": [],
+    "resource_changes": {
+      "created": [
+        {
+          "id": "sg-0045d1a8ad0c50bf8",
+          "kind": "SecurityGroup"
+        },
+        {
+          "id": "i-0ba23a8ba4b574787",
+          "kind": "Instance"
+        }
+      ],
+      "deleted": [
+        {
+          "id": "i-0ba23a8ba4b574787",
+          "kind": "Instance"
+        },
+        {
+          "id": "sg-0045d1a8ad0c50bf8",
+          "kind": "SecurityGroup"
+        }
+      ]
+    },
+    "finished_at": "2026-12-15T02:52:55Z",
+    "test": "kdump",
+    "packages": [
+      "makedumpfile"
+    ],
+    "variant": "aws-dev",
+    "hash_checks_passed": true,
+    "artifact_hashes_valid": true
+  },
+  {
+    "run_id": "host-20261215-nvme-cli",
+    "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli/runs/host-20261215-nvme-cli",
+    "run_exit": 1,
+    "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+    "verdict": "FAIL",
+    "evidence_sha256": "f58c6bd92f46de54737a4e4aaaded5a0ac777ce2d1d435dc0965d8334bc9d6ca",
+    "audits": {
+      "validate": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli",
+          "validate",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli/runs/host-20261215-nvme-cli/evidence.json"
+        ],
+        "started_at": "2026-12-15T02:46:22Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:46:22Z",
+        "stdout_sha256": "c0dc32e2143065628158fb1ffe780b0f1a221fea31c9bd3f8ec4f01010a128af",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "judge-verify": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli",
+          "judge",
+          "--verify",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli/runs/host-20261215-nvme-cli/evidence.json"
+        ],
+        "started_at": "2026-12-15T02:46:22Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:46:22Z",
+        "stdout_sha256": "e76d8c496a8d37bec6352e6aea5ce00886a337f9438c26acd51d721d9314019e",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "residue-before": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli",
+          "residue",
+          "--run-id",
+          "host-20261215-nvme-cli",
+          "--region",
+          "us-west-2"
+        ],
+        "started_at": "2026-12-15T02:46:22Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:46:40Z",
+        "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "cleanup": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli",
+          "cleanup",
+          "--run-id",
+          "host-20261215-nvme-cli",
+          "--region",
+          "us-west-2",
+          "--runs-dir",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli/runs"
+        ],
+        "started_at": "2026-12-15T02:46:40Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:46:57Z",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "residue-after": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli",
+          "residue",
+          "--run-id",
+          "host-20261215-nvme-cli",
+          "--region",
+          "us-west-2"
+        ],
+        "started_at": "2026-12-15T02:46:57Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:47:15Z",
+        "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "reasons": [
+      "id-ctrl: stdout is not JSON"
+    ],
+    "target": {
+      "ami_id": "ami-0393748551873fc42",
+      "kind": "ami",
+      "region": "us-west-2"
+    },
+    "not_proven": [],
+    "env_failures": [],
+    "resource_changes": {
+      "created": [
+        {
+          "id": "sg-02ebc5d25320a3036",
+          "kind": "SecurityGroup"
+        },
+        {
+          "id": "i-0824e0f48c8f5f1bd",
+          "kind": "Instance"
+        }
+      ],
+      "deleted": [
+        {
+          "id": "i-0824e0f48c8f5f1bd",
+          "kind": "Instance"
+        },
+        {
+          "id": "sg-02ebc5d25320a3036",
+          "kind": "SecurityGroup"
+        }
+      ]
+    },
+    "finished_at": "2026-12-15T02:47:15Z",
+    "test": "nvme-cli",
+    "packages": [
+      "nvme-cli"
+    ],
+    "variant": "aws-k8s-1.37",
+    "hash_checks_passed": true,
+    "artifact_hashes_valid": true
+  },
+  {
+    "run_id": "host-20261215-strace",
+    "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/strace/runs/host-20261215-strace",
+    "run_exit": 0,
+    "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+    "verdict": "PASS",
+    "evidence_sha256": "a61ae77f9aaab4112c755ef8159379862c9b97fe2e3b8c59e672cb3157c1392b",
+    "audits": {
+      "validate": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/strace",
+          "validate",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/strace/runs/host-20261215-strace/evidence.json"
+        ],
+        "started_at": "2026-12-15T02:41:46Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:41:46Z",
+        "stdout_sha256": "d0f5256cf657af7bef5b30f4df15b310373f57bc04e06c47cc7d0b9ae5df7534",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "judge-verify": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/strace",
+          "judge",
+          "--verify",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/strace/runs/host-20261215-strace/evidence.json"
+        ],
+        "started_at": "2026-12-15T02:41:46Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:41:46Z",
+        "stdout_sha256": "93b00a1d3086bffe12b099fed8998cf14821dba4d45be5ac59af4f7705ff8430",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "residue-before": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/strace",
+          "residue",
+          "--run-id",
+          "host-20261215-strace",
+          "--region",
+          "us-west-2"
+        ],
+        "started_at": "2026-12-15T02:41:46Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:42:03Z",
+        "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "cleanup": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/strace",
+          "cleanup",
+          "--run-id",
+          "host-20261215-strace",
+          "--region",
+          "us-west-2",
+          "--runs-dir",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/strace/runs"
+        ],
+        "started_at": "2026-12-15T02:42:03Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:42:21Z",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "residue-after": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/strace",
+          "residue",
+          "--run-id",
+          "host-20261215-strace",
+          "--region",
+          "us-west-2"
+        ],
+        "started_at": "2026-12-15T02:42:21Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:42:39Z",
+        "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "reasons": [
+      "version: strace expected 7.3 observed 7.3"
+    ],
+    "target": {
+      "ami_id": "ami-0c1d6a95bdebee438",
+      "kind": "ami",
+      "region": "us-west-2"
+    },
+    "not_proven": [],
+    "env_failures": [],
+    "resource_changes": {
+      "created": [
+        {
+          "id": "sg-011d1c34828feee95",
+          "kind": "SecurityGroup"
+        },
+        {
+          "id": "i-066f06257e9b57c71",
+          "kind": "Instance"
+        }
+      ],
+      "deleted": [
+        {
+          "id": "i-066f06257e9b57c71",
+          "kind": "Instance"
+        },
+        {
+          "id": "sg-011d1c34828feee95",
+          "kind": "SecurityGroup"
+        }
+      ]
+    },
+    "finished_at": "2026-12-15T02:42:39Z",
+    "test": "strace",
+    "packages": [
+      "strace"
+    ],
+    "variant": "aws-dev",
+    "hash_checks_passed": true,
+    "artifact_hashes_valid": true
+  },
+  {
+    "run_id": "host-20261215-xfsprogs",
+    "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/xfsprogs/runs/host-20261215-xfsprogs",
+    "run_exit": 0,
+    "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+    "verdict": "PASS",
+    "evidence_sha256": "bd5a850bfc7aa962a73f454b0db4a8e89ec7118b567acc93f44079fadd5c3625",
+    "audits": {
+      "validate": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/xfsprogs",
+          "validate",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/xfsprogs/runs/host-20261215-xfsprogs/evidence.json"
+        ],
+        "started_at": "2026-12-15T02:48:40Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:48:40Z",
+        "stdout_sha256": "2d71054b2a00d21a228816ea183c9ca472ac38788a27b503943f9196c7453a57",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "judge-verify": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/xfsprogs",
+          "judge",
+          "--verify",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/xfsprogs/runs/host-20261215-xfsprogs/evidence.json"
+        ],
+        "started_at": "2026-12-15T02:48:40Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:48:40Z",
+        "stdout_sha256": "33cdfa730273617918b97c7733c155bd0a8876c6a2bf6cb359408f647e470a66",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "residue-before": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/xfsprogs",
+          "residue",
+          "--run-id",
+          "host-20261215-xfsprogs",
+          "--region",
+          "us-west-2"
+        ],
+        "started_at": "2026-12-15T02:48:40Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:48:58Z",
+        "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "cleanup": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/xfsprogs",
+          "cleanup",
+          "--run-id",
+          "host-20261215-xfsprogs",
+          "--region",
+          "us-west-2",
+          "--runs-dir",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/xfsprogs/runs"
+        ],
+        "started_at": "2026-12-15T02:48:58Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:49:15Z",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "residue-after": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/xfsprogs",
+          "residue",
+          "--run-id",
+          "host-20261215-xfsprogs",
+          "--region",
+          "us-west-2"
+        ],
+        "started_at": "2026-12-15T02:49:15Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:49:32Z",
+        "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "reasons": [
+      "version: xfsprogs expected 7.3.0 observed 7.3.0"
+    ],
+    "target": {
+      "ami_id": "ami-0393748551873fc42",
+      "kind": "ami",
+      "region": "us-west-2"
+    },
+    "not_proven": [],
+    "env_failures": [],
+    "resource_changes": {
+      "created": [
+        {
+          "id": "sg-032ab2d0fd223b115",
+          "kind": "SecurityGroup"
+        },
+        {
+          "id": "i-073e6e0199bd4070c",
+          "kind": "Instance"
+        }
+      ],
+      "deleted": [
+        {
+          "id": "i-073e6e0199bd4070c",
+          "kind": "Instance"
+        },
+        {
+          "id": "sg-032ab2d0fd223b115",
+          "kind": "SecurityGroup"
+        }
+      ]
+    },
+    "finished_at": "2026-12-15T02:49:32Z",
+    "test": "xfsprogs",
+    "packages": [
+      "xfsprogs"
+    ],
+    "variant": "aws-k8s-1.37",
+    "hash_checks_passed": true,
+    "artifact_hashes_valid": true
+  },
+  {
+    "run_id": "host-20261215-libtss2",
+    "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libtss2/runs/host-20261215-libtss2",
+    "run_exit": 0,
+    "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+    "verdict": "PASS",
+    "evidence_sha256": "418f931407846184c15303bf0c67e7e093d2962d0a2fbee207b28203d76ee910",
+    "audits": {
+      "validate": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libtss2",
+          "validate",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libtss2/runs/host-20261215-libtss2/evidence.json"
+        ],
+        "started_at": "2026-12-15T02:42:51Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:42:51Z",
+        "stdout_sha256": "15546f5dac35877523448508ca1dcbe1ecb89bbdda85711489cf1f1ea0debbfc",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "judge-verify": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libtss2",
+          "judge",
+          "--verify",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libtss2/runs/host-20261215-libtss2/evidence.json"
+        ],
+        "started_at": "2026-12-15T02:42:51Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:42:51Z",
+        "stdout_sha256": "aaf21ae8c1e2749d0385165710d8cc671d0aea32dd1ae6c060168b16179f25ce",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "residue-before": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libtss2",
+          "residue",
+          "--run-id",
+          "host-20261215-libtss2",
+          "--region",
+          "us-west-2"
+        ],
+        "started_at": "2026-12-15T02:42:51Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:43:08Z",
+        "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "cleanup": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libtss2",
+          "cleanup",
+          "--run-id",
+          "host-20261215-libtss2",
+          "--region",
+          "us-west-2",
+          "--runs-dir",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libtss2/runs"
+        ],
+        "started_at": "2026-12-15T02:43:08Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:43:26Z",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "residue-after": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libtss2",
+          "residue",
+          "--run-id",
+          "host-20261215-libtss2",
+          "--region",
+          "us-west-2"
+        ],
+        "started_at": "2026-12-15T02:43:26Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:43:43Z",
+        "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "reasons": [
+      "version: libtss2 expected 4.2.3 observed 4.2.3"
+    ],
+    "target": {
+      "ami_id": "ami-0b5dcfbfa9dc43a73",
+      "kind": "ami",
+      "region": "us-west-2"
+    },
+    "not_proven": [],
+    "env_failures": [],
+    "resource_changes": {
+      "created": [
+        {
+          "id": "sg-0a8e82e3710e2ebbf",
+          "kind": "SecurityGroup"
+        },
+        {
+          "id": "i-0cc333ac595e9eec6",
+          "kind": "Instance"
+        }
+      ],
+      "deleted": [
+        {
+          "id": "i-0cc333ac595e9eec6",
+          "kind": "Instance"
+        },
+        {
+          "id": "sg-0a8e82e3710e2ebbf",
+          "kind": "SecurityGroup"
+        }
+      ]
+    },
+    "finished_at": "2026-12-15T02:43:43Z",
+    "test": "libtss2",
+    "packages": [
+      "libtss2"
+    ],
+    "variant": "aws-mantle-1",
+    "hash_checks_passed": true,
+    "artifact_hashes_valid": true
+  },
+  {
+    "run_id": "host-20261215-readline",
+    "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/readline/runs/host-20261215-readline",
+    "run_exit": 0,
+    "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+    "verdict": "PASS",
+    "evidence_sha256": "fc0132b9048c24a13165f49a75fb861ff0e453e3529b6665abdd0b9f99fd8c39",
+    "audits": {
+      "validate": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/readline",
+          "validate",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/readline/runs/host-20261215-readline/evidence.json"
+        ],
+        "started_at": "2026-12-15T02:48:00Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:48:00Z",
+        "stdout_sha256": "0c6290a91d363ce564b4486f4ef5258a62b5fe0d55bab1258fea5a96003bccb2",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "judge-verify": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/readline",
+          "judge",
+          "--verify",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/readline/runs/host-20261215-readline/evidence.json"
+        ],
+        "started_at": "2026-12-15T02:48:00Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:48:00Z",
+        "stdout_sha256": "2de71db3e316054cff68504b9ccdf6c42770244ca8bc0c71cfaf1aaa92c153a3",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "residue-before": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/readline",
+          "residue",
+          "--run-id",
+          "host-20261215-readline",
+          "--region",
+          "us-west-2"
+        ],
+        "started_at": "2026-12-15T02:48:00Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:48:18Z",
+        "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "cleanup": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/readline",
+          "cleanup",
+          "--run-id",
+          "host-20261215-readline",
+          "--region",
+          "us-west-2",
+          "--runs-dir",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/readline/runs"
+        ],
+        "started_at": "2026-12-15T02:48:18Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:48:35Z",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "residue-after": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/readline",
+          "residue",
+          "--run-id",
+          "host-20261215-readline",
+          "--region",
+          "us-west-2"
+        ],
+        "started_at": "2026-12-15T02:48:35Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:48:52Z",
+        "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "reasons": [
+      "version: readline expected 8.3 observed 8.3"
+    ],
+    "target": {
+      "ami_id": "ami-0393748551873fc42",
+      "kind": "ami",
+      "region": "us-west-2"
+    },
+    "not_proven": [],
+    "env_failures": [],
+    "resource_changes": {
+      "created": [
+        {
+          "id": "sg-0d356ec9713950dbb",
+          "kind": "SecurityGroup"
+        },
+        {
+          "id": "i-0481e8bac59593e73",
+          "kind": "Instance"
+        }
+      ],
+      "deleted": [
+        {
+          "id": "i-0481e8bac59593e73",
+          "kind": "Instance"
+        },
+        {
+          "id": "sg-0d356ec9713950dbb",
+          "kind": "SecurityGroup"
+        }
+      ]
+    },
+    "finished_at": "2026-12-15T02:48:52Z",
+    "test": "readline",
+    "packages": [
+      "readline"
+    ],
+    "variant": "aws-k8s-1.37",
+    "hash_checks_passed": true,
+    "artifact_hashes_valid": true
+  },
+  {
+    "run_id": "host-20261215-libffi",
+    "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libffi/runs/host-20261215-libffi",
+    "run_exit": 0,
+    "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+    "verdict": "PASS",
+    "evidence_sha256": "178cce4ddafd56e0b1c7f82748932171fedf5557d5cb6e1652fddc394adc21b9",
+    "audits": {
+      "validate": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libffi",
+          "validate",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libffi/runs/host-20261215-libffi/evidence.json"
+        ],
+        "started_at": "2026-12-15T02:41:34Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:41:34Z",
+        "stdout_sha256": "43015a5622ee1e958f57683190ee88a0495ff2c3b81d31d399a1e494cf3a9ff8",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "judge-verify": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libffi",
+          "judge",
+          "--verify",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libffi/runs/host-20261215-libffi/evidence.json"
+        ],
+        "started_at": "2026-12-15T02:41:34Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:41:34Z",
+        "stdout_sha256": "608f3623364977de2c26a2742bf13920405d64e09a22ec8bf538afff3227537d",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "residue-before": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libffi",
+          "residue",
+          "--run-id",
+          "host-20261215-libffi",
+          "--region",
+          "us-west-2"
+        ],
+        "started_at": "2026-12-15T02:41:34Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:41:52Z",
+        "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "cleanup": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libffi",
+          "cleanup",
+          "--run-id",
+          "host-20261215-libffi",
+          "--region",
+          "us-west-2",
+          "--runs-dir",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libffi/runs"
+        ],
+        "started_at": "2026-12-15T02:41:52Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:42:09Z",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "residue-after": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libffi",
+          "residue",
+          "--run-id",
+          "host-20261215-libffi",
+          "--region",
+          "us-west-2"
+        ],
+        "started_at": "2026-12-15T02:42:09Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:42:27Z",
+        "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "reasons": [
+      "version: libffi expected 3.8.3 observed 3.8.3"
+    ],
+    "target": {
+      "ami_id": "ami-0c1d6a95bdebee438",
+      "kind": "ami",
+      "region": "us-west-2"
+    },
+    "not_proven": [],
+    "env_failures": [],
+    "resource_changes": {
+      "created": [
+        {
+          "id": "sg-0a3c0d1d920bf817a",
+          "kind": "SecurityGroup"
+        },
+        {
+          "id": "i-0927573a9f7e9a9c0",
+          "kind": "Instance"
+        }
+      ],
+      "deleted": [
+        {
+          "id": "i-0927573a9f7e9a9c0",
+          "kind": "Instance"
+        },
+        {
+          "id": "sg-0a3c0d1d920bf817a",
+          "kind": "SecurityGroup"
+        }
+      ]
+    },
+    "finished_at": "2026-12-15T02:42:27Z",
+    "test": "libffi",
+    "packages": [
+      "libffi"
+    ],
+    "variant": "aws-dev",
+    "hash_checks_passed": true,
+    "artifact_hashes_valid": true
+  },
+  {
+    "run_id": "host-20261215-libinih",
+    "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libinih/runs/host-20261215-libinih",
+    "run_exit": 0,
+    "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+    "verdict": "PASS",
+    "evidence_sha256": "fade1754a41cd43e50a73a1f02764c8e6ccc851e91bbb83df93185fbe6c5e7a7",
+    "audits": {
+      "validate": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libinih",
+          "validate",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libinih/runs/host-20261215-libinih/evidence.json"
+        ],
+        "started_at": "2026-12-15T02:48:16Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:48:16Z",
+        "stdout_sha256": "383790bf8772d5623df204943b60dc443a2dac97aebf23d824c35f568d520b16",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "judge-verify": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libinih",
+          "judge",
+          "--verify",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libinih/runs/host-20261215-libinih/evidence.json"
+        ],
+        "started_at": "2026-12-15T02:48:16Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:48:16Z",
+        "stdout_sha256": "92a0b0a33d1d01456d076f0d86d79bf97865afce5a8f57b76877f4b36c4e7ef3",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "residue-before": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libinih",
+          "residue",
+          "--run-id",
+          "host-20261215-libinih",
+          "--region",
+          "us-west-2"
+        ],
+        "started_at": "2026-12-15T02:48:16Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:48:34Z",
+        "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "cleanup": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libinih",
+          "cleanup",
+          "--run-id",
+          "host-20261215-libinih",
+          "--region",
+          "us-west-2",
+          "--runs-dir",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libinih/runs"
+        ],
+        "started_at": "2026-12-15T02:48:34Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:48:51Z",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "residue-after": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libinih",
+          "residue",
+          "--run-id",
+          "host-20261215-libinih",
+          "--region",
+          "us-west-2"
+        ],
+        "started_at": "2026-12-15T02:48:51Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:49:08Z",
+        "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "reasons": [
+      "version: libinih expected 63 observed 63"
+    ],
+    "target": {
+      "ami_id": "ami-0393748551873fc42",
+      "kind": "ami",
+      "region": "us-west-2"
+    },
+    "not_proven": [],
+    "env_failures": [],
+    "resource_changes": {
+      "created": [
+        {
+          "id": "sg-030640892118f13ae",
+          "kind": "SecurityGroup"
+        },
+        {
+          "id": "i-0aca1220c34024cb0",
+          "kind": "Instance"
+        }
+      ],
+      "deleted": [
+        {
+          "id": "i-0aca1220c34024cb0",
+          "kind": "Instance"
+        },
+        {
+          "id": "sg-030640892118f13ae",
+          "kind": "SecurityGroup"
+        }
+      ]
+    },
+    "finished_at": "2026-12-15T02:49:08Z",
+    "test": "libinih",
+    "packages": [
+      "libinih"
+    ],
+    "variant": "aws-k8s-1.37",
+    "hash_checks_passed": true,
+    "artifact_hashes_valid": true
+  },
+  {
+    "run_id": "host-20261215-rdma-core",
+    "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/rdma-core/runs/host-20261215-rdma-core",
+    "run_exit": 3,
+    "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+    "verdict": "PARTIAL",
+    "evidence_sha256": "3cf3a8ebfc612836bb96119a59384db6a740540221fc9270fda8647fe809cff8",
+    "audits": {
+      "validate": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/rdma-core",
+          "validate",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/rdma-core/runs/host-20261215-rdma-core/evidence.json"
+        ],
+        "started_at": "2026-12-15T02:47:01Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:47:01Z",
+        "stdout_sha256": "a05a8c3e390eea9ef2e67891bd4cc642282be9b2e0b147c44fa7a629175d4526",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "judge-verify": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/rdma-core",
+          "judge",
+          "--verify",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/rdma-core/runs/host-20261215-rdma-core/evidence.json"
+        ],
+        "started_at": "2026-12-15T02:47:01Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:47:01Z",
+        "stdout_sha256": "195dfe1b650c191c8c54899be3d4ae62d8f5a20e93ab1f6c7714b82d1ff7dc15",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "residue-before": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/rdma-core",
+          "residue",
+          "--run-id",
+          "host-20261215-rdma-core",
+          "--region",
+          "us-west-2"
+        ],
+        "started_at": "2026-12-15T02:47:01Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:47:18Z",
+        "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "cleanup": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/rdma-core",
+          "cleanup",
+          "--run-id",
+          "host-20261215-rdma-core",
+          "--region",
+          "us-west-2",
+          "--runs-dir",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/rdma-core/runs"
+        ],
+        "started_at": "2026-12-15T02:47:18Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:47:36Z",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "residue-after": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/rdma-core",
+          "residue",
+          "--run-id",
+          "host-20261215-rdma-core",
+          "--region",
+          "us-west-2"
+        ],
+        "started_at": "2026-12-15T02:47:36Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:47:53Z",
+        "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "reasons": [
+      "rdma-traffic: not provable: no shipped program moves RDMA data: rdma-core.spec %exclude's the pingpong, rping and rdma_client/server tools"
+    ],
+    "target": {
+      "ami_id": "ami-0393748551873fc42",
+      "kind": "ami",
+      "region": "us-west-2"
+    },
+    "not_proven": [
+      "rdma-traffic: not provable: no shipped program moves RDMA data: rdma-core.spec %exclude's the pingpong, rping and rdma_client/server tools"
+    ],
+    "env_failures": [],
+    "resource_changes": {
+      "created": [
+        {
+          "id": "sg-05a6fc54dd17dec8a",
+          "kind": "SecurityGroup"
+        },
+        {
+          "id": "i-074f80d285bc5e4e4",
+          "kind": "Instance"
+        }
+      ],
+      "deleted": [
+        {
+          "id": "i-074f80d285bc5e4e4",
+          "kind": "Instance"
+        },
+        {
+          "id": "sg-05a6fc54dd17dec8a",
+          "kind": "SecurityGroup"
+        }
+      ]
+    },
+    "finished_at": "2026-12-15T02:47:53Z",
+    "test": "rdma-core",
+    "packages": [
+      "rdma-core"
+    ],
+    "variant": "aws-k8s-1.37",
+    "hash_checks_passed": true,
+    "artifact_hashes_valid": true
+  },
+  {
+    "run_id": "host-20261215-ecs",
+    "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ecs/runs/host-20261215-ecs",
+    "run_exit": 0,
+    "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+    "verdict": "PASS",
+    "evidence_sha256": "08c81519d273a3a899fe0f4728f4aaee946c9e8fe7040772b61fe53fdc3507f0",
+    "audits": {
+      "validate": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ecs",
+          "validate",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ecs/runs/host-20261215-ecs/evidence.json"
+        ],
+        "started_at": "2026-12-15T02:42:21Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:42:21Z",
+        "stdout_sha256": "7f42edc611f41d0b4d0c30cf7a510621229d09eafaf119380e2ccc7acf3f3a98",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "judge-verify": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ecs",
+          "judge",
+          "--verify",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ecs/runs/host-20261215-ecs/evidence.json"
+        ],
+        "started_at": "2026-12-15T02:42:21Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:42:21Z",
+        "stdout_sha256": "488213e3218cf7aa76eaf71924980d85c02280f63ad563119fb8f34acb05b7f3",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "residue-before": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ecs",
+          "residue",
+          "--run-id",
+          "host-20261215-ecs",
+          "--region",
+          "us-west-2"
+        ],
+        "started_at": "2026-12-15T02:42:21Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:42:39Z",
+        "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "cleanup": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ecs",
+          "cleanup",
+          "--run-id",
+          "host-20261215-ecs",
+          "--region",
+          "us-west-2",
+          "--runs-dir",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ecs/runs"
+        ],
+        "started_at": "2026-12-15T02:42:39Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:42:56Z",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "residue-after": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ecs",
+          "residue",
+          "--run-id",
+          "host-20261215-ecs",
+          "--region",
+          "us-west-2"
+        ],
+        "started_at": "2026-12-15T02:42:56Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:43:14Z",
+        "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "reasons": [
+      "docker-engine-version-25: not applicable on aws-ecs-4",
+      "docker-cli-version-25: not applicable on aws-ecs-4",
+      "version: docker-cli-25 not checked on aws-ecs-4 (scoped to aws-ecs-2*)",
+      "version: docker-engine-25 not checked on aws-ecs-4 (scoped to aws-ecs-2*)",
+      "version: ecs-agent expected 1.108.3 observed 1.108.3"
+    ],
+    "target": {
+      "ami_id": "ami-02f42bad6d260b12a",
+      "kind": "ami",
+      "region": "us-west-2"
+    },
+    "not_proven": [
+      "vpc-branch-eni: not tested: needs the account-wide awsvpcTrunking setting, which brtest leaves off (A3)",
+      "ecs-eni: not tested: only the ECS agent's netlib platforms call it, and the EC2 agent never uses them (ecs-agent netlib/platform/common_linux.go:819, A4)",
+      "vpc-tunnel: not tested: only the ECS agent's netlib platforms call it, and the EC2 agent never uses them (ecs-agent netlib/platform/common_linux.go:893-897, A4)",
+      "vpc-bridge: not tested: the EC2 ECS agent never calls it: no agent Go file names it, and awsvpc tasks use vpc-eni or vpc-branch-eni (ecs-agent task_linux.go:322-335, A4)",
+      "version of amazon-ecs-cni-plugins (2026.05.0): observed, not asserted",
+      "version of amazon-ssm-agent-plugin (amazon-ssm-agent) (3.3.5828.0): observed, not asserted",
+      "version of amazon-vpc-cni-plugins (1.3): observed, not asserted",
+      "version of docker-cli-29 (29.9.3): observed, not asserted",
+      "version of docker-engine-29 (29.9.3): observed, not asserted",
+      "version of docker-init (19.03.15): observed, not asserted"
+    ],
+    "env_failures": [],
+    "resource_changes": {
+      "created": [
+        {
+          "id": "sg-047f6f5ac55729c84",
+          "kind": "SecurityGroup"
+        },
+        {
+          "id": "i-010c1e6c279c3ed1a",
+          "kind": "Instance"
+        },
+        {
+          "id": "arn:aws:ecs:us-west-2:858688938258:container-instance/construct-ecs-warm/6adb92ad147246c0b1cdbfaedbb7048b",
+          "kind": "EcsContainerInstance"
+        },
+        {
+          "id": "arn:aws:ecs:us-west-2:858688938258:task-definition/brtest-907173f9-bridge:1",
+          "kind": "EcsTaskDefinition"
+        },
+        {
+          "id": "arn:aws:ecs:us-west-2:858688938258:task/construct-ecs-warm/a66da3a2939442a6875b60f25a21b2c9",
+          "kind": "EcsTask"
+        },
+        {
+          "id": "arn:aws:ecs:us-west-2:858688938258:task-definition/brtest-907173f9-exec:1",
+          "kind": "EcsTaskDefinition"
+        },
+        {
+          "id": "arn:aws:ecs:us-west-2:858688938258:task/construct-ecs-warm/f9cbb2d3f0974a8c8a37192e0004cc3c",
+          "kind": "EcsTask"
+        },
+        {
+          "id": "arn:aws:ecs:us-west-2:858688938258:task-definition/brtest-907173f9-awsvpc:1",
+          "kind": "EcsTaskDefinition"
+        },
+        {
+          "id": "arn:aws:ecs:us-west-2:858688938258:task/construct-ecs-warm/683ad74ef62747fc877ad24d7750e845",
+          "kind": "EcsTask"
+        }
+      ],
+      "deleted": [
+        {
+          "id": "arn:aws:ecs:us-west-2:858688938258:task/construct-ecs-warm/683ad74ef62747fc877ad24d7750e845",
+          "kind": "EcsTask"
+        },
+        {
+          "id": "arn:aws:ecs:us-west-2:858688938258:task/construct-ecs-warm/a66da3a2939442a6875b60f25a21b2c9",
+          "kind": "EcsTask"
+        },
+        {
+          "id": "arn:aws:ecs:us-west-2:858688938258:task/construct-ecs-warm/f9cbb2d3f0974a8c8a37192e0004cc3c",
+          "kind": "EcsTask"
+        },
+        {
+          "id": "arn:aws:ecs:us-west-2:858688938258:container-instance/construct-ecs-warm/6adb92ad147246c0b1cdbfaedbb7048b",
+          "kind": "EcsContainerInstance"
+        },
+        {
+          "id": "i-010c1e6c279c3ed1a",
+          "kind": "Instance"
+        },
+        {
+          "id": "sg-047f6f5ac55729c84",
+          "kind": "SecurityGroup"
+        },
+        {
+          "id": "arn:aws:ecs:us-west-2:858688938258:task-definition/brtest-907173f9-awsvpc:1",
+          "kind": "EcsTaskDefinition"
+        },
+        {
+          "id": "arn:aws:ecs:us-west-2:858688938258:task-definition/brtest-907173f9-bridge:1",
+          "kind": "EcsTaskDefinition"
+        },
+        {
+          "id": "arn:aws:ecs:us-west-2:858688938258:task-definition/brtest-907173f9-exec:1",
+          "kind": "EcsTaskDefinition"
+        }
+      ]
+    },
+    "finished_at": "2026-12-15T02:43:14Z",
+    "test": "ecs",
+    "packages": [
+      "ecs-agent"
+    ],
+    "variant": "aws-ecs-4",
+    "hash_checks_passed": true,
+    "artifact_hashes_valid": true
+  },
+  {
+    "run_id": "host-20261215-aws-otel-collector",
+    "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/aws-otel-collector/runs/host-20261215-aws-otel-collector",
+    "run_exit": 0,
+    "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+    "verdict": "PASS",
+    "evidence_sha256": "e2c23e3d1b82c9e55c696710ab44ba419dd4a959cf0c08e726ee83e632c13ea5",
+    "audits": {
+      "validate": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/aws-otel-collector",
+          "validate",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/aws-otel-collector/runs/host-20261215-aws-otel-collector/evidence.json"
+        ],
+        "started_at": "2026-12-15T02:42:20Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:42:20Z",
+        "stdout_sha256": "c234f15e684907d89272c7f5494ca40c7320d511b80f909d9703a7f81ecfe8a5",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "judge-verify": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/aws-otel-collector",
+          "judge",
+          "--verify",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/aws-otel-collector/runs/host-20261215-aws-otel-collector/evidence.json"
+        ],
+        "started_at": "2026-12-15T02:42:20Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:42:20Z",
+        "stdout_sha256": "b9622dbf5af05b8858941f90509c80843c6f6b24c1019a5d9cb829cd8a962581",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "residue-before": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/aws-otel-collector",
+          "residue",
+          "--run-id",
+          "host-20261215-aws-otel-collector",
+          "--region",
+          "us-west-2"
+        ],
+        "started_at": "2026-12-15T02:42:20Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:42:38Z",
+        "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "cleanup": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/aws-otel-collector",
+          "cleanup",
+          "--run-id",
+          "host-20261215-aws-otel-collector",
+          "--region",
+          "us-west-2",
+          "--runs-dir",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/aws-otel-collector/runs"
+        ],
+        "started_at": "2026-12-15T02:42:38Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:42:55Z",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "residue-after": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/aws-otel-collector",
+          "residue",
+          "--run-id",
+          "host-20261215-aws-otel-collector",
+          "--region",
+          "us-west-2"
+        ],
+        "started_at": "2026-12-15T02:42:55Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:43:12Z",
+        "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "reasons": [
+      "version: aws-otel-collector expected 0.51.0 observed 0.51.0"
+    ],
+    "target": {
+      "ami_id": "ami-0c1d6a95bdebee438",
+      "kind": "ami",
+      "region": "us-west-2"
+    },
+    "not_proven": [],
+    "env_failures": [],
+    "resource_changes": {
+      "created": [
+        {
+          "id": "sg-08ea71003f89f6fba",
+          "kind": "SecurityGroup"
+        },
+        {
+          "id": "i-035137104edd12080",
+          "kind": "Instance"
+        }
+      ],
+      "deleted": [
+        {
+          "id": "i-035137104edd12080",
+          "kind": "Instance"
+        },
+        {
+          "id": "sg-08ea71003f89f6fba",
+          "kind": "SecurityGroup"
+        }
+      ]
+    },
+    "finished_at": "2026-12-15T02:43:12Z",
+    "test": "aws-otel-collector",
+    "packages": [
+      "aws-otel-collector"
+    ],
+    "variant": "aws-dev",
+    "hash_checks_passed": true,
+    "artifact_hashes_valid": true
+  },
+  {
+    "run_id": "host-20261215-ephemeral-storage",
+    "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ephemeral-storage/runs/host-20261215-ephemeral-storage",
+    "run_exit": 0,
+    "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+    "verdict": "PASS",
+    "evidence_sha256": "5bea33ec3a0c7eee65fe38dbe2d075bcc041c8f8e8addb772bade611c235f03e",
+    "audits": {
+      "validate": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ephemeral-storage",
+          "validate",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ephemeral-storage/runs/host-20261215-ephemeral-storage/evidence.json"
+        ],
+        "started_at": "2026-12-15T02:47:02Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:47:02Z",
+        "stdout_sha256": "6d27db1adeadd694c28a0536840249830184f37972ca1dd741b8a645bdfcd38b",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "judge-verify": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ephemeral-storage",
+          "judge",
+          "--verify",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ephemeral-storage/runs/host-20261215-ephemeral-storage/evidence.json"
+        ],
+        "started_at": "2026-12-15T02:47:02Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:47:02Z",
+        "stdout_sha256": "33cdfa730273617918b97c7733c155bd0a8876c6a2bf6cb359408f647e470a66",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "residue-before": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ephemeral-storage",
+          "residue",
+          "--run-id",
+          "host-20261215-ephemeral-storage",
+          "--region",
+          "us-west-2"
+        ],
+        "started_at": "2026-12-15T02:47:02Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:47:20Z",
+        "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "cleanup": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ephemeral-storage",
+          "cleanup",
+          "--run-id",
+          "host-20261215-ephemeral-storage",
+          "--region",
+          "us-west-2",
+          "--runs-dir",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ephemeral-storage/runs"
+        ],
+        "started_at": "2026-12-15T02:47:20Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:47:38Z",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "residue-after": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ephemeral-storage",
+          "residue",
+          "--run-id",
+          "host-20261215-ephemeral-storage",
+          "--region",
+          "us-west-2"
+        ],
+        "started_at": "2026-12-15T02:47:38Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:47:55Z",
+        "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "reasons": [
+      "version: xfsprogs expected 7.3.0 observed 7.3.0"
+    ],
+    "target": {
+      "ami_id": "ami-0393748551873fc42",
+      "kind": "ami",
+      "region": "us-west-2"
+    },
+    "not_proven": [
+      "version of mdadm (4.6): observed, not asserted"
+    ],
+    "env_failures": [],
+    "resource_changes": {
+      "created": [
+        {
+          "id": "sg-0916fda4c2b6f9769",
+          "kind": "SecurityGroup"
+        },
+        {
+          "id": "i-0ceeaac315a460625",
+          "kind": "Instance"
+        }
+      ],
+      "deleted": [
+        {
+          "id": "i-0ceeaac315a460625",
+          "kind": "Instance"
+        },
+        {
+          "id": "sg-0916fda4c2b6f9769",
+          "kind": "SecurityGroup"
+        }
+      ]
+    },
+    "finished_at": "2026-12-15T02:47:55Z",
+    "test": "ephemeral-storage",
+    "packages": [
+      "xfsprogs"
+    ],
+    "variant": "aws-k8s-1.37",
+    "hash_checks_passed": true,
+    "artifact_hashes_valid": true
+  },
+  {
+    "run_id": "host-20261215-kubernetes",
+    "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kubernetes/runs/host-20261215-kubernetes",
+    "run_exit": 0,
+    "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+    "verdict": "PASS",
+    "evidence_sha256": "c29af0d6d6678e2bcc8184f3c24cec5eb93af3d275c0f0579d500877a2061419",
+    "audits": {
+      "validate": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kubernetes",
+          "validate",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kubernetes/runs/host-20261215-kubernetes/evidence.json"
+        ],
+        "started_at": "2026-12-15T02:42:32Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:42:32Z",
+        "stdout_sha256": "536be41c194d3b885d7302e77ad592469a7a907b01a834966a01aab75158cb7e",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "judge-verify": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kubernetes",
+          "judge",
+          "--verify",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kubernetes/runs/host-20261215-kubernetes/evidence.json"
+        ],
+        "started_at": "2026-12-15T02:42:32Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:42:32Z",
+        "stdout_sha256": "cb63146b76188ce02d94e05f56312d1c10658355bdaeba2e70d60cdcf6d8bb8f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "residue-before": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kubernetes",
+          "residue",
+          "--run-id",
+          "host-20261215-kubernetes",
+          "--region",
+          "us-west-2"
+        ],
+        "started_at": "2026-12-15T02:42:32Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:42:51Z",
+        "stdout_sha256": "865876fa5fdc14d4b3f56abdc119bfb3863861b196037dfc3fd261f723d3e2f9",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "cleanup": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kubernetes",
+          "cleanup",
+          "--run-id",
+          "host-20261215-kubernetes",
+          "--region",
+          "us-west-2",
+          "--runs-dir",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kubernetes/runs"
+        ],
+        "started_at": "2026-12-15T02:42:51Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:43:10Z",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "residue-after": {
+        "argv": [
+          "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+          "--repo",
+          "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kubernetes",
+          "residue",
+          "--run-id",
+          "host-20261215-kubernetes",
+          "--region",
+          "us-west-2"
+        ],
+        "started_at": "2026-12-15T02:43:10Z",
+        "exit_code": 0,
+        "finished_at": "2026-12-15T02:43:29Z",
+        "stdout_sha256": "865876fa5fdc14d4b3f56abdc119bfb3863861b196037dfc3fd261f723d3e2f9",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "reasons": [
+      "kubelet-version-1-31: not applicable on aws-k8s-1.37",
+      "kubelet-version-1-32: not applicable on aws-k8s-1.37",
+      "kubelet-version-1-33: not applicable on aws-k8s-1.37",
+      "kubelet-version-1-34: not applicable on aws-k8s-1.37",
+      "kubelet-version-1-35: not applicable on aws-k8s-1.37",
+      "kubelet-version-1-36: not applicable on aws-k8s-1.37",
+      "version: kubernetes-1.31 not checked on aws-k8s-1.37 (scoped to aws-k8s-1.31)",
+      "version: kubernetes-1.32 not checked on aws-k8s-1.37 (scoped to aws-k8s-1.32)",
+      "version: kubernetes-1.33 not checked on aws-k8s-1.37 (scoped to aws-k8s-1.33)",
+      "version: kubernetes-1.34 not checked on aws-k8s-1.37 (scoped to aws-k8s-1.34)",
+      "version: kubernetes-1.35 not checked on aws-k8s-1.37 (scoped to aws-k8s-1.35)",
+      "version: kubernetes-1.36 not checked on aws-k8s-1.37 (scoped to aws-k8s-1.36)",
+      "version: ecr-credential-provider-1.31 not checked on aws-k8s-1.37 (scoped to aws-k8s-1.31)",
+      "version: ecr-credential-provider-1.32 not checked on aws-k8s-1.37 (scoped to aws-k8s-1.32)",
+      "version: ecr-credential-provider-1.33 not checked on aws-k8s-1.37 (scoped to aws-k8s-1.33)",
+      "version: ecr-credential-provider-1.34 not checked on aws-k8s-1.37 (scoped to aws-k8s-1.34)",
+      "version: ecr-credential-provider-1.35 not checked on aws-k8s-1.37 (scoped to aws-k8s-1.35)",
+      "version: ecr-credential-provider-1.36 not checked on aws-k8s-1.37 (scoped to aws-k8s-1.36)",
+      "version: pigz not checked on x86_64 (scoped to aarch64)",
+      "version: ecr-credential-provider-1.37 expected 1.37.1 observed 1.37.1",
+      "version: kubelet-1.37 (kubernetes-1.37) expected 1.37.1 observed 1.37.1"
+    ],
+    "target": {
+      "ami_id": "ami-0393748551873fc42",
+      "kind": "ami",
+      "region": "us-west-2"
+    },
+    "not_proven": [
+      "version of aws-signing-helper (1.8.7): observed, not asserted",
+      "version of containerd-2.3 (2.3.8): observed, not asserted",
+      "version of runc (1.4.4): observed, not asserted"
+    ],
+    "env_failures": [],
+    "resource_changes": {
+      "created": [
+        {
+          "id": "sg-02dd6373997eded3d",
+          "kind": "SecurityGroup"
+        },
+        {
+          "id": "i-0be638d4b69f6bd81",
+          "kind": "Instance"
+        },
+        {
+          "id": "construct-warm-1-37/-/namespace/brtest-2ad6004f",
+          "kind": "KubeObject"
+        },
+        {
+          "id": "construct-warm-1-37/brtest-2ad6004f/pod/brtest-2ad6004f-probe",
+          "kind": "KubeObject"
+        }
+      ],
+      "deleted": [
+        {
+          "id": "construct-warm-1-37/brtest-2ad6004f/pod/brtest-2ad6004f-probe",
+          "kind": "KubeObject"
+        },
+        {
+          "id": "construct-warm-1-37/-/namespace/brtest-2ad6004f",
+          "kind": "KubeObject"
+        },
+        {
+          "id": "i-0be638d4b69f6bd81",
+          "kind": "Instance"
+        },
+        {
+          "id": "sg-02dd6373997eded3d",
+          "kind": "SecurityGroup"
+        }
+      ]
+    },
+    "finished_at": "2026-12-15T02:43:29Z",
+    "test": "kubernetes",
+    "packages": [],
+    "variant": "aws-k8s-1.37",
+    "hash_checks_passed": true,
+    "artifact_hashes_valid": true
+  }
+]

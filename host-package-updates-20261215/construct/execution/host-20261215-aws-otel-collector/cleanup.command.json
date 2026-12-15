@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/aws-otel-collector",
+    "cleanup",
+    "--run-id",
+    "host-20261215-aws-otel-collector",
+    "--region",
+    "us-west-2",
+    "--runs-dir",
+    "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/aws-otel-collector/runs"
+  ],
+  "started_at": "2026-12-15T02:42:38Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T02:42:55Z",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

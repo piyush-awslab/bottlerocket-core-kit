@@ -1,0 +1,2 @@
+kmod version 34.4
++ZSTD -XZ +ZLIB -OPENSSL

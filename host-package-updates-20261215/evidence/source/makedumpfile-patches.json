@@ -1,0 +1,14 @@
+[
+  {
+    "patch": "0000-fix-strip-invocation-for-TARGET-env-variable.patch",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "patch": "0001-do-not-overlink-with-bzip2.patch",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+]

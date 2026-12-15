@@ -1,0 +1,79 @@
+{
+  "reason": "The ECS profile lacks ec2:DescribeInstances required by Kubernetes variant startup.",
+  "recovery": "Switched only these nine test instances to the existing EKS node profile and rebooted before any checks ran.",
+  "shared_iam_policies_changed": false,
+  "instances": [
+    {
+      "run_id": "host-20261215-ethtool",
+      "instance_id": "i-0b4ed563537b14350",
+      "old_profile": "construct-ecs-node",
+      "new_profile": "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5",
+      "reboot_requested": true,
+      "checks_started_before_recovery": false
+    },
+    {
+      "run_id": "host-20261215-iproute",
+      "instance_id": "i-0c32f8e02c12d21d1",
+      "old_profile": "construct-ecs-node",
+      "new_profile": "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5",
+      "reboot_requested": true,
+      "checks_started_before_recovery": false
+    },
+    {
+      "run_id": "host-20261215-kmod",
+      "instance_id": "i-0bb699f322cd314f5",
+      "old_profile": "construct-ecs-node",
+      "new_profile": "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5",
+      "reboot_requested": true,
+      "checks_started_before_recovery": false
+    },
+    {
+      "run_id": "host-20261215-nvme-cli",
+      "instance_id": "i-0824e0f48c8f5f1bd",
+      "old_profile": "construct-ecs-node",
+      "new_profile": "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5",
+      "reboot_requested": true,
+      "checks_started_before_recovery": false
+    },
+    {
+      "run_id": "host-20261215-xfsprogs",
+      "instance_id": "i-073e6e0199bd4070c",
+      "old_profile": "construct-ecs-node",
+      "new_profile": "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5",
+      "reboot_requested": true,
+      "checks_started_before_recovery": false
+    },
+    {
+      "run_id": "host-20261215-readline",
+      "instance_id": "i-0481e8bac59593e73",
+      "old_profile": "construct-ecs-node",
+      "new_profile": "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5",
+      "reboot_requested": true,
+      "checks_started_before_recovery": false
+    },
+    {
+      "run_id": "host-20261215-libinih",
+      "instance_id": "i-0aca1220c34024cb0",
+      "old_profile": "construct-ecs-node",
+      "new_profile": "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5",
+      "reboot_requested": true,
+      "checks_started_before_recovery": false
+    },
+    {
+      "run_id": "host-20261215-rdma-core",
+      "instance_id": "i-074f80d285bc5e4e4",
+      "old_profile": "construct-ecs-node",
+      "new_profile": "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5",
+      "reboot_requested": true,
+      "checks_started_before_recovery": false
+    },
+    {
+      "run_id": "host-20261215-ephemeral-storage",
+      "instance_id": "i-0ceeaac315a460625",
+      "old_profile": "construct-ecs-node",
+      "new_profile": "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5",
+      "reboot_requested": true,
+      "checks_started_before_recovery": false
+    }
+  ]
+}

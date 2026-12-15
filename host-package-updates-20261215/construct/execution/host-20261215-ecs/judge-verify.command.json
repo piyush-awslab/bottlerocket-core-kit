@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ecs",
+    "judge",
+    "--verify",
+    "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ecs/runs/host-20261215-ecs/evidence.json"
+  ],
+  "started_at": "2026-12-15T02:42:21Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T02:42:21Z",
+  "stdout_sha256": "488213e3218cf7aa76eaf71924980d85c02280f63ad563119fb8f34acb05b7f3",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

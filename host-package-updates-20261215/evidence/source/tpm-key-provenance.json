@@ -1,0 +1,7 @@
+{
+  "url": "https://keys.openpgp.org/vks/v1/by-fingerprint/7A8F470DA9C8B2CACED1DBAAF1B152D9441A2563",
+  "fingerprint": "7A8F470DA9C8B2CACED1DBAAF1B152D9441A2563",
+  "declared_by": "tpm2-software/tpm2-tss 4.2.3 MAINTAINERS.md",
+  "show_keys": "",
+  "signature_verified": true
+}

@@ -1,0 +1,28 @@
+{
+  "state": "complete",
+  "pid": 3681643,
+  "started_at": "2026-12-15T02:38:13Z",
+  "run_id": "host-20261215-rdma-core",
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/rdma-core",
+    "run",
+    "rdma-core",
+    "--ami",
+    "ami-0393748551873fc42",
+    "--region",
+    "us-west-2",
+    "--run-id",
+    "host-20261215-rdma-core",
+    "--expect",
+    "rdma-core=66.0",
+    "--instance-profile",
+    "construct-ecs-node"
+  ],
+  "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/rdma-core/runs/host-20261215-rdma-core",
+  "run_exit": 3,
+  "run_finished_at": "2026-12-15T02:47:01Z",
+  "verdict": "PARTIAL",
+  "finished_at": "2026-12-15T02:47:53Z"
+}

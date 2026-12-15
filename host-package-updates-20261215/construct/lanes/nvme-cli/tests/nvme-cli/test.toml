@@ -1,0 +1,55 @@
+format = 1
+name = "nvme-cli"
+summary = "nvme-cli lists and identifies the EBS NVMe controller and namespace."
+covers = ["nvme-cli"]
+variants = ["aws-k8s-1.37"]
+host = "read-only"
+baseline = false
+
+[[check]]
+id = "list"
+kind = "functional"
+purpose = "nvme list -o json reports an EBS namespace"
+context = "host"
+argv = ["nvme", "list", "-o", "json"]
+expect = { exit = 0, json-path = '$.Devices[0].ModelNumber', matches = '^Amazon Elastic Block Store' }
+
+[[check]]
+id = "id-ctrl"
+kind = "functional"
+purpose = "an Identify Controller admin command to /dev/nvme0 returns the EBS model"
+context = "host"
+argv = ["nvme", "id-ctrl", "/dev/nvme0", "-o", "json"]
+expect = { exit = 0, json-path = '$.mn', matches = '^Amazon Elastic Block Store' }
+
+[[check]]
+id = "id-ns"
+kind = "functional"
+purpose = "an Identify Namespace admin command to /dev/nvme0n1 returns its size fields"
+context = "host"
+argv = ["nvme", "id-ns", "/dev/nvme0n1"]
+expect = { exit = 0, stdout-matches = '(?m)^nsze\s*: 0x[0-9a-f]+$' }
+
+[[check]]
+id = "version"
+kind = "version-proof"
+purpose = "the nvme binary reports the nvme-cli version in the host inventory"
+context = "host"
+argv = ["nvme", "--version"]
+expect = { exit = 0, stdout-has-version-of = "nvme-cli" }
+
+[[check]]
+id = "nvme-cli-artifact-0"
+kind = "version-proof"
+purpose = "the running nvme-cli file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/lib/libnvme3.so.1.0.0"]
+expect = { exit = 0, stdout-trimmed-equals = "05be673dcbc41d406390e461a94577735d617f18fb47b329147bfa38a6ccc1fc  /usr/lib/libnvme3.so.1.0.0" }
+
+[[check]]
+id = "nvme-cli-artifact-1"
+kind = "version-proof"
+purpose = "the running nvme-cli file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/sbin/nvme"]
+expect = { exit = 0, stdout-trimmed-equals = "7c8268643c03ff92ea2b2def7431eec2a331fc5c1e839d140b2faa114b159c31  /usr/sbin/nvme" }

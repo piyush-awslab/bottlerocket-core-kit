@@ -1,0 +1,128 @@
+{
+  "run_id": "host-20261215-kdump",
+  "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kdump/runs/host-20261215-kdump",
+  "run_exit": 0,
+  "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+  "verdict": "PASS",
+  "evidence_sha256": "d9cc12647cca1859828b1639f713ee309967c509b8a985ebb85de36393bf99b9",
+  "audits": {
+    "validate": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kdump",
+        "validate",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kdump/runs/host-20261215-kdump/evidence.json"
+      ],
+      "started_at": "2026-12-15T02:52:02Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:52:02Z",
+      "stdout_sha256": "bff8d28b89a0a66f78964d895988e845d0b74e456eaa68c54f6f051cd36fee3a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "judge-verify": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kdump",
+        "judge",
+        "--verify",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kdump/runs/host-20261215-kdump/evidence.json"
+      ],
+      "started_at": "2026-12-15T02:52:02Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:52:02Z",
+      "stdout_sha256": "c5ffa3429e6a4350d29d721f69398b9c30dd2ccae338f71b48cb2c437e900afd",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "residue-before": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kdump",
+        "residue",
+        "--run-id",
+        "host-20261215-kdump",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-15T02:52:02Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:52:20Z",
+      "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "cleanup": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kdump",
+        "cleanup",
+        "--run-id",
+        "host-20261215-kdump",
+        "--region",
+        "us-west-2",
+        "--runs-dir",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kdump/runs"
+      ],
+      "started_at": "2026-12-15T02:52:20Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:52:38Z",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "residue-after": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kdump",
+        "residue",
+        "--run-id",
+        "host-20261215-kdump",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-15T02:52:38Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:52:55Z",
+      "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "reasons": [
+    "version: makedumpfile expected 1.8.0 observed 1.8.0"
+  ],
+  "target": {
+    "ami_id": "ami-0c1d6a95bdebee438",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [
+    "version of kexec-tools (2.0.32): observed, not asserted",
+    "version of libelf (0.197): observed, not asserted"
+  ],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "sg-0045d1a8ad0c50bf8",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-0ba23a8ba4b574787",
+        "kind": "Instance"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "i-0ba23a8ba4b574787",
+        "kind": "Instance"
+      },
+      {
+        "id": "sg-0045d1a8ad0c50bf8",
+        "kind": "SecurityGroup"
+      }
+    ]
+  },
+  "finished_at": "2026-12-15T02:52:55Z"
+}

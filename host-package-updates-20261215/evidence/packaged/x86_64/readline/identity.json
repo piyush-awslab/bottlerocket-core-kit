@@ -1,0 +1,21 @@
+{
+  "package": "readline",
+  "architecture": "x86_64",
+  "version": "8.3",
+  "requested": "8.3.6",
+  "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/readline/bottlerocket-readline-8.3-1.1797297232.282a7963.br1.x86_64.rpm",
+  "rpm_identity": [
+    "bottlerocket-readline",
+    "8.3",
+    "1.1797297232.282a7963.br1",
+    "x86_64"
+  ],
+  "rpm_sha256": "a3cacb48b707f6a265dadca280dbb8b620b15975bd7cead6a545629e9ef95dc3",
+  "files": [
+    {
+      "host_path": "/usr/lib/libreadline.so.8.3",
+      "sha256": "6db458da71ac5f88321059fa9ef9b289e1aec9add3cc9b0448467d5ee7bf5ab6",
+      "elf_machine": "Advanced Micro Devices X86-64"
+    }
+  ]
+}

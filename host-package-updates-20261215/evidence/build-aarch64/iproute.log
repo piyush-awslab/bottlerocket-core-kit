@@ -1,0 +1,53 @@
+Found Twoliter v0.28.0 installed.
+Skipping installation.
+[2026-12-15T02:12:11Z INFO  twoliter::project::lock] Resolving project references to check against lock file
+[2026-12-15T02:12:11Z INFO  twoliter::project::lock::image] Resolving dependency image dependency 'bottlerocket-sdk-0.84.0@public.ecr.aws/bottlerocket/bottlerocket-sdk:v0.84.0'.
+[2026-12-15T02:12:12Z INFO  twoliter::project::lock] Extracting kit dependencies. dependencies=[]
+[2026-12-15T02:12:12Z INFO  twoliter::project::lock] Finished fetching kit dependencies.
+[cargo-make] INFO - cargo make 0.37.24
+[cargo-make] INFO - 
+[cargo-make] INFO - Build File: /home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/tools/Makefile.toml
+[cargo-make] INFO - Task: build-package
+[cargo-make] INFO - Profile: development
+[cargo-make] INFO - Running Task: check-cargo-version
+[cargo-make] INFO - Running Task: setup
+[cargo-make] INFO - Running Task: setup-build
+[cargo-make] INFO - Running Task: fetch-sdk
+[cargo-make] INFO - Running Task: fetch-sources
+[cargo-make] INFO - Running Task: fetch-vendored
+[cargo-make] INFO - Running Task: publish-setup
+02:12:19 [INFO] No infra config at '/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/Infra.toml' - using local roles/keys
+[cargo-make] INFO - Running Task: cargo-metadata
+[cargo-make] INFO - Running Task: validate-kits
+[cargo-make] INFO - Running Task: build-package
+   Compiling libpcre v0.1.0 (/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/packages/libpcre)
+   Compiling libsepol v0.1.0 (/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/packages/libsepol)
+   Compiling libattr v0.1.0 (/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/packages/libattr)
+   Compiling libcap v0.1.0 (/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/packages/libcap)
+   Compiling libselinux v0.1.0 (/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/packages/libselinux)
+   Compiling iproute v0.1.0 (/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/packages/iproute)
+warning: unused dependency `libcap`
+  --> packages/iproute/Cargo.toml:24:1
+   |
+24 | libcap = { path = "../libcap" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `libcap`
+warning: unused dependency `libmnl`
+  --> packages/iproute/Cargo.toml:25:1
+   |
+25 | libmnl = { path = "../libmnl" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `libmnl`
+warning: unused dependency `libselinux`
+  --> packages/iproute/Cargo.toml:26:1
+   |
+26 | libselinux = { path = "../libselinux" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `libselinux`
+warning: `iproute` (manifest) generated 3 warnings
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 2m 24s
+[cargo-make] INFO - Build Done in 151.95 seconds.

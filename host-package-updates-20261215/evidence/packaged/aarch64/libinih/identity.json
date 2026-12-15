@@ -1,0 +1,21 @@
+{
+  "package": "libinih",
+  "architecture": "aarch64",
+  "version": "63",
+  "requested": "63",
+  "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/libinih/bottlerocket-libinih-63-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+  "rpm_identity": [
+    "bottlerocket-libinih",
+    "63",
+    "1.1797277255.a86c2dc9.br1",
+    "aarch64"
+  ],
+  "rpm_sha256": "1da4f3c43459595db2b9c09a38d61675721a49442509102bfcba5d8726cbefd1",
+  "files": [
+    {
+      "host_path": "/usr/lib/libinih.so.0",
+      "sha256": "ee38216feea96971744186d4e9d9b20ac53929fd310f68e027885c7acf9a9c92",
+      "elf_machine": "AArch64"
+    }
+  ]
+}

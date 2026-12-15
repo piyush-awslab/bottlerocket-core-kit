@@ -1,0 +1,125 @@
+{
+  "run_id": "host-20261215-kmod",
+  "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kmod/runs/host-20261215-kmod",
+  "run_exit": 0,
+  "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+  "verdict": "PASS",
+  "evidence_sha256": "3af7d760bafa09e88be202dfdbf428fb543d988eb71e5b85e8ee9c3bde05997c",
+  "audits": {
+    "validate": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kmod",
+        "validate",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kmod/runs/host-20261215-kmod/evidence.json"
+      ],
+      "started_at": "2026-12-15T02:46:35Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:46:35Z",
+      "stdout_sha256": "c59ce2dcb4f6088c32fb78ea2a9e2ce742f8bcaa33da2cae29d960cece030810",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "judge-verify": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kmod",
+        "judge",
+        "--verify",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kmod/runs/host-20261215-kmod/evidence.json"
+      ],
+      "started_at": "2026-12-15T02:46:35Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:46:35Z",
+      "stdout_sha256": "24b8d1aa65e80b9a4c8ccae08edfc54c7db39503527a58176692b57745804271",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "residue-before": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kmod",
+        "residue",
+        "--run-id",
+        "host-20261215-kmod",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-15T02:46:35Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:46:53Z",
+      "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "cleanup": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kmod",
+        "cleanup",
+        "--run-id",
+        "host-20261215-kmod",
+        "--region",
+        "us-west-2",
+        "--runs-dir",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kmod/runs"
+      ],
+      "started_at": "2026-12-15T02:46:53Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:47:10Z",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "residue-after": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kmod",
+        "residue",
+        "--run-id",
+        "host-20261215-kmod",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-15T02:47:10Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:47:28Z",
+      "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "reasons": [
+    "version: kmod expected 34.4 observed 34.4"
+  ],
+  "target": {
+    "ami_id": "ami-0393748551873fc42",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "sg-0b1b9d826641f1351",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-0bb699f322cd314f5",
+        "kind": "Instance"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "i-0bb699f322cd314f5",
+        "kind": "Instance"
+      },
+      {
+        "id": "sg-0b1b9d826641f1351",
+        "kind": "SecurityGroup"
+      }
+    ]
+  },
+  "finished_at": "2026-12-15T02:47:28Z"
+}

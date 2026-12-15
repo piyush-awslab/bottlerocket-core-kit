@@ -1,0 +1,3 @@
+verdict: Partial
+  rdma-traffic: not provable: no shipped program moves RDMA data: rdma-core.spec %exclude's the pingpong, rping and rdma_client/server tools
+verify: identical to the recorded judgement

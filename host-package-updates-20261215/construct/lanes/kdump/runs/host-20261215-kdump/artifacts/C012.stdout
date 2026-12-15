@@ -1,0 +1,5 @@
+makedumpfile: version 1.8.0 (released on 27 Oct 2026)
+lzo	disabled
+snappy	disabled
+zstd	disabled
+

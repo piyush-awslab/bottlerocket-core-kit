@@ -1,0 +1,41 @@
+{
+  "run_id": "host-20261215-nvme-cli",
+  "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli/runs/host-20261215-nvme-cli",
+  "run_exit": 1,
+  "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+  "verdict": "FAIL",
+  "evidence_sha256": "f58c6bd92f46de54737a4e4aaaded5a0ac777ce2d1d435dc0965d8334bc9d6ca",
+  "audits": {},
+  "reasons": [
+    "id-ctrl: stdout is not JSON"
+  ],
+  "target": {
+    "ami_id": "ami-0393748551873fc42",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "sg-02ebc5d25320a3036",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-0824e0f48c8f5f1bd",
+        "kind": "Instance"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "i-0824e0f48c8f5f1bd",
+        "kind": "Instance"
+      },
+      {
+        "id": "sg-02ebc5d25320a3036",
+        "kind": "SecurityGroup"
+      }
+    ]
+  }
+}

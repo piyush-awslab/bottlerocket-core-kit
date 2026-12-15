@@ -1,0 +1,30 @@
+{
+  "product": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+  "arm": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit",
+  "prior_run": "/home/fedora/Repositories/runs/package-updates-20261214",
+  "ecr_run": "/home/fedora/Repositories/runs/ecr-provider-updates-20261215",
+  "construct": "/home/fedora/Repositories/bottlerocket-construct",
+  "starting_head": "282a79638172ea1fb42ba6d3e2708b7e01edb9db",
+  "account": "858688938258",
+  "region": "us-west-2",
+  "packages": {
+    "libffi": "3.8.3",
+    "libinih": "63",
+    "libtss2": "4.2.3",
+    "readline": "8.3.6",
+    "ethtool": "7.2",
+    "iproute": "7.3.0",
+    "kmod": "34.4",
+    "makedumpfile": "1.8.0",
+    "nvme-cli": "3.3",
+    "strace": "7.3",
+    "xfsprogs": "7.3.0",
+    "rdma-core": "66.0",
+    "ecs-agent": "1.108.3",
+    "aws-otel-collector": "0.51.0"
+  },
+  "already_in_base": [
+    "readline",
+    "aws-otel-collector"
+  ]
+}

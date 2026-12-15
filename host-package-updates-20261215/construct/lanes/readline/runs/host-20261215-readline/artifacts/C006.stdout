@@ -1,0 +1,10 @@
+nft> add table inet brtest_2c3c6fed
+nft> list tables
+table ip filter
+table ip mangle
+table ip nat
+table ip6 mangle
+table ip6 nat
+table ip6 filter
+table inet brtest_2c3c6fed
+nft> 

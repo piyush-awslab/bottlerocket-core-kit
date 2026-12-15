@@ -1,0 +1,9 @@
+{
+  "os": {
+    "arch": "x86_64",
+    "build_id": "hostupdates20261215",
+    "pretty_name": "Bottlerocket OS 1.71.0 (aws-mantle-1)",
+    "variant_id": "aws-mantle-1",
+    "version_id": "1.71.0"
+  }
+}

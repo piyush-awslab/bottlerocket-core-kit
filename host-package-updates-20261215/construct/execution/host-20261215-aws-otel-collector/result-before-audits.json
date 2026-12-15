@@ -1,0 +1,41 @@
+{
+  "run_id": "host-20261215-aws-otel-collector",
+  "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/aws-otel-collector/runs/host-20261215-aws-otel-collector",
+  "run_exit": 0,
+  "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+  "verdict": "PASS",
+  "evidence_sha256": "e2c23e3d1b82c9e55c696710ab44ba419dd4a959cf0c08e726ee83e632c13ea5",
+  "audits": {},
+  "reasons": [
+    "version: aws-otel-collector expected 0.51.0 observed 0.51.0"
+  ],
+  "target": {
+    "ami_id": "ami-0c1d6a95bdebee438",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "sg-08ea71003f89f6fba",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-035137104edd12080",
+        "kind": "Instance"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "i-035137104edd12080",
+        "kind": "Instance"
+      },
+      {
+        "id": "sg-08ea71003f89f6fba",
+        "kind": "SecurityGroup"
+      }
+    ]
+  }
+}

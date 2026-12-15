@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/rdma-core",
+    "judge",
+    "--verify",
+    "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/rdma-core/runs/host-20261215-rdma-core/evidence.json"
+  ],
+  "started_at": "2026-12-15T02:47:01Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T02:47:01Z",
+  "stdout_sha256": "195dfe1b650c191c8c54899be3d4ae62d8f5a20e93ab1f6c7714b82d1ff7dc15",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

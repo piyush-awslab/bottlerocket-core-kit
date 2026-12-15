@@ -1,0 +1,16 @@
+{
+  "package": "ecs-agent",
+  "from_version": "1.108.0",
+  "target_version": "1.108.3",
+  "already_in_base": false,
+  "source": "/home/fedora/Repositories/runs/host-package-updates-20261215/sources/ecs-agent/unpacked/amazon-ecs-agent-1.108.3",
+  "files": [
+    {
+      "old_url": "https://github.com/aws/amazon-ecs-agent/archive/v1.108.0/amazon-ecs-agent-1.108.0.tar.gz",
+      "url": "https://github.com/aws/amazon-ecs-agent/archive/v1.108.3/amazon-ecs-agent-1.108.3.tar.gz",
+      "filename": "amazon-ecs-agent-1.108.3.tar.gz",
+      "sha512": "8e047ddcbfb6e6565989b6f8f36d3e83708f0a63fae214bb82d8f415a81e1771454a13cfda5792515021c5a258798ea783a8cca079e42f176c2c8e5a32756e10",
+      "bytes": 49489580
+    }
+  ]
+}

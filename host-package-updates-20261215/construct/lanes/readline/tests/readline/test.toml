@@ -1,0 +1,69 @@
+format = 1
+name = "readline"
+summary = "nft's interactive mode reads and echoes command lines through readline."
+covers = ["readline"]
+variants = ["aws-k8s-1.37"]
+host = "changes-host"
+baseline = false
+
+[[fixture]]
+id = "work"
+kind = "scratch"
+dirs = ["ld-nft"]
+
+[[fixture]]
+id = "net"
+kind = "net"
+
+[[check]]
+id = "interactive-add"
+kind = "functional"
+purpose = "readline reads two lines for nft -i, echoes each after the nft> prompt, and nft runs them, under the binding trace"
+context = "host"
+argv = ["env", "LD_BIND_NOW=1", "LD_DEBUG=bindings", "LD_DEBUG_OUTPUT=${work.path}/ld-nft/b",
+        "TERM=dumb", "/usr/sbin/nft", "-i"]
+stdin = "add table inet ${net.table}\nlist tables\n"
+expect = { exit = 0, stdout-matches = '(?m)^nft> add table inet brtest_[0-9a-f]{8}$' }
+
+[[check]]
+id = "nft-binds-libreadline"
+kind = "functional"
+purpose = "nft binds symbols to the shipped libreadline.so.8"
+context = "host"
+argv = ["grep", "-r", "-l", "-E",
+        'to (/(x86_64|aarch64)-bottlerocket-linux-gnu/sys-root)?/usr/lib/libreadline\.so\.8 \[0\]: normal symbol',
+        "${work.path}/ld-nft"]
+expect = { exit = 0 }
+
+[[check]]
+id = "table-exists"
+kind = "functional"
+purpose = "the table the interactive line added exists"
+context = "host"
+argv = ["/usr/sbin/nft", "list", "table", "inet", "${net.table}"]
+expect = { exit = 0, stdout-matches = '(?m)^table inet brtest_[0-9a-f]{8} \{$' }
+
+[[check]]
+id = "interactive-delete"
+kind = "functional"
+purpose = "a second interactive session deletes the table"
+context = "host"
+argv = ["env", "TERM=dumb", "/usr/sbin/nft", "-i"]
+stdin = "delete table inet ${net.table}\n"
+expect = { exit = 0, stdout-matches = '(?m)^nft> delete table inet brtest_[0-9a-f]{8}$' }
+
+[[check]]
+id = "table-gone"
+kind = "negative"
+purpose = "the table is gone after the interactive delete"
+context = "host"
+argv = ["/usr/sbin/nft", "list", "table", "inet", "${net.table}"]
+expect = { exit = 1 }
+
+[[check]]
+id = "readline-artifact-0"
+kind = "version-proof"
+purpose = "the running readline file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/lib/libreadline.so.8.3"]
+expect = { exit = 0, stdout-trimmed-equals = "6db458da71ac5f88321059fa9ef9b289e1aec9add3cc9b0448467d5ee7bf5ab6  /usr/lib/libreadline.so.8.3" }

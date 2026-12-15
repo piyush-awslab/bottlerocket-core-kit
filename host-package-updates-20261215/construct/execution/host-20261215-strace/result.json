@@ -1,0 +1,125 @@
+{
+  "run_id": "host-20261215-strace",
+  "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/strace/runs/host-20261215-strace",
+  "run_exit": 0,
+  "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+  "verdict": "PASS",
+  "evidence_sha256": "a61ae77f9aaab4112c755ef8159379862c9b97fe2e3b8c59e672cb3157c1392b",
+  "audits": {
+    "validate": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/strace",
+        "validate",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/strace/runs/host-20261215-strace/evidence.json"
+      ],
+      "started_at": "2026-12-15T02:41:46Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:41:46Z",
+      "stdout_sha256": "d0f5256cf657af7bef5b30f4df15b310373f57bc04e06c47cc7d0b9ae5df7534",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "judge-verify": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/strace",
+        "judge",
+        "--verify",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/strace/runs/host-20261215-strace/evidence.json"
+      ],
+      "started_at": "2026-12-15T02:41:46Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:41:46Z",
+      "stdout_sha256": "93b00a1d3086bffe12b099fed8998cf14821dba4d45be5ac59af4f7705ff8430",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "residue-before": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/strace",
+        "residue",
+        "--run-id",
+        "host-20261215-strace",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-15T02:41:46Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:42:03Z",
+      "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "cleanup": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/strace",
+        "cleanup",
+        "--run-id",
+        "host-20261215-strace",
+        "--region",
+        "us-west-2",
+        "--runs-dir",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/strace/runs"
+      ],
+      "started_at": "2026-12-15T02:42:03Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:42:21Z",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "residue-after": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/strace",
+        "residue",
+        "--run-id",
+        "host-20261215-strace",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-15T02:42:21Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:42:39Z",
+      "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "reasons": [
+    "version: strace expected 7.3 observed 7.3"
+  ],
+  "target": {
+    "ami_id": "ami-0c1d6a95bdebee438",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "sg-011d1c34828feee95",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-066f06257e9b57c71",
+        "kind": "Instance"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "i-066f06257e9b57c71",
+        "kind": "Instance"
+      },
+      {
+        "id": "sg-011d1c34828feee95",
+        "kind": "SecurityGroup"
+      }
+    ]
+  },
+  "finished_at": "2026-12-15T02:42:39Z"
+}

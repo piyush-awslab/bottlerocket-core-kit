@@ -1,0 +1,21 @@
+{
+  "package": "ecs-agent",
+  "architecture": "x86_64",
+  "version": "1.108.3",
+  "requested": "1.108.3",
+  "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/ecs-agent/bottlerocket-ecs-agent-1.108.3-1.1797301292.83276c3b.br1.x86_64.rpm",
+  "rpm_identity": [
+    "bottlerocket-ecs-agent",
+    "1.108.3",
+    "1.1797301292.83276c3b.br1",
+    "x86_64"
+  ],
+  "rpm_sha256": "6ece5d0bba9f32615b48f3b33682ed0f9fe8a9096428ac106fdfb20398831f4a",
+  "files": [
+    {
+      "host_path": "/usr/bin/amazon-ecs-agent",
+      "sha256": "aa98ec75bd2f56070ab30659f9be0c10e8557e64dfc011f7b344e8b9b40ef25b",
+      "elf_machine": "Advanced Micro Devices X86-64"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+2026-12-15T02:38:13.696630Z  INFO run started run=host-20261215-libinih dir=~/Repositories/runs/host-package-updates-20261215/construct/lanes/libinih/runs/host-20261215-libinih
+2026-12-15T02:38:15.248155Z  INFO launched instance=i-0aca1220c34024cb0
+2026-12-15T02:38:15.248184Z  INFO waiting for SSM Online
+2026-12-15T02:47:31.947508Z  INFO deleting resource=Instance i-0aca1220c34024cb0
+2026-12-15T02:47:57.980232Z  INFO deleting resource=SecurityGroup sg-030640892118f13ae

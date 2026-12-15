@@ -1,0 +1,15 @@
+fd.path = "/local/brtest/host-20261215-xfsprogs/work/mnt/brtest"
+fd.flags = non-sync,non-direct,read-only
+stat.ino = 131
+stat.type = regular file
+stat.size = 1048576
+stat.blocks = 2048
+fsxattr.xflags = 0x80000000 [----------------X]
+fsxattr.projid = 0
+fsxattr.extsize = 0
+fsxattr.cowextsize = 0
+fsxattr.nextents = 1
+fsxattr.naextents = 4
+dioattr.mem = 0x200
+dioattr.miniosz = 512
+dioattr.maxiosz = 2147483136

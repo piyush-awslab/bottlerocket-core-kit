@@ -1,0 +1,24 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kdump",
+    "run",
+    "kdump",
+    "--ami",
+    "ami-0c1d6a95bdebee438",
+    "--region",
+    "us-west-2",
+    "--run-id",
+    "host-20261215-kdump",
+    "--expect",
+    "makedumpfile=1.8.0",
+    "--instance-profile",
+    "construct-ecs-node"
+  ],
+  "started_at": "2026-12-15T02:38:13Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T02:52:02Z",
+  "stdout_sha256": "c44085cdf4b0581a56ca116a2eb9c09f09b237a8a0d76f3f477a49491d9bd8d0",
+  "stderr_sha256": "9ca5e98860d2a49dbfbbe7d662944e11fec02101f44461c0273fcb26fb93a242"
+}

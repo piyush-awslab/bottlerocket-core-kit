@@ -1,0 +1,10 @@
+driver: ena
+version: 2.17.4g
+firmware-version: 
+expansion-rom-version: 
+bus-info: 0000:00:05.0
+supports-statistics: yes
+supports-test: no
+supports-eeprom-access: no
+supports-register-dump: no
+supports-priv-flags: no

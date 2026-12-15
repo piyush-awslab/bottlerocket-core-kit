@@ -1,0 +1,31 @@
+{
+  "package": "rdma-core",
+  "architecture": "aarch64",
+  "version": "66.0",
+  "requested": "66.0",
+  "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/rdma-core/bottlerocket-rdma-core-66.0-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+  "rpm_identity": [
+    "bottlerocket-rdma-core",
+    "66.0",
+    "1.1797277255.a86c2dc9.br1",
+    "aarch64"
+  ],
+  "rpm_sha256": "fdb1c25d3e3dd12375a4a2c8a3406e3b4d8fc7a209dcef12735de1510ae6dc3c",
+  "files": [
+    {
+      "host_path": "/usr/bin/ibv_devices",
+      "sha256": "842c9db7cb1906a4724e450bd6fd946066e70a87228f251214db423872e48ee7",
+      "elf_machine": "AArch64"
+    },
+    {
+      "host_path": "/usr/bin/ibv_devinfo",
+      "sha256": "70166afab3404c105fcb3b5288ef52c469b945b0903b30d1c313ebb259be4544",
+      "elf_machine": "AArch64"
+    },
+    {
+      "host_path": "/usr/lib/libibverbs.so.1.19.66.0",
+      "sha256": "6bd3b3267a567ccb7ac0edeeb22932739d8d25a51561638c6c39c93941bd7da7",
+      "elf_machine": "AArch64"
+    }
+  ]
+}

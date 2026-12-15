@@ -1,0 +1,35 @@
+Module                  Size  Used by
+dummy                  16384  0
+xt_conntrack           12288  1
+xt_comment             12288  1
+nft_compat             24576  2
+nf_tables             393216  11 nft_compat
+zram                   36864  1
+lz4_compress           24576  1 zram
+overlay               221184  8
+skx_edac_common        24576  0
+i2c_piix4              32768  0
+ghash_clmulni_intel    12288  0
+ena                   225280  0
+i2c_smbus              20480  1 i2c_piix4
+serio                  28672  0
+button                 24576  0
+sch_fq_codel           20480  3
+nf_conntrack          196608  1 xt_conntrack
+nf_defrag_ipv6         24576  1 nf_conntrack
+nf_defrag_ipv4         12288  1 nf_conntrack
+ext4                 1163264  2
+crc16                  12288  1 ext4
+mbcache                20480  1 ext4
+jbd2                  188416  1 ext4
+drm                   794624  0
+fuse                  270336  1
+i2c_core              122880  3 i2c_smbus,i2c_piix4,drm
+configfs               69632  1
+backlight              28672  1 drm
+binfmt_misc            28672  1
+nfnetlink              20480  4 nft_compat,nf_tables
+bpf_preload            20480  0
+efivarfs               24576  1
+dmi_sysfs              20480  0
+fips140              1069056  8 ghash_clmulni_intel

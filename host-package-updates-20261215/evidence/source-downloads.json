@@ -1,0 +1,317 @@
+[
+  {
+    "package": "libffi",
+    "from_version": "3.8.0",
+    "target_version": "3.8.3",
+    "already_in_base": false,
+    "source": "/home/fedora/Repositories/runs/host-package-updates-20261215/sources/libffi/unpacked/libffi-3.8.3",
+    "files": [
+      {
+        "old_url": "https://github.com/libffi/libffi/releases/download/v3.8.0/libffi-3.8.0.tar.gz",
+        "url": "https://github.com/libffi/libffi/releases/download/v3.8.3/libffi-3.8.3.tar.gz",
+        "filename": "libffi-3.8.3.tar.gz",
+        "sha512": "893b89cb647e2b7384fd75261513124b594637e7c9e228e9797cb9dda70f35516b8797e7240ab4d4c27c9dc64243b76bcf2287f34174572a8a9d738f1f4f0cc4",
+        "bytes": 1773474
+      }
+    ]
+  },
+  {
+    "package": "libinih",
+    "from_version": "62",
+    "target_version": "63",
+    "already_in_base": false,
+    "source": "/home/fedora/Repositories/runs/host-package-updates-20261215/sources/libinih/unpacked/inih-r63",
+    "files": [
+      {
+        "old_url": "https://github.com/benhoyt/inih/archive/refs/tags/r62.tar.gz",
+        "url": "https://github.com/benhoyt/inih/archive/refs/tags/r63.tar.gz",
+        "filename": "inih-r63.tar.gz",
+        "sha512": "0aede2f2dbb70e6ee855743045d423a0f399c6361f84813be5b912ca84b4dfe40013857b91390d9b156f8bc53067582ea66e6c7de339f4b0fb7436b10143a059",
+        "bytes": 23021
+      }
+    ]
+  },
+  {
+    "package": "libtss2",
+    "from_version": "4.2.0",
+    "target_version": "4.2.3",
+    "already_in_base": false,
+    "source": "/home/fedora/Repositories/runs/host-package-updates-20261215/sources/libtss2/unpacked/tpm2-tss-4.2.3",
+    "files": [
+      {
+        "old_url": "https://github.com/tpm2-software/tpm2-tss/releases/download/4.2.0/tpm2-tss-4.2.0.tar.gz",
+        "url": "https://github.com/tpm2-software/tpm2-tss/releases/download/4.2.3/tpm2-tss-4.2.3.tar.gz",
+        "filename": "tpm2-tss-4.2.3.tar.gz",
+        "sha512": "efd2927e0f7e8909d5b5e5dc59e159c88e48c630cdc443cc52cbed62ce48290a77c0d1478bc1c4146d6342c4abcacce3f66dae90b321a7505c63db2b84ef8444",
+        "bytes": 1937134
+      },
+      {
+        "old_url": "https://github.com/tpm2-software/tpm2-tss/releases/download/4.2.0/tpm2-tss-4.2.0.tar.gz.asc",
+        "url": "https://github.com/tpm2-software/tpm2-tss/releases/download/4.2.3/tpm2-tss-4.2.3.tar.gz.asc",
+        "filename": "tpm2-tss-4.2.3.tar.gz.asc",
+        "sha512": "298235a3e9a4bb98fd8d930a8f5852ebfbca6585516773fd2db464f4dff8a5113da75355968629312d470574b1df441575c10b0266c7ac4c9b872d1d16cc9f86",
+        "bytes": 659
+      }
+    ]
+  },
+  {
+    "package": "readline",
+    "from_version": "8.3",
+    "target_version": "8.3.6",
+    "already_in_base": true,
+    "source": "/home/fedora/Repositories/runs/host-package-updates-20261215/sources/readline/unpacked/readline-8.3",
+    "files": [
+      {
+        "old_url": "https://ftp.gnu.org/gnu/readline/readline-8.3.tar.gz",
+        "url": "https://ftp.gnu.org/gnu/readline/readline-8.3.tar.gz",
+        "filename": "readline-8.3.tar.gz",
+        "sha512": "513002753dcf5db9213dbbb61d51217245f6a40d33b1dd45238e8062dfa8eef0c890b87a5548e11db959e842724fb572c4d3d7fb433773762a63c30efe808344",
+        "bytes": 3419642
+      },
+      {
+        "old_url": "https://ftp.gnu.org/gnu/readline/readline-8.3.tar.gz.sig",
+        "url": "https://ftp.gnu.org/gnu/readline/readline-8.3.tar.gz.sig",
+        "filename": "readline-8.3.tar.gz.sig",
+        "sha512": "8f9d4adeb068016e61f76052fb38552db447fc461c7d48811d8af5f0436abce20277e08c475a1c48c99fa37f2b20ca549a94eb5cee0fe6f0d4c854699cc0988c",
+        "bytes": 95
+      },
+      {
+        "old_url": "https://ftp.gnu.org/gnu/readline/readline-8.3-patches/readline83-001",
+        "url": "https://ftp.gnu.org/gnu/readline/readline-8.3-patches/readline83-001",
+        "filename": "readline83-001",
+        "sha512": "ced50af353ed527f6ec0eac5f65261f2ed208825ec72fe2acf5f0217f34f84f33dcbf01b895325f6b33664b5a426bac99506193e2ddb6eea8c79ccad37364b89",
+        "bytes": 1846
+      },
+      {
+        "old_url": "https://ftp.gnu.org/gnu/readline/readline-8.3-patches/readline83-002",
+        "url": "https://ftp.gnu.org/gnu/readline/readline-8.3-patches/readline83-002",
+        "filename": "readline83-002",
+        "sha512": "e45ad6443bd4e271ec8e8ab883de561b6420aec362b0b7f0256086cb5a023d946df55994ed99c76ceb191e8a25e8059ae9b553ef1d546626d671b80af292f04d",
+        "bytes": 1613
+      },
+      {
+        "old_url": "https://ftp.gnu.org/gnu/readline/readline-8.3-patches/readline83-003",
+        "url": "https://ftp.gnu.org/gnu/readline/readline-8.3-patches/readline83-003",
+        "filename": "readline83-003",
+        "sha512": "6b3ebffe994d0cd4d3466b15e3aee9a73613109283a4442f3bf10e28edcd1204df824c71356d66d01ac21014a806023a101fedf94526a19f6f590d9ffdc864cd",
+        "bytes": 2284
+      },
+      {
+        "old_url": "https://ftp.gnu.org/gnu/readline/readline-8.3-patches/readline83-004",
+        "url": "https://ftp.gnu.org/gnu/readline/readline-8.3-patches/readline83-004",
+        "filename": "readline83-004",
+        "sha512": "406ec17b77389f9416c2bed824fea29b6661cde8892437a08067214c9ba92ae64083d79cee7ebef90bbccf0be94d0e43012a21d74c8b8bb36024ff4d353a3a9d",
+        "bytes": 2112
+      },
+      {
+        "old_url": "https://ftp.gnu.org/gnu/readline/readline-8.3-patches/readline83-005",
+        "url": "https://ftp.gnu.org/gnu/readline/readline-8.3-patches/readline83-005",
+        "filename": "readline83-005",
+        "sha512": "2a4992bab4382e55456d33328c003c16e94da0c7dbad38b5064d570181823338d37ef756f422413f18a702a93f0ae0606f34ecb8ceaf35c89affac7aefb73265",
+        "bytes": 2511
+      },
+      {
+        "old_url": "https://ftp.gnu.org/gnu/readline/readline-8.3-patches/readline83-006",
+        "url": "https://ftp.gnu.org/gnu/readline/readline-8.3-patches/readline83-006",
+        "filename": "readline83-006",
+        "sha512": "f3fb51f24c0d635a4b23e3b23ef6ade5c20adbc7a47dd42a2a5c020ae5ee694a662102af2aeb61895625477342fa4d8832dce3ad7ee4e8e5ee422caea8ed36c8",
+        "bytes": 1422
+      }
+    ]
+  },
+  {
+    "package": "ethtool",
+    "from_version": "7.1",
+    "target_version": "7.2",
+    "already_in_base": false,
+    "source": "/home/fedora/Repositories/runs/host-package-updates-20261215/sources/ethtool/unpacked/ethtool-7.2",
+    "files": [
+      {
+        "old_url": "https://mirrors.edge.kernel.org/pub/software/network/ethtool/ethtool-7.1.tar.xz",
+        "url": "https://mirrors.edge.kernel.org/pub/software/network/ethtool/ethtool-7.2.tar.xz",
+        "filename": "ethtool-7.2.tar.xz",
+        "sha512": "0962786475bb18da5e24315457ace8fe9caa9fb8957c78a10348e1f8411ca7eb910301732dcd31641ef1d3ff1edd42a114700b713fea4bb53888bb77fd8146ff",
+        "bytes": 458136
+      },
+      {
+        "old_url": "https://mirrors.edge.kernel.org/pub/software/network/ethtool/ethtool-7.1.tar.sign",
+        "url": "https://mirrors.edge.kernel.org/pub/software/network/ethtool/ethtool-7.2.tar.sign",
+        "filename": "ethtool-7.2.tar.sign",
+        "sha512": "1b7d2d1743bf4c765209459a7ce6e04c16080884483db3bda06090ef6c92ac0622264315947f5d0c8db291a07d0cfca3dc93fe0f0a6bcc16db1e99798f23aca4",
+        "bytes": 488
+      }
+    ]
+  },
+  {
+    "package": "iproute",
+    "from_version": "7.2.0",
+    "target_version": "7.3.0",
+    "already_in_base": false,
+    "source": "/home/fedora/Repositories/runs/host-package-updates-20261215/sources/iproute/unpacked/iproute2-7.3.0",
+    "files": [
+      {
+        "old_url": "https://kernel.org/pub/linux/utils/net/iproute2/iproute2-7.2.0.tar.xz",
+        "url": "https://kernel.org/pub/linux/utils/net/iproute2/iproute2-7.3.0.tar.xz",
+        "filename": "iproute2-7.3.0.tar.xz",
+        "sha512": "1a8d1cdb16514348c9fcfd8f8ff753e258d3344a1810cd4c632f666397bff0cdbe3b9a96b519a50f4e7e9f1bd70e00d6af1a00f9a78a9ff0cc8739d76c3fea92",
+        "bytes": 975960
+      },
+      {
+        "old_url": "https://kernel.org/pub/linux/utils/net/iproute2/iproute2-7.2.0.tar.sign",
+        "url": "https://kernel.org/pub/linux/utils/net/iproute2/iproute2-7.3.0.tar.sign",
+        "filename": "iproute2-7.3.0.tar.sign",
+        "sha512": "7d4a3f6a9256a9ef09223de44d78b3f8cf7e2c1a037a9de9fea0099ed0487062cc4dba3da4cba30489e35385f7b7919d3cc0dc3cf655e7a2b6acdfbcbfe4e4aa",
+        "bytes": 566
+      }
+    ]
+  },
+  {
+    "package": "kmod",
+    "from_version": "34.2",
+    "target_version": "34.4",
+    "already_in_base": false,
+    "source": "/home/fedora/Repositories/runs/host-package-updates-20261215/sources/kmod/unpacked/kmod-34.4",
+    "files": [
+      {
+        "old_url": "https://www.kernel.org/pub/linux/utils/kernel/kmod/kmod-34.2.tar.xz",
+        "url": "https://www.kernel.org/pub/linux/utils/kernel/kmod/kmod-34.4.tar.xz",
+        "filename": "kmod-34.4.tar.xz",
+        "sha512": "1ae7293482f2a2930e87480111a4f8dce54635c3ce1cab656eacd68d9e2d196d118cf34af267b7a290097633424a745e0c5fb88759887be4bf99136d3203eb46",
+        "bytes": 445036
+      },
+      {
+        "old_url": "https://www.kernel.org/pub/linux/utils/kernel/kmod/kmod-34.2.tar.sign",
+        "url": "https://www.kernel.org/pub/linux/utils/kernel/kmod/kmod-34.4.tar.sign",
+        "filename": "kmod-34.4.tar.sign",
+        "sha512": "937acb23708e5b55f341a57b7fe34b0483c71cccb5b3e727c5b7f917e94af44912040eeac420c882f882bb310c15d4a52ff8459fab52492b36d8989985e1487c",
+        "bytes": 833
+      }
+    ]
+  },
+  {
+    "package": "makedumpfile",
+    "from_version": "1.7.9",
+    "target_version": "1.8.0",
+    "already_in_base": false,
+    "source": "/home/fedora/Repositories/runs/host-package-updates-20261215/sources/makedumpfile/unpacked/makedumpfile-1.8.0",
+    "files": [
+      {
+        "old_url": "https://github.com/makedumpfile/makedumpfile/archive/1.7.9/makedumpfile-1.7.9.tar.gz",
+        "url": "https://github.com/makedumpfile/makedumpfile/archive/1.8.0/makedumpfile-1.8.0.tar.gz",
+        "filename": "makedumpfile-1.8.0.tar.gz",
+        "sha512": "ee1806c570ed15834a9975233786b8a03106c1ac3f73083078a2387adf433c74fc811465994288542a10bbc57140708d2cc0bb7825f09ffe38a665f8eacfe6d0",
+        "bytes": 225058
+      }
+    ]
+  },
+  {
+    "package": "nvme-cli",
+    "from_version": "2.16",
+    "target_version": "3.3",
+    "already_in_base": false,
+    "source": "/home/fedora/Repositories/runs/host-package-updates-20261215/sources/nvme-cli/unpacked/nvme-cli-3.3",
+    "files": [
+      {
+        "old_url": "https://github.com/linux-nvme/nvme-cli/archive/v2.16/nvme-cli-2.16.tar.gz",
+        "url": "https://github.com/linux-nvme/nvme-cli/archive/v3.3/nvme-cli-3.3.tar.gz",
+        "filename": "nvme-cli-3.3.tar.gz",
+        "sha512": "90d1ab14f5005c7e6921539001b786f01f215dad63aaf9d3ce1e604b7058331f7ffcb054938584a0c9094531362f7691b9576c72a31325b29d02ae03c5001b54",
+        "bytes": 4377485
+      }
+    ]
+  },
+  {
+    "package": "strace",
+    "from_version": "7.2",
+    "target_version": "7.3",
+    "already_in_base": false,
+    "source": "/home/fedora/Repositories/runs/host-package-updates-20261215/sources/strace/unpacked/strace-7.3",
+    "files": [
+      {
+        "old_url": "https://strace.io/files/7.2/strace-7.2.tar.xz",
+        "url": "https://strace.io/files/7.3/strace-7.3.tar.xz",
+        "filename": "strace-7.3.tar.xz",
+        "sha512": "177f6de73ba731cba4e71ea8407e663d8f96a4bd59b6aeba4db9b57c55b438d4b764b5f694ec4011e867ba70c55f75cecf6747b0afd0311aa4f23fc51a5351f6",
+        "bytes": 2928960
+      },
+      {
+        "old_url": "https://strace.io/files/7.2/strace-7.2.tar.xz.asc",
+        "url": "https://strace.io/files/7.3/strace-7.3.tar.xz.asc",
+        "filename": "strace-7.3.tar.xz.asc",
+        "sha512": "c2cd80c167babf6374c4eab40456eeb227922f4ad452c059694ebaf7a7959dcc19c2d79559c86cda13a917a57e46c831f83409a6e6e77858e27a7c199702560c",
+        "bytes": 833
+      }
+    ]
+  },
+  {
+    "package": "xfsprogs",
+    "from_version": "7.2.1",
+    "target_version": "7.3.0",
+    "already_in_base": false,
+    "source": "/home/fedora/Repositories/runs/host-package-updates-20261215/sources/xfsprogs/unpacked/xfsprogs-7.3.0",
+    "files": [
+      {
+        "old_url": "http://kernel.org/pub/linux/utils/fs/xfs/xfsprogs/xfsprogs-7.2.1.tar.xz",
+        "url": "http://kernel.org/pub/linux/utils/fs/xfs/xfsprogs/xfsprogs-7.3.0.tar.xz",
+        "filename": "xfsprogs-7.3.0.tar.xz",
+        "sha512": "870bd21240d4b8d28dca57293061e6544c4261c0253b7cda66e56f55e052f08442574e0805abc49f3dc6b9a149d29e526bab0d7e1473e56ba5d47ed714a868f2",
+        "bytes": 1606784
+      },
+      {
+        "old_url": "http://kernel.org/pub/linux/utils/fs/xfs/xfsprogs/xfsprogs-7.2.1.tar.sign",
+        "url": "http://kernel.org/pub/linux/utils/fs/xfs/xfsprogs/xfsprogs-7.3.0.tar.sign",
+        "filename": "xfsprogs-7.3.0.tar.sign",
+        "sha512": "09b6c9214808e78a3dc8609d25e3b3b8312f2ba91caf54cb57249399fe0efb85a3be6ba3b8d8fd920721cca0cf05fd8be32df1cd527768508c8b3ed549471c24",
+        "bytes": 228
+      }
+    ]
+  },
+  {
+    "package": "rdma-core",
+    "from_version": "65.0",
+    "target_version": "66.0",
+    "already_in_base": false,
+    "source": "/home/fedora/Repositories/runs/host-package-updates-20261215/sources/rdma-core/unpacked/rdma-core-66.0",
+    "files": [
+      {
+        "old_url": "https://github.com/linux-rdma/rdma-core/releases/download/v65.0/rdma-core-65.0.tar.gz",
+        "url": "https://github.com/linux-rdma/rdma-core/releases/download/v66.0/rdma-core-66.0.tar.gz",
+        "filename": "rdma-core-66.0.tar.gz",
+        "sha512": "bc7a4940218b9665cc1299e5d9dd8ef9f0e9f078ebe77bbce607a7439054400863e7d7d2ac005404e6bba96f13da5920bac09ec555958b15a2bb6203bfb89f4f",
+        "bytes": 2218102
+      }
+    ]
+  },
+  {
+    "package": "ecs-agent",
+    "from_version": "1.108.0",
+    "target_version": "1.108.3",
+    "already_in_base": false,
+    "source": "/home/fedora/Repositories/runs/host-package-updates-20261215/sources/ecs-agent/unpacked/amazon-ecs-agent-1.108.3",
+    "files": [
+      {
+        "old_url": "https://github.com/aws/amazon-ecs-agent/archive/v1.108.0/amazon-ecs-agent-1.108.0.tar.gz",
+        "url": "https://github.com/aws/amazon-ecs-agent/archive/v1.108.3/amazon-ecs-agent-1.108.3.tar.gz",
+        "filename": "amazon-ecs-agent-1.108.3.tar.gz",
+        "sha512": "8e047ddcbfb6e6565989b6f8f36d3e83708f0a63fae214bb82d8f415a81e1771454a13cfda5792515021c5a258798ea783a8cca079e42f176c2c8e5a32756e10",
+        "bytes": 49489580
+      }
+    ]
+  },
+  {
+    "package": "aws-otel-collector",
+    "from_version": "0.51.0",
+    "target_version": "0.51.0",
+    "already_in_base": true,
+    "source": "/home/fedora/Repositories/runs/host-package-updates-20261215/sources/aws-otel-collector/unpacked/aws-otel-collector-0.51.0",
+    "files": [
+      {
+        "old_url": "https://github.com/aws-observability/aws-otel-collector/archive/v0.51.0/aws-otel-collector-v0.51.0.tar.gz",
+        "url": "https://github.com/aws-observability/aws-otel-collector/archive/v0.51.0/aws-otel-collector-v0.51.0.tar.gz",
+        "filename": "aws-otel-collector-v0.51.0.tar.gz",
+        "sha512": "5d1695991b9d71dbd3c2006bbdc3c7e043eb4078c0550c4b5acfab1e7018da3ce19db4e8bda4bbcc60a5874123423fb9c137a8ed85563f46537538f00704dd10",
+        "bytes": 37945387
+      }
+    ]
+  }
+]

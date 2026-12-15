@@ -1,0 +1,38 @@
+[
+  {
+    "patch": "0001-bottlerocket-default-filesystem-locations.patch",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "patch": "0002-bottlerocket-remove-unsupported-capabilities.patch",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "patch": "0003-bottlerocket-bind-introspection-to-localhost.patch",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "patch": "0004-bottlerocket-fix-procfs-path-on-host.patch",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "patch": "0005-bottlerocket-change-execcmd-directories-for-Bottlero.patch",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "patch": "0006-containermetadata-don-t-use-dataDirOnHost-for-metada.patch",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+]

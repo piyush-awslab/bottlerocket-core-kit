@@ -1,0 +1,119 @@
+format = 1
+name = "kdump"
+summary = "A crash kernel is loaded, a crash is triggered, and a vmcore dump is saved and verified. It needs the kdump image (docs/images/aws-dev-kdump.md): aws-dev's build-time crashkernel, with encrypted storage off so the crash kernel can mount /local; on develop aws-dev the capture never runs and the result is UNKNOWN."
+covers = ["kexec-tools", "makedumpfile", "libelf"]
+variants = ["aws-dev"]
+host = "changes-host"
+baseline = false
+
+[instance]
+x86_64 = "m5.large"
+aarch64 = "m6g.large"
+
+[[boot]]
+id = "armed"
+within-s = 600
+
+[[boot]]
+id = "dumped"
+by = { action = "crash" }
+within-s = 1800
+
+[[check]]
+boot = "armed"
+id = "crashkernel-cmdline"
+kind = "functional"
+purpose = "/proc/cmdline holds crashkernel="
+context = "host"
+argv = ["grep", "crashkernel=", "/proc/cmdline"]
+expect = { exit = 0 }
+
+[[check]]
+boot = "armed"
+id = "kexec-crash-loaded"
+kind = "functional"
+purpose = "/sys/kernel/kexec_crash_loaded is 1"
+context = "host"
+argv = ["cat", "/sys/kernel/kexec_crash_loaded"]
+expect = { exit = 0, stdout-trimmed-equals = "1" }
+
+[[check]]
+boot = "armed"
+id = "load-crash-kernel-success"
+kind = "functional"
+purpose = "load-crash-kernel.service Result is success"
+context = "host"
+argv = ["systemctl", "show", "-p", "Result", "--value", "load-crash-kernel.service"]
+expect = { exit = 0, stdout-trimmed-equals = "success" }
+
+[[check]]
+boot = "armed"
+id = "kexec-version"
+kind = "functional"
+purpose = "kexec reports the inventory's kexec-tools version"
+context = "host"
+argv = ["kexec", "--version"]
+expect = { exit = 0, stdout-matches = '^kexec-tools [0-9]', stdout-has-version-of = "kexec-tools" }
+
+[[check]]
+boot = "armed"
+id = "makedumpfile-version"
+kind = "functional"
+purpose = "makedumpfile -v reports the inventory's makedumpfile version"
+context = "host"
+argv = ["makedumpfile", "-v"]
+expect = { exit = 0, stdout-matches = '^makedumpfile: version [0-9]', stdout-has-version-of = "makedumpfile" }
+
+[[check]]
+boot = "dumped"
+id = "vmcore-size"
+kind = "functional"
+purpose = "/var/log/kdump/vmcore.dump exists and is at least 1 MB"
+context = "host"
+argv = ["stat", "-c", "%s", "/var/log/kdump/vmcore.dump"]
+expect = { exit = 0, stdout-matches = '^[1-9][0-9]{6,}\n$' }
+
+[[check]]
+boot = "dumped"
+id = "vmcore-header"
+kind = "functional"
+purpose = "the dump's first 8 bytes are 'KDUMP   '"
+context = "host"
+argv = ["head", "-c", "8", "/var/log/kdump/vmcore.dump"]
+expect = { exit = 0, stdout-matches = '^KDUMP   $' }
+
+[[check]]
+boot = "dumped"
+id = "dmesg-sysrq"
+kind = "functional"
+purpose = "dmesg.log holds 'sysrq: Trigger a crash'"
+context = "host"
+argv = ["grep", "sysrq: Trigger a crash", "/var/log/kdump/dmesg.log"]
+expect = { exit = 0 }
+
+[[check]]
+boot = "dumped"
+id = "dmesg-panic"
+kind = "functional"
+purpose = "dmesg.log holds 'Kernel panic'"
+context = "host"
+argv = ["grep", "Kernel panic", "/var/log/kdump/dmesg.log"]
+expect = { exit = 0 }
+
+[[check]]
+boot = "dumped"
+id = "kexec-crash-loaded-again"
+kind = "functional"
+purpose = "/sys/kernel/kexec_crash_loaded is 1 again after the crash"
+context = "host"
+argv = ["cat", "/sys/kernel/kexec_crash_loaded"]
+expect = { exit = 0, stdout-trimmed-equals = "1" }
+
+[[check]]
+id = "makedumpfile-artifact-0"
+kind = "version-proof"
+purpose = "the running makedumpfile file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/sbin/makedumpfile"]
+expect = { exit = 0, stdout-trimmed-equals = "2304dc37a84b0c81f0c86f8c11822d85f8b674c0b1e4fe096abccb4ccf544357  /usr/sbin/makedumpfile" }
+boot = "armed"

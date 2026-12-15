@@ -1,0 +1,10 @@
+/usr/local/bin/aws
+/usr/bin/gh
+/usr/bin/docker
+/usr/local/bin/kubectl
+/home/fedora/.cargo/bin/cargo
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p4  4.9T  1.3T  3.6T  27% /home
+               total        used        free      shared  buff/cache   available
+Mem:           247Gi        24Gi        54Gi       5.1Gi       176Gi       223Gi
+Swap:          8.0Gi       8.0Gi       404Ki

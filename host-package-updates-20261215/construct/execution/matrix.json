@@ -1,0 +1,506 @@
+{
+  "jobs": [
+    {
+      "name": "host-20261215-ethtool",
+      "repo": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ethtool",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ethtool",
+        "run",
+        "ethtool",
+        "--ami",
+        "ami-0393748551873fc42",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "host-20261215-ethtool",
+        "--expect",
+        "ethtool=7.2",
+        "--instance-profile",
+        "construct-ecs-node"
+      ],
+      "test": "ethtool",
+      "variant": "aws-k8s-1.37",
+      "packages": [
+        "ethtool"
+      ],
+      "expected_hash_checks": [
+        "ethtool-artifact-0"
+      ],
+      "test_definition_sha256": "55ed66a4214a4dfa704f079aab127fc0bd98e45e41e8006f61d3a3c8754edf42"
+    },
+    {
+      "name": "host-20261215-iproute",
+      "repo": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/iproute",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/iproute",
+        "run",
+        "iproute",
+        "--ami",
+        "ami-0393748551873fc42",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "host-20261215-iproute",
+        "--expect",
+        "iproute=7.3.0",
+        "--instance-profile",
+        "construct-ecs-node"
+      ],
+      "test": "iproute",
+      "variant": "aws-k8s-1.37",
+      "packages": [
+        "iproute"
+      ],
+      "expected_hash_checks": [
+        "iproute-artifact-0",
+        "iproute-artifact-1",
+        "iproute-artifact-2",
+        "iproute-artifact-3"
+      ],
+      "test_definition_sha256": "38a3fb174787a8a10f9aba8110327988e7f9999dfbaa0b6aacc46844cafdcdae"
+    },
+    {
+      "name": "host-20261215-kmod",
+      "repo": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kmod",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kmod",
+        "run",
+        "kmod",
+        "--ami",
+        "ami-0393748551873fc42",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "host-20261215-kmod",
+        "--expect",
+        "kmod=34.4",
+        "--instance-profile",
+        "construct-ecs-node"
+      ],
+      "test": "kmod",
+      "variant": "aws-k8s-1.37",
+      "packages": [
+        "kmod"
+      ],
+      "expected_hash_checks": [
+        "kmod-artifact-0"
+      ],
+      "test_definition_sha256": "f0220235b0932e1575f8f39ab2921f969922d5d5298db329bc9f83f70354c579"
+    },
+    {
+      "name": "host-20261215-kdump",
+      "repo": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kdump",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kdump",
+        "run",
+        "kdump",
+        "--ami",
+        "ami-0c1d6a95bdebee438",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "host-20261215-kdump",
+        "--expect",
+        "makedumpfile=1.8.0",
+        "--instance-profile",
+        "construct-ecs-node"
+      ],
+      "test": "kdump",
+      "variant": "aws-dev",
+      "packages": [
+        "makedumpfile"
+      ],
+      "expected_hash_checks": [
+        "makedumpfile-artifact-0"
+      ],
+      "test_definition_sha256": "ce0aed2e683022a6a5cde0aff21c1df88c456dd68fb4598eafdfcf0b48e0683a"
+    },
+    {
+      "name": "host-20261215-nvme-cli",
+      "repo": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli",
+        "run",
+        "nvme-cli",
+        "--ami",
+        "ami-0393748551873fc42",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "host-20261215-nvme-cli",
+        "--expect",
+        "nvme-cli=3.3",
+        "--instance-profile",
+        "construct-ecs-node"
+      ],
+      "test": "nvme-cli",
+      "variant": "aws-k8s-1.37",
+      "packages": [
+        "nvme-cli"
+      ],
+      "expected_hash_checks": [
+        "nvme-cli-artifact-0",
+        "nvme-cli-artifact-1"
+      ],
+      "test_definition_sha256": "df0fdd9e176aa28f5189e3285cf08db36c0f973237827fbfbdf0ccb8e3c5cd6e"
+    },
+    {
+      "name": "host-20261215-strace",
+      "repo": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/strace",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/strace",
+        "run",
+        "strace",
+        "--ami",
+        "ami-0c1d6a95bdebee438",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "host-20261215-strace",
+        "--expect",
+        "strace=7.3",
+        "--instance-profile",
+        "construct-ecs-node"
+      ],
+      "test": "strace",
+      "variant": "aws-dev",
+      "packages": [
+        "strace"
+      ],
+      "expected_hash_checks": [
+        "strace-artifact-0"
+      ],
+      "test_definition_sha256": "eb8cb45e35b4e7a29ca423e268d6b9e4a287a4ed0c2c841bffe835ba2f46adda"
+    },
+    {
+      "name": "host-20261215-xfsprogs",
+      "repo": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/xfsprogs",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/xfsprogs",
+        "run",
+        "xfsprogs",
+        "--ami",
+        "ami-0393748551873fc42",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "host-20261215-xfsprogs",
+        "--expect",
+        "xfsprogs=7.3.0",
+        "--instance-profile",
+        "construct-ecs-node"
+      ],
+      "test": "xfsprogs",
+      "variant": "aws-k8s-1.37",
+      "packages": [
+        "xfsprogs"
+      ],
+      "expected_hash_checks": [
+        "xfsprogs-artifact-0",
+        "xfsprogs-artifact-1",
+        "xfsprogs-artifact-2",
+        "xfsprogs-artifact-3",
+        "xfsprogs-artifact-4"
+      ],
+      "test_definition_sha256": "05fdf86746dc1ea49acca6781af31157dfaf2034485662c34ecaa4b656a1b915"
+    },
+    {
+      "name": "host-20261215-libtss2",
+      "repo": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libtss2",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libtss2",
+        "run",
+        "libtss2",
+        "--ami",
+        "ami-0b5dcfbfa9dc43a73",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "host-20261215-libtss2",
+        "--expect",
+        "libtss2=4.2.3",
+        "--instance-profile",
+        "construct-ecs-node"
+      ],
+      "test": "libtss2",
+      "variant": "aws-mantle-1",
+      "packages": [
+        "libtss2"
+      ],
+      "expected_hash_checks": [
+        "libtss2-artifact-0",
+        "libtss2-artifact-1",
+        "libtss2-artifact-2",
+        "libtss2-artifact-3",
+        "libtss2-artifact-4",
+        "libtss2-artifact-5"
+      ],
+      "test_definition_sha256": "f37022c67fc6149cdecaa98ecd59eeeff2b5f99fd75802941488199c675c36f3"
+    },
+    {
+      "name": "host-20261215-readline",
+      "repo": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/readline",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/readline",
+        "run",
+        "readline",
+        "--ami",
+        "ami-0393748551873fc42",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "host-20261215-readline",
+        "--expect",
+        "readline=8.3",
+        "--instance-profile",
+        "construct-ecs-node"
+      ],
+      "test": "readline",
+      "variant": "aws-k8s-1.37",
+      "packages": [
+        "readline"
+      ],
+      "expected_hash_checks": [
+        "readline-artifact-0"
+      ],
+      "test_definition_sha256": "a01bcc3fd66e1b9e2c459e5eca953496a3f083b49c218d9493807042330fb929"
+    },
+    {
+      "name": "host-20261215-libffi",
+      "repo": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libffi",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libffi",
+        "run",
+        "libffi",
+        "--ami",
+        "ami-0c1d6a95bdebee438",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "host-20261215-libffi",
+        "--expect",
+        "libffi=3.8.3",
+        "--instance-profile",
+        "construct-ecs-node"
+      ],
+      "test": "libffi",
+      "variant": "aws-dev",
+      "packages": [
+        "libffi"
+      ],
+      "expected_hash_checks": [
+        "libffi-artifact-0"
+      ],
+      "test_definition_sha256": "6b139bb5004be632f57bcfeedb8aa0bb09415c6c416def50aa781efe43c0be86"
+    },
+    {
+      "name": "host-20261215-libinih",
+      "repo": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libinih",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/libinih",
+        "run",
+        "libinih",
+        "--ami",
+        "ami-0393748551873fc42",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "host-20261215-libinih",
+        "--expect",
+        "libinih=63",
+        "--instance-profile",
+        "construct-ecs-node"
+      ],
+      "test": "libinih",
+      "variant": "aws-k8s-1.37",
+      "packages": [
+        "libinih"
+      ],
+      "expected_hash_checks": [
+        "libinih-artifact-0"
+      ],
+      "test_definition_sha256": "be9ccbda4a1adea002dd2905c1bef3c7877b853aacfe81a876d04c93ce850c21"
+    },
+    {
+      "name": "host-20261215-rdma-core",
+      "repo": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/rdma-core",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/rdma-core",
+        "run",
+        "rdma-core",
+        "--ami",
+        "ami-0393748551873fc42",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "host-20261215-rdma-core",
+        "--expect",
+        "rdma-core=66.0",
+        "--instance-profile",
+        "construct-ecs-node"
+      ],
+      "test": "rdma-core",
+      "variant": "aws-k8s-1.37",
+      "packages": [
+        "rdma-core"
+      ],
+      "expected_hash_checks": [
+        "rdma-core-artifact-0",
+        "rdma-core-artifact-1",
+        "rdma-core-artifact-2"
+      ],
+      "test_definition_sha256": "831ababb74b371476d29459eb6ba673bfbf48d7b92688fa912af401c8bf9ded1"
+    },
+    {
+      "name": "host-20261215-ecs",
+      "repo": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ecs",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ecs",
+        "run",
+        "ecs",
+        "--ami",
+        "ami-02f42bad6d260b12a",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "host-20261215-ecs",
+        "--expect",
+        "ecs-agent=1.108.3",
+        "--cluster",
+        "construct-ecs-warm",
+        "--instance-profile",
+        "construct-ecs-node"
+      ],
+      "test": "ecs",
+      "variant": "aws-ecs-4",
+      "packages": [
+        "ecs-agent"
+      ],
+      "expected_hash_checks": [
+        "ecs-agent-artifact-0"
+      ],
+      "test_definition_sha256": "fd2422f8d4495f884026abe5473db43099e6df31670812d17f2e6f2b1b153b43"
+    },
+    {
+      "name": "host-20261215-aws-otel-collector",
+      "repo": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/aws-otel-collector",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/aws-otel-collector",
+        "run",
+        "aws-otel-collector",
+        "--ami",
+        "ami-0c1d6a95bdebee438",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "host-20261215-aws-otel-collector",
+        "--expect",
+        "aws-otel-collector=0.51.0",
+        "--instance-profile",
+        "construct-ecs-node"
+      ],
+      "test": "aws-otel-collector",
+      "variant": "aws-dev",
+      "packages": [
+        "aws-otel-collector"
+      ],
+      "expected_hash_checks": [
+        "aws-otel-collector-artifact-0"
+      ],
+      "test_definition_sha256": "3797b89f7f23851d284a7a3543bdd8e3d84a38628d344c038b12790648bd37d1"
+    },
+    {
+      "name": "host-20261215-ephemeral-storage",
+      "repo": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ephemeral-storage",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ephemeral-storage",
+        "run",
+        "ephemeral-storage",
+        "--ami",
+        "ami-0393748551873fc42",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "host-20261215-ephemeral-storage",
+        "--expect",
+        "xfsprogs=7.3.0",
+        "--instance-profile",
+        "construct-ecs-node"
+      ],
+      "test": "ephemeral-storage",
+      "variant": "aws-k8s-1.37",
+      "packages": [
+        "xfsprogs"
+      ],
+      "expected_hash_checks": [
+        "xfsprogs-artifact-0",
+        "xfsprogs-artifact-1",
+        "xfsprogs-artifact-2",
+        "xfsprogs-artifact-3",
+        "xfsprogs-artifact-4"
+      ],
+      "test_definition_sha256": "839c9154f74e0aae5cf23de1d48e153292c08e65b6b18dafdf21d82f37491287"
+    },
+    {
+      "name": "host-20261215-kubernetes",
+      "repo": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kubernetes",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kubernetes",
+        "run",
+        "kubernetes",
+        "--ami",
+        "ami-0393748551873fc42",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "host-20261215-kubernetes",
+        "--cluster",
+        "construct-warm-1-37",
+        "--expect",
+        "kubernetes-1.37=1.37.1",
+        "--expect",
+        "ecr-credential-provider-1.37=1.37.1"
+      ],
+      "test": "kubernetes",
+      "variant": "aws-k8s-1.37",
+      "packages": [],
+      "expected_hash_checks": [],
+      "test_definition_sha256": "387a885aed138f3ba392581e0aaafa6ee37098d7d06a20f036ddb447eea0b9ed"
+    }
+  ],
+  "construct_source_head": "4ed89947671803413b24ba98b0d4093cd5a6d849",
+  "construct_binary_sha256": "dd551e196de075265c5962d48723e8357228fa72f90c712c1397719282f2670b",
+  "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f"
+}

@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "aws",
+    "eks",
+    "describe-cluster",
+    "--name",
+    "construct-warm-1-37",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json"
+  ],
+  "exit_code": 0,
+  "checked_at": "2026-12-15T02:07:40.827788+00:00"
+}

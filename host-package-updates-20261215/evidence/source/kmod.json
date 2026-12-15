@@ -1,0 +1,23 @@
+{
+  "package": "kmod",
+  "from_version": "34.2",
+  "target_version": "34.4",
+  "already_in_base": false,
+  "source": "/home/fedora/Repositories/runs/host-package-updates-20261215/sources/kmod/unpacked/kmod-34.4",
+  "files": [
+    {
+      "old_url": "https://www.kernel.org/pub/linux/utils/kernel/kmod/kmod-34.2.tar.xz",
+      "url": "https://www.kernel.org/pub/linux/utils/kernel/kmod/kmod-34.4.tar.xz",
+      "filename": "kmod-34.4.tar.xz",
+      "sha512": "1ae7293482f2a2930e87480111a4f8dce54635c3ce1cab656eacd68d9e2d196d118cf34af267b7a290097633424a745e0c5fb88759887be4bf99136d3203eb46",
+      "bytes": 445036
+    },
+    {
+      "old_url": "https://www.kernel.org/pub/linux/utils/kernel/kmod/kmod-34.2.tar.sign",
+      "url": "https://www.kernel.org/pub/linux/utils/kernel/kmod/kmod-34.4.tar.sign",
+      "filename": "kmod-34.4.tar.sign",
+      "sha512": "937acb23708e5b55f341a57b7fe34b0483c71cccb5b3e727c5b7f917e94af44912040eeac420c882f882bb310c15d4a52ff8459fab52492b36d8989985e1487c",
+      "bytes": 833
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "package": "libffi",
+  "from_version": "3.8.0",
+  "target_version": "3.8.3",
+  "already_in_base": false,
+  "source": "/home/fedora/Repositories/runs/host-package-updates-20261215/sources/libffi/unpacked/libffi-3.8.3",
+  "files": [
+    {
+      "old_url": "https://github.com/libffi/libffi/releases/download/v3.8.0/libffi-3.8.0.tar.gz",
+      "url": "https://github.com/libffi/libffi/releases/download/v3.8.3/libffi-3.8.3.tar.gz",
+      "filename": "libffi-3.8.3.tar.gz",
+      "sha512": "893b89cb647e2b7384fd75261513124b594637e7c9e228e9797cb9dda70f35516b8797e7240ab4d4c27c9dc64243b76bcf2287f34174572a8a9d738f1f4f0cc4",
+      "bytes": 1773474
+    }
+  ]
+}

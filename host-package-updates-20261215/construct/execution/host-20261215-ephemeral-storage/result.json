@@ -1,0 +1,127 @@
+{
+  "run_id": "host-20261215-ephemeral-storage",
+  "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ephemeral-storage/runs/host-20261215-ephemeral-storage",
+  "run_exit": 0,
+  "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+  "verdict": "PASS",
+  "evidence_sha256": "5bea33ec3a0c7eee65fe38dbe2d075bcc041c8f8e8addb772bade611c235f03e",
+  "audits": {
+    "validate": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ephemeral-storage",
+        "validate",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ephemeral-storage/runs/host-20261215-ephemeral-storage/evidence.json"
+      ],
+      "started_at": "2026-12-15T02:47:02Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:47:02Z",
+      "stdout_sha256": "6d27db1adeadd694c28a0536840249830184f37972ca1dd741b8a645bdfcd38b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "judge-verify": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ephemeral-storage",
+        "judge",
+        "--verify",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ephemeral-storage/runs/host-20261215-ephemeral-storage/evidence.json"
+      ],
+      "started_at": "2026-12-15T02:47:02Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:47:02Z",
+      "stdout_sha256": "33cdfa730273617918b97c7733c155bd0a8876c6a2bf6cb359408f647e470a66",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "residue-before": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ephemeral-storage",
+        "residue",
+        "--run-id",
+        "host-20261215-ephemeral-storage",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-15T02:47:02Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:47:20Z",
+      "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "cleanup": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ephemeral-storage",
+        "cleanup",
+        "--run-id",
+        "host-20261215-ephemeral-storage",
+        "--region",
+        "us-west-2",
+        "--runs-dir",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ephemeral-storage/runs"
+      ],
+      "started_at": "2026-12-15T02:47:20Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:47:38Z",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "residue-after": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ephemeral-storage",
+        "residue",
+        "--run-id",
+        "host-20261215-ephemeral-storage",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-15T02:47:38Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:47:55Z",
+      "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "reasons": [
+    "version: xfsprogs expected 7.3.0 observed 7.3.0"
+  ],
+  "target": {
+    "ami_id": "ami-0393748551873fc42",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [
+    "version of mdadm (4.6): observed, not asserted"
+  ],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "sg-0916fda4c2b6f9769",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-0ceeaac315a460625",
+        "kind": "Instance"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "i-0ceeaac315a460625",
+        "kind": "Instance"
+      },
+      {
+        "id": "sg-0916fda4c2b6f9769",
+        "kind": "SecurityGroup"
+      }
+    ]
+  },
+  "finished_at": "2026-12-15T02:47:55Z"
+}

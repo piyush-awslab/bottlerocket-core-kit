@@ -1,0 +1,102 @@
+format = 1
+name = "ephemeral-storage"
+summary = "Two ephemeral disks are assembled as RAID0, formatted with xfs, and bound to containerd and kubelet."
+covers = ["mdadm", "xfsprogs"]
+variants = ["aws-k8s-*"]
+host = "needs-user-data"
+user-data = "user-data.toml"
+baseline = false
+
+[instance]
+x86_64 = "i7ie.2xlarge"
+aarch64 = "i8g.8xlarge"
+fallback = { aarch64 = ["is4gen.4xlarge"] }
+
+
+[[check]]
+id = "mdadm-raid0"
+kind = "functional"
+purpose = "mdadm --detail shows RAID0 with 2 devices"
+context = "host"
+argv = ["mdadm", "--detail", "--export", "/dev/md/ephemeral"]
+expect = { exit = 0, stdout-matches = '(?m)^MD_LEVEL=raid0\nMD_DEVICES=2$' }
+
+[[check]]
+id = "xfs-filesystem"
+kind = "functional"
+purpose = "findmnt shows xfs filesystem at /mnt/.ephemeral"
+context = "host"
+argv = ["findmnt", "-no", "FSTYPE", "/mnt/.ephemeral"]
+expect = { exit = 0, stdout-trimmed-equals = "xfs" }
+
+[[check]]
+id = "xfs-stripe"
+kind = "functional"
+purpose = "xfs_spaceman info shows the data stripe of a 256 KiB chunk on 2 disks: sunit=64, swidth=128 blocks"
+context = "host"
+argv = ["xfs_spaceman", "-c", "info", "/mnt/.ephemeral"]
+expect = { exit = 0, stdout-matches = '(?m)^ += +sunit=64 +swidth=128 blks$' }
+
+[[check]]
+id = "containerd-bound"
+kind = "functional"
+purpose = "/var/lib/containerd is backed by the ephemeral device"
+context = "host"
+argv = ["findmnt", "-no", "SOURCE", "/var/lib/containerd"]
+expect = { exit = 0, stdout-matches = '^/dev/md' }
+
+[[check]]
+id = "kubelet-bound"
+kind = "functional"
+purpose = "/var/lib/kubelet is backed by the ephemeral device"
+context = "host"
+argv = ["findmnt", "-no", "SOURCE", "/var/lib/kubelet"]
+expect = { exit = 0, stdout-matches = '^/dev/md' }
+
+[[check]]
+id = "list-dirs"
+kind = "functional"
+purpose = "apiclient ephemeral-storage list-dirs lists /var/lib/containerd among the dirs bind may bind (the allow-list, not the mounts)"
+context = "control"
+argv = ["apiclient", "ephemeral-storage", "list-dirs", "-f", "json"]
+expect = { exit = 0, stdout-matches = '/var/lib/containerd' }
+
+[[check]]
+id = "xfsprogs-artifact-0"
+kind = "version-proof"
+purpose = "the running xfsprogs file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/sbin/mkfs.xfs"]
+expect = { exit = 0, stdout-trimmed-equals = "50124c3f11e6a9cf59cf402b73b56feffab1026c1b6ce941ad6da4f6deaf468c  /usr/sbin/mkfs.xfs" }
+
+[[check]]
+id = "xfsprogs-artifact-1"
+kind = "version-proof"
+purpose = "the running xfsprogs file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/sbin/xfs_db"]
+expect = { exit = 0, stdout-trimmed-equals = "22e03cd67563c638382caed8fbea2b6ccb31c912bb4643d3a5b95a559cec961f  /usr/sbin/xfs_db" }
+
+[[check]]
+id = "xfsprogs-artifact-2"
+kind = "version-proof"
+purpose = "the running xfsprogs file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/sbin/xfs_io"]
+expect = { exit = 0, stdout-trimmed-equals = "29407ccefff9a7abb1dfc48e99c38a76d96ff1b34c1505a8522cd78e0d4729c7  /usr/sbin/xfs_io" }
+
+[[check]]
+id = "xfsprogs-artifact-3"
+kind = "version-proof"
+purpose = "the running xfsprogs file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/sbin/xfs_repair"]
+expect = { exit = 0, stdout-trimmed-equals = "cf1cb60507735b1d7b0f5dcb82b685c6bff05f9b35dbc603d154ccb934b8530e  /usr/sbin/xfs_repair" }
+
+[[check]]
+id = "xfsprogs-artifact-4"
+kind = "version-proof"
+purpose = "the running xfsprogs file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/sbin/xfs_spaceman"]
+expect = { exit = 0, stdout-trimmed-equals = "318f799bb77d1bee83ad3d34990c63e859e8e917967416d968cb510a95b50d03  /usr/sbin/xfs_spaceman" }

@@ -1,0 +1,8 @@
+[
+  {
+    "patch": "0001-mkfs-source-defaults-from-config-file.patch",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+]

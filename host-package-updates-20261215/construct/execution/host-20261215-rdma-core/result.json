@@ -1,0 +1,127 @@
+{
+  "run_id": "host-20261215-rdma-core",
+  "run_directory": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/rdma-core/runs/host-20261215-rdma-core",
+  "run_exit": 3,
+  "artifacts_sha256": "54887df3ceab22f9b8392267f845e84adec50327a5af0e20501b8c6ca5c15c6f",
+  "verdict": "PARTIAL",
+  "evidence_sha256": "3cf3a8ebfc612836bb96119a59384db6a740540221fc9270fda8647fe809cff8",
+  "audits": {
+    "validate": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/rdma-core",
+        "validate",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/rdma-core/runs/host-20261215-rdma-core/evidence.json"
+      ],
+      "started_at": "2026-12-15T02:47:01Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:47:01Z",
+      "stdout_sha256": "a05a8c3e390eea9ef2e67891bd4cc642282be9b2e0b147c44fa7a629175d4526",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "judge-verify": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/rdma-core",
+        "judge",
+        "--verify",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/rdma-core/runs/host-20261215-rdma-core/evidence.json"
+      ],
+      "started_at": "2026-12-15T02:47:01Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:47:01Z",
+      "stdout_sha256": "195dfe1b650c191c8c54899be3d4ae62d8f5a20e93ab1f6c7714b82d1ff7dc15",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "residue-before": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/rdma-core",
+        "residue",
+        "--run-id",
+        "host-20261215-rdma-core",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-15T02:47:01Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:47:18Z",
+      "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "cleanup": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/rdma-core",
+        "cleanup",
+        "--run-id",
+        "host-20261215-rdma-core",
+        "--region",
+        "us-west-2",
+        "--runs-dir",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/rdma-core/runs"
+      ],
+      "started_at": "2026-12-15T02:47:18Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:47:36Z",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "residue-after": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/rdma-core",
+        "residue",
+        "--run-id",
+        "host-20261215-rdma-core",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-15T02:47:36Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T02:47:53Z",
+      "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "reasons": [
+    "rdma-traffic: not provable: no shipped program moves RDMA data: rdma-core.spec %exclude's the pingpong, rping and rdma_client/server tools"
+  ],
+  "target": {
+    "ami_id": "ami-0393748551873fc42",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [
+    "rdma-traffic: not provable: no shipped program moves RDMA data: rdma-core.spec %exclude's the pingpong, rping and rdma_client/server tools"
+  ],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "sg-05a6fc54dd17dec8a",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-074f80d285bc5e4e4",
+        "kind": "Instance"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "i-074f80d285bc5e4e4",
+        "kind": "Instance"
+      },
+      {
+        "id": "sg-05a6fc54dd17dec8a",
+        "kind": "SecurityGroup"
+      }
+    ]
+  },
+  "finished_at": "2026-12-15T02:47:53Z"
+}

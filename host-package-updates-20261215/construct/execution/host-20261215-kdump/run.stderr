@@ -1,0 +1,6 @@
+2026-12-15T02:38:13.799005Z  INFO run started run=host-20261215-kdump dir=~/Repositories/runs/host-package-updates-20261215/construct/lanes/kdump/runs/host-20261215-kdump
+2026-12-15T02:38:15.293171Z  INFO launched instance=i-0ba23a8ba4b574787
+2026-12-15T02:38:15.293279Z  INFO waiting for SSM Online
+2026-12-15T02:41:15.394751Z  INFO sending the trigger boot=dumped step="crash-trigger"
+2026-12-15T02:51:18.277109Z  INFO deleting resource=Instance i-0ba23a8ba4b574787
+2026-12-15T02:51:44.237701Z  INFO deleting resource=SecurityGroup sg-0045d1a8ad0c50bf8

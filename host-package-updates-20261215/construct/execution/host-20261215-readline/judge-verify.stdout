@@ -1,0 +1,3 @@
+verdict: Pass
+  version: readline expected 8.3 observed 8.3
+verify: identical to the recorded judgement

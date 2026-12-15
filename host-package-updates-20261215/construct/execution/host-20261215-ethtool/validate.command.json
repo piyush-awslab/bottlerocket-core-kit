@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ethtool",
+    "validate",
+    "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/ethtool/runs/host-20261215-ethtool/evidence.json"
+  ],
+  "started_at": "2026-12-15T02:46:09Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T02:46:09Z",
+  "stdout_sha256": "a02a99acf45db695f13a43afc2b91db5fb2e78f3cbee295860ea993ae96735ab",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

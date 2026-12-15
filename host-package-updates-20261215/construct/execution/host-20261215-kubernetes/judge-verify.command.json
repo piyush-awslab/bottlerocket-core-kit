@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kubernetes",
+    "judge",
+    "--verify",
+    "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/kubernetes/runs/host-20261215-kubernetes/evidence.json"
+  ],
+  "started_at": "2026-12-15T02:42:32Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T02:42:32Z",
+  "stdout_sha256": "cb63146b76188ce02d94e05f56312d1c10658355bdaeba2e70d60cdcf6d8bb8f",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

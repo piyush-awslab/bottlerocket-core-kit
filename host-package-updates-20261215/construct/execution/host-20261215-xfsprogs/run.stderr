@@ -1,0 +1,5 @@
+2026-12-15T02:38:13.816768Z  INFO run started run=host-20261215-xfsprogs dir=~/Repositories/runs/host-package-updates-20261215/construct/lanes/xfsprogs/runs/host-20261215-xfsprogs
+2026-12-15T02:38:15.365899Z  INFO launched instance=i-073e6e0199bd4070c
+2026-12-15T02:38:15.365936Z  INFO waiting for SSM Online
+2026-12-15T02:47:51.388819Z  INFO deleting resource=Instance i-073e6e0199bd4070c
+2026-12-15T02:48:22.424436Z  INFO deleting resource=SecurityGroup sg-032ab2d0fd223b115

@@ -1,0 +1,43 @@
+{
+  "instances_terminated": [
+    "i-010c1e6c279c3ed1a",
+    "i-027b5ab5b982f2b47",
+    "i-035137104edd12080",
+    "i-0481e8bac59593e73",
+    "i-066f06257e9b57c71",
+    "i-073e6e0199bd4070c",
+    "i-074f80d285bc5e4e4",
+    "i-0824e0f48c8f5f1bd",
+    "i-0927573a9f7e9a9c0",
+    "i-0aca1220c34024cb0",
+    "i-0b4ed563537b14350",
+    "i-0ba23a8ba4b574787",
+    "i-0bb699f322cd314f5",
+    "i-0be638d4b69f6bd81",
+    "i-0c32f8e02c12d21d1",
+    "i-0cc333ac595e9eec6",
+    "i-0ceeaac315a460625"
+  ],
+  "amis_deleted": [
+    "ami-02f42bad6d260b12a",
+    "ami-0393748551873fc42",
+    "ami-0b5dcfbfa9dc43a73",
+    "ami-0c1d6a95bdebee438"
+  ],
+  "snapshots_deleted": [
+    "snap-02537eda2dd4af2e8",
+    "snap-036b5f87ef4a383b7",
+    "snap-03c3edc1e69b9b221",
+    "snap-0671e20d03958f157",
+    "snap-0c9502b8818de4dfc",
+    "snap-0e01b55b1bd2a0bef",
+    "snap-0f1941e82f2dd722f",
+    "snap-0f533ff996e6802de"
+  ],
+  "warm_clusters_preserved": [
+    "construct-warm-1-37",
+    "construct-ecs-warm"
+  ],
+  "tagged_resources_remaining": 0,
+  "baseline_access_preserved": true
+}

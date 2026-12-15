@@ -1,0 +1,16 @@
+{
+  "package": "makedumpfile",
+  "from_version": "1.7.9",
+  "target_version": "1.8.0",
+  "already_in_base": false,
+  "source": "/home/fedora/Repositories/runs/host-package-updates-20261215/sources/makedumpfile/unpacked/makedumpfile-1.8.0",
+  "files": [
+    {
+      "old_url": "https://github.com/makedumpfile/makedumpfile/archive/1.7.9/makedumpfile-1.7.9.tar.gz",
+      "url": "https://github.com/makedumpfile/makedumpfile/archive/1.8.0/makedumpfile-1.8.0.tar.gz",
+      "filename": "makedumpfile-1.8.0.tar.gz",
+      "sha512": "ee1806c570ed15834a9975233786b8a03106c1ac3f73083078a2387adf433c74fc811465994288542a10bbc57140708d2cc0bb7825f09ffe38a665f8eacfe6d0",
+      "bytes": 225058
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "ethtool": {
+    "purpose": "Reads information about the network adapter and its driver.",
+    "test": "Query the real EC2 network adapter for its ENA driver, hardware offload settings and receive counters. Check that the executable reports 7.2.",
+    "proves": "The updated tool can communicate with the running network driver and read operational data. This does not measure network throughput.",
+    "checks": [
+      "driver-info",
+      "statistics",
+      "version"
+    ]
+  },
+  "iproute": {
+    "purpose": "Configures Linux network interfaces and addresses and inspects network connections.",
+    "test": "Create a disposable virtual interface, assign a test-only address and bring it up. Read the address back, inspect its traffic queue, create an isolated network namespace and inspect its loopback interface. Inspect the time service socket, then delete the test interface and namespace and verify removal.",
+    "proves": "Basic configuration, inspection and cleanup work against the running kernel. No production interface is reconfigured.",
+    "checks": [
+      "addr-json",
+      "netns-link",
+      "link-gone",
+      "version"
+    ]
+  },
+  "kmod": {
+    "purpose": "Loads and inspects kernel modules, which add drivers and other kernel functions.",
+    "test": "Load the dummy networking module, find it in the loaded-module list, and check its name and installed file path. Check the kmod version.",
+    "proves": "The updated module tools work with the reused host-ctr kernel and its modules. The fixture is removed during cleanup.",
+    "checks": [
+      "lsmod",
+      "modinfo-name",
+      "version"
+    ]
+  },
+  "makedumpfile": {
+    "purpose": "Saves a compact memory dump after a kernel crash so a failure can be investigated.",
+    "test": "Boot a disposable aws-dev machine with reserved crash memory and unencrypted test storage. Confirm the crash-capture kernel is loaded, deliberately crash only that machine, and wait for it to reboot. Verify a dump larger than 1 MB, its KDUMP header, saved crash messages and re-armed crash capture.",
+    "proves": "The new executable participates in an actual crash-and-recovery cycle. This test uses a custom image because the crash kernel cannot unlock the normal encrypted data partition; it does not prove crash capture on encrypted variants.",
+    "checks": [
+      "makedumpfile-version",
+      "vmcore-size",
+      "vmcore-header",
+      "dmesg-panic",
+      "kexec-crash-loaded-again"
+    ]
+  },
+  "nvme-cli": {
+    "purpose": "Inspects NVMe storage devices, including EC2 EBS disks.",
+    "test": "List the attached EBS devices, send controller-identification and namespace-identification commands to the real device, and read its model and capacity fields. Check Bottlerocket's ghostdog helper can still read the EBS device name using the legacy binary-output command. Verify the CLI and its newly integrated library match the built package.",
+    "proves": "The major-version update can discover and query the boot storage through its integrated libnvme3. The commands are read-only; formatting, firmware updates and NVMe-over-Fabrics are outside this test.",
+    "checks": [
+      "list",
+      "id-ctrl",
+      "id-ns",
+      "version"
+    ]
+  },
+  "strace": {
+    "purpose": "Records the system calls that a program makes to the kernel.",
+    "test": "Trace a successful program launch and verify the recorded execve call. Trace an intentionally failing ls command and check that strace preserves its exit code of 2.",
+    "proves": "Tracing and child-process exit-code handling both work. The intentional failure is a passing negative test.",
+    "checks": [
+      "version",
+      "trace-file",
+      "exit-status"
+    ]
+  },
+  "xfsprogs": {
+    "purpose": "Creates, inspects and checks XFS filesystems, the format Bottlerocket uses for local data.",
+    "test": "Create a filesystem on an owned 512 MiB virtual disk backed by a temporary file. Read its label and block count, mount it, write and flush 1 MiB, read back the file size and filesystem geometry, unmount it and run a read-only repair check. A separate integration test builds striped storage from two local NVMe disks and checks that container and Kubernetes data directories use it.",
+    "proves": "Formatting, mounted I/O, metadata inspection and consistency checking work. The extra storage test checks Bottlerocket bootstrap integration; these are functional tests, not a storage benchmark.",
+    "checks": [
+      "version",
+      "io-write",
+      "io-stat",
+      "repair-check"
+    ]
+  },
+  "libtss2": {
+    "purpose": "Provides the libraries used to communicate with a TPM, the machine security device.",
+    "test": "Use tpm2_getcap on a NitroTPM-enabled aws-mantle-1 instance to read fixed TPM properties. Capture dynamic-loader bindings to verify that the host ESYS, SYS, MU, RC, TCTI loader and device libraries are used.",
+    "proves": "The updated libraries load together and complete a TPM query on the EC2 instance. Key sealing and every TPM command are outside this test.",
+    "checks": [
+      "getcap",
+      "binds-esys",
+      "loads-tcti-device"
+    ]
+  },
+  "readline": {
+    "purpose": "Provides interactive command-line input for programs such as the nft firewall tool.",
+    "test": "Feed create and delete commands through nft interactive mode. Check that the temporary table appears and disappears, and use loader output to confirm nft used the host Readline library.",
+    "proves": "Interactive command processing works with Readline 8.3 plus upstream patches 001 through 006. Those patches were already present; RPM inventory correctly continues to say 8.3. Fresh upstream hashes and the patched source patchlevel of 6 prove the requested patch level.",
+    "checks": [
+      "interactive-add",
+      "nft-binds-libreadline",
+      "interactive-delete",
+      "table-gone"
+    ]
+  },
+  "libffi": {
+    "purpose": "Helps a program call functions supplied by another software library.",
+    "test": "Start vmware-toolbox-cmd and ask the operating system to resolve all library functions immediately. Record which library supplies those functions. Check that its GObject dependency finds the required ffi functions in the new host libffi. The program is expected to refuse normal operation on EC2 because it is not a VMware virtual machine.",
+    "proves": "The library loads and supplies the functions needed by a real dependent program. This is a compatibility check; it does not exercise every supported function-call type or prove VMware operation.",
+    "checks": [
+      "bind",
+      "binds-libffi"
+    ]
+  },
+  "libinih": {
+    "purpose": "Reads INI text configuration files for programs such as the XFS filesystem formatter.",
+    "test": "Give mkfs.xfs a valid INI file that disables the reflink file-copy feature and check both successful parsing and the resulting setting. Capture loader bindings to the new libinih. Then give it an unknown option and require a clear line-2 parsing error.",
+    "proves": "A real consumer accepts valid configuration, applies it and rejects invalid configuration. All disk operations use a disposable loop device.",
+    "checks": [
+      "mkfs-good-config",
+      "mkfs-applied-config",
+      "mkfs-bad-config"
+    ]
+  },
+  "rdma-core": {
+    "purpose": "Provides libraries and tools for adapters that can transfer data directly between computers' memory. The test uses an AWS Elastic Fabric Adapter, or EFA.",
+    "test": "Launch an EFA-capable instance, enumerate the device through libibverbs, query its Amazon vendor ID and active port, and check the RDMA link state through the kernel interface.",
+    "proves": "Device discovery and active-port queries work through the EFA provider. Construct declares the result PARTIAL because Bottlerocket does not ship an RDMA traffic generator; no data transfer between RDMA peers is claimed.",
+    "checks": [
+      "devices",
+      "devinfo",
+      "rdma-link"
+    ]
+  },
+  "ecs-agent": {
+    "purpose": "Registers the machine with Amazon ECS and starts and manages its container tasks.",
+    "test": "Boot the updated ECS image, verify its exact EC2 instance registers, and run a bridge-network task that exits successfully. Execute a command inside a running task with ECS Exec. Run an awsvpc task, check its attached network interface and successful metadata access, and verify Docker and docker-init behavior.",
+    "proves": "Registration, task execution, remote command execution and both tested network modes work. Account-wide ENI trunking and the internal MACIS suite are not covered.",
+    "checks": [
+      "container-instance",
+      "task-exit",
+      "ecs-exec",
+      "awsvpc-eni",
+      "awsvpc-task"
+    ]
+  },
+  "aws-otel-collector": {
+    "purpose": "Receives and forwards application telemetry such as traces and metrics.",
+    "test": "Start the already-current 0.51.0 collector with a local input for trace data and a debug output. Require its ready message and keep it running until a 10-second timeout. Give it an invalid output plugin and require startup to fail. Match the executable bytes to the 0.51.0 RPM.",
+    "proves": "The collector starts with a valid pipeline and rejects an invalid one. This does not test telemetry delivery to an AWS backend. Its existing build reports latest at startup rather than 0.51.0; RPM identity and byte checks establish the tested version.",
+    "checks": [
+      "run",
+      "rejects",
+      "version-latest"
+    ]
+  }
+}

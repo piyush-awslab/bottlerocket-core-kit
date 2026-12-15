@@ -1,0 +1,25 @@
+{
+  "argv": [
+    "cargo",
+    "make",
+    "-e",
+    "BUILDSYS_VARIANT=aws-ecs-4",
+    "-e",
+    "BUILDSYS_ARCH=x86_64",
+    "-e",
+    "BUILDSYS_VERSION_BUILD=hostupdates20261215",
+    "-e",
+    "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+    "-e",
+    "PUBLISH_REGIONS=us-west-2",
+    "-e",
+    "NO_PROGRESS=true",
+    "-e",
+    "BUILDSYS_JOBS=4"
+  ],
+  "cwd": "/home/fedora/Repositories/runs/host-package-updates-20261215/variants/aws-ecs-4",
+  "started": "2026-12-15T02:28:38.617108+00:00",
+  "exit_code": 0,
+  "finished": "2026-12-15T02:37:48.700465+00:00",
+  "log_sha256": "ff714bedf9e8d7045e290b0c7327967c3f5aca3ea1628e73a702bd00502e06b6"
+}

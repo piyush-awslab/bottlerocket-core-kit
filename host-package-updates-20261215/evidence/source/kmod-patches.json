@@ -1,0 +1,14 @@
+[
+  {
+    "patch": "0001-meson-add-support-for-static-builds.patch",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "patch": "0002-meson-create-pkgconfig-files-in-default-path.patch",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+]

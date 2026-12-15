@@ -1,0 +1,41 @@
+{
+    "Role": {
+        "Path": "/",
+        "RoleName": "construct-ecs-task",
+        "RoleId": "AROA4P3OZMEJNJ7VR65NE",
+        "Arn": "arn:aws:iam::858688938258:role/construct-ecs-task",
+        "CreateDate": "2026-11-18T08:05:20+00:00",
+        "AssumeRolePolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+                {
+                    "Effect": "Allow",
+                    "Principal": {
+                        "Service": "ecs-tasks.amazonaws.com"
+                    },
+                    "Action": "sts:AssumeRole"
+                }
+            ]
+        },
+        "MaxSessionDuration": 3600,
+        "MaxSigninSessionDuration": 3600,
+        "Tags": [
+            {
+                "Key": "construct:lifecycle",
+                "Value": "persistent"
+            },
+            {
+                "Key": "construct:role",
+                "Value": "brtest-ecs-task"
+            },
+            {
+                "Key": "construct:state",
+                "Value": "ready"
+            }
+        ],
+        "RoleLastUsed": {
+            "LastUsedDate": "2026-12-09T12:10:14+00:00",
+            "Region": "us-west-2"
+        }
+    }
+}

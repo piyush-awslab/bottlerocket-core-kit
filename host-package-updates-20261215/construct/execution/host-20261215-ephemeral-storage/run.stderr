@@ -1,0 +1,5 @@
+2026-12-15T02:38:13.710135Z  INFO run started run=host-20261215-ephemeral-storage dir=~/Repositories/runs/host-package-updates-20261215/construct/lanes/ephemeral-storage/runs/host-20261215-ephemeral-storage
+2026-12-15T02:38:15.268978Z  INFO launched instance=i-0ceeaac315a460625
+2026-12-15T02:38:15.269082Z  INFO waiting for SSM Online
+2026-12-15T02:46:08.472862Z  INFO deleting resource=Instance i-0ceeaac315a460625
+2026-12-15T02:46:44.579769Z  INFO deleting resource=SecurityGroup sg-0916fda4c2b6f9769

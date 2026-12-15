@@ -1,0 +1,5 @@
+2026-12-15T02:38:13.689874Z  INFO run started run=host-20261215-readline dir=~/Repositories/runs/host-package-updates-20261215/construct/lanes/readline/runs/host-20261215-readline
+2026-12-15T02:38:15.299793Z  INFO launched instance=i-0481e8bac59593e73
+2026-12-15T02:38:15.299833Z  INFO waiting for SSM Online
+2026-12-15T02:47:16.273891Z  INFO deleting resource=Instance i-0481e8bac59593e73
+2026-12-15T02:47:42.276869Z  INFO deleting resource=SecurityGroup sg-0d356ec9713950dbb

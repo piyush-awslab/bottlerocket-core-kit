@@ -1,0 +1,62 @@
+format = 1
+name = "libinih"
+summary = "mkfs.xfs reads its config file through libinih: a good file changes the filesystem, a bad key is refused."
+covers = ["libinih"]
+variants = ["aws-k8s-1.37"]
+host = "changes-host"
+baseline = false
+
+[[fixture]]
+id = "work"
+kind = "scratch"
+dirs = ["ld-mkfs"]
+files = { "good.conf" = { text = "[metadata]\nreflink=0\n" }, "bad.conf" = { text = "[data]\nbrtest_bogus=1\n" } }
+
+[[fixture]]
+id = "disk"
+kind = "loop"
+count = 1
+size-mib = 512
+
+[[check]]
+id = "mkfs-good-config"
+kind = "functional"
+purpose = "mkfs.xfs parses the good config file and applies reflink=0, under the binding trace"
+context = "host"
+argv = ["env", "LD_BIND_NOW=1", "LD_DEBUG=bindings", "LD_DEBUG_OUTPUT=${work.path}/ld-mkfs/b",
+        "/usr/sbin/mkfs.xfs", "-f", "-c", "options=${work.path}/good.conf", "${disk.dev0}"]
+expect = { exit = 0, stdout-matches = '(?m)^Parameters parsed from config file \S+/good\.conf successfully$' }
+
+[[check]]
+id = "mkfs-applied-config"
+kind = "functional"
+purpose = "mkfs.xfs -N prints the geometry the config file gives: reflink off, which is on by default"
+context = "host"
+argv = ["/usr/sbin/mkfs.xfs", "-N", "-f", "-c", "options=${work.path}/good.conf", "${disk.dev0}"]
+expect = { exit = 0, stdout-matches = '\breflink=0\b' }
+
+[[check]]
+id = "mkfs-binds-libinih"
+kind = "functional"
+purpose = "mkfs.xfs binds symbols to the shipped libinih.so.0"
+context = "host"
+argv = ["grep", "-r", "-l", "-E",
+        'to (/(x86_64|aarch64)-bottlerocket-linux-gnu/sys-root)?/usr/lib/libinih\.so\.0 \[0\]: normal symbol',
+        "${work.path}/ld-mkfs"]
+expect = { exit = 0 }
+
+[[check]]
+id = "mkfs-bad-config"
+kind = "negative"
+purpose = "mkfs.xfs refuses a config file with an unknown key, with libinih's line number"
+context = "host"
+argv = ["/usr/sbin/mkfs.xfs", "-f", "-c", "options=${work.path}/bad.conf", "${disk.dev0}"]
+expect = { exit = 1, stdout-matches = 'bad\.conf: Unrecognised input on line 2\. Aborting\.' }
+
+[[check]]
+id = "libinih-artifact-0"
+kind = "version-proof"
+purpose = "the running libinih file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/lib/libinih.so.0"]
+expect = { exit = 0, stdout-trimmed-equals = "73efbb36aadf611a2a6addf11305ba8af55722f34c992545e781201d7fe0f152  /usr/lib/libinih.so.0" }

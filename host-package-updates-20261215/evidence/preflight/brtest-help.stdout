@@ -1,0 +1,48 @@
+Run one test against an AMI or a running instance
+
+Usage: brtest run [OPTIONS] --region <REGION> <TEST>
+
+Arguments:
+  <TEST>  The test, as `brtest list` names it
+
+Options:
+      --repo <REPO>
+          The checkout holding tests/, allowlist.toml and coverage/ (default: the nearest one above the current directory)
+      --test-request <TEST_REQUEST>
+          Pinned build result, selected artifact, image mapping and suite
+      --request-digest <REQUEST_DIGEST>
+          Independently retained digest of --test-request
+      --ami <AMI>
+          
+      --instance-id <INSTANCE_ID>
+          A running, disposable test instance: tests with host = changes-host change this instance, and tests that need launch-time user data refuse it (exit 6)
+      --region <REGION>
+          [env: AWS_REGION=]
+      --instance-profile <INSTANCE_PROFILE>
+          The node's instance profile (`--ami` only). It wins over the profile a test's logic picks, which wins over `BRTEST_INSTANCE_PROFILE` (read only for `--ami`). An ECS test takes only construct-ecs-node
+      --instance-type <INSTANCE_TYPE>
+          `--ami` only
+      --subnet <SUBNET>
+          `--ami` only
+      --security-group <SECURITY_GROUP>
+          `--ami` only
+      --expect <EXPECT>
+          An expected package version, `<package>=<version>`; repeatable
+      --allowlist <ALLOWLIST>
+          An allowlist to use instead of the repo's allowlist.toml
+      --cluster <CLUSTER>
+          The existing EKS cluster to join, or with `--instance-id` the cluster the node of an attach test is in
+      --create-cluster
+          Create a throwaway cluster and delete it afterwards (`--ami` only)
+      --conformance
+          Run the conformance suite: three nodes on a throwaway cluster, for up to two hours (with --create-cluster only)
+      --cluster-wait <CLUSTER_WAIT>
+          How long to wait while another run holds this caller's access entry on the cluster, as <n>s, <n>m or <n>h [default: 30m]
+      --update-repo <UPDATE_REPO>
+          The update repo descriptor an ab-update test updates from (`--ami` only)
+      --run-id <RUN_ID>
+          Checked after parsing: an invalid ID is refused (exit 6)
+      --runs-dir <RUNS_DIR>
+          Where run directories go (default: <repo>/runs)
+  -h, --help
+          Print help

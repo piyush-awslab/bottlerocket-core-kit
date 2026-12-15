@@ -1,0 +1,3 @@
+verdict: Fail
+run directory: /home/fedora/Repositories/runs/host-package-updates-20261215/construct/lanes/nvme-cli/runs/host-20261215-nvme-cli
+exit: 1

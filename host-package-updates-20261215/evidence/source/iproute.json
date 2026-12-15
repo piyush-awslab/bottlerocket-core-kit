@@ -1,0 +1,23 @@
+{
+  "package": "iproute",
+  "from_version": "7.2.0",
+  "target_version": "7.3.0",
+  "already_in_base": false,
+  "source": "/home/fedora/Repositories/runs/host-package-updates-20261215/sources/iproute/unpacked/iproute2-7.3.0",
+  "files": [
+    {
+      "old_url": "https://kernel.org/pub/linux/utils/net/iproute2/iproute2-7.2.0.tar.xz",
+      "url": "https://kernel.org/pub/linux/utils/net/iproute2/iproute2-7.3.0.tar.xz",
+      "filename": "iproute2-7.3.0.tar.xz",
+      "sha512": "1a8d1cdb16514348c9fcfd8f8ff753e258d3344a1810cd4c632f666397bff0cdbe3b9a96b519a50f4e7e9f1bd70e00d6af1a00f9a78a9ff0cc8739d76c3fea92",
+      "bytes": 975960
+    },
+    {
+      "old_url": "https://kernel.org/pub/linux/utils/net/iproute2/iproute2-7.2.0.tar.sign",
+      "url": "https://kernel.org/pub/linux/utils/net/iproute2/iproute2-7.3.0.tar.sign",
+      "filename": "iproute2-7.3.0.tar.sign",
+      "sha512": "7d4a3f6a9256a9ef09223de44d78b3f8cf7e2c1a037a9de9fea0099ed0487062cc4dba3da4cba30489e35385f7b7919d3cc0dc3cf655e7a2b6acdfbcbfe4e4aa",
+      "bytes": 566
+    }
+  ]
+}

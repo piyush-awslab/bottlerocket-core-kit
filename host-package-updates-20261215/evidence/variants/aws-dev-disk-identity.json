@@ -1,0 +1,9 @@
+{
+  "variant": "aws-dev",
+  "disks": {
+    "bottlerocket-aws-dev-x86_64-1.71.0-hostupdates20261215.img.lz4": "102505e5a2b0eb8be670feb73076507dcfe27a44a6ca7c2eab8aba47c609161f",
+    "bottlerocket-aws-dev-x86_64-1.71.0-hostupdates20261215-data.img.lz4": "9c241be0cabd8978777092d140f551dcbcc6caa22332a70b031f28ea3c8343df"
+  },
+  "combined_sha256": "34b933598f6c0dff0bcbf4f15c8f102f96efdc25aabc27d346d01e53fd051771",
+  "ami_name": "bottlerocket-aws-dev-hostupdates20261215-34b933598f6c0dff0bcbf4f15c8f102f96efdc25aabc27d346d01e53fd051771"
+}
