@@ -1,5 +1,7 @@
 # Package update test evidence
 
+Additional updates to ECR providers 1.32.9 and 1.33.5 passed on December 15. See [their build and runtime evidence](ecr-provider-updates-20261215/README.md). The original December 14 results below retain their original source and AMI identities.
+
 This evidence applies to core-kit commit `48735873f601d5b9ad70f55d26c75f6ebfa68adf` and tree
 `2501c7374543c06c6e8082460c7d8288388f3136`, based on
 `a86c2dc988f5c3c4ee6e4a264a3cf0918e8dd022`.

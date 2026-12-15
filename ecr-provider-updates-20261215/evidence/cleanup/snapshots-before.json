@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "aws",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json",
+    "ec2",
+    "describe-snapshots",
+    "--owner-ids",
+    "858688938258",
+    "--filters",
+    "Name=snapshot-id,Values=snap-0302f4b0fbf4822a4,snap-05360e6ac5c166bdc,snap-0da9c62710dc7b186,snap-0deab97d68baed85f"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n    \"Snapshots\": [\n        {\n            \"StorageTier\": \"standard\",\n            \"TransferType\": \"standard\",\n            \"CompletionTime\": \"2026-12-15T01:18:56.189000+00:00\",\n            \"FullSnapshotSizeInBytes\": 1048576,\n            \"SnapshotId\": \"snap-05360e6ac5c166bdc\",\n            \"VolumeId\": \"vol-ffffffff\",\n            \"State\": \"completed\",\n            \"StartTime\": \"2026-12-15T01:18:48.771000+00:00\",\n            \"Progress\": \"100%\",\n            \"OwnerId\": \"858688938258\",\n            \"Description\": \"bottlerocket-aws-k8s-1.33-x86_64-1.71.0-ecrupdates20261215-data.img\",\n            \"VolumeSize\": 1,\n            \"Encrypted\": false\n        },\n        {\n            \"StorageTier\": \"standard\",\n            \"TransferType\": \"standard\",\n            \"CompletionTime\": \"2026-12-15T01:18:53.103000+00:00\",\n            \"FullSnapshotSizeInBytes\": 1048576,\n            \"SnapshotId\": \"snap-0302f4b0fbf4822a4\",\n            \"VolumeId\": \"vol-ffffffff\",\n            \"State\": \"completed\",\n            \"StartTime\": \"2026-12-15T01:18:49.182000+00:00\",\n            \"Progress\": \"100%\",\n            \"OwnerId\": \"858688938258\",\n            \"Description\": \"bottlerocket-aws-k8s-1.32-x86_64-1.71.0-ecrupdates20261215-data.img\",\n            \"VolumeSize\": 1,\n            \"Encrypted\": false\n        },\n        {\n            \"StorageTier\": \"standard\",\n            \"TransferType\": \"standard\",\n            \"CompletionTime\": \"2026-12-15T01:18:54.872000+00:00\",\n            \"FullSnapshotSizeInBytes\": 359661568,\n            \"SnapshotId\": \"snap-0da9c62710dc7b186\",\n            \"VolumeId\": \"vol-ffffffff\",\n            \"State\": \"completed\",\n            \"StartTime\": \"2026-12-15T01:18:48.753000+00:00\",\n            \"Progress\": \"100%\",\n            \"OwnerId\": \"858688938258\",\n            \"Description\": \"bottlerocket-aws-k8s-1.33-x86_64-1.71.0-ecrupdates20261215.img\",\n            \"VolumeSize\": 2,\n            \"Encrypted\": false\n        },\n        {\n            \"StorageTier\": \"standard\",\n            \"TransferType\": \"standard\",\n            \"CompletionTime\": \"2026-12-15T01:18:57.632000+00:00\",\n            \"FullSnapshotSizeInBytes\": 376438784,\n            \"SnapshotId\": \"snap-0deab97d68baed85f\",\n            \"VolumeId\": \"vol-ffffffff\",\n            \"State\": \"completed\",\n            \"StartTime\": \"2026-12-15T01:18:49.220000+00:00\",\n            \"Progress\": \"100%\",\n            \"OwnerId\": \"858688938258\",\n            \"Description\": \"bottlerocket-aws-k8s-1.32-x86_64-1.71.0-ecrupdates20261215.img\",\n            \"VolumeSize\": 2,\n            \"Encrypted\": false\n        }\n    ]\n}\n",
+  "stderr": ""
+}

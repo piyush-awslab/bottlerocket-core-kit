@@ -1,0 +1,25 @@
+{
+  "run_id": "ecr-20261215-1-33-smoke",
+  "audit_id": "ecr-20261215-1-33-audit",
+  "cluster": "construct-warm-1-33",
+  "started_at": "2026-12-15T01:25:03Z",
+  "deleted_nodes": [],
+  "access_entry_removed": true,
+  "original_evidence_sha256": "63fc223086528a31b7ba5f7947fb949ccc43fed2636872b053676c638f71412f",
+  "original_tool_audit_exits": {
+    "validate": 0,
+    "judge-verify": 0,
+    "residue-before": 7,
+    "cleanup": 7,
+    "residue-after": 7
+  },
+  "instance_id": "i-0b05e30f4de8898a5",
+  "ami_id": "ami-0203574c6673b43d9",
+  "access_entry_arn": "arn:aws:eks:us-west-2:858688938258:access-entry/construct-warm-1-33/role/858688938258/piyush-br-admin/42d13ba6-d222-dbd8-02ca-2ce7d4ef7f06",
+  "nodes_before": [],
+  "error": "010-nodes-after: 1: Error from server (Forbidden): nodes is forbidden: User \"arn:aws:sts::858688938258:assumed-role/piyush-br-admin/i-01cf65c46280839cc\" cannot list resource \"nodes\" in API group \"\" at the cluster scope\n",
+  "baseline_entries_preserved": true,
+  "caller_entry_absent": true,
+  "finished_at": "2026-12-15T01:25:19Z",
+  "success": false
+}

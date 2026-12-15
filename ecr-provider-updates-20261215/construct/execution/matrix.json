@@ -1,0 +1,65 @@
+{
+  "jobs": [
+    {
+      "name": "ecr-20261215-1-32-smoke",
+      "repo": "/home/fedora/Repositories/runs/ecr-provider-updates-20261215/construct/lanes/1.32-smoke",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/ecr-provider-updates-20261215/construct/lanes/1.32-smoke",
+        "run",
+        "kubernetes",
+        "--ami",
+        "ami-0080496705919d48a",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "ecr-20261215-1-32-smoke",
+        "--cluster",
+        "construct-warm-1-32",
+        "--expect",
+        "kubernetes-1.32=1.32.13",
+        "--expect",
+        "ecr-credential-provider-1.32=1.32.9",
+        "--expect",
+        "aws-signing-helper=1.8.7",
+        "--expect",
+        "aws-iam-authenticator=0.7.25"
+      ],
+      "minor": "1.32",
+      "test_definition_sha256": "59859561b7d9201541987826ac85dd9f353924a012dd65852a4deb230e912d4e"
+    },
+    {
+      "name": "ecr-20261215-1-33-smoke",
+      "repo": "/home/fedora/Repositories/runs/ecr-provider-updates-20261215/construct/lanes/1.33-smoke",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/ecr-provider-updates-20261215/construct/lanes/1.33-smoke",
+        "run",
+        "kubernetes",
+        "--ami",
+        "ami-0203574c6673b43d9",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "ecr-20261215-1-33-smoke",
+        "--cluster",
+        "construct-warm-1-33",
+        "--expect",
+        "kubernetes-1.33=1.33.13",
+        "--expect",
+        "ecr-credential-provider-1.33=1.33.5",
+        "--expect",
+        "aws-signing-helper=1.8.7",
+        "--expect",
+        "aws-iam-authenticator=0.7.25"
+      ],
+      "minor": "1.33",
+      "test_definition_sha256": "77c51da57d990bf6b4578224a95b8f980c5469e9a5c0d39998aefe9b21770180"
+    }
+  ],
+  "artifacts_sha256": "de13156cf5ae14dd931f29e1dae95e87f192218c328d775e84ff0e78e3fc624d",
+  "construct_binary_sha256": "dd551e196de075265c5962d48723e8357228fa72f90c712c1397719282f2670b",
+  "construct_source_head": "4ed89947671803413b24ba98b0d4093cd5a6d849"
+}

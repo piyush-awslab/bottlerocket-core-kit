@@ -1,0 +1,12 @@
+[
+  {
+    "package": "ecr-credential-provider-1.32",
+    "version": "1.32.9",
+    "commit": "f130d862135dff09e8bffe72cf4e210921e9d1ed"
+  },
+  {
+    "package": "ecr-credential-provider-1.33",
+    "version": "1.33.5",
+    "commit": "282a79638172ea1fb42ba6d3e2708b7e01edb9db"
+  }
+]

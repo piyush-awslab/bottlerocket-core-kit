@@ -1,0 +1,5 @@
+[bottlerocket.bottlerocket-core-kit]
+registry = "localhost:32835"
+
+[bottlerocket.bottlerocket-kernel-kit]
+registry = "localhost:32835"

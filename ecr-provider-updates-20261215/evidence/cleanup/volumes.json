@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "aws",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json",
+    "ec2",
+    "describe-volumes",
+    "--filters",
+    "Name=tag:play-run,Values=ecr-20261215-1-32-smoke,ecr-20261215-1-33-smoke"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n    \"Volumes\": []\n}\n",
+  "stderr": ""
+}

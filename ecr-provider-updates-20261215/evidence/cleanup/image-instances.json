@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "aws",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json",
+    "ec2",
+    "describe-instances",
+    "--filters",
+    "Name=image-id,Values=ami-0080496705919d48a,ami-0203574c6673b43d9",
+    "Name=instance-state-name,Values=pending,running,stopping,stopped,shutting-down"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n    \"Reservations\": []\n}\n",
+  "stderr": ""
+}

@@ -1,0 +1,36 @@
+{
+  "account": "858688938258",
+  "region": "us-west-2",
+  "arch": "x86_64",
+  "source_commit": "282a79638172ea1fb42ba6d3e2708b7e01edb9db",
+  "images": {
+    "1.32": {
+      "variant": "aws-k8s-1.32",
+      "ami": "ami-0080496705919d48a",
+      "kubelet_version": "1.32.13",
+      "eks_release": 46,
+      "ecr_version": "1.32.9",
+      "iam_version": "0.7.25",
+      "binary_sha256": {
+        "/usr/bin/aws_signing_helper": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+        "/usr/bin/aws-iam-authenticator": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b",
+        "/usr/bin/kubelet": "bf6ebee436d275ab9f8a71b6e9c3ac2e2a59fdca6a3b1b982272668f1e4aba96",
+        "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider": "3d225f9380bfd5046800cff459bc36579470a70dbc88e9fedf6096af02a8eae3"
+      }
+    },
+    "1.33": {
+      "variant": "aws-k8s-1.33",
+      "ami": "ami-0203574c6673b43d9",
+      "kubelet_version": "1.33.13",
+      "eks_release": 36,
+      "ecr_version": "1.33.5",
+      "iam_version": "0.7.25",
+      "binary_sha256": {
+        "/usr/bin/aws_signing_helper": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+        "/usr/bin/aws-iam-authenticator": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b",
+        "/usr/bin/kubelet": "366d96ba9902fb5ab610f06ee05876d86c90cc58bd05c265f87f1855a0d087f3",
+        "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider": "371f7776aeb79a8d4418831bceb69be036ea66144628545507c13d59eb47577e"
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/ecr-provider-updates-20261215/construct/lanes/1.33-smoke",
+    "run",
+    "kubernetes",
+    "--ami",
+    "ami-0203574c6673b43d9",
+    "--region",
+    "us-west-2",
+    "--run-id",
+    "ecr-20261215-1-33-smoke",
+    "--cluster",
+    "construct-warm-1-33",
+    "--expect",
+    "kubernetes-1.33=1.33.13",
+    "--expect",
+    "ecr-credential-provider-1.33=1.33.5",
+    "--expect",
+    "aws-signing-helper=1.8.7",
+    "--expect",
+    "aws-iam-authenticator=0.7.25"
+  ],
+  "started_at": "2026-12-15T01:19:11Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T01:23:49Z",
+  "stdout_sha256": "4d134598eeeee95c72a47e61f73a2714e97a0c23281ad40e1556928a8d2741d4",
+  "stderr_sha256": "94d1de11a13bb04b5698f9290d491e559d455fcaf0b86232bfb3369d3d03e224"
+}

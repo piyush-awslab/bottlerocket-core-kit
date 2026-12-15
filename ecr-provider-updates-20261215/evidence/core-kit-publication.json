@@ -1,0 +1,22 @@
+{
+  "registry": "localhost:32835",
+  "version": "18.1.1",
+  "index": {
+    "schemaVersion": 2,
+    "mediaType": "application/vnd.oci.image.index.v1+json",
+    "manifests": [
+      {
+        "mediaType": "application/vnd.oci.image.manifest.v1+json",
+        "size": 20084,
+        "digest": "sha256:4c46197bff025e9603e2b594a743f89961fd68e1b4dbd0c66e780d44873dab8b",
+        "platform": {
+          "architecture": "amd64",
+          "os": "linux"
+        },
+        "artifactType": "application/vnd.oci.image.config.v1+json"
+      }
+    ]
+  },
+  "registry_digest": "sha256:ceb945d4bbd12ee11b955a4d8581a8ffe299bba39fd5ed716ed157e3efc12f15",
+  "canonical_index_sha256": "f2ba0fe3fd8c6a6e390b958e01073634beb25866532e0ef595a20a8e71ae1135"
+}

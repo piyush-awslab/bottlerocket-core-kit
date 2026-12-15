@@ -1,0 +1,53 @@
+{
+  "state": "complete",
+  "jobs": [
+    {
+      "package": "ecr-credential-provider-1.32",
+      "version": "1.32.9",
+      "run_id": "ecr-20261215-1-32-smoke",
+      "ami": "ami-0080496705919d48a",
+      "instance_id": "i-05ea96d8df5ef844f",
+      "verdict": "PASS",
+      "run_exit": 0,
+      "validate_exit": 0,
+      "judge_verify_exit": 0,
+      "evidence_sha256": "575eee3a4b1d02f0eb582c8cd18aae34cfc9aa62bb3203628e8a08fbd4cdedec",
+      "binary_hashes_matched": 4,
+      "private_ecr_pull": "PASS",
+      "no_image_pull_secret": true,
+      "always_pull_policy": true,
+      "exact_node_assignment": true,
+      "original_audit_exits": {
+        "validate": 0,
+        "judge-verify": 0,
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      }
+    },
+    {
+      "package": "ecr-credential-provider-1.33",
+      "version": "1.33.5",
+      "run_id": "ecr-20261215-1-33-smoke",
+      "ami": "ami-0203574c6673b43d9",
+      "instance_id": "i-0b05e30f4de8898a5",
+      "verdict": "PASS",
+      "run_exit": 0,
+      "validate_exit": 0,
+      "judge_verify_exit": 0,
+      "evidence_sha256": "63fc223086528a31b7ba5f7947fb949ccc43fed2636872b053676c638f71412f",
+      "binary_hashes_matched": 4,
+      "private_ecr_pull": "PASS",
+      "no_image_pull_secret": true,
+      "always_pull_policy": true,
+      "exact_node_assignment": true,
+      "original_audit_exits": {
+        "validate": 0,
+        "judge-verify": 0,
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      }
+    }
+  ]
+}

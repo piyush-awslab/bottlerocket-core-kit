@@ -1,0 +1,10 @@
+{
+  "passed": 2,
+  "failed": 0,
+  "binary_hashes_matched": 8,
+  "artifacts_sha256": "de13156cf5ae14dd931f29e1dae95e87f192218c328d775e84ff0e78e3fc624d",
+  "source_commit": "282a79638172ea1fb42ba6d3e2708b7e01edb9db",
+  "cleanup_verified": true,
+  "cleanup_audit": "evidence/cleanup-audit-final.json",
+  "finished_at": "2026-12-15T01:26:47.696168+00:00"
+}

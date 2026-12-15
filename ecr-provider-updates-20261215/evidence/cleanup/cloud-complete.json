@@ -1,0 +1,19 @@
+{
+  "instances_terminated": [
+    "i-05ea96d8df5ef844f",
+    "i-0b05e30f4de8898a5"
+  ],
+  "amis_deleted": [
+    "ami-0080496705919d48a",
+    "ami-0203574c6673b43d9"
+  ],
+  "snapshots_deleted": [
+    "snap-0302f4b0fbf4822a4",
+    "snap-05360e6ac5c166bdc",
+    "snap-0da9c62710dc7b186",
+    "snap-0deab97d68baed85f"
+  ],
+  "warm_clusters_preserved": 2,
+  "tagged_resources_remaining": 0,
+  "baseline_access_preserved": true
+}

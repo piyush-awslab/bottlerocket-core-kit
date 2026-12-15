@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "aws",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json",
+    "ec2",
+    "describe-snapshots",
+    "--owner-ids",
+    "858688938258",
+    "--filters",
+    "Name=snapshot-id,Values=snap-0302f4b0fbf4822a4,snap-05360e6ac5c166bdc,snap-0da9c62710dc7b186,snap-0deab97d68baed85f"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n    \"Snapshots\": []\n}\n",
+  "stderr": ""
+}

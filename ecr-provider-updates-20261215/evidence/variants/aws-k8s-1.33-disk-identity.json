@@ -1,0 +1,9 @@
+{
+  "variant": "aws-k8s-1.33",
+  "disks": {
+    "bottlerocket-aws-k8s-1.33-x86_64-1.71.0-ecrupdates20261215.img.lz4": "063fba43a05c7ad5f7d7390c87cfcd581368d72b948d77c099b5991aa3309992",
+    "bottlerocket-aws-k8s-1.33-x86_64-1.71.0-ecrupdates20261215-data.img.lz4": "78da40eec4f92d79eafb3084d75de82fa9695775598cb037bda500ae30251645"
+  },
+  "combined_sha256": "019ed8be6f2ec36b3daaca8510c1af647799dfb7f3469bd1bb149c7fb7c54056",
+  "ami_name": "bottlerocket-aws-k8s-1.33-ecrupdates20261215-019ed8be6f2ec36b3daaca8510c1af647799dfb7f3469bd1bb149c7fb7c54056"
+}

@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/ecr-provider-updates-20261215/construct/lanes/1.32-smoke",
+    "residue",
+    "--run-id",
+    "ecr-20261215-1-32-smoke",
+    "--region",
+    "us-west-2"
+  ],
+  "started_at": "2026-12-15T01:23:53Z",
+  "exit_code": 7,
+  "finished_at": "2026-12-15T01:24:16Z",
+  "stdout_sha256": "5e1a4d24c8a429fb3f67bc815617841f6b8409019e9fed74b954910051f391ce",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

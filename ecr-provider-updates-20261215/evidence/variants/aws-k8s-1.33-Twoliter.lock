@@ -1,0 +1,23 @@
+schema-version = 2
+project-vendor = "Bottlerocket"
+
+[sdk]
+name = "bottlerocket-sdk"
+version = "0.84.0"
+vendor = "bottlerocket"
+source = "public.ecr.aws/bottlerocket/bottlerocket-sdk:v0.84.0"
+digest = "mFq89dWYubRpr5NW121skRzKVqikUXOEjdd2I3aPTyk="
+
+[[kit]]
+name = "bottlerocket-kernel-kit"
+version = "9.8.2"
+vendor = "bottlerocket"
+source = "public.ecr.aws/bottlerocket/bottlerocket-kernel-kit:v9.8.2"
+digest = "+mjNklhqfAz1E9Dk06QjMO9j2ZjQi6/1mTlBdxRPXS8="
+
+[[kit]]
+name = "bottlerocket-core-kit"
+version = "18.1.1"
+vendor = "bottlerocket"
+source = "public.ecr.aws/bottlerocket/bottlerocket-core-kit:v18.1.1"
+digest = "8roP4/2Mam45C5WOAQc2NL6yWGZTLg71laIKjnGuETU="

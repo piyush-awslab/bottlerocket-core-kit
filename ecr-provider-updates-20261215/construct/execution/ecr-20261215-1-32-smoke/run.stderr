@@ -1,0 +1,9 @@
+2026-12-15T01:19:12.212905Z  INFO run started run=ecr-20261215-1-32-smoke dir=~/Repositories/runs/ecr-provider-updates-20261215/construct/lanes/1.32-smoke/runs/ecr-20261215-1-32-smoke
+2026-12-15T01:19:15.193872Z  INFO kubectl kubectl="kubectl-1.32" cluster=construct-warm-1-32
+2026-12-15T01:19:16.573239Z  INFO launched instance=i-05ea96d8df5ef844f
+2026-12-15T01:19:16.573314Z  INFO waiting for SSM Online
+2026-12-15T01:22:56.880023Z  INFO deleting resource=KubeObject construct-warm-1-32/brtest-99bae61c/pod/brtest-99bae61c-probe
+2026-12-15T01:22:58.826800Z  INFO deleting resource=KubeObject construct-warm-1-32/-/namespace/brtest-99bae61c
+2026-12-15T01:23:07.387709Z  INFO deleting resource=Instance i-05ea96d8df5ef844f
+2026-12-15T01:23:34.146906Z  INFO deleting resource=AccessEntry construct-warm-1-32/arn:aws:iam::858688938258:role/piyush-br-admin
+2026-12-15T01:23:34.931419Z  INFO deleting resource=SecurityGroup sg-0b41b0e13f030c582

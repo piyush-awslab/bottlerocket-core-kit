@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "cargo",
+    "build",
+    "--release",
+    "--locked",
+    "-p",
+    "brtest",
+    "--bin",
+    "brtest",
+    "-j",
+    "8"
+  ],
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "    Finished `release` profile [optimized] target(s) in 1.29s\n"
+}

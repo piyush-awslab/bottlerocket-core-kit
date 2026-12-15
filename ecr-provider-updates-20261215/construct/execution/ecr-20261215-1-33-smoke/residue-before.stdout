@@ -1,0 +1,1 @@
+not checked: KubeObject on construct-warm-1-33: KubectlUnauthorized: E1215 01:24:08.696012 3548149 memcache.go:265] "Unhandled Error" err="couldn't get current server API group list: the server has asked for the client to provide credentials"

@@ -1,0 +1,26 @@
+{
+  "argv": [
+    "aws",
+    "eks",
+    "create-access-entry",
+    "--cluster-name",
+    "construct-warm-1-32",
+    "--principal-arn",
+    "arn:aws:iam::858688938258:role/piyush-br-admin",
+    "--type",
+    "STANDARD",
+    "--tags",
+    "{\"Name\": \"ecr-20261215-1-32-audit\", \"play-run\": \"ecr-20261215-1-32-audit\", \"brtest\": \"1\", \"play-expires-at\": \"2026-12-15T02:25:06Z\"}",
+    "--client-request-token",
+    "6e6b25d28e0d79a42db63dbbe267b19a56faed7ddd7d87b49b6a8439572c5947",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json"
+  ],
+  "started_at": "2026-12-15T01:25:06Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T01:25:07Z",
+  "stdout_sha256": "4bb1ef82bf336c8b246115655fb82c1421db2dc4dddaa0651e433f0c9caa72c5",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

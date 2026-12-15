@@ -1,0 +1,43 @@
+Found Twoliter v0.27.0 installed.
+Skipping installation.
+[2026-12-15T01:10:39Z INFO  twoliter::project::lock] Resolving project references to check against lock file
+[2026-12-15T01:10:39Z INFO  twoliter::project::lock::image] Resolving dependency image dependency 'bottlerocket-sdk-0.84.0@public.ecr.aws/bottlerocket/bottlerocket-sdk:v0.84.0'.
+[cargo-make] INFO - cargo make 0.37.24
+[cargo-make] INFO - 
+[cargo-make] INFO - Build File: /home/fedora/Repositories/runs/package-updates-20261214/kernel-artifact/build/tools/Makefile.toml
+[cargo-make] INFO - Task: publish-kit
+[cargo-make] INFO - Profile: development
+[cargo-make] INFO - Running Task: publish-kit
+01:10:40 [INFO] Found infra config at path: /home/fedora/Repositories/runs/package-updates-20261214/kernel-artifact/Infra.toml
+01:10:40 [INFO] Pushing kit image for platform x86_64 to localhost:32835/bottlerocket-kernel-kit:v9.8.2-b80bc110-dirty-x86_64
+2026/12/15 01:11:19 pushed blob: sha256:e86c87d487ad421554305007d52790de4a4a880ae0112475991758153b2d578e
+2026/12/15 01:11:19 pushed blob: sha256:e39c945fa55a00b98749ef4e9a9692ad61598b3e1c1da4e389d6fb42f7eb7a3b
+2026/12/15 01:11:20 pushed blob: sha256:9c77e5e854e5da6a4c66d907c878b437b445dcbf2319878102ae70860dbe8334
+2026/12/15 01:11:41 pushed blob: sha256:c37e6d0f067b8ba66c7206c92823c0aae90d2c2617d52473765cb20b3567c3a7
+2026/12/15 01:11:41 pushed blob: sha256:175d077a499b730a4f2df4fb97855e117d95993564a593e74ac3be9a49df44d2
+2026/12/15 01:11:44 pushed blob: sha256:bf4b676ec7583e1cffcf7ad22bde7ee6762e698df7c5fe48d0ff6b6fa38d49e3
+2026/12/15 01:11:47 pushed blob: sha256:c705204bc0b977bbaaa80cd877e46a71334b0aa6e2bf03feff26dbecc14cad8b
+2026/12/15 01:11:47 pushed blob: sha256:4219bd51dce6379a2e1eea8a0cc8012f7faf9a8bf688c728fa5951b50878b5a6
+2026/12/15 01:11:48 pushed blob: sha256:178558569eed789b37880208857c8901d020cc9796133e4869d38a2c71bdcb69
+2026/12/15 01:11:49 pushed blob: sha256:e03f31829f918f0b1289e3fbef72db8cf3cee20234702ed83b218856fe6cba45
+2026/12/15 01:12:07 pushed blob: sha256:75d46b81fd3d23be6648ccb9f57a63770543204e18f3c9fe1c118301457371dc
+2026/12/15 01:12:08 pushed blob: sha256:1e9382c9930f943bda35da79a494a132cea054706614f0609e734de70861c539
+2026/12/15 01:12:09 pushed blob: sha256:235c66bd5b412b0b4f3b25fdb6965f27ecad832987c87aac12cd0192079f3073
+2026/12/15 01:12:11 pushed blob: sha256:493249c15073104924ce709129b2d0c42c9d7a9dba39555e2e860d9aa99f73d9
+2026/12/15 01:12:11 pushed blob: sha256:056512aae1fcf60df62f771df20d18ffe5a751b76bf1b315bd2f7439c66210ab
+2026/12/15 01:12:12 pushed blob: sha256:4169889cc0dc85b35add9fa4f73e2fc8f2a88651121a5a1fc5cb4cbdacaa558c
+2026/12/15 01:12:12 pushed blob: sha256:d079795ad9940b40840d2650ce87a802d22633abdea1b9ee807fdd65fc2bd700
+2026/12/15 01:12:12 pushed blob: sha256:a7bb205a6fdf0d163afe94de414f8dee5a158dd5f1b17fae6fe7e50681f603a4
+2026/12/15 01:12:12 pushed blob: sha256:d5a78679220bf25d3ed8d18e01f5227e3096f390abd2ce59cbf70abd43be0673
+2026/12/15 01:12:12 pushed blob: sha256:bb6d7830c64ce0004160cdf437cf249bf408feadab93921d46023b8da7d9e6cb
+2026/12/15 01:12:12 pushed blob: sha256:02c51e4c2b0627df105a47b8f595beb1b1adac79a67bdff8584da66c7159a23f
+2026/12/15 01:12:12 pushed blob: sha256:5637f0feaea0084037b8974b3207228c48a389076091e0ba4fe84363e24360ed
+2026/12/15 01:12:12 pushed blob: sha256:e1ff76a7a0f435b0142df125219576d797860e5fab020a0599173df4ec8ba60f
+2026/12/15 01:12:15 pushed blob: sha256:273a5add3f63506122c68cfa4e1bd7ebee87f4d158c1e51ac37f5bda12f36960
+2026/12/15 01:12:21 pushed blob: sha256:d861ee66d786397e658c4cb156ff95707629fdd1c0043fa137f9ae508c330ac1
+2026/12/15 01:12:21 pushed blob: sha256:49c3c72cbb25ff640c65509ee146335c18fe3e732048a3cc4af00f9ce1ff69bb
+2026/12/15 01:12:21 localhost:32835/bottlerocket-kernel-kit:v9.8.2-b80bc110-dirty-x86_64: digest: sha256:b715b63233380be9f204165cb8ca7a18df20c320ef1621710c9cf553b542e538 size: 4087
+localhost:32835/bottlerocket-kernel-kit@sha256:b715b63233380be9f204165cb8ca7a18df20c320ef1621710c9cf553b542e538
+01:12:21 [INFO] Pushing kit to localhost:32835/bottlerocket-kernel-kit:v9.8.2
+01:12:21 [INFO] Successfully published kit to localhost:32835/bottlerocket-kernel-kit:v9.8.2
+[cargo-make] INFO - Build Done in 101.31 seconds.

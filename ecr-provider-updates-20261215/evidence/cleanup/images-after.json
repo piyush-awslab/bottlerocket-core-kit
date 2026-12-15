@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "aws",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json",
+    "ec2",
+    "describe-images",
+    "--owners",
+    "self",
+    "--filters",
+    "Name=image-id,Values=ami-0080496705919d48a,ami-0203574c6673b43d9"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n    \"Images\": []\n}\n",
+  "stderr": ""
+}

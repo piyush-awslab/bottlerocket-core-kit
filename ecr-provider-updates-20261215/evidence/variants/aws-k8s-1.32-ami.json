@@ -1,0 +1,26 @@
+{
+  "command": [
+    "cargo",
+    "make",
+    "-e",
+    "BUILDSYS_VARIANT=aws-k8s-1.32",
+    "-e",
+    "BUILDSYS_ARCH=x86_64",
+    "-e",
+    "BUILDSYS_VERSION_BUILD=ecrupdates20261215",
+    "-e",
+    "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+    "-e",
+    "PUBLISH_REGIONS=us-west-2",
+    "-e",
+    "NO_PROGRESS=true",
+    "-e",
+    "PUBLISH_AMI_NAME=bottlerocket-aws-k8s-1.32-ecrupdates20261215-f571f9a280f538d7fff2dd98fd349edcc2b4e4afb35e73b03b8180e36d208a32",
+    "ami"
+  ],
+  "cwd": "/home/fedora/Repositories/runs/ecr-provider-updates-20261215/variants/aws-k8s-1.32",
+  "started": "2026-12-15T01:18:46.334396+00:00",
+  "finished": "2026-12-15T01:19:03.087122+00:00",
+  "exit_status": 0,
+  "log": "/home/fedora/Repositories/runs/ecr-provider-updates-20261215/evidence/variants/aws-k8s-1.32-ami.log"
+}

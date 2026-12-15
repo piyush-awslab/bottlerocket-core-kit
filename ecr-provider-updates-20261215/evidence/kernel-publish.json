@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "make",
+    "publish",
+    "VENDOR=local"
+  ],
+  "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/kernel-artifact",
+  "started": "2026-12-15T01:10:39.915245+00:00",
+  "finished": "2026-12-15T01:12:21.737541+00:00",
+  "exit_code": 0
+}

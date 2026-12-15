@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "python3",
+    "/home/fedora/Repositories/runs/ecr-provider-updates-20261215/construct/audit-warm-cleanup.py"
+  ],
+  "started_at": "2026-12-15T01:25:03Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T01:25:34Z",
+  "stdout_sha256": "8b7dd6d3d012ec766b7b12f3adde6aed97f11cc36cc5530e416e8a71948d16fd",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

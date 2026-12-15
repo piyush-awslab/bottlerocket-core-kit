@@ -1,0 +1,74 @@
+[
+  {
+    "package": "ecr-credential-provider-1.32",
+    "architecture": "x86_64",
+    "version": "1.32.9",
+    "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/ecr-credential-provider-1.32/bottlerocket-ecr-credential-provider-1.32-1.32.9-1.1797280523.48735873.br1.x86_64.rpm",
+    "rpm_identity": [
+      "bottlerocket-ecr-credential-provider-1.32",
+      "1.32.9",
+      "1.1797280523.48735873.br1",
+      "x86_64"
+    ],
+    "rpm_sha256": "dd9de0ee0f633645ba0c0c42cc443d3b745f74923ff16726114462b7612e3a3b",
+    "host_path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+    "extracted_binary": "/home/fedora/Repositories/runs/ecr-provider-updates-20261215/evidence/packaged/x86_64/ecr-credential-provider-1.32/x86_64-bottlerocket-linux-gnu/sys-root/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+    "binary_sha256": "d2412cb69cc6fd9d8a30e7797ca68030b096b52d55fdcc19de497945ea787384",
+    "elf_machine": "Advanced Micro Devices X86-64",
+    "go_version": "go1.26.12"
+  },
+  {
+    "package": "ecr-credential-provider-1.33",
+    "architecture": "x86_64",
+    "version": "1.33.5",
+    "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/ecr-credential-provider-1.33/bottlerocket-ecr-credential-provider-1.33-1.33.5-1.1797280523.48735873.br1.x86_64.rpm",
+    "rpm_identity": [
+      "bottlerocket-ecr-credential-provider-1.33",
+      "1.33.5",
+      "1.1797280523.48735873.br1",
+      "x86_64"
+    ],
+    "rpm_sha256": "59ee83d59271c5902df590b7f66105079396592009e3ce2b406975803a8fc41a",
+    "host_path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+    "extracted_binary": "/home/fedora/Repositories/runs/ecr-provider-updates-20261215/evidence/packaged/x86_64/ecr-credential-provider-1.33/x86_64-bottlerocket-linux-gnu/sys-root/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+    "binary_sha256": "0bf9e707064d7305da6438ac582309882349f5a6562e6a27a3ed00a3720583ca",
+    "elf_machine": "Advanced Micro Devices X86-64",
+    "go_version": "go1.26.12"
+  },
+  {
+    "package": "ecr-credential-provider-1.32",
+    "architecture": "aarch64",
+    "version": "1.32.9",
+    "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/ecr-credential-provider-1.32/bottlerocket-ecr-credential-provider-1.32-1.32.9-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+    "rpm_identity": [
+      "bottlerocket-ecr-credential-provider-1.32",
+      "1.32.9",
+      "1.1797277255.a86c2dc9.br1",
+      "aarch64"
+    ],
+    "rpm_sha256": "c74d43bcb235446ca7c1058c25b9e96239272b218b1efa3be6c3f2ff95e49173",
+    "host_path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+    "extracted_binary": "/home/fedora/Repositories/runs/ecr-provider-updates-20261215/evidence/packaged/aarch64/ecr-credential-provider-1.32/aarch64-bottlerocket-linux-gnu/sys-root/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+    "binary_sha256": "2b3a5857033a22428414c4b6724af7a69e2dcc6a60f55e9760f5188fe9c9174c",
+    "elf_machine": "AArch64",
+    "go_version": "go1.26.12"
+  },
+  {
+    "package": "ecr-credential-provider-1.33",
+    "architecture": "aarch64",
+    "version": "1.33.5",
+    "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/arm-core-kit/build/rpms/ecr-credential-provider-1.33/bottlerocket-ecr-credential-provider-1.33-1.33.5-1.1797277255.a86c2dc9.br1.aarch64.rpm",
+    "rpm_identity": [
+      "bottlerocket-ecr-credential-provider-1.33",
+      "1.33.5",
+      "1.1797277255.a86c2dc9.br1",
+      "aarch64"
+    ],
+    "rpm_sha256": "196667139f751361d7f9615b62fe43dba22d40f9ebc370a4d0d6c48cd5b68a25",
+    "host_path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+    "extracted_binary": "/home/fedora/Repositories/runs/ecr-provider-updates-20261215/evidence/packaged/aarch64/ecr-credential-provider-1.33/aarch64-bottlerocket-linux-gnu/sys-root/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+    "binary_sha256": "acb9d88de9880e910ee87326b009d26c084cc7cbd7f1a538b44c1cc0ae9f6b0c",
+    "elf_machine": "AArch64",
+    "go_version": "go1.26.12"
+  }
+]

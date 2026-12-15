@@ -1,0 +1,110 @@
+[
+  {
+    "package": "aws-signing-helper",
+    "architecture": "x86_64",
+    "version": "1.8.7",
+    "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/aws-signing-helper/bottlerocket-aws-signing-helper-1.8.7-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+    "rpm_identity": [
+      "bottlerocket-aws-signing-helper",
+      "1.8.7",
+      "1.1797277255.a86c2dc9.br1",
+      "x86_64"
+    ],
+    "rpm_sha256": "d68710a8c89e98f64778f6a6c16709100dac11631b63862179223dfbebe287fc",
+    "host_path": "/usr/bin/aws_signing_helper",
+    "extracted_binary": "/home/fedora/Repositories/runs/ecr-provider-updates-20261215/evidence/packaged/x86_64/aws-signing-helper/x86_64-bottlerocket-linux-gnu/sys-root/usr/bin/aws_signing_helper",
+    "binary_sha256": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+    "elf_machine": "Advanced Micro Devices X86-64",
+    "go_version": "go1.27.5"
+  },
+  {
+    "package": "aws-iam-authenticator",
+    "architecture": "x86_64",
+    "version": "0.7.25",
+    "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/aws-iam-authenticator/bottlerocket-aws-iam-authenticator-0.7.25-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+    "rpm_identity": [
+      "bottlerocket-aws-iam-authenticator",
+      "0.7.25",
+      "1.1797277255.a86c2dc9.br1",
+      "x86_64"
+    ],
+    "rpm_sha256": "418d771c6ec270256c8156003f6d8984dc43eaf64f28e69df5f6bf398a0c6e4f",
+    "host_path": "/usr/bin/aws-iam-authenticator",
+    "extracted_binary": "/home/fedora/Repositories/runs/ecr-provider-updates-20261215/evidence/packaged/x86_64/aws-iam-authenticator/x86_64-bottlerocket-linux-gnu/sys-root/usr/bin/aws-iam-authenticator",
+    "binary_sha256": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b",
+    "elf_machine": "Advanced Micro Devices X86-64",
+    "go_version": "go1.27.5"
+  },
+  {
+    "package": "kubernetes-1.32",
+    "architecture": "x86_64",
+    "version": "1.32.13",
+    "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/kubernetes-1.32/bottlerocket-kubelet-1.32-1.32.13-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+    "rpm_identity": [
+      "bottlerocket-kubelet-1.32",
+      "1.32.13",
+      "1.1797277255.a86c2dc9.br1",
+      "x86_64"
+    ],
+    "rpm_sha256": "652278e30d2b934f3050b5100d1255553ceb63489fbdb6426466803a8e412025",
+    "host_path": "/usr/bin/kubelet",
+    "extracted_binary": "/home/fedora/Repositories/runs/ecr-provider-updates-20261215/evidence/packaged/x86_64/kubelet-1.32/x86_64-bottlerocket-linux-gnu/sys-root/usr/bin/kubelet",
+    "binary_sha256": "bf6ebee436d275ab9f8a71b6e9c3ac2e2a59fdca6a3b1b982272668f1e4aba96",
+    "elf_machine": "Advanced Micro Devices X86-64",
+    "go_version": "go1.26.12"
+  },
+  {
+    "package": "ecr-credential-provider-1.32",
+    "architecture": "x86_64",
+    "version": "1.32.9",
+    "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/ecr-credential-provider-1.32/bottlerocket-ecr-credential-provider-1.32-1.32.9-1.1797297232.282a7963.br1.x86_64.rpm",
+    "rpm_identity": [
+      "bottlerocket-ecr-credential-provider-1.32",
+      "1.32.9",
+      "1.1797297232.282a7963.br1",
+      "x86_64"
+    ],
+    "rpm_sha256": "3a15e4b84611f954c498522937c9a5775c608c698679203207852ea625239bdb",
+    "host_path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+    "extracted_binary": "/home/fedora/Repositories/runs/ecr-provider-updates-20261215/evidence/packaged/x86_64/ecr-credential-provider-1.32/x86_64-bottlerocket-linux-gnu/sys-root/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+    "binary_sha256": "3d225f9380bfd5046800cff459bc36579470a70dbc88e9fedf6096af02a8eae3",
+    "elf_machine": "Advanced Micro Devices X86-64",
+    "go_version": "go1.26.12"
+  },
+  {
+    "package": "kubernetes-1.33",
+    "architecture": "x86_64",
+    "version": "1.33.13",
+    "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/kubernetes-1.33/bottlerocket-kubelet-1.33-1.33.13-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+    "rpm_identity": [
+      "bottlerocket-kubelet-1.33",
+      "1.33.13",
+      "1.1797277255.a86c2dc9.br1",
+      "x86_64"
+    ],
+    "rpm_sha256": "f5de3fd2e2e73947f2323257e6f6e1c78ce85888a2825edd9dc5c9af364a4c6e",
+    "host_path": "/usr/bin/kubelet",
+    "extracted_binary": "/home/fedora/Repositories/runs/ecr-provider-updates-20261215/evidence/packaged/x86_64/kubelet-1.33/x86_64-bottlerocket-linux-gnu/sys-root/usr/bin/kubelet",
+    "binary_sha256": "366d96ba9902fb5ab610f06ee05876d86c90cc58bd05c265f87f1855a0d087f3",
+    "elf_machine": "Advanced Micro Devices X86-64",
+    "go_version": "go1.26.12"
+  },
+  {
+    "package": "ecr-credential-provider-1.33",
+    "architecture": "x86_64",
+    "version": "1.33.5",
+    "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/ecr-credential-provider-1.33/bottlerocket-ecr-credential-provider-1.33-1.33.5-1.1797297232.282a7963.br1.x86_64.rpm",
+    "rpm_identity": [
+      "bottlerocket-ecr-credential-provider-1.33",
+      "1.33.5",
+      "1.1797297232.282a7963.br1",
+      "x86_64"
+    ],
+    "rpm_sha256": "76acec6f8b9cdcf653fdc63f823c3c2fa402031ed71cd9c9852e674c9d4526c6",
+    "host_path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+    "extracted_binary": "/home/fedora/Repositories/runs/ecr-provider-updates-20261215/evidence/packaged/x86_64/ecr-credential-provider-1.33/x86_64-bottlerocket-linux-gnu/sys-root/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+    "binary_sha256": "371f7776aeb79a8d4418831bceb69be036ea66144628545507c13d59eb47577e",
+    "elf_machine": "Advanced Micro Devices X86-64",
+    "go_version": "go1.26.12"
+  }
+]

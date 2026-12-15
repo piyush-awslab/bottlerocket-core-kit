@@ -1,0 +1,13 @@
+{
+  "base": "a86c2dc988f5c3c4ee6e4a264a3cf0918e8dd022",
+  "prior_tested_head": "48735873f601d5b9ad70f55d26c75f6ebfa68adf",
+  "head": "282a79638172ea1fb42ba6d3e2708b7e01edb9db",
+  "tree": "ba3c605ce0d3335adf56756373a0d4db131b561b",
+  "commits": 14,
+  "all_unsigned": true,
+  "all_signed_off": true,
+  "changed_package_files": 28,
+  "added_package_files": 4,
+  "tested_source_matches": true,
+  "worktree_clean": true
+}

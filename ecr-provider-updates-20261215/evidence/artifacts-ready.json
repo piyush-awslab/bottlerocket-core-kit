@@ -1,0 +1,6 @@
+{
+  "ready": true,
+  "artifacts_path": "/home/fedora/Repositories/runs/ecr-provider-updates-20261215/artifacts.json",
+  "artifacts_sha256": "de13156cf5ae14dd931f29e1dae95e87f192218c328d775e84ff0e78e3fc624d",
+  "source_commit": "282a79638172ea1fb42ba6d3e2708b7e01edb9db"
+}

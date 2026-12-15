@@ -1,0 +1,9 @@
+{
+  "finished_at": "2026-12-15T01:27:09.432365+00:00",
+  "cloud_cleanup_passed": true,
+  "configuration_restored": true,
+  "arm_original_source_restored": true,
+  "local_registry_removed": "c24427f6cd45e15872d8d54b7f5f9586a818cd3d4e501f2a6c9d557d1f478463",
+  "other_containers_unchanged": true,
+  "product_worktree_clean": true
+}

@@ -1,0 +1,6 @@
+[2026-12-15T01:15:30Z WARN  twoliter::project] A Release.toml file was found. Release.toml is deprecated. Please remove it from your project.
+[2026-12-15T01:15:30Z INFO  twoliter::project] Detected override file, loading override information
+[2026-12-15T01:15:30Z INFO  twoliter::project::lock] Resolving project references to create lock file
+[2026-12-15T01:15:30Z INFO  twoliter::project::lock::image] Resolving dependency image dependency 'bottlerocket-kernel-kit-9.8.2@public.ecr.aws/bottlerocket/bottlerocket-kernel-kit:v9.8.2 (overridden-to: localhost:32835/bottlerocket-kernel-kit:v9.8.2)'.
+[2026-12-15T01:15:30Z INFO  twoliter::project::lock::image] Resolving dependency image dependency 'bottlerocket-core-kit-18.1.1@public.ecr.aws/bottlerocket/bottlerocket-core-kit:v18.1.1 (overridden-to: localhost:32835/bottlerocket-core-kit:v18.1.1)'.
+[2026-12-15T01:15:30Z INFO  twoliter::project::lock::image] Resolving dependency image dependency 'bottlerocket-sdk-0.84.0@public.ecr.aws/bottlerocket/bottlerocket-sdk:v0.84.0'.

@@ -1,0 +1,26 @@
+{
+  "registry": "localhost:32835",
+  "version": "9.8.2",
+  "source_commit": "b80bc11089a93d3215da6cc787542a672bb671bb",
+  "sdk": "0.84.0",
+  "arch": "x86_64",
+  "index": {
+    "schemaVersion": 2,
+    "mediaType": "application/vnd.oci.image.index.v1+json",
+    "manifests": [
+      {
+        "mediaType": "application/vnd.oci.image.manifest.v1+json",
+        "size": 4087,
+        "digest": "sha256:b715b63233380be9f204165cb8ca7a18df20c320ef1621710c9cf553b542e538",
+        "platform": {
+          "architecture": "amd64",
+          "os": "linux"
+        },
+        "artifactType": "application/vnd.oci.image.config.v1+json"
+      }
+    ]
+  },
+  "canonical_index_sha256": "fa68cd92586a7c0cf513d0e4d3a42330ef63d998d08baff599394177144f5d2f",
+  "matches_previous_host_ctr_artifact": true,
+  "republished_at": "2026-12-15T01:12:21.749088+00:00"
+}

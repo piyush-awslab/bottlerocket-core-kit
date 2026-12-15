@@ -1,0 +1,2 @@
+[vendor.local]
+registry = "localhost:32835"

@@ -1,0 +1,174 @@
+{
+  "run_id": "ecr-20261215-1-32-smoke",
+  "run_directory": "/home/fedora/Repositories/runs/ecr-provider-updates-20261215/construct/lanes/1.32-smoke/runs/ecr-20261215-1-32-smoke",
+  "run_exit": 0,
+  "artifacts_sha256": "de13156cf5ae14dd931f29e1dae95e87f192218c328d775e84ff0e78e3fc624d",
+  "verdict": "PASS",
+  "evidence_sha256": "575eee3a4b1d02f0eb582c8cd18aae34cfc9aa62bb3203628e8a08fbd4cdedec",
+  "audits": {
+    "validate": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/ecr-provider-updates-20261215/construct/lanes/1.32-smoke",
+        "validate",
+        "/home/fedora/Repositories/runs/ecr-provider-updates-20261215/construct/lanes/1.32-smoke/runs/ecr-20261215-1-32-smoke/evidence.json"
+      ],
+      "started_at": "2026-12-15T01:23:53Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T01:23:53Z",
+      "stdout_sha256": "b6ca66b295e6089782e2e0a537488bd0b3f2ccbcb0e0f3b3e9cd167c48794a9f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "judge-verify": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/ecr-provider-updates-20261215/construct/lanes/1.32-smoke",
+        "judge",
+        "--verify",
+        "/home/fedora/Repositories/runs/ecr-provider-updates-20261215/construct/lanes/1.32-smoke/runs/ecr-20261215-1-32-smoke/evidence.json"
+      ],
+      "started_at": "2026-12-15T01:23:53Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T01:23:53Z",
+      "stdout_sha256": "9e0af69270e4053345d81d9c1faea45762133cc9aa87daea7201757da7c3a79b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "residue-before": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/ecr-provider-updates-20261215/construct/lanes/1.32-smoke",
+        "residue",
+        "--run-id",
+        "ecr-20261215-1-32-smoke",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-15T01:23:53Z",
+      "exit_code": 7,
+      "finished_at": "2026-12-15T01:24:16Z",
+      "stdout_sha256": "5e1a4d24c8a429fb3f67bc815617841f6b8409019e9fed74b954910051f391ce",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "cleanup": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/ecr-provider-updates-20261215/construct/lanes/1.32-smoke",
+        "cleanup",
+        "--run-id",
+        "ecr-20261215-1-32-smoke",
+        "--region",
+        "us-west-2",
+        "--runs-dir",
+        "/home/fedora/Repositories/runs/ecr-provider-updates-20261215/construct/lanes/1.32-smoke/runs"
+      ],
+      "started_at": "2026-12-15T01:24:16Z",
+      "exit_code": 7,
+      "finished_at": "2026-12-15T01:24:40Z",
+      "stdout_sha256": "2e58b0fde2aa6a3097f5f74a11d0b053a8d68df51b08566b51f79e67443df86e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "residue-after": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/ecr-provider-updates-20261215/construct/lanes/1.32-smoke",
+        "residue",
+        "--run-id",
+        "ecr-20261215-1-32-smoke",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-15T01:24:40Z",
+      "exit_code": 7,
+      "finished_at": "2026-12-15T01:25:03Z",
+      "stdout_sha256": "36aebb441b1837bd9f9b9cdafb36fc6766fe80b034550075e5cb7f4390575950",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "reasons": [
+    "kubelet-version-1-31: not applicable on aws-k8s-1.32",
+    "kubelet-version-1-33: not applicable on aws-k8s-1.32",
+    "kubelet-version-1-34: not applicable on aws-k8s-1.32",
+    "kubelet-version-1-35: not applicable on aws-k8s-1.32",
+    "kubelet-version-1-36: not applicable on aws-k8s-1.32",
+    "kubelet-version-1-37: not applicable on aws-k8s-1.32",
+    "version: kubernetes-1.31 not checked on aws-k8s-1.32 (scoped to aws-k8s-1.31)",
+    "version: kubernetes-1.33 not checked on aws-k8s-1.32 (scoped to aws-k8s-1.33)",
+    "version: kubernetes-1.34 not checked on aws-k8s-1.32 (scoped to aws-k8s-1.34)",
+    "version: kubernetes-1.35 not checked on aws-k8s-1.32 (scoped to aws-k8s-1.35)",
+    "version: kubernetes-1.36 not checked on aws-k8s-1.32 (scoped to aws-k8s-1.36)",
+    "version: kubernetes-1.37 not checked on aws-k8s-1.32 (scoped to aws-k8s-1.37)",
+    "version: ecr-credential-provider-1.31 not checked on aws-k8s-1.32 (scoped to aws-k8s-1.31)",
+    "version: ecr-credential-provider-1.33 not checked on aws-k8s-1.32 (scoped to aws-k8s-1.33)",
+    "version: ecr-credential-provider-1.34 not checked on aws-k8s-1.32 (scoped to aws-k8s-1.34)",
+    "version: ecr-credential-provider-1.35 not checked on aws-k8s-1.32 (scoped to aws-k8s-1.35)",
+    "version: ecr-credential-provider-1.36 not checked on aws-k8s-1.32 (scoped to aws-k8s-1.36)",
+    "version: ecr-credential-provider-1.37 not checked on aws-k8s-1.32 (scoped to aws-k8s-1.37)",
+    "version: pigz not checked on x86_64 (scoped to aarch64)",
+    "version: aws-iam-authenticator expected 0.7.25 observed 0.7.25",
+    "version: aws-signing-helper expected 1.8.7 observed 1.8.7",
+    "version: ecr-credential-provider-1.32 expected 1.32.9 observed 1.32.9",
+    "version: kubelet-1.32 (kubernetes-1.32) expected 1.32.13 observed 1.32.13"
+  ],
+  "target": {
+    "ami_id": "ami-0080496705919d48a",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [
+    "version of containerd-2.3 (2.3.8): observed, not asserted",
+    "version of runc (1.4.4): observed, not asserted"
+  ],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "construct-warm-1-32/arn:aws:iam::858688938258:role/piyush-br-admin",
+        "kind": "AccessEntry"
+      },
+      {
+        "id": "sg-0b41b0e13f030c582",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-05ea96d8df5ef844f",
+        "kind": "Instance"
+      },
+      {
+        "id": "construct-warm-1-32/-/namespace/brtest-99bae61c",
+        "kind": "KubeObject"
+      },
+      {
+        "id": "construct-warm-1-32/brtest-99bae61c/pod/brtest-99bae61c-probe",
+        "kind": "KubeObject"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "construct-warm-1-32/brtest-99bae61c/pod/brtest-99bae61c-probe",
+        "kind": "KubeObject"
+      },
+      {
+        "id": "construct-warm-1-32/-/namespace/brtest-99bae61c",
+        "kind": "KubeObject"
+      },
+      {
+        "id": "i-05ea96d8df5ef844f",
+        "kind": "Instance"
+      },
+      {
+        "id": "construct-warm-1-32/arn:aws:iam::858688938258:role/piyush-br-admin",
+        "kind": "AccessEntry"
+      },
+      {
+        "id": "sg-0b41b0e13f030c582",
+        "kind": "SecurityGroup"
+      }
+    ]
+  },
+  "finished_at": "2026-12-15T01:25:03Z"
+}

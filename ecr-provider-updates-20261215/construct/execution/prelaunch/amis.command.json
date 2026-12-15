@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "aws",
+    "ec2",
+    "describe-images",
+    "--image-ids",
+    "ami-0080496705919d48a",
+    "ami-0203574c6673b43d9",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json"
+  ],
+  "started_at": "2026-12-15T01:19:10Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T01:19:11Z",
+  "stdout_sha256": "a122d9da248534be7b15c335cfdc13bbbb6951f3ded963b9c10c93caab928c0a",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

@@ -1,0 +1,21 @@
+{
+  "cluster": "construct-warm-1-33",
+  "argv": [
+    "aws",
+    "eks",
+    "list-access-entries",
+    "--cluster-name",
+    "construct-warm-1-33",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json"
+  ],
+  "accessEntries": [
+    "arn:aws:iam::858688938258:role/Admin",
+    "arn:aws:iam::858688938258:role/aws-service-role/eks.amazonaws.com/AWSServiceRoleForAmazonEKS",
+    "arn:aws:iam::858688938258:role/construct-eks-1-33-NodeRole-tZkStkcDoQh3",
+    "arn:aws:iam::858688938258:role/symphony/symphony-sym-384who5t-cleanup",
+    "arn:aws:iam::858688938258:role/symphony/symphony-sym-384who5t-test-runner"
+  ]
+}

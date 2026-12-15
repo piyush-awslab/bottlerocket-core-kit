@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "make",
+    "publish",
+    "VENDOR=local"
+  ],
+  "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+  "started": "2026-12-15T01:15:19.036445+00:00",
+  "exit_code": 0,
+  "finished": "2026-12-15T01:15:28.097019+00:00",
+  "log_sha256": "ad5da6c8f794d1c7775fe32246b43214ed2fda73205280003026bc8e44a0bc6a"
+}

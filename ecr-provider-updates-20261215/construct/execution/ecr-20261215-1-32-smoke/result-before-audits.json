@@ -1,0 +1,90 @@
+{
+  "run_id": "ecr-20261215-1-32-smoke",
+  "run_directory": "/home/fedora/Repositories/runs/ecr-provider-updates-20261215/construct/lanes/1.32-smoke/runs/ecr-20261215-1-32-smoke",
+  "run_exit": 0,
+  "artifacts_sha256": "de13156cf5ae14dd931f29e1dae95e87f192218c328d775e84ff0e78e3fc624d",
+  "verdict": "PASS",
+  "evidence_sha256": "575eee3a4b1d02f0eb582c8cd18aae34cfc9aa62bb3203628e8a08fbd4cdedec",
+  "audits": {},
+  "reasons": [
+    "kubelet-version-1-31: not applicable on aws-k8s-1.32",
+    "kubelet-version-1-33: not applicable on aws-k8s-1.32",
+    "kubelet-version-1-34: not applicable on aws-k8s-1.32",
+    "kubelet-version-1-35: not applicable on aws-k8s-1.32",
+    "kubelet-version-1-36: not applicable on aws-k8s-1.32",
+    "kubelet-version-1-37: not applicable on aws-k8s-1.32",
+    "version: kubernetes-1.31 not checked on aws-k8s-1.32 (scoped to aws-k8s-1.31)",
+    "version: kubernetes-1.33 not checked on aws-k8s-1.32 (scoped to aws-k8s-1.33)",
+    "version: kubernetes-1.34 not checked on aws-k8s-1.32 (scoped to aws-k8s-1.34)",
+    "version: kubernetes-1.35 not checked on aws-k8s-1.32 (scoped to aws-k8s-1.35)",
+    "version: kubernetes-1.36 not checked on aws-k8s-1.32 (scoped to aws-k8s-1.36)",
+    "version: kubernetes-1.37 not checked on aws-k8s-1.32 (scoped to aws-k8s-1.37)",
+    "version: ecr-credential-provider-1.31 not checked on aws-k8s-1.32 (scoped to aws-k8s-1.31)",
+    "version: ecr-credential-provider-1.33 not checked on aws-k8s-1.32 (scoped to aws-k8s-1.33)",
+    "version: ecr-credential-provider-1.34 not checked on aws-k8s-1.32 (scoped to aws-k8s-1.34)",
+    "version: ecr-credential-provider-1.35 not checked on aws-k8s-1.32 (scoped to aws-k8s-1.35)",
+    "version: ecr-credential-provider-1.36 not checked on aws-k8s-1.32 (scoped to aws-k8s-1.36)",
+    "version: ecr-credential-provider-1.37 not checked on aws-k8s-1.32 (scoped to aws-k8s-1.37)",
+    "version: pigz not checked on x86_64 (scoped to aarch64)",
+    "version: aws-iam-authenticator expected 0.7.25 observed 0.7.25",
+    "version: aws-signing-helper expected 1.8.7 observed 1.8.7",
+    "version: ecr-credential-provider-1.32 expected 1.32.9 observed 1.32.9",
+    "version: kubelet-1.32 (kubernetes-1.32) expected 1.32.13 observed 1.32.13"
+  ],
+  "target": {
+    "ami_id": "ami-0080496705919d48a",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [
+    "version of containerd-2.3 (2.3.8): observed, not asserted",
+    "version of runc (1.4.4): observed, not asserted"
+  ],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "construct-warm-1-32/arn:aws:iam::858688938258:role/piyush-br-admin",
+        "kind": "AccessEntry"
+      },
+      {
+        "id": "sg-0b41b0e13f030c582",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-05ea96d8df5ef844f",
+        "kind": "Instance"
+      },
+      {
+        "id": "construct-warm-1-32/-/namespace/brtest-99bae61c",
+        "kind": "KubeObject"
+      },
+      {
+        "id": "construct-warm-1-32/brtest-99bae61c/pod/brtest-99bae61c-probe",
+        "kind": "KubeObject"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "construct-warm-1-32/brtest-99bae61c/pod/brtest-99bae61c-probe",
+        "kind": "KubeObject"
+      },
+      {
+        "id": "construct-warm-1-32/-/namespace/brtest-99bae61c",
+        "kind": "KubeObject"
+      },
+      {
+        "id": "i-05ea96d8df5ef844f",
+        "kind": "Instance"
+      },
+      {
+        "id": "construct-warm-1-32/arn:aws:iam::858688938258:role/piyush-br-admin",
+        "kind": "AccessEntry"
+      },
+      {
+        "id": "sg-0b41b0e13f030c582",
+        "kind": "SecurityGroup"
+      }
+    ]
+  }
+}

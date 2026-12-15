@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "aws",
+    "ec2",
+    "describe-instances",
+    "--instance-ids",
+    "i-05ea96d8df5ef844f",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json"
+  ],
+  "started_at": "2026-12-15T01:25:03Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T01:25:04Z",
+  "stdout_sha256": "989bab711c02c10224db529cd5c84848e7dcbbf496d099ef4d12e460142a50b8",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
