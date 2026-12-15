@@ -1,0 +1,21 @@
+{
+  "package": "readline",
+  "architecture": "aarch64",
+  "version": "8.3",
+  "requested": "8.3.6",
+  "rpm": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit/build/rpms/readline/bottlerocket-readline-8.3-1.1797309018.ccace2a1.br1.aarch64.rpm",
+  "rpm_identity": [
+    "bottlerocket-readline",
+    "8.3",
+    "1.1797309018.ccace2a1.br1",
+    "aarch64"
+  ],
+  "rpm_sha256": "72e0b2cd9ea12222ebdd9c9e670d8f1f2a877019560935a43a315986cc5f79ec",
+  "files": [
+    {
+      "host_path": "/usr/lib/libreadline.so.8.3",
+      "sha256": "b5578af161e7353d99559c1b2fec5612ef0e3e1f831d64859a653b814b8e1c78",
+      "elf_machine": "AArch64"
+    }
+  ]
+}

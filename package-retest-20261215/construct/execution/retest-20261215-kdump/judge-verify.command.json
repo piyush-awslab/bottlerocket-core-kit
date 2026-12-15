@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/kdump",
+    "judge",
+    "--verify",
+    "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/kdump/runs/retest-20261215-kdump/evidence.json"
+  ],
+  "started_at": "2026-12-15T05:15:00Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T05:15:00Z",
+  "stdout_sha256": "c5ffa3429e6a4350d29d721f69398b9c30dd2ccae338f71b48cb2c437e900afd",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

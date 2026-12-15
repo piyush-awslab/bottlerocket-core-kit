@@ -1,0 +1,6 @@
+2026-12-15T04:57:26.884665Z  INFO run started run=retest-20261215-kdump dir=~/Repositories/runs/package-retest-20261215/construct/lanes/kdump/runs/retest-20261215-kdump
+2026-12-15T04:57:28.419378Z  INFO launched instance=i-083f9bd4aed58b54e
+2026-12-15T04:57:28.419418Z  INFO waiting for SSM Online
+2026-12-15T05:04:12.692517Z  INFO sending the trigger boot=dumped step="crash-trigger"
+2026-12-15T05:14:16.195008Z  INFO deleting resource=Instance i-083f9bd4aed58b54e
+2026-12-15T05:14:42.119026Z  INFO deleting resource=SecurityGroup sg-0c9eb4f872e5432f4

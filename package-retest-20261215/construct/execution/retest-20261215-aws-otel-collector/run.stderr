@@ -1,0 +1,5 @@
+2026-12-15T04:57:26.911834Z  INFO run started run=retest-20261215-aws-otel-collector dir=~/Repositories/runs/package-retest-20261215/construct/lanes/aws-otel-collector/runs/retest-20261215-aws-otel-collector
+2026-12-15T04:57:28.466005Z  INFO launched instance=i-0da5337faadd39395
+2026-12-15T04:57:28.466038Z  INFO waiting for SSM Online
+2026-12-15T05:06:10.645975Z  INFO deleting resource=Instance i-0da5337faadd39395
+2026-12-15T05:06:31.636388Z  INFO deleting resource=SecurityGroup sg-0bc8de4fa2bf95315

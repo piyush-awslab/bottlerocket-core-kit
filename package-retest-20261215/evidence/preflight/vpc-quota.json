@@ -1,0 +1,46 @@
+{
+  "argv": [
+    "aws",
+    "--region",
+    "us-west-2",
+    "service-quotas",
+    "get-service-quota",
+    "--service-code",
+    "vpc",
+    "--quota-code",
+    "L-F678F1CE",
+    "--output",
+    "json"
+  ],
+  "exit_code": 0,
+  "response": {
+    "Quota": {
+      "ServiceCode": "vpc",
+      "ServiceName": "Amazon Virtual Private Cloud (Amazon VPC)",
+      "QuotaArn": "arn:aws:servicequotas:us-west-2:858688938258:vpc/L-F678F1CE",
+      "QuotaCode": "L-F678F1CE",
+      "QuotaName": "VPCs per Region",
+      "Value": 100.0,
+      "Unit": "None",
+      "Adjustable": true,
+      "GlobalQuota": false,
+      "UsageMetric": {
+        "MetricNamespace": "AWS/Usage",
+        "MetricName": "ResourceCount",
+        "MetricDimensions": {
+          "Class": "None",
+          "Resource": "VPCsPerRegion",
+          "Service": "EC2",
+          "Type": "Resource"
+        },
+        "MetricStatisticRecommendation": "Maximum"
+      },
+      "Period": {
+        "PeriodValue": 5,
+        "PeriodUnit": "MINUTE"
+      },
+      "QuotaAppliedAtLevel": "ACCOUNT",
+      "Description": "The maximum number of VPCs per Region. This quota is directly tied to the maximum number of internet gateways per Region."
+    }
+  }
+}

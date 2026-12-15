@@ -1,0 +1,8 @@
+{
+  "manifest_files_verified": 2646,
+  "command_output_pairs_verified": 142,
+  "package_sections": 28,
+  "native_artifacts_verified": 1166,
+  "source_commit": "ccace2a1bd45b6a58355b4db60b540ad0385b82d",
+  "quoted_lines_match_original_outputs": true
+}

@@ -1,0 +1,21 @@
+{
+  "package": "kubernetes-1.32",
+  "architecture": "aarch64",
+  "version": "1.32.13",
+  "requested": "1.32.13",
+  "rpm": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit/build/rpms/kubernetes-1.32/bottlerocket-kubelet-1.32-1.32.13-1.1797309018.ccace2a1.br1.aarch64.rpm",
+  "rpm_identity": [
+    "bottlerocket-kubelet-1.32",
+    "1.32.13",
+    "1.1797309018.ccace2a1.br1",
+    "aarch64"
+  ],
+  "rpm_sha256": "6ba744a258aa8ab98bf7658863c091d5edcc79f85ced8c447a5fae9f8c7c9bb6",
+  "files": [
+    {
+      "host_path": "/usr/bin/kubelet",
+      "sha256": "d0fd4c9f7b981c55616d0649989d14ea287b5c349d7b7a02536f01fd4d08045e",
+      "elf_machine": "AArch64"
+    }
+  ]
+}

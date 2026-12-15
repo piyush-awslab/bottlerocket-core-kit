@@ -1,0 +1,43 @@
+{
+  "run_id": "retest-20261215-ephemeral-storage",
+  "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/ephemeral-storage/runs/retest-20261215-ephemeral-storage",
+  "run_exit": 0,
+  "artifacts_sha256": "77c05271a69f28b2ad3dd3d153bb8d2aabcff3821779667e5fe1e95704a6f488",
+  "verdict": "PASS",
+  "evidence_sha256": "3b530165cadec2eb0ca015f11b99f9878e103d5708e9d30aa925c6e4843d0c41",
+  "audits": {},
+  "reasons": [
+    "version: xfsprogs expected 7.3.0 observed 7.3.0"
+  ],
+  "target": {
+    "ami_id": "ami-01b82234c9b4b21e3",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [
+    "version of mdadm (4.6): observed, not asserted"
+  ],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "sg-0affd73ec0d313ee4",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-00b863caee405ad0f",
+        "kind": "Instance"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "i-00b863caee405ad0f",
+        "kind": "Instance"
+      },
+      {
+        "id": "sg-0affd73ec0d313ee4",
+        "kind": "SecurityGroup"
+      }
+    ]
+  }
+}

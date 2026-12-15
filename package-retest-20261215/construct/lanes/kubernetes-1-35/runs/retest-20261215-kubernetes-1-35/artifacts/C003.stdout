@@ -1,0 +1,54 @@
+{
+  "settings": {
+    "kubernetes": {
+      "api-server": "https://388C46BC2470F2B470AA93E7F1ED7056.gr7.us-west-2.eks.amazonaws.com",
+      "authentication-mode": "aws",
+      "cloud-provider": "external",
+      "cluster-certificate": "<redacted:cluster-certificate>",
+      "cluster-dns-ip": "172.20.0.10",
+      "cluster-domain": "cluster.local",
+      "cluster-name": "construct-warm-1-35",
+      "credential-providers": {
+        "ecr-credential-provider": {
+          "cache-duration": "12h",
+          "enabled": true,
+          "image-patterns": [
+            "*.dkr.ecr.*.amazonaws.com",
+            "*.dkr.ecr.*.amazonaws.com.cn",
+            "*.dkr.ecr.*.amazonaws.eu",
+            "*.dkr-ecr.*.on.aws",
+            "*.dkr-ecr.*.on.amazonwebservices.com.cn",
+            "*.dkr.ecr-fips.*.amazonaws.com",
+            "*.dkr.ecr-fips.*.amazonaws.eu",
+            "*.dkr.ecr.*.cloud.adc-e.uk",
+            "*.dkr.ecr-fips.*.cloud.adc-e.uk",
+            "*.dkr.ecr.*.c2s.ic.gov",
+            "*.dkr.ecr-fips.*.c2s.ic.gov",
+            "*.dkr.ecr.*.sc2s.sgov.gov",
+            "*.dkr.ecr-fips.*.sc2s.sgov.gov",
+            "*.dkr.ecr.*.csp.hci.ic.gov",
+            "*.dkr.ecr-fips.*.csp.hci.ic.gov",
+            "public.ecr.aws",
+            "ecr-public.aws.com"
+          ]
+        }
+      },
+      "device-ownership-from-security-context": true,
+      "hostname-override": "ip-10-1-7-90.us-west-2.compute.internal",
+      "hostname-override-source": "private-dns-name",
+      "max-pods": 29,
+      "node-ip": "10.1.7.90",
+      "node-taints": {
+        "brtest.play/test": [
+          "true:NoSchedule"
+        ]
+      },
+      "provider-id": "aws:///us-west-2a/i-0fdaf14e341766201",
+      "seccomp-default": true,
+      "server-tls-bootstrap": true,
+      "shutdown-grace-period": "150s",
+      "shutdown-grace-period-for-critical-pods": "30s",
+      "standalone-mode": false
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "argv": [
+    "aws",
+    "ec2",
+    "describe-instance-types",
+    "--instance-types",
+    "c6id.32xlarge",
+    "c8a.24xlarge",
+    "m5.large",
+    "m6i.large",
+    "m7g.large",
+    "t4g.large",
+    "t4g.small",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json"
+  ],
+  "started_at": "2026-12-15T04:57:22Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T04:57:23Z",
+  "stdout_sha256": "071193d437384db2ceca561cb859594013f51f987ab559baec64a63c2cc94019",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

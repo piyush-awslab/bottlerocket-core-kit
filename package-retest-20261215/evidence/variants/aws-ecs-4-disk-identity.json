@@ -1,0 +1,9 @@
+{
+  "variant": "aws-ecs-4",
+  "disks": {
+    "bottlerocket-aws-ecs-4-x86_64-1.71.0-retest20261215.img.lz4": "509017ecebb069e5567268795feba1d3a126b4d18cefb5b00ca1473c13d66eae",
+    "bottlerocket-aws-ecs-4-x86_64-1.71.0-retest20261215-data.img.lz4": "b432b8fef3dbe7a83ba656754b3f5da6cd6d4f6f851ba541a5be691f22e5e2d6"
+  },
+  "combined_sha256": "9a34f617a0acdd2fe075fe04ed1123a7ccfb6c0d7cf6deeb0139a5e79bf182af",
+  "ami_name": "bottlerocket-aws-ecs-4-retest20261215-9a34f617a0acdd2fe075fe04ed1123a7ccfb6c0d7cf6deeb0139a5e79bf182af"
+}

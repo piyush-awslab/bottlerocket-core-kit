@@ -1,0 +1,356 @@
+[
+  {
+    "package": "kubernetes-1.33",
+    "architecture": "x86_64",
+    "version": "1.33.13",
+    "requested": "1.33.13",
+    "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/kubernetes-1.33/bottlerocket-kubelet-1.33-1.33.13-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+    "rpm_identity": [
+      "bottlerocket-kubelet-1.33",
+      "1.33.13",
+      "1.1797277255.a86c2dc9.br1",
+      "x86_64"
+    ],
+    "rpm_sha256": "f5de3fd2e2e73947f2323257e6f6e1c78ce85888a2825edd9dc5c9af364a4c6e",
+    "files": [
+      {
+        "host_path": "/usr/bin/kubelet",
+        "sha256": "366d96ba9902fb5ab610f06ee05876d86c90cc58bd05c265f87f1855a0d087f3",
+        "elf_machine": "Advanced Micro Devices X86-64"
+      }
+    ]
+  },
+  {
+    "package": "ecr-credential-provider-1.33",
+    "architecture": "x86_64",
+    "version": "1.33.5",
+    "requested": "1.33.5",
+    "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/ecr-credential-provider-1.33/bottlerocket-ecr-credential-provider-1.33-1.33.5-1.1797297232.282a7963.br1.x86_64.rpm",
+    "rpm_identity": [
+      "bottlerocket-ecr-credential-provider-1.33",
+      "1.33.5",
+      "1.1797297232.282a7963.br1",
+      "x86_64"
+    ],
+    "rpm_sha256": "76acec6f8b9cdcf653fdc63f823c3c2fa402031ed71cd9c9852e674c9d4526c6",
+    "files": [
+      {
+        "host_path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+        "sha256": "371f7776aeb79a8d4418831bceb69be036ea66144628545507c13d59eb47577e",
+        "elf_machine": "Advanced Micro Devices X86-64"
+      }
+    ]
+  },
+  {
+    "package": "aws-signing-helper",
+    "architecture": "x86_64",
+    "version": "1.8.7",
+    "requested": "1.8.7",
+    "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/aws-signing-helper/bottlerocket-aws-signing-helper-1.8.7-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+    "rpm_identity": [
+      "bottlerocket-aws-signing-helper",
+      "1.8.7",
+      "1.1797277255.a86c2dc9.br1",
+      "x86_64"
+    ],
+    "rpm_sha256": "d68710a8c89e98f64778f6a6c16709100dac11631b63862179223dfbebe287fc",
+    "files": [
+      {
+        "host_path": "/usr/bin/aws_signing_helper",
+        "sha256": "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641",
+        "elf_machine": "Advanced Micro Devices X86-64"
+      }
+    ]
+  },
+  {
+    "package": "aws-iam-authenticator",
+    "architecture": "x86_64",
+    "version": "0.7.25",
+    "requested": "0.7.25",
+    "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/aws-iam-authenticator/bottlerocket-aws-iam-authenticator-0.7.25-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+    "rpm_identity": [
+      "bottlerocket-aws-iam-authenticator",
+      "0.7.25",
+      "1.1797277255.a86c2dc9.br1",
+      "x86_64"
+    ],
+    "rpm_sha256": "418d771c6ec270256c8156003f6d8984dc43eaf64f28e69df5f6bf398a0c6e4f",
+    "files": [
+      {
+        "host_path": "/usr/bin/aws-iam-authenticator",
+        "sha256": "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b",
+        "elf_machine": "Advanced Micro Devices X86-64"
+      }
+    ]
+  },
+  {
+    "package": "libinih",
+    "architecture": "x86_64",
+    "version": "63",
+    "requested": "63",
+    "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/libinih/bottlerocket-libinih-63-1.1797297232.282a7963.br1.x86_64.rpm",
+    "rpm_identity": [
+      "bottlerocket-libinih",
+      "63",
+      "1.1797297232.282a7963.br1",
+      "x86_64"
+    ],
+    "rpm_sha256": "35765866d70ef577142101d9b786e14b17ea9888fbf06dcd3e2820e9707f2559",
+    "files": [
+      {
+        "host_path": "/usr/lib/libinih.so.0",
+        "sha256": "73efbb36aadf611a2a6addf11305ba8af55722f34c992545e781201d7fe0f152",
+        "elf_machine": "Advanced Micro Devices X86-64"
+      }
+    ]
+  },
+  {
+    "package": "libtss2",
+    "architecture": "x86_64",
+    "version": "4.2.3",
+    "requested": "4.2.3",
+    "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/libtss2/bottlerocket-libtss2-4.2.3-1.1797301292.83276c3b.br1.x86_64.rpm",
+    "rpm_identity": [
+      "bottlerocket-libtss2",
+      "4.2.3",
+      "1.1797301292.83276c3b.br1",
+      "x86_64"
+    ],
+    "rpm_sha256": "0babd2ac53e8008589d9c0939df8b540c23f6c3275dff1d20541a7ce176804a2",
+    "files": [
+      {
+        "host_path": "/usr/lib/libtss2-esys.so.0.0.1",
+        "sha256": "b2f49b13da4f97f4bf702e693b97d51d73c2281144892a71a2b1955ee0017a08",
+        "elf_machine": "Advanced Micro Devices X86-64"
+      },
+      {
+        "host_path": "/usr/lib/libtss2-mu.so.0.0.1",
+        "sha256": "99d3ede770b90be3403e8216b6c77b9cad2ed122cf56b0861512b568d56beb46",
+        "elf_machine": "Advanced Micro Devices X86-64"
+      },
+      {
+        "host_path": "/usr/lib/libtss2-rc.so.0.0.0",
+        "sha256": "082f90afae18e3a3557926343e9a1e9f1257743768faeb9d5efe777603a8b5a3",
+        "elf_machine": "Advanced Micro Devices X86-64"
+      },
+      {
+        "host_path": "/usr/lib/libtss2-sys.so.1.0.1",
+        "sha256": "9dfd13d6c1856087b53fc070807c9f93f88d0a32641634370aee33ade47bbfe0",
+        "elf_machine": "Advanced Micro Devices X86-64"
+      },
+      {
+        "host_path": "/usr/lib/libtss2-tcti-device.so.0.0.0",
+        "sha256": "b33abd726aa1f59d371c77385be18e1e18d6c07800e00ea917639d66aeb343ab",
+        "elf_machine": "Advanced Micro Devices X86-64"
+      },
+      {
+        "host_path": "/usr/lib/libtss2-tctildr.so.0.0.0",
+        "sha256": "1fe0836ced1c0f1b1f0e18658dd99a676adda3e0313ff687905e3bfc12f38c25",
+        "elf_machine": "Advanced Micro Devices X86-64"
+      }
+    ]
+  },
+  {
+    "package": "ethtool",
+    "architecture": "x86_64",
+    "version": "7.2",
+    "requested": "7.2",
+    "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/ethtool/bottlerocket-ethtool-7.2-1.1797301292.83276c3b.br1.x86_64.rpm",
+    "rpm_identity": [
+      "bottlerocket-ethtool",
+      "7.2",
+      "1.1797301292.83276c3b.br1",
+      "x86_64"
+    ],
+    "rpm_sha256": "4ab94d27783154e0ea7fdb7677269c5e4a3347a4fc81b0084bf34cfc65cbc36a",
+    "files": [
+      {
+        "host_path": "/usr/sbin/ethtool",
+        "sha256": "bc5c54c5db98378465918f452463c9ebb61e1c3356f09f07c7083194966392ea",
+        "elf_machine": "Advanced Micro Devices X86-64"
+      }
+    ]
+  },
+  {
+    "package": "iproute",
+    "architecture": "x86_64",
+    "version": "7.3.0",
+    "requested": "7.3.0",
+    "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/iproute/bottlerocket-iproute-7.3.0-1.1797301292.83276c3b.br1.x86_64.rpm",
+    "rpm_identity": [
+      "bottlerocket-iproute",
+      "7.3.0",
+      "1.1797301292.83276c3b.br1",
+      "x86_64"
+    ],
+    "rpm_sha256": "f5d72e0d75885628b6ab32b078417368e472826300488574adaac5cd00d1d74d",
+    "files": [
+      {
+        "host_path": "/usr/sbin/ip",
+        "sha256": "3c2308cd4364ba67b886ff3194140c3256d3030053801d5234a448e5a11b00b0",
+        "elf_machine": "Advanced Micro Devices X86-64"
+      },
+      {
+        "host_path": "/usr/sbin/rdma",
+        "sha256": "1c065b0f7c21b2e389f98634271baa32ebb476ee6681b2d8c75e0b7910b2d5ea",
+        "elf_machine": "Advanced Micro Devices X86-64"
+      },
+      {
+        "host_path": "/usr/sbin/ss",
+        "sha256": "a8ea996fbabb80774f43616ba9759e07e1e6c78b0a7ba8ed0428588cda080da6",
+        "elf_machine": "Advanced Micro Devices X86-64"
+      },
+      {
+        "host_path": "/usr/sbin/tc",
+        "sha256": "66de010aa446a2353eed6d847c72fdec9a7cce4f884eea5aaa134da4c40aef6c",
+        "elf_machine": "Advanced Micro Devices X86-64"
+      }
+    ]
+  },
+  {
+    "package": "kmod",
+    "architecture": "x86_64",
+    "version": "34.4",
+    "requested": "34.4",
+    "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/kmod/bottlerocket-kmod-34.4-1.1797301292.83276c3b.br1.x86_64.rpm",
+    "rpm_identity": [
+      "bottlerocket-kmod",
+      "34.4",
+      "1.1797301292.83276c3b.br1",
+      "x86_64"
+    ],
+    "rpm_sha256": "9c3e08e93b0dad60a0064f9526eec1e581deecc7349aceb3c138c3892ac441aa",
+    "files": [
+      {
+        "host_path": "/usr/bin/kmod",
+        "sha256": "49dd99eb70e25ccaa247b4e76118a5f67d77c06fd45506d3e2d3cbadb6faf1c3",
+        "elf_machine": "Advanced Micro Devices X86-64"
+      }
+    ]
+  },
+  {
+    "package": "makedumpfile",
+    "architecture": "x86_64",
+    "version": "1.8.0",
+    "requested": "1.8.0",
+    "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/makedumpfile/bottlerocket-makedumpfile-1.8.0-1.1797301292.83276c3b.br1.x86_64.rpm",
+    "rpm_identity": [
+      "bottlerocket-makedumpfile",
+      "1.8.0",
+      "1.1797301292.83276c3b.br1",
+      "x86_64"
+    ],
+    "rpm_sha256": "14a0cf7f1cd737b23713e914d0fcd3eb249f50abed6261871b0db38a920fc32a",
+    "files": [
+      {
+        "host_path": "/usr/sbin/makedumpfile",
+        "sha256": "2304dc37a84b0c81f0c86f8c11822d85f8b674c0b1e4fe096abccb4ccf544357",
+        "elf_machine": "Advanced Micro Devices X86-64"
+      }
+    ]
+  },
+  {
+    "package": "nvme-cli",
+    "architecture": "x86_64",
+    "version": "3.3",
+    "requested": "3.3",
+    "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/nvme-cli/bottlerocket-nvme-cli-3.3-1.1797301292.83276c3b.br1.x86_64.rpm",
+    "rpm_identity": [
+      "bottlerocket-nvme-cli",
+      "3.3",
+      "1.1797301292.83276c3b.br1",
+      "x86_64"
+    ],
+    "rpm_sha256": "396afce0d43c49193049cfa01cebfeb64a6ce61d8f1c89ef68a26895b5b40e4f",
+    "files": [
+      {
+        "host_path": "/usr/lib/libnvme3.so.1.0.0",
+        "sha256": "05be673dcbc41d406390e461a94577735d617f18fb47b329147bfa38a6ccc1fc",
+        "elf_machine": "Advanced Micro Devices X86-64"
+      },
+      {
+        "host_path": "/usr/sbin/nvme",
+        "sha256": "7c8268643c03ff92ea2b2def7431eec2a331fc5c1e839d140b2faa114b159c31",
+        "elf_machine": "Advanced Micro Devices X86-64"
+      }
+    ],
+    "dynamic_dependencies": [
+      "0x0000000000000001 (NEEDED)             Shared library: [libnvme3.so.1]",
+      "0x0000000000000001 (NEEDED)             Shared library: [libjson-c.so.5]",
+      "0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]",
+      "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]"
+    ]
+  },
+  {
+    "package": "xfsprogs",
+    "architecture": "x86_64",
+    "version": "7.3.0",
+    "requested": "7.3.0",
+    "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/xfsprogs/bottlerocket-xfsprogs-7.3.0-1.1797301292.83276c3b.br1.x86_64.rpm",
+    "rpm_identity": [
+      "bottlerocket-xfsprogs",
+      "7.3.0",
+      "1.1797301292.83276c3b.br1",
+      "x86_64"
+    ],
+    "rpm_sha256": "1a2a70d57c69b4a7e86a09faf09665686519839935d360093ea49e30a9dda2c0",
+    "files": [
+      {
+        "host_path": "/usr/sbin/mkfs.xfs",
+        "sha256": "50124c3f11e6a9cf59cf402b73b56feffab1026c1b6ce941ad6da4f6deaf468c",
+        "elf_machine": "Advanced Micro Devices X86-64"
+      },
+      {
+        "host_path": "/usr/sbin/xfs_db",
+        "sha256": "22e03cd67563c638382caed8fbea2b6ccb31c912bb4643d3a5b95a559cec961f",
+        "elf_machine": "Advanced Micro Devices X86-64"
+      },
+      {
+        "host_path": "/usr/sbin/xfs_io",
+        "sha256": "29407ccefff9a7abb1dfc48e99c38a76d96ff1b34c1505a8522cd78e0d4729c7",
+        "elf_machine": "Advanced Micro Devices X86-64"
+      },
+      {
+        "host_path": "/usr/sbin/xfs_repair",
+        "sha256": "cf1cb60507735b1d7b0f5dcb82b685c6bff05f9b35dbc603d154ccb934b8530e",
+        "elf_machine": "Advanced Micro Devices X86-64"
+      },
+      {
+        "host_path": "/usr/sbin/xfs_spaceman",
+        "sha256": "318f799bb77d1bee83ad3d34990c63e859e8e917967416d968cb510a95b50d03",
+        "elf_machine": "Advanced Micro Devices X86-64"
+      }
+    ]
+  },
+  {
+    "package": "rdma-core",
+    "architecture": "x86_64",
+    "version": "66.0",
+    "requested": "66.0",
+    "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/rdma-core/bottlerocket-rdma-core-66.0-1.1797301292.83276c3b.br1.x86_64.rpm",
+    "rpm_identity": [
+      "bottlerocket-rdma-core",
+      "66.0",
+      "1.1797301292.83276c3b.br1",
+      "x86_64"
+    ],
+    "rpm_sha256": "38f4874c864f5bcc110d3bdfd6be1a488fd1770867ff7b535a4a4d4a45160ce4",
+    "files": [
+      {
+        "host_path": "/usr/bin/ibv_devices",
+        "sha256": "6cf763d9a0fd322f3d310f0f2a26227103f11d3e571fd8e7a02109aba1bab6f7",
+        "elf_machine": "Advanced Micro Devices X86-64"
+      },
+      {
+        "host_path": "/usr/bin/ibv_devinfo",
+        "sha256": "9f2b557384a9232f8a8eb8f2356b99f3bae6e3492d866dcc2b61f626a2bc82d2",
+        "elf_machine": "Advanced Micro Devices X86-64"
+      },
+      {
+        "host_path": "/usr/lib/libibverbs.so.1.19.66.0",
+        "sha256": "7d71248ad5372cca22a6cae7662a0f6d14adfaabdc68d78b4dd077798b4c3a1a",
+        "elf_machine": "Advanced Micro Devices X86-64"
+      }
+    ]
+  }
+]

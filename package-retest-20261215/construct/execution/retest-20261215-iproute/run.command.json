@@ -1,0 +1,24 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/iproute",
+    "run",
+    "iproute",
+    "--ami",
+    "ami-01b82234c9b4b21e3",
+    "--region",
+    "us-west-2",
+    "--run-id",
+    "retest-20261215-iproute",
+    "--expect",
+    "iproute=7.3.0",
+    "--instance-profile",
+    "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5"
+  ],
+  "started_at": "2026-12-15T04:57:26Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T05:09:20Z",
+  "stdout_sha256": "718bcae687ba88e444707a8f2ceebcfe251d4bc12daecb44c3a4c61ae299c3ca",
+  "stderr_sha256": "d18380f064130ed0977f575c99cc7a7dbf04f9950e8a2962ed5adff81ef2fbbf"
+}

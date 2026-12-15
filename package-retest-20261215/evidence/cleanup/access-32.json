@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "aws",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json",
+    "eks",
+    "list-access-entries",
+    "--cluster-name",
+    "construct-warm-1-32"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n    \"accessEntries\": [\n        \"arn:aws:iam::858688938258:role/Admin\",\n        \"arn:aws:iam::858688938258:role/aws-service-role/eks.amazonaws.com/AWSServiceRoleForAmazonEKS\",\n        \"arn:aws:iam::858688938258:role/construct-eks-1-32-NodeRole-BPyiOSDfyTMN\",\n        \"arn:aws:iam::858688938258:role/symphony/symphony-sym-384who5t-cleanup\",\n        \"arn:aws:iam::858688938258:role/symphony/symphony-sym-384who5t-test-runner\"\n    ]\n}\n",
+  "stderr": ""
+}

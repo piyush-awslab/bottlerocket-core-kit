@@ -1,0 +1,125 @@
+{
+  "run_id": "retest-20261215-aws-otel-collector",
+  "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/aws-otel-collector/runs/retest-20261215-aws-otel-collector",
+  "run_exit": 0,
+  "artifacts_sha256": "77c05271a69f28b2ad3dd3d153bb8d2aabcff3821779667e5fe1e95704a6f488",
+  "verdict": "PASS",
+  "evidence_sha256": "d191f728a3db85e39f27ad999e1cc24c34f2e891f12c782cb2f273e39d418b6a",
+  "audits": {
+    "validate": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/aws-otel-collector",
+        "validate",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/aws-otel-collector/runs/retest-20261215-aws-otel-collector/evidence.json"
+      ],
+      "started_at": "2026-12-15T05:06:50Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T05:06:50Z",
+      "stdout_sha256": "2396ac8d465cd60e316310d03f4bd8dd73879e91c5ff8c45ec157c5cc1dd271d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "judge-verify": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/aws-otel-collector",
+        "judge",
+        "--verify",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/aws-otel-collector/runs/retest-20261215-aws-otel-collector/evidence.json"
+      ],
+      "started_at": "2026-12-15T05:06:50Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T05:06:50Z",
+      "stdout_sha256": "b9622dbf5af05b8858941f90509c80843c6f6b24c1019a5d9cb829cd8a962581",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "residue-before": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/aws-otel-collector",
+        "residue",
+        "--run-id",
+        "retest-20261215-aws-otel-collector",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-15T05:06:50Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T05:07:09Z",
+      "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "cleanup": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/aws-otel-collector",
+        "cleanup",
+        "--run-id",
+        "retest-20261215-aws-otel-collector",
+        "--region",
+        "us-west-2",
+        "--runs-dir",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/aws-otel-collector/runs"
+      ],
+      "started_at": "2026-12-15T05:07:09Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T05:07:27Z",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "residue-after": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/aws-otel-collector",
+        "residue",
+        "--run-id",
+        "retest-20261215-aws-otel-collector",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-15T05:07:27Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T05:07:45Z",
+      "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "reasons": [
+    "version: aws-otel-collector expected 0.51.0 observed 0.51.0"
+  ],
+  "target": {
+    "ami_id": "ami-01048391cf9bda61f",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "sg-0bc8de4fa2bf95315",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-0da5337faadd39395",
+        "kind": "Instance"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "i-0da5337faadd39395",
+        "kind": "Instance"
+      },
+      {
+        "id": "sg-0bc8de4fa2bf95315",
+        "kind": "SecurityGroup"
+      }
+    ]
+  },
+  "finished_at": "2026-12-15T05:07:45Z"
+}

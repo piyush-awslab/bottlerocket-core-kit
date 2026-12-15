@@ -1,0 +1,47 @@
+format = 1
+name = "ethtool"
+summary = "ethtool reads the driver, offload features and statistics of the ENA interface."
+covers = ["ethtool"]
+variants = ["aws-k8s-1.37"]
+host = "read-only"
+baseline = false
+
+[[check]]
+id = "driver-info"
+kind = "functional"
+purpose = "ethtool -i reports the ena driver behind eth0"
+context = "host"
+argv = ["ethtool", "-i", "eth0"]
+expect = { exit = 0, stdout-matches = '(?m)^driver: ena$' }
+
+[[check]]
+id = "features"
+kind = "functional"
+purpose = "ethtool -k lists the offload features of eth0"
+context = "host"
+argv = ["ethtool", "-k", "eth0"]
+expect = { exit = 0, stdout-matches = '(?m)^Features for eth0:\n(.+\n)*rx-checksumming: (on|off)' }
+
+[[check]]
+id = "statistics"
+kind = "functional"
+purpose = "ethtool -S reads the ENA per-queue counters of eth0"
+context = "host"
+argv = ["ethtool", "-S", "eth0"]
+expect = { exit = 0, stdout-matches = '(?m)^\s+queue_0_rx_cnt: [0-9]+$' }
+
+[[check]]
+id = "version"
+kind = "version-proof"
+purpose = "the ethtool binary reports the version in the host inventory"
+context = "host"
+argv = ["ethtool", "--version"]
+expect = { exit = 0, stdout-has-version-of = "ethtool" }
+
+[[check]]
+id = "ethtool-artifact-0"
+kind = "version-proof"
+purpose = "the running ethtool file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/sbin/ethtool"]
+expect = { exit = 0, stdout-trimmed-equals = "bc5c54c5db98378465918f452463c9ebb61e1c3356f09f07c7083194966392ea  /usr/sbin/ethtool" }

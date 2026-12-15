@@ -1,0 +1,31 @@
+{
+  "package": "rdma-core",
+  "architecture": "x86_64",
+  "version": "66.0",
+  "requested": "66.0",
+  "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/rdma-core/bottlerocket-rdma-core-66.0-1.1797301292.83276c3b.br1.x86_64.rpm",
+  "rpm_identity": [
+    "bottlerocket-rdma-core",
+    "66.0",
+    "1.1797301292.83276c3b.br1",
+    "x86_64"
+  ],
+  "rpm_sha256": "38f4874c864f5bcc110d3bdfd6be1a488fd1770867ff7b535a4a4d4a45160ce4",
+  "files": [
+    {
+      "host_path": "/usr/bin/ibv_devices",
+      "sha256": "6cf763d9a0fd322f3d310f0f2a26227103f11d3e571fd8e7a02109aba1bab6f7",
+      "elf_machine": "Advanced Micro Devices X86-64"
+    },
+    {
+      "host_path": "/usr/bin/ibv_devinfo",
+      "sha256": "9f2b557384a9232f8a8eb8f2356b99f3bae6e3492d866dcc2b61f626a2bc82d2",
+      "elf_machine": "Advanced Micro Devices X86-64"
+    },
+    {
+      "host_path": "/usr/lib/libibverbs.so.1.19.66.0",
+      "sha256": "7d71248ad5372cca22a6cae7662a0f6d14adfaabdc68d78b4dd077798b4c3a1a",
+      "elf_machine": "Advanced Micro Devices X86-64"
+    }
+  ]
+}

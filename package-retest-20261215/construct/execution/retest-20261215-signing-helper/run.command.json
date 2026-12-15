@@ -1,0 +1,24 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/signing-helper",
+    "run",
+    "aws-signing-helper",
+    "--ami",
+    "ami-01b82234c9b4b21e3",
+    "--region",
+    "us-west-2",
+    "--run-id",
+    "retest-20261215-signing-helper",
+    "--expect",
+    "aws-signing-helper=1.8.7",
+    "--instance-profile",
+    "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5"
+  ],
+  "started_at": "2026-12-15T04:57:26Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T05:06:39Z",
+  "stdout_sha256": "0fee0fe4f584820396ddcf54683fc4eadc3bf08aa4fc74f11decb7c40beb128a",
+  "stderr_sha256": "f3818202aa2c97df90f3ee8cc4f46c1947d9e1824be64a10bb259f3f86ce2a29"
+}

@@ -1,0 +1,21 @@
+{
+  "package": "aws-iam-authenticator",
+  "architecture": "aarch64",
+  "version": "0.7.25",
+  "requested": "0.7.25",
+  "rpm": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit/build/rpms/aws-iam-authenticator/bottlerocket-aws-iam-authenticator-0.7.25-1.1797309018.ccace2a1.br1.aarch64.rpm",
+  "rpm_identity": [
+    "bottlerocket-aws-iam-authenticator",
+    "0.7.25",
+    "1.1797309018.ccace2a1.br1",
+    "aarch64"
+  ],
+  "rpm_sha256": "87f3c94bf366aa2412e7b0ed1c6dbec012b9d2665ec58799c4f9f71abe4abc24",
+  "files": [
+    {
+      "host_path": "/usr/bin/aws-iam-authenticator",
+      "sha256": "81aa0a9e3f070af4f3c58e01efc5771e6192f249852292c48f3600a28de95504",
+      "elf_machine": "AArch64"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+2026-12-15T04:57:26.874354Z  INFO run started run=retest-20261215-kmod dir=~/Repositories/runs/package-retest-20261215/construct/lanes/kmod/runs/retest-20261215-kmod
+2026-12-15T04:57:28.464171Z  INFO launched instance=i-0e2700299c5b5505d
+2026-12-15T04:57:28.464211Z  INFO waiting for SSM Online
+2026-12-15T05:04:13.753253Z  INFO deleting resource=Instance i-0e2700299c5b5505d
+2026-12-15T05:04:39.639979Z  INFO deleting resource=SecurityGroup sg-0e8a414b67113a143

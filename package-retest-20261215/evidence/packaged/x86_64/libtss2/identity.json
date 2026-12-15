@@ -1,0 +1,46 @@
+{
+  "package": "libtss2",
+  "architecture": "x86_64",
+  "version": "4.2.3",
+  "requested": "4.2.3",
+  "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/libtss2/bottlerocket-libtss2-4.2.3-1.1797301292.83276c3b.br1.x86_64.rpm",
+  "rpm_identity": [
+    "bottlerocket-libtss2",
+    "4.2.3",
+    "1.1797301292.83276c3b.br1",
+    "x86_64"
+  ],
+  "rpm_sha256": "0babd2ac53e8008589d9c0939df8b540c23f6c3275dff1d20541a7ce176804a2",
+  "files": [
+    {
+      "host_path": "/usr/lib/libtss2-esys.so.0.0.1",
+      "sha256": "b2f49b13da4f97f4bf702e693b97d51d73c2281144892a71a2b1955ee0017a08",
+      "elf_machine": "Advanced Micro Devices X86-64"
+    },
+    {
+      "host_path": "/usr/lib/libtss2-mu.so.0.0.1",
+      "sha256": "99d3ede770b90be3403e8216b6c77b9cad2ed122cf56b0861512b568d56beb46",
+      "elf_machine": "Advanced Micro Devices X86-64"
+    },
+    {
+      "host_path": "/usr/lib/libtss2-rc.so.0.0.0",
+      "sha256": "082f90afae18e3a3557926343e9a1e9f1257743768faeb9d5efe777603a8b5a3",
+      "elf_machine": "Advanced Micro Devices X86-64"
+    },
+    {
+      "host_path": "/usr/lib/libtss2-sys.so.1.0.1",
+      "sha256": "9dfd13d6c1856087b53fc070807c9f93f88d0a32641634370aee33ade47bbfe0",
+      "elf_machine": "Advanced Micro Devices X86-64"
+    },
+    {
+      "host_path": "/usr/lib/libtss2-tcti-device.so.0.0.0",
+      "sha256": "b33abd726aa1f59d371c77385be18e1e18d6c07800e00ea917639d66aeb343ab",
+      "elf_machine": "Advanced Micro Devices X86-64"
+    },
+    {
+      "host_path": "/usr/lib/libtss2-tctildr.so.0.0.0",
+      "sha256": "1fe0836ced1c0f1b1f0e18658dd99a676adda3e0313ff687905e3bfc12f38c25",
+      "elf_machine": "Advanced Micro Devices X86-64"
+    }
+  ]
+}

@@ -1,0 +1,766 @@
+[
+  {
+    "test": "ethtool",
+    "label": "ethtool",
+    "run_id": "retest-20261215-ethtool",
+    "packages": [
+      "ethtool"
+    ],
+    "variant": "aws-k8s-1.37",
+    "verdict": "PASS",
+    "run_exit": 0,
+    "ami": "ami-01b82234c9b4b21e3",
+    "instance_id": "i-01a90d27b9fd43057",
+    "hash_checks_passed": 1,
+    "native_artifact_hashes_verified": 28,
+    "evidence_sha256": "97b5b59ec104e42bc093613369dcfc8170ea9515948426956b0db43e5206372c",
+    "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/ethtool/runs/retest-20261215-ethtool",
+    "audit_exits": {
+      "validate": 0,
+      "judge-verify": 0,
+      "residue-before": 0,
+      "cleanup": 0,
+      "residue-after": 0
+    },
+    "supplemental_cluster_cleanup": null,
+    "superseded": false
+  },
+  {
+    "test": "iproute",
+    "label": "iproute",
+    "run_id": "retest-20261215-iproute",
+    "packages": [
+      "iproute"
+    ],
+    "variant": "aws-k8s-1.37",
+    "verdict": "PASS",
+    "run_exit": 0,
+    "ami": "ami-01b82234c9b4b21e3",
+    "instance_id": "i-08d51562d7d08a7ba",
+    "hash_checks_passed": 4,
+    "native_artifact_hashes_verified": 74,
+    "evidence_sha256": "7911d0092e0924589014e9f589ce6e956c3ff1795cda51f7ab5d12679064a4ed",
+    "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/iproute/runs/retest-20261215-iproute",
+    "audit_exits": {
+      "validate": 0,
+      "judge-verify": 0,
+      "residue-before": 0,
+      "cleanup": 0,
+      "residue-after": 0
+    },
+    "supplemental_cluster_cleanup": null,
+    "superseded": false
+  },
+  {
+    "test": "kmod",
+    "label": "kmod",
+    "run_id": "retest-20261215-kmod",
+    "packages": [
+      "kmod"
+    ],
+    "variant": "aws-k8s-1.37",
+    "verdict": "PASS",
+    "run_exit": 0,
+    "ami": "ami-01b82234c9b4b21e3",
+    "instance_id": "i-0e2700299c5b5505d",
+    "hash_checks_passed": 1,
+    "native_artifact_hashes_verified": 36,
+    "evidence_sha256": "ba47e732b4fc4af2721e7d3fc355f4d0b319c2b894337008d68d104bca9338a6",
+    "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/kmod/runs/retest-20261215-kmod",
+    "audit_exits": {
+      "validate": 0,
+      "judge-verify": 0,
+      "residue-before": 0,
+      "cleanup": 0,
+      "residue-after": 0
+    },
+    "supplemental_cluster_cleanup": null,
+    "superseded": false
+  },
+  {
+    "test": "kdump",
+    "label": "kdump",
+    "run_id": "retest-20261215-kdump",
+    "packages": [
+      "makedumpfile"
+    ],
+    "variant": "aws-dev",
+    "verdict": "PASS",
+    "run_exit": 0,
+    "ami": "ami-01048391cf9bda61f",
+    "instance_id": "i-083f9bd4aed58b54e",
+    "hash_checks_passed": 1,
+    "native_artifact_hashes_verified": 68,
+    "evidence_sha256": "8e75ef853279b0a022e37bc3c285bb7c450bf936ce03a1cc0a89d64a3917f3de",
+    "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/kdump/runs/retest-20261215-kdump",
+    "audit_exits": {
+      "validate": 0,
+      "judge-verify": 0,
+      "residue-before": 0,
+      "cleanup": 0,
+      "residue-after": 0
+    },
+    "supplemental_cluster_cleanup": null,
+    "superseded": false
+  },
+  {
+    "test": "nvme-cli",
+    "label": "nvme-cli",
+    "run_id": "retest-20261215-nvme-cli",
+    "packages": [
+      "nvme-cli"
+    ],
+    "variant": "aws-k8s-1.37",
+    "verdict": "PASS",
+    "run_exit": 0,
+    "ami": "ami-01b82234c9b4b21e3",
+    "instance_id": "i-00ee8025551e9364f",
+    "hash_checks_passed": 2,
+    "native_artifact_hashes_verified": 32,
+    "evidence_sha256": "91b70e3837c29ed87f53e2caa113e886703e4b8796e3188eab094e1ea475cf63",
+    "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/nvme-cli/runs/retest-20261215-nvme-cli",
+    "audit_exits": {
+      "validate": 0,
+      "judge-verify": 0,
+      "residue-before": 0,
+      "cleanup": 0,
+      "residue-after": 0
+    },
+    "supplemental_cluster_cleanup": null,
+    "superseded": false
+  },
+  {
+    "test": "strace",
+    "label": "strace",
+    "run_id": "retest-20261215-strace",
+    "packages": [
+      "strace"
+    ],
+    "variant": "aws-dev",
+    "verdict": "PASS",
+    "run_exit": 0,
+    "ami": "ami-01048391cf9bda61f",
+    "instance_id": "i-040af996ea9c05279",
+    "hash_checks_passed": 1,
+    "native_artifact_hashes_verified": 34,
+    "evidence_sha256": "b6ba87bc644e3006958e86d64021e8b27ca259d46b0b1137fc650a8fe4d38ee0",
+    "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/strace/runs/retest-20261215-strace",
+    "audit_exits": {
+      "validate": 0,
+      "judge-verify": 0,
+      "residue-before": 0,
+      "cleanup": 0,
+      "residue-after": 0
+    },
+    "supplemental_cluster_cleanup": null,
+    "superseded": false
+  },
+  {
+    "test": "xfsprogs",
+    "label": "xfsprogs",
+    "run_id": "retest-20261215-xfsprogs",
+    "packages": [
+      "xfsprogs"
+    ],
+    "variant": "aws-k8s-1.37",
+    "verdict": "PASS",
+    "run_exit": 0,
+    "ami": "ami-01b82234c9b4b21e3",
+    "instance_id": "i-0dc558e03f2375b4b",
+    "hash_checks_passed": 5,
+    "native_artifact_hashes_verified": 68,
+    "evidence_sha256": "f1f038e26a91d428204fc0774c161fd73b618e176f6d86bc474954d420ca29d5",
+    "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/xfsprogs/runs/retest-20261215-xfsprogs",
+    "audit_exits": {
+      "validate": 0,
+      "judge-verify": 0,
+      "residue-before": 0,
+      "cleanup": 0,
+      "residue-after": 0
+    },
+    "supplemental_cluster_cleanup": null,
+    "superseded": false
+  },
+  {
+    "test": "libtss2",
+    "label": "libtss2",
+    "run_id": "retest-20261215-libtss2",
+    "packages": [
+      "libtss2"
+    ],
+    "variant": "aws-mantle-1",
+    "verdict": "PASS",
+    "run_exit": 0,
+    "ami": "ami-0b4664d988ff2fb06",
+    "instance_id": "i-042dfb73d3abcb193",
+    "hash_checks_passed": 6,
+    "native_artifact_hashes_verified": 50,
+    "evidence_sha256": "2d99fb1e484f419c9f45e7da718eb527ce8db6dcc7f8e126d85e93592d917afe",
+    "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libtss2/runs/retest-20261215-libtss2",
+    "audit_exits": {
+      "validate": 0,
+      "judge-verify": 0,
+      "residue-before": 0,
+      "cleanup": 0,
+      "residue-after": 0
+    },
+    "supplemental_cluster_cleanup": null,
+    "superseded": false
+  },
+  {
+    "test": "readline",
+    "label": "readline",
+    "run_id": "retest-20261215-readline",
+    "packages": [
+      "readline"
+    ],
+    "variant": "aws-k8s-1.37",
+    "verdict": "PASS",
+    "run_exit": 0,
+    "ami": "ami-01b82234c9b4b21e3",
+    "instance_id": "i-01e66d122b52d249e",
+    "hash_checks_passed": 1,
+    "native_artifact_hashes_verified": 54,
+    "evidence_sha256": "e8762ac626653b21a64f788718e5f9d67675e13c4861caf4d9ff4d5f68cffb60",
+    "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/readline/runs/retest-20261215-readline",
+    "audit_exits": {
+      "validate": 0,
+      "judge-verify": 0,
+      "residue-before": 0,
+      "cleanup": 0,
+      "residue-after": 0
+    },
+    "supplemental_cluster_cleanup": null,
+    "superseded": false
+  },
+  {
+    "test": "libffi",
+    "label": "libffi",
+    "run_id": "retest-20261215-libffi",
+    "packages": [
+      "libffi"
+    ],
+    "variant": "aws-dev",
+    "verdict": "PASS",
+    "run_exit": 0,
+    "ami": "ami-01048391cf9bda61f",
+    "instance_id": "i-0e7868838a0cb6e32",
+    "hash_checks_passed": 1,
+    "native_artifact_hashes_verified": 30,
+    "evidence_sha256": "6eb6e87793af9be35d1ad6f90f43918957450dd2ac18053d1e62ef4af7803395",
+    "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libffi/runs/retest-20261215-libffi",
+    "audit_exits": {
+      "validate": 0,
+      "judge-verify": 0,
+      "residue-before": 0,
+      "cleanup": 0,
+      "residue-after": 0
+    },
+    "supplemental_cluster_cleanup": null,
+    "superseded": false
+  },
+  {
+    "test": "libinih",
+    "label": "libinih",
+    "run_id": "retest-20261215-libinih",
+    "packages": [
+      "libinih"
+    ],
+    "variant": "aws-k8s-1.37",
+    "verdict": "PASS",
+    "run_exit": 0,
+    "ami": "ami-01b82234c9b4b21e3",
+    "instance_id": "i-0b192a7be1cca4191",
+    "hash_checks_passed": 1,
+    "native_artifact_hashes_verified": 54,
+    "evidence_sha256": "f40e5aca39d6555e8b6afb8b2cdfff468150673df3ac55118077629b8ccdd4e8",
+    "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libinih/runs/retest-20261215-libinih",
+    "audit_exits": {
+      "validate": 0,
+      "judge-verify": 0,
+      "residue-before": 0,
+      "cleanup": 0,
+      "residue-after": 0
+    },
+    "supplemental_cluster_cleanup": null,
+    "superseded": false
+  },
+  {
+    "test": "rdma-core",
+    "label": "rdma-core",
+    "run_id": "retest-20261215-rdma-core",
+    "packages": [
+      "rdma-core"
+    ],
+    "variant": "aws-k8s-1.37",
+    "verdict": "PARTIAL",
+    "run_exit": 3,
+    "ami": "ami-01b82234c9b4b21e3",
+    "instance_id": "i-08db8081dcdf684e1",
+    "hash_checks_passed": 3,
+    "native_artifact_hashes_verified": 30,
+    "evidence_sha256": "c935bc863d71b209d5afbfb008feb47e4dbca2ece50798efc307b9ded8eded0f",
+    "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/rdma-core/runs/retest-20261215-rdma-core",
+    "audit_exits": {
+      "validate": 0,
+      "judge-verify": 0,
+      "residue-before": 0,
+      "cleanup": 0,
+      "residue-after": 0
+    },
+    "supplemental_cluster_cleanup": null,
+    "superseded": false
+  },
+  {
+    "test": "aws-otel-collector",
+    "label": "aws-otel-collector",
+    "run_id": "retest-20261215-aws-otel-collector",
+    "packages": [
+      "aws-otel-collector"
+    ],
+    "variant": "aws-dev",
+    "verdict": "PASS",
+    "run_exit": 0,
+    "ami": "ami-01048391cf9bda61f",
+    "instance_id": "i-0da5337faadd39395",
+    "hash_checks_passed": 1,
+    "native_artifact_hashes_verified": 36,
+    "evidence_sha256": "d191f728a3db85e39f27ad999e1cc24c34f2e891f12c782cb2f273e39d418b6a",
+    "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/aws-otel-collector/runs/retest-20261215-aws-otel-collector",
+    "audit_exits": {
+      "validate": 0,
+      "judge-verify": 0,
+      "residue-before": 0,
+      "cleanup": 0,
+      "residue-after": 0
+    },
+    "supplemental_cluster_cleanup": null,
+    "superseded": false
+  },
+  {
+    "test": "ephemeral-storage",
+    "label": "ephemeral-storage",
+    "run_id": "retest-20261215-ephemeral-storage",
+    "packages": [
+      "xfsprogs"
+    ],
+    "variant": "aws-k8s-1.37",
+    "verdict": "PASS",
+    "run_exit": 0,
+    "ami": "ami-01b82234c9b4b21e3",
+    "instance_id": "i-00b863caee405ad0f",
+    "hash_checks_passed": 5,
+    "native_artifact_hashes_verified": 40,
+    "evidence_sha256": "3b530165cadec2eb0ca015f11b99f9878e103d5708e9d30aa925c6e4843d0c41",
+    "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/ephemeral-storage/runs/retest-20261215-ephemeral-storage",
+    "audit_exits": {
+      "validate": 0,
+      "judge-verify": 0,
+      "residue-before": 0,
+      "cleanup": 0,
+      "residue-after": 0
+    },
+    "supplemental_cluster_cleanup": null,
+    "superseded": false
+  },
+  {
+    "test": "aws-signing-helper",
+    "label": "signing-helper",
+    "run_id": "retest-20261215-signing-helper",
+    "packages": [
+      "aws-signing-helper"
+    ],
+    "variant": "aws-k8s-1.37",
+    "verdict": "PASS",
+    "run_exit": 0,
+    "ami": "ami-01b82234c9b4b21e3",
+    "instance_id": "i-082b8cb5c04ee5b45",
+    "hash_checks_passed": 1,
+    "native_artifact_hashes_verified": 34,
+    "evidence_sha256": "330e69d1aaa87cf3205420db65edaa1de0317fc5e3cf9a4bc544a629088f3a8c",
+    "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/signing-helper/runs/retest-20261215-signing-helper",
+    "audit_exits": {
+      "validate": 0,
+      "judge-verify": 0,
+      "residue-before": 0,
+      "cleanup": 0,
+      "residue-after": 0
+    },
+    "supplemental_cluster_cleanup": null,
+    "superseded": false
+  },
+  {
+    "test": "kubernetes",
+    "label": "kubernetes-1-32",
+    "run_id": "retest-20261215-kubernetes-1-32",
+    "packages": [
+      "kubernetes-1.32",
+      "ecr-credential-provider-1.32",
+      "aws-iam-authenticator",
+      "aws-signing-helper"
+    ],
+    "variant": "aws-k8s-1.32",
+    "verdict": "PASS",
+    "run_exit": 0,
+    "ami": "ami-050cee99ba4dd096b",
+    "instance_id": "i-0be5d9cca5a73b624",
+    "hash_checks_passed": 4,
+    "native_artifact_hashes_verified": 58,
+    "evidence_sha256": "03ef2c78bc6cab2175c710f595bb396aaf4a485d3c7b9f83f5abcebc40454494",
+    "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/kubernetes-1-32/runs/retest-20261215-kubernetes-1-32",
+    "audit_exits": {
+      "validate": 0,
+      "judge-verify": 0,
+      "residue-before": 7,
+      "cleanup": 7,
+      "residue-after": 7
+    },
+    "supplemental_cluster_cleanup": {
+      "run_id": "retest-20261215-kubernetes-1-32",
+      "audit_id": "retest-20261215-1-32-cleanup-audit",
+      "cluster": "construct-warm-1-32",
+      "started_at": "2026-12-15T05:09:26Z",
+      "deleted_nodes": [],
+      "access_entry_removed": true,
+      "original_evidence_sha256": "03ef2c78bc6cab2175c710f595bb396aaf4a485d3c7b9f83f5abcebc40454494",
+      "original_tool_audit_exits": {
+        "validate": 0,
+        "judge-verify": 0,
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      },
+      "instance_id": "i-0be5d9cca5a73b624",
+      "ami_id": "ami-050cee99ba4dd096b",
+      "reused_baseline_access": false,
+      "access_entry_arn": "arn:aws:eks:us-west-2:858688938258:access-entry/construct-warm-1-32/role/858688938258/piyush-br-admin/94d13c0d-88e9-6d6a-a654-1bd42c092798",
+      "nodes_before": [],
+      "owned_node_absent": true,
+      "nodes_after": [],
+      "owned_namespaces_absent": true,
+      "supplemental_residue_exit": 0,
+      "supplemental_residue_stdout": "info: KubeObject checked on construct-warm-1-32\nno residue\n",
+      "baseline_entries_preserved": true,
+      "caller_entry_absent": true,
+      "finished_at": "2026-12-15T05:09:58Z",
+      "success": true
+    },
+    "superseded": false
+  },
+  {
+    "test": "kubernetes",
+    "label": "kubernetes-1-33",
+    "run_id": "retest-20261215-kubernetes-1-33",
+    "packages": [
+      "kubernetes-1.33",
+      "ecr-credential-provider-1.33",
+      "aws-iam-authenticator",
+      "aws-signing-helper"
+    ],
+    "variant": "aws-k8s-1.33",
+    "verdict": "PASS",
+    "run_exit": 0,
+    "ami": "ami-02d3692d086772a2d",
+    "instance_id": "i-0edbebf3ce7827935",
+    "hash_checks_passed": 4,
+    "native_artifact_hashes_verified": 58,
+    "evidence_sha256": "391acbc6692baf11af1410ee770e4de565e800ad5621c3faac5cd9c635d86d33",
+    "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/kubernetes-1-33/runs/retest-20261215-kubernetes-1-33",
+    "audit_exits": {
+      "validate": 0,
+      "judge-verify": 0,
+      "residue-before": 7,
+      "cleanup": 7,
+      "residue-after": 7
+    },
+    "supplemental_cluster_cleanup": {
+      "run_id": "retest-20261215-kubernetes-1-33",
+      "audit_id": "retest-20261215-1-33-cleanup-audit",
+      "cluster": "construct-warm-1-33",
+      "started_at": "2026-12-15T05:09:26Z",
+      "deleted_nodes": [],
+      "access_entry_removed": true,
+      "original_evidence_sha256": "391acbc6692baf11af1410ee770e4de565e800ad5621c3faac5cd9c635d86d33",
+      "original_tool_audit_exits": {
+        "validate": 0,
+        "judge-verify": 0,
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      },
+      "instance_id": "i-0edbebf3ce7827935",
+      "ami_id": "ami-02d3692d086772a2d",
+      "reused_baseline_access": false,
+      "access_entry_arn": "arn:aws:eks:us-west-2:858688938258:access-entry/construct-warm-1-33/role/858688938258/piyush-br-admin/b8d13c0d-88e4-512d-a48d-0ba30cc979ae",
+      "nodes_before": [],
+      "owned_node_absent": true,
+      "nodes_after": [],
+      "owned_namespaces_absent": true,
+      "supplemental_residue_exit": 0,
+      "supplemental_residue_stdout": "info: KubeObject checked on construct-warm-1-33\nno residue\n",
+      "baseline_entries_preserved": true,
+      "caller_entry_absent": true,
+      "finished_at": "2026-12-15T05:09:59Z",
+      "success": true
+    },
+    "superseded": false
+  },
+  {
+    "test": "kubernetes",
+    "label": "kubernetes-1-34",
+    "run_id": "retest-20261215-kubernetes-1-34",
+    "packages": [
+      "kubernetes-1.34",
+      "ecr-credential-provider-1.34",
+      "aws-iam-authenticator",
+      "aws-signing-helper"
+    ],
+    "variant": "aws-k8s-1.34",
+    "verdict": "PASS",
+    "run_exit": 0,
+    "ami": "ami-03b91c2008688d3d5",
+    "instance_id": "i-00b3b99641b0e8768",
+    "hash_checks_passed": 4,
+    "native_artifact_hashes_verified": 58,
+    "evidence_sha256": "85b580f2af61110460a2f15e35846e056f12ed0bebbf09118be2e59852de1f13",
+    "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/kubernetes-1-34/runs/retest-20261215-kubernetes-1-34",
+    "audit_exits": {
+      "validate": 0,
+      "judge-verify": 0,
+      "residue-before": 7,
+      "cleanup": 7,
+      "residue-after": 7
+    },
+    "supplemental_cluster_cleanup": {
+      "run_id": "retest-20261215-kubernetes-1-34",
+      "audit_id": "retest-20261215-1-34-cleanup-audit",
+      "cluster": "construct-warm-1-34",
+      "started_at": "2026-12-15T05:09:26Z",
+      "deleted_nodes": [],
+      "access_entry_removed": true,
+      "original_evidence_sha256": "85b580f2af61110460a2f15e35846e056f12ed0bebbf09118be2e59852de1f13",
+      "original_tool_audit_exits": {
+        "validate": 0,
+        "judge-verify": 0,
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      },
+      "instance_id": "i-00b3b99641b0e8768",
+      "ami_id": "ami-03b91c2008688d3d5",
+      "reused_baseline_access": false,
+      "access_entry_arn": "arn:aws:eks:us-west-2:858688938258:access-entry/construct-warm-1-34/role/858688938258/piyush-br-admin/2cd13c0d-88d8-48a7-e61e-c75e14f7b0b3",
+      "nodes_before": [],
+      "owned_node_absent": true,
+      "nodes_after": [],
+      "owned_namespaces_absent": true,
+      "supplemental_residue_exit": 0,
+      "supplemental_residue_stdout": "info: KubeObject checked on construct-warm-1-34\nno residue\n",
+      "baseline_entries_preserved": true,
+      "caller_entry_absent": true,
+      "finished_at": "2026-12-15T05:09:58Z",
+      "success": true
+    },
+    "superseded": false
+  },
+  {
+    "test": "kubernetes",
+    "label": "kubernetes-1-35",
+    "run_id": "retest-20261215-kubernetes-1-35",
+    "packages": [
+      "kubernetes-1.35",
+      "ecr-credential-provider-1.35",
+      "aws-iam-authenticator",
+      "aws-signing-helper"
+    ],
+    "variant": "aws-k8s-1.35",
+    "verdict": "PASS",
+    "run_exit": 0,
+    "ami": "ami-0ffab138e89f35610",
+    "instance_id": "i-0fdaf14e341766201",
+    "hash_checks_passed": 4,
+    "native_artifact_hashes_verified": 58,
+    "evidence_sha256": "447fb7bf5098ee972115a49369c58548d8a30c46a2a098d0223b9d0d87667ec9",
+    "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/kubernetes-1-35/runs/retest-20261215-kubernetes-1-35",
+    "audit_exits": {
+      "validate": 0,
+      "judge-verify": 0,
+      "residue-before": 7,
+      "cleanup": 7,
+      "residue-after": 7
+    },
+    "supplemental_cluster_cleanup": {
+      "run_id": "retest-20261215-kubernetes-1-35",
+      "audit_id": "retest-20261215-1-35-cleanup-audit",
+      "cluster": "construct-warm-1-35",
+      "started_at": "2026-12-15T05:09:26Z",
+      "deleted_nodes": [],
+      "access_entry_removed": true,
+      "original_evidence_sha256": "447fb7bf5098ee972115a49369c58548d8a30c46a2a098d0223b9d0d87667ec9",
+      "original_tool_audit_exits": {
+        "validate": 0,
+        "judge-verify": 0,
+        "residue-before": 7,
+        "cleanup": 7,
+        "residue-after": 7
+      },
+      "instance_id": "i-0fdaf14e341766201",
+      "ami_id": "ami-0ffab138e89f35610",
+      "reused_baseline_access": false,
+      "access_entry_arn": "arn:aws:eks:us-west-2:858688938258:access-entry/construct-warm-1-35/role/858688938258/piyush-br-admin/2cd13c0d-88f7-b2f6-9371-344cfcd69416",
+      "nodes_before": [],
+      "owned_node_absent": true,
+      "nodes_after": [],
+      "owned_namespaces_absent": true,
+      "supplemental_residue_exit": 0,
+      "supplemental_residue_stdout": "info: KubeObject checked on construct-warm-1-35\nno residue\n",
+      "baseline_entries_preserved": true,
+      "caller_entry_absent": true,
+      "finished_at": "2026-12-15T05:09:58Z",
+      "success": true
+    },
+    "superseded": false
+  },
+  {
+    "test": "kubernetes",
+    "label": "kubernetes-1-36",
+    "run_id": "retest-20261215-kubernetes-1-36",
+    "packages": [
+      "kubernetes-1.36",
+      "ecr-credential-provider-1.36",
+      "aws-iam-authenticator",
+      "aws-signing-helper"
+    ],
+    "variant": "aws-k8s-1.36",
+    "verdict": "PASS",
+    "run_exit": 0,
+    "ami": "ami-0b949f1ca3e920fce",
+    "instance_id": "i-0d51c4b857f634f51",
+    "hash_checks_passed": 4,
+    "native_artifact_hashes_verified": 58,
+    "evidence_sha256": "a204a8d43fb7bc7838ff40ff6c3e8ecf6b4a0af088bb8293bccf5c2adc003523",
+    "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/kubernetes-1-36/runs/retest-20261215-kubernetes-1-36",
+    "audit_exits": {
+      "validate": 0,
+      "judge-verify": 0,
+      "residue-before": 0,
+      "cleanup": 0,
+      "residue-after": 0
+    },
+    "supplemental_cluster_cleanup": {
+      "run_id": "retest-20261215-kubernetes-1-36",
+      "audit_id": "retest-20261215-1-36-cleanup-audit",
+      "cluster": "construct-warm-1-36",
+      "started_at": "2026-12-15T05:09:26Z",
+      "deleted_nodes": [],
+      "access_entry_removed": false,
+      "original_evidence_sha256": "a204a8d43fb7bc7838ff40ff6c3e8ecf6b4a0af088bb8293bccf5c2adc003523",
+      "original_tool_audit_exits": {
+        "validate": 0,
+        "judge-verify": 0,
+        "residue-before": 0,
+        "cleanup": 0,
+        "residue-after": 0
+      },
+      "instance_id": "i-0d51c4b857f634f51",
+      "ami_id": "ami-0b949f1ca3e920fce",
+      "reused_baseline_access": true,
+      "nodes_before": [],
+      "owned_node_absent": true,
+      "nodes_after": [],
+      "owned_namespaces_absent": true,
+      "supplemental_residue_exit": 0,
+      "supplemental_residue_stdout": "info: KubeObject checked on construct-warm-1-36\nno residue\n",
+      "baseline_entry_unchanged": true,
+      "baseline_entries_preserved": true,
+      "caller_entry_absent": false,
+      "finished_at": "2026-12-15T05:09:53Z",
+      "success": true
+    },
+    "superseded": false
+  },
+  {
+    "test": "kubernetes",
+    "label": "kubernetes-1-37",
+    "run_id": "retest-20261215-kubernetes-1-37",
+    "packages": [
+      "kubernetes-1.37",
+      "ecr-credential-provider-1.37",
+      "aws-iam-authenticator",
+      "aws-signing-helper"
+    ],
+    "variant": "aws-k8s-1.37",
+    "verdict": "PASS",
+    "run_exit": 0,
+    "ami": "ami-01b82234c9b4b21e3",
+    "instance_id": "i-0439edb30b4d5ac90",
+    "hash_checks_passed": 4,
+    "native_artifact_hashes_verified": 58,
+    "evidence_sha256": "4cadefce26453811aec6d03db32bb91fbbe778cf57a7c805946ac56b00e373a0",
+    "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/kubernetes-1-37/runs/retest-20261215-kubernetes-1-37",
+    "audit_exits": {
+      "validate": 0,
+      "judge-verify": 0,
+      "residue-before": 0,
+      "cleanup": 0,
+      "residue-after": 0
+    },
+    "supplemental_cluster_cleanup": {
+      "run_id": "retest-20261215-kubernetes-1-37",
+      "audit_id": "retest-20261215-1-37-cleanup-audit",
+      "cluster": "construct-warm-1-37",
+      "started_at": "2026-12-15T05:09:26Z",
+      "deleted_nodes": [],
+      "access_entry_removed": false,
+      "original_evidence_sha256": "4cadefce26453811aec6d03db32bb91fbbe778cf57a7c805946ac56b00e373a0",
+      "original_tool_audit_exits": {
+        "validate": 0,
+        "judge-verify": 0,
+        "residue-before": 0,
+        "cleanup": 0,
+        "residue-after": 0
+      },
+      "instance_id": "i-0439edb30b4d5ac90",
+      "ami_id": "ami-01b82234c9b4b21e3",
+      "reused_baseline_access": true,
+      "nodes_before": [],
+      "owned_node_absent": true,
+      "nodes_after": [],
+      "owned_namespaces_absent": true,
+      "supplemental_residue_exit": 0,
+      "supplemental_residue_stdout": "info: KubeObject checked on construct-warm-1-37\nno residue\n",
+      "baseline_entry_unchanged": true,
+      "baseline_entries_preserved": true,
+      "caller_entry_absent": false,
+      "finished_at": "2026-12-15T05:09:53Z",
+      "success": true
+    },
+    "superseded": false
+  },
+  {
+    "test": "ecs",
+    "label": "ecs-retry1",
+    "run_id": "retest-20261215-ecs-retry1",
+    "packages": [
+      "ecs-agent"
+    ],
+    "variant": "aws-ecs-4",
+    "verdict": "PASS",
+    "run_exit": 0,
+    "ami": "ami-03a26adce426a093b",
+    "instance_id": "i-072784d889fd89800",
+    "hash_checks_passed": 1,
+    "native_artifact_hashes_verified": 50,
+    "evidence_sha256": "3f115a15a7e02fcc069706c79af47f7d438004f9049b61cc9cbb97992a411272",
+    "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/ecs-retry1/runs/retest-20261215-ecs-retry1",
+    "audit_exits": {
+      "validate": 0,
+      "judge-verify": 0,
+      "residue-before": 0,
+      "cleanup": 0,
+      "residue-after": 0
+    },
+    "supplemental_cluster_cleanup": null,
+    "superseded": false
+  }
+]

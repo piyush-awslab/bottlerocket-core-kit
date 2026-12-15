@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/nvme-cli",
+    "validate",
+    "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/nvme-cli/runs/retest-20261215-nvme-cli/evidence.json"
+  ],
+  "started_at": "2026-12-15T05:05:31Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T05:05:31Z",
+  "stdout_sha256": "eeb2522b822db06b13022411a2e26f04b94fe8d73483b598f7af78874f2f2ac4",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

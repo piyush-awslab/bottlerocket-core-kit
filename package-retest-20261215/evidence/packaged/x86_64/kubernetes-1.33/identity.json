@@ -1,0 +1,21 @@
+{
+  "package": "kubernetes-1.33",
+  "architecture": "x86_64",
+  "version": "1.33.13",
+  "requested": "1.33.13",
+  "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/kubernetes-1.33/bottlerocket-kubelet-1.33-1.33.13-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+  "rpm_identity": [
+    "bottlerocket-kubelet-1.33",
+    "1.33.13",
+    "1.1797277255.a86c2dc9.br1",
+    "x86_64"
+  ],
+  "rpm_sha256": "f5de3fd2e2e73947f2323257e6f6e1c78ce85888a2825edd9dc5c9af364a4c6e",
+  "files": [
+    {
+      "host_path": "/usr/bin/kubelet",
+      "sha256": "366d96ba9902fb5ab610f06ee05876d86c90cc58bd05c265f87f1855a0d087f3",
+      "elf_machine": "Advanced Micro Devices X86-64"
+    }
+  ]
+}

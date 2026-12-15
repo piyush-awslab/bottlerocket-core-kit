@@ -1,0 +1,125 @@
+{
+  "run_id": "retest-20261215-libinih",
+  "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libinih/runs/retest-20261215-libinih",
+  "run_exit": 0,
+  "artifacts_sha256": "77c05271a69f28b2ad3dd3d153bb8d2aabcff3821779667e5fe1e95704a6f488",
+  "verdict": "PASS",
+  "evidence_sha256": "f40e5aca39d6555e8b6afb8b2cdfff468150673df3ac55118077629b8ccdd4e8",
+  "audits": {
+    "validate": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libinih",
+        "validate",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libinih/runs/retest-20261215-libinih/evidence.json"
+      ],
+      "started_at": "2026-12-15T05:07:36Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T05:07:36Z",
+      "stdout_sha256": "ceeaa6f1aeba0b750c98f57987de3d9490b98fd494dbbf935af3e9445abdb66d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "judge-verify": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libinih",
+        "judge",
+        "--verify",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libinih/runs/retest-20261215-libinih/evidence.json"
+      ],
+      "started_at": "2026-12-15T05:07:36Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T05:07:36Z",
+      "stdout_sha256": "92a0b0a33d1d01456d076f0d86d79bf97865afce5a8f57b76877f4b36c4e7ef3",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "residue-before": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libinih",
+        "residue",
+        "--run-id",
+        "retest-20261215-libinih",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-15T05:07:36Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T05:07:54Z",
+      "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "cleanup": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libinih",
+        "cleanup",
+        "--run-id",
+        "retest-20261215-libinih",
+        "--region",
+        "us-west-2",
+        "--runs-dir",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libinih/runs"
+      ],
+      "started_at": "2026-12-15T05:07:54Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T05:08:12Z",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "residue-after": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libinih",
+        "residue",
+        "--run-id",
+        "retest-20261215-libinih",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-15T05:08:12Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T05:08:30Z",
+      "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "reasons": [
+    "version: libinih expected 63 observed 63"
+  ],
+  "target": {
+    "ami_id": "ami-01b82234c9b4b21e3",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "sg-01b8cdcb802135bf7",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-0b192a7be1cca4191",
+        "kind": "Instance"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "i-0b192a7be1cca4191",
+        "kind": "Instance"
+      },
+      {
+        "id": "sg-01b8cdcb802135bf7",
+        "kind": "SecurityGroup"
+      }
+    ]
+  },
+  "finished_at": "2026-12-15T05:08:30Z"
+}

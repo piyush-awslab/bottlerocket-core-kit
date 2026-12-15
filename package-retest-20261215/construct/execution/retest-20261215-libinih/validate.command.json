@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libinih",
+    "validate",
+    "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libinih/runs/retest-20261215-libinih/evidence.json"
+  ],
+  "started_at": "2026-12-15T05:07:36Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T05:07:36Z",
+  "stdout_sha256": "ceeaa6f1aeba0b750c98f57987de3d9490b98fd494dbbf935af3e9445abdb66d",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

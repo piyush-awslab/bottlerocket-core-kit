@@ -1,0 +1,21 @@
+{
+  "package": "aws-signing-helper",
+  "architecture": "aarch64",
+  "version": "1.8.7",
+  "requested": "1.8.7",
+  "rpm": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit/build/rpms/aws-signing-helper/bottlerocket-aws-signing-helper-1.8.7-1.1797309018.ccace2a1.br1.aarch64.rpm",
+  "rpm_identity": [
+    "bottlerocket-aws-signing-helper",
+    "1.8.7",
+    "1.1797309018.ccace2a1.br1",
+    "aarch64"
+  ],
+  "rpm_sha256": "fe9838040d8032238e132f1a5aeae3386a505355a0dc1eb4960bad51167a57ae",
+  "files": [
+    {
+      "host_path": "/usr/bin/aws_signing_helper",
+      "sha256": "1825147b14c870cbe5c0f5221db49e7973510e52e62e5a2148a8d7c09a39298d",
+      "elf_machine": "AArch64"
+    }
+  ]
+}

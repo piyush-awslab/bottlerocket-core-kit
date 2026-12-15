@@ -1,0 +1,87 @@
+[cargo-make] INFO - cargo make 0.37.24
+[cargo-make] INFO - 
+[cargo-make] INFO - Build File: Makefile.toml
+[cargo-make] INFO - Task: default
+[cargo-make] INFO - Profile: development
+[cargo-make] INFO - Running Task: install-twoliter
+Found Twoliter v0.28.0 installed.
+Skipping installation.
+[cargo-make] INFO - Execute Command: "/home/fedora/Repositories/runs/package-retest-20261215/variants/aws-k8s-1.32/tools/twoliter/twoliter" "--log-level=info" "fetch" "--project-path=/home/fedora/Repositories/runs/package-retest-20261215/variants/aws-k8s-1.32/Twoliter.toml" "--arch=x86_64"
+[2026-12-15T04:43:07Z WARN  twoliter::project] A Release.toml file was found. Release.toml is deprecated. Please remove it from your project.
+[2026-12-15T04:43:07Z INFO  twoliter::project] Detected override file, loading override information
+[2026-12-15T04:43:07Z INFO  twoliter::project::lock] Resolving project references to check against lock file
+[2026-12-15T04:43:07Z INFO  twoliter::project::lock::image] Resolving dependency image dependency 'bottlerocket-kernel-kit-9.8.2@public.ecr.aws/bottlerocket/bottlerocket-kernel-kit:v9.8.2 (overridden-to: localhost:32837/bottlerocket-kernel-kit:v9.8.2)'.
+[2026-12-15T04:43:07Z INFO  twoliter::project::lock::image] Resolving dependency image dependency 'bottlerocket-core-kit-18.1.1@public.ecr.aws/bottlerocket/bottlerocket-core-kit:v18.1.1 (overridden-to: localhost:32837/bottlerocket-core-kit:v18.1.1)'.
+[2026-12-15T04:43:07Z INFO  twoliter::project::lock::image] Resolving dependency image dependency 'bottlerocket-sdk-0.84.0@public.ecr.aws/bottlerocket/bottlerocket-sdk:v0.84.0'.
+[2026-12-15T04:43:07Z INFO  twoliter::project::lock] Extracting kit dependencies. dependencies=["bottlerocket-kernel-kit-9.8.2@bottlerocket (public.ecr.aws/bottlerocket/bottlerocket-kernel-kit:v9.8.2)", "bottlerocket-core-kit-18.1.1@bottlerocket (public.ecr.aws/bottlerocket/bottlerocket-core-kit:v18.1.1)"]
+[2026-12-15T04:43:07Z INFO  twoliter::project::lock::image] Extracting kit 'bottlerocket-kernel-kit' to '/home/fedora/Repositories/runs/package-retest-20261215/variants/aws-k8s-1.32/build/external-kits'
+[2026-12-15T04:43:07Z INFO  twoliter::project::lock::image] Extracting kit 'bottlerocket-core-kit' to '/home/fedora/Repositories/runs/package-retest-20261215/variants/aws-k8s-1.32/build/external-kits'
+[2026-12-15T04:43:14Z INFO  twoliter::project::lock] Finished fetching kit dependencies.
+[cargo-make] INFO - Running Task: install-twoliter
+Found Twoliter v0.28.0 installed.
+Skipping installation.
+[cargo-make] INFO - Execute Command: "/home/fedora/Repositories/runs/package-retest-20261215/variants/aws-k8s-1.32/tools/twoliter/twoliter" "--log-level=info" "make" "default" "--project-path=/home/fedora/Repositories/runs/package-retest-20261215/variants/aws-k8s-1.32/Twoliter.toml" "--cargo-home=/home/fedora/Repositories/runs/package-retest-20261215/variants/aws-k8s-1.32/.cargo" "--"
+[2026-12-15T04:43:14Z WARN  twoliter::project] A Release.toml file was found. Release.toml is deprecated. Please remove it from your project.
+[2026-12-15T04:43:14Z INFO  twoliter::project] Detected override file, loading override information
+[2026-12-15T04:43:14Z INFO  twoliter::project::lock] Resolving project references to check against lock file
+[2026-12-15T04:43:14Z INFO  twoliter::project::lock::image] Resolving dependency image dependency 'bottlerocket-kernel-kit-9.8.2@public.ecr.aws/bottlerocket/bottlerocket-kernel-kit:v9.8.2 (overridden-to: localhost:32837/bottlerocket-kernel-kit:v9.8.2)'.
+[2026-12-15T04:43:14Z INFO  twoliter::project::lock::image] Resolving dependency image dependency 'bottlerocket-core-kit-18.1.1@public.ecr.aws/bottlerocket/bottlerocket-core-kit:v18.1.1 (overridden-to: localhost:32837/bottlerocket-core-kit:v18.1.1)'.
+[2026-12-15T04:43:14Z INFO  twoliter::project::lock::image] Resolving dependency image dependency 'bottlerocket-sdk-0.84.0@public.ecr.aws/bottlerocket/bottlerocket-sdk:v0.84.0'.
+[2026-12-15T04:43:14Z INFO  twoliter::project::lock] Extracting kit dependencies. dependencies=["bottlerocket-kernel-kit-9.8.2@bottlerocket (public.ecr.aws/bottlerocket/bottlerocket-kernel-kit:v9.8.2)", "bottlerocket-core-kit-18.1.1@bottlerocket (public.ecr.aws/bottlerocket/bottlerocket-core-kit:v18.1.1)"]
+[2026-12-15T04:43:14Z INFO  twoliter::project::lock::image] Extracting kit 'bottlerocket-kernel-kit' to '/home/fedora/Repositories/runs/package-retest-20261215/variants/aws-k8s-1.32/build/external-kits'
+[2026-12-15T04:43:14Z INFO  twoliter::project::lock::image] Extracting kit 'bottlerocket-core-kit' to '/home/fedora/Repositories/runs/package-retest-20261215/variants/aws-k8s-1.32/build/external-kits'
+[2026-12-15T04:43:14Z INFO  twoliter::project::lock] Finished fetching kit dependencies.
+[cargo-make][1] INFO - 
+[cargo-make][1] INFO - Build File: /home/fedora/Repositories/runs/package-retest-20261215/variants/aws-k8s-1.32/build/tools/Makefile.toml
+[cargo-make][1] INFO - Task: default
+[cargo-make][1] INFO - Profile: development
+[cargo-make][1] INFO - Running Task: setup
+[cargo-make][1] INFO - Running Task: setup-build
+[cargo-make][1] INFO - Running Task: fetch-sdk
+[cargo-make][1] INFO - Running Task: fetch-sources
+[cargo-make][1] INFO - Running Task: fetch-vendored
+[cargo-make][1] INFO - Running Task: check-licenses
+bans ok, licenses ok, sources ok
+[cargo-make][1] INFO - Running Task: build-sbkeys
+[cargo-make][1] INFO - Running Task: publish-setup
+04:45:04 [INFO] Found infra config at path: /home/fedora/Repositories/runs/package-retest-20261215/variants/aws-k8s-1.32/Infra.toml
+04:45:04 [INFO] No repo config in '/home/fedora/Repositories/runs/package-retest-20261215/variants/aws-k8s-1.32/Infra.toml' - using local roles/keys
+[cargo-make][1] INFO - Running Task: cargo-metadata
+[cargo-make][1] INFO - Running Task: validate-kits
+[cargo-make][1] INFO - Running Task: build-variant
+   Compiling settings-defaults v0.1.0 (/home/fedora/Repositories/runs/package-retest-20261215/variants/aws-k8s-1.32/packages/settings-defaults)
+   Compiling settings-migrations v0.1.0 (/home/fedora/Repositories/runs/package-retest-20261215/variants/aws-k8s-1.32/packages/settings-migrations)
+   Compiling settings-plugins v0.1.0 (/home/fedora/Repositories/runs/package-retest-20261215/variants/aws-k8s-1.32/packages/settings-plugins)
+   Compiling aws-k8s-1_32 v0.1.0 (/home/fedora/Repositories/runs/package-retest-20261215/variants/aws-k8s-1.32/variants/aws-k8s-1.32)
+warning: aws-k8s-1_32@0.1.0: Image feature GRUB_SET_PRIVATE_VAR is deprecated and will be removed in a future release!
+warning: aws-k8s-1_32@0.1.0: Image feature SYSTEMD_NETWORKD is deprecated and will be removed in a future release!
+warning: aws-k8s-1_32@0.1.0: Image feature GRUB_SET_PRIVATE_VAR is deprecated and will be removed in a future release!
+warning: aws-k8s-1_32@0.1.0: Image feature SYSTEMD_NETWORKD is deprecated and will be removed in a future release!
+warning: aws-k8s-1_32@0.1.0: Image feature GRUB_SET_PRIVATE_VAR is deprecated and will be removed in a future release!
+warning: aws-k8s-1_32@0.1.0: Image feature SYSTEMD_NETWORKD is deprecated and will be removed in a future release!
+warning: unused dependency `settings-defaults`
+  --> variants/aws-k8s-1.32/Cargo.toml:45:1
+   |
+45 | settings-defaults = { path = "../../packages/settings-defaults" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `settings-defaults`
+warning: unused dependency `settings-migrations`
+  --> variants/aws-k8s-1.32/Cargo.toml:47:1
+   |
+47 | settings-migrations = { path = "../../packages/settings-migrations" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `settings-migrations`
+warning: unused dependency `settings-plugins`
+  --> variants/aws-k8s-1.32/Cargo.toml:46:1
+   |
+46 | settings-plugins = { path = "../../packages/settings-plugins" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `settings-plugins`
+warning: `aws-k8s-1_32` (manifest) generated 3 warnings
+    Finished `dev` profile [optimized] target(s) in 6m 50s
+[cargo-make][1] INFO - Build Done in 518.27 seconds.
+[cargo-make] INFO - Build Done in 527.19 seconds.

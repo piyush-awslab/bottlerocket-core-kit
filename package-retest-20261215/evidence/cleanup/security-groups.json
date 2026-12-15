@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "aws",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json",
+    "ec2",
+    "describe-security-groups",
+    "--filters",
+    "Name=tag:play-run,Values=retest-20261215-ethtool,retest-20261215-iproute,retest-20261215-kmod,retest-20261215-kdump,retest-20261215-nvme-cli,retest-20261215-strace,retest-20261215-xfsprogs,retest-20261215-libtss2,retest-20261215-readline,retest-20261215-libffi,retest-20261215-libinih,retest-20261215-rdma-core,retest-20261215-ecs,retest-20261215-aws-otel-collector,retest-20261215-ephemeral-storage,retest-20261215-signing-helper,retest-20261215-kubernetes-1-32,retest-20261215-kubernetes-1-33,retest-20261215-kubernetes-1-34,retest-20261215-kubernetes-1-35,retest-20261215-kubernetes-1-36,retest-20261215-kubernetes-1-37,retest-20261215-ecs-retry1"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n    \"SecurityGroups\": []\n}\n",
+  "stderr": ""
+}

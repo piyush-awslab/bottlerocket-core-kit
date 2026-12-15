@@ -1,0 +1,54 @@
+{
+    "tasks": [
+        {
+            "attachments": [],
+            "attributes": [
+                {
+                    "name": "ecs.cpu-architecture",
+                    "value": "x86_64"
+                }
+            ],
+            "availabilityZone": "us-west-2a",
+            "clusterArn": "arn:aws:ecs:us-west-2:858688938258:cluster/construct-ecs-warm",
+            "containerInstanceArn": "arn:aws:ecs:us-west-2:858688938258:container-instance/construct-ecs-warm/f27b4daeba464a5a9808089d490652b8",
+            "containers": [
+                {
+                    "containerArn": "arn:aws:ecs:us-west-2:858688938258:container/construct-ecs-warm/574297d184bb40a08503283c75e10585/ab8dd660-3abb-42f2-9832-0fdfb8245000",
+                    "taskArn": "arn:aws:ecs:us-west-2:858688938258:task/construct-ecs-warm/574297d184bb40a08503283c75e10585",
+                    "name": "probe",
+                    "image": "858688938258.dkr.ecr.us-west-2.amazonaws.com/brtest/probe:al2023-minimal-c64f3b683d01",
+                    "imageDigest": "sha256:c64f3b683d01c1c874831adc6a7b5a2fd6f0f9affd58bc638939a9f46cc03543",
+                    "lastStatus": "PENDING",
+                    "networkBindings": [],
+                    "networkInterfaces": [],
+                    "healthStatus": "UNKNOWN",
+                    "cpu": "0",
+                    "memory": "64"
+                }
+            ],
+            "cpu": "0",
+            "createdAt": "2026-12-15T05:00:25.640000+00:00",
+            "desiredStatus": "RUNNING",
+            "enableExecuteCommand": false,
+            "group": "family:brtest-b77e6d4f-bridge",
+            "healthStatus": "UNKNOWN",
+            "lastStatus": "PENDING",
+            "launchType": "EC2",
+            "memory": "64",
+            "overrides": {
+                "containerOverrides": [
+                    {
+                        "name": "probe"
+                    }
+                ],
+                "inferenceAcceleratorOverrides": []
+            },
+            "startedBy": "brtest-b77e6d4f",
+            "tags": [],
+            "taskArn": "arn:aws:ecs:us-west-2:858688938258:task/construct-ecs-warm/574297d184bb40a08503283c75e10585",
+            "taskDefinitionArn": "arn:aws:ecs:us-west-2:858688938258:task-definition/brtest-b77e6d4f-bridge:1",
+            "version": 2
+        }
+    ],
+    "failures": []
+}

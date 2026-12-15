@@ -1,0 +1,21 @@
+{
+  "package": "ethtool",
+  "architecture": "aarch64",
+  "version": "7.2",
+  "requested": "7.2",
+  "rpm": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit/build/rpms/ethtool/bottlerocket-ethtool-7.2-1.1797309018.ccace2a1.br1.aarch64.rpm",
+  "rpm_identity": [
+    "bottlerocket-ethtool",
+    "7.2",
+    "1.1797309018.ccace2a1.br1",
+    "aarch64"
+  ],
+  "rpm_sha256": "8ee4c7121ab2f53d1188cd0b4aa0331927709b6cf16a71327f24be85a6e3fbf0",
+  "files": [
+    {
+      "host_path": "/usr/sbin/ethtool",
+      "sha256": "36dc1a05e4304f46360791bf700b97898b03f1af447949cda14dd79981e56e4e",
+      "elf_machine": "AArch64"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+verdict: Pass
+  version: xfsprogs expected 7.3.0 observed 7.3.0
+verify: identical to the recorded judgement

@@ -1,0 +1,26 @@
+{
+  "argv": [
+    "aws",
+    "eks",
+    "create-access-entry",
+    "--cluster-name",
+    "construct-warm-1-33",
+    "--principal-arn",
+    "arn:aws:iam::858688938258:role/piyush-br-admin",
+    "--type",
+    "STANDARD",
+    "--tags",
+    "{\"Name\": \"retest-20261215-1-33-cleanup-audit\", \"play-run\": \"retest-20261215-1-33-cleanup-audit\", \"brtest\": \"1\", \"play-expires-at\": \"2026-12-15T06:09:29Z\"}",
+    "--client-request-token",
+    "01765312c5fa6588aab6051247681eea76cfb68de142022768fe35d4b62d274a",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json"
+  ],
+  "started_at": "2026-12-15T05:09:29Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T05:09:29Z",
+  "stdout_sha256": "21af2a6a425785e3ad8fc46941209673756475c91795a01c799ee6be5bf6f68d",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

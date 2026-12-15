@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/ecs-retry1",
+    "judge",
+    "--verify",
+    "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/ecs-retry1/runs/retest-20261215-ecs-retry1/evidence.json"
+  ],
+  "started_at": "2026-12-15T05:13:13Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T05:13:13Z",
+  "stdout_sha256": "488213e3218cf7aa76eaf71924980d85c02280f63ad563119fb8f34acb05b7f3",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

@@ -1,0 +1,108 @@
+{
+    "tasks": [
+        {
+            "attachments": [
+                {
+                    "id": "0c338adc-5e88-4e8b-af8a-bd2825667504",
+                    "type": "ElasticNetworkInterface",
+                    "status": "ATTACHED",
+                    "details": [
+                        {
+                            "name": "subnetId",
+                            "value": "subnet-04f2cf1d7cfcf5593"
+                        },
+                        {
+                            "name": "networkInterfaceId",
+                            "value": "eni-0e849039ec8eefd99"
+                        },
+                        {
+                            "name": "macAddress",
+                            "value": "06:ff:d4:4a:45:a7"
+                        },
+                        {
+                            "name": "privateDnsName",
+                            "value": "ip-172-31-41-90.us-west-2.compute.internal"
+                        },
+                        {
+                            "name": "privateIPv4Address",
+                            "value": "172.31.41.90"
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "name": "ecs.cpu-architecture",
+                    "value": "x86_64"
+                }
+            ],
+            "availabilityZone": "us-west-2a",
+            "clusterArn": "arn:aws:ecs:us-west-2:858688938258:cluster/construct-ecs-warm",
+            "containerInstanceArn": "arn:aws:ecs:us-west-2:858688938258:container-instance/construct-ecs-warm/842c59a5828c4fa4a0a5d89707ebb17b",
+            "containers": [
+                {
+                    "containerArn": "arn:aws:ecs:us-west-2:858688938258:container/construct-ecs-warm/fa664caa03d2474da885a144a8e148a1/3ec7ef7f-7306-4278-b9ea-817f8b289c8e",
+                    "taskArn": "arn:aws:ecs:us-west-2:858688938258:task/construct-ecs-warm/fa664caa03d2474da885a144a8e148a1",
+                    "name": "hold",
+                    "image": "858688938258.dkr.ecr.us-west-2.amazonaws.com/brtest/probe:al2023-minimal-c64f3b683d01",
+                    "imageDigest": "sha256:c64f3b683d01c1c874831adc6a7b5a2fd6f0f9affd58bc638939a9f46cc03543",
+                    "lastStatus": "PENDING",
+                    "networkBindings": [],
+                    "networkInterfaces": [
+                        {
+                            "attachmentId": "0c338adc-5e88-4e8b-af8a-bd2825667504",
+                            "privateIpv4Address": "172.31.41.90"
+                        }
+                    ],
+                    "healthStatus": "UNKNOWN",
+                    "cpu": "0",
+                    "memory": "64"
+                },
+                {
+                    "containerArn": "arn:aws:ecs:us-west-2:858688938258:container/construct-ecs-warm/fa664caa03d2474da885a144a8e148a1/6ff27ff6-ca81-4941-b612-de19da644c98",
+                    "taskArn": "arn:aws:ecs:us-west-2:858688938258:task/construct-ecs-warm/fa664caa03d2474da885a144a8e148a1",
+                    "name": "metadata",
+                    "image": "858688938258.dkr.ecr.us-west-2.amazonaws.com/brtest/probe:al2023-minimal-c64f3b683d01",
+                    "imageDigest": "sha256:c64f3b683d01c1c874831adc6a7b5a2fd6f0f9affd58bc638939a9f46cc03543",
+                    "lastStatus": "PENDING",
+                    "networkBindings": [],
+                    "networkInterfaces": [
+                        {
+                            "attachmentId": "0c338adc-5e88-4e8b-af8a-bd2825667504",
+                            "privateIpv4Address": "172.31.41.90"
+                        }
+                    ],
+                    "healthStatus": "UNKNOWN",
+                    "cpu": "0",
+                    "memory": "64"
+                }
+            ],
+            "cpu": "0",
+            "createdAt": "2026-12-15T05:10:30.081000+00:00",
+            "desiredStatus": "RUNNING",
+            "enableExecuteCommand": false,
+            "group": "family:brtest-3c4a74d0-awsvpc",
+            "healthStatus": "UNKNOWN",
+            "lastStatus": "PENDING",
+            "launchType": "EC2",
+            "memory": "128",
+            "overrides": {
+                "containerOverrides": [
+                    {
+                        "name": "metadata"
+                    },
+                    {
+                        "name": "hold"
+                    }
+                ],
+                "inferenceAcceleratorOverrides": []
+            },
+            "startedBy": "brtest-3c4a74d0",
+            "tags": [],
+            "taskArn": "arn:aws:ecs:us-west-2:858688938258:task/construct-ecs-warm/fa664caa03d2474da885a144a8e148a1",
+            "taskDefinitionArn": "arn:aws:ecs:us-west-2:858688938258:task-definition/brtest-3c4a74d0-awsvpc:1",
+            "version": 3
+        }
+    ],
+    "failures": []
+}

@@ -1,0 +1,28 @@
+{
+  "argv": [
+    "cargo",
+    "make",
+    "-e",
+    "BUILDSYS_VARIANT=aws-k8s-1.37",
+    "-e",
+    "BUILDSYS_ARCH=x86_64",
+    "-e",
+    "BUILDSYS_VERSION_BUILD=retest20261215",
+    "-e",
+    "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+    "-e",
+    "PUBLISH_REGIONS=us-west-2",
+    "-e",
+    "NO_PROGRESS=true",
+    "-e",
+    "BUILDSYS_JOBS=4",
+    "-e",
+    "PUBLISH_AMI_NAME=bottlerocket-aws-k8s-1.37-retest20261215-4a39562061747ac550d458340308d408fe5fb0e306e8bae40036da58c9e221c4",
+    "ami"
+  ],
+  "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/variants/aws-k8s-1.37",
+  "started": "2026-12-15T04:51:55.468054+00:00",
+  "exit_code": 0,
+  "finished": "2026-12-15T04:52:11.813492+00:00",
+  "log_sha256": "1aa423a9ac68b1ff7931053e4305a1abdb8e8024cc589832af436813c57ad2ac"
+}

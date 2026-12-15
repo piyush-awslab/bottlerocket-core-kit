@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/kmod",
+    "cleanup",
+    "--run-id",
+    "retest-20261215-kmod",
+    "--region",
+    "us-west-2",
+    "--runs-dir",
+    "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/kmod/runs"
+  ],
+  "started_at": "2026-12-15T05:05:18Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T05:05:36Z",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

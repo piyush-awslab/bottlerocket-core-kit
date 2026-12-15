@@ -1,0 +1,41 @@
+{
+  "package": "xfsprogs",
+  "architecture": "x86_64",
+  "version": "7.3.0",
+  "requested": "7.3.0",
+  "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/xfsprogs/bottlerocket-xfsprogs-7.3.0-1.1797301292.83276c3b.br1.x86_64.rpm",
+  "rpm_identity": [
+    "bottlerocket-xfsprogs",
+    "7.3.0",
+    "1.1797301292.83276c3b.br1",
+    "x86_64"
+  ],
+  "rpm_sha256": "1a2a70d57c69b4a7e86a09faf09665686519839935d360093ea49e30a9dda2c0",
+  "files": [
+    {
+      "host_path": "/usr/sbin/mkfs.xfs",
+      "sha256": "50124c3f11e6a9cf59cf402b73b56feffab1026c1b6ce941ad6da4f6deaf468c",
+      "elf_machine": "Advanced Micro Devices X86-64"
+    },
+    {
+      "host_path": "/usr/sbin/xfs_db",
+      "sha256": "22e03cd67563c638382caed8fbea2b6ccb31c912bb4643d3a5b95a559cec961f",
+      "elf_machine": "Advanced Micro Devices X86-64"
+    },
+    {
+      "host_path": "/usr/sbin/xfs_io",
+      "sha256": "29407ccefff9a7abb1dfc48e99c38a76d96ff1b34c1505a8522cd78e0d4729c7",
+      "elf_machine": "Advanced Micro Devices X86-64"
+    },
+    {
+      "host_path": "/usr/sbin/xfs_repair",
+      "sha256": "cf1cb60507735b1d7b0f5dcb82b685c6bff05f9b35dbc603d154ccb934b8530e",
+      "elf_machine": "Advanced Micro Devices X86-64"
+    },
+    {
+      "host_path": "/usr/sbin/xfs_spaceman",
+      "sha256": "318f799bb77d1bee83ad3d34990c63e859e8e917967416d968cb510a95b50d03",
+      "elf_machine": "Advanced Micro Devices X86-64"
+    }
+  ]
+}

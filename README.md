@@ -1,5 +1,7 @@
 # Package update test evidence
 
+The [latest rerun after standalone libnvme removal](package-retest-20261215/README.md) covers source `ccace2a1bd45b6a58355b4db60b540ad0385b82d`: 56 passing package build checks, 21 passing runtime tests, and one RDMA PARTIAL result. Kubernetes conformance was skipped at the user's request. Each output excerpt has its command above it. Historical results below apply to their own recorded source and image identities.
+
 The December 15 system and AWS package extension has [package-by-package explanations and actual logs](host-package-updates-20261215/README.md). Earlier results below retain their original source and image identities.
 
 Additional updates to ECR providers 1.32.9 and 1.33.5 passed on December 15. See [their build and runtime evidence](ecr-provider-updates-20261215/README.md). The original December 14 results below retain their original source and AMI identities.

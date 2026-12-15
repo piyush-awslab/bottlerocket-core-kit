@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/runs/package-retest-20261215/construct/tools/kubectl-1.33",
+    "--kubeconfig",
+    "/home/fedora/Repositories/runs/package-retest-20261215/evidence/supplemental-cleanup/1.33/kubeconfig",
+    "--request-timeout=30s",
+    "get",
+    "nodes",
+    "-o",
+    "json"
+  ],
+  "started_at": "2026-12-15T05:09:33Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T05:09:33Z",
+  "stdout_sha256": "7a779468a2dde976a9b896541df1e4ef805e813093bd5edb40ef1a6eea588edf",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

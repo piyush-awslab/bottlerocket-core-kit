@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "aws",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json",
+    "ec2",
+    "describe-images",
+    "--owners",
+    "self",
+    "--filters",
+    "Name=block-device-mapping.snapshot-id,Values=snap-0f004924e9923bf37"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n    \"Images\": [\n        {\n            \"PlatformDetails\": \"Linux/UNIX\",\n            \"UsageOperation\": \"RunInstances\",\n            \"BlockDeviceMappings\": [\n                {\n                    \"Ebs\": {\n                        \"DeleteOnTermination\": true,\n                        \"SnapshotId\": \"snap-0f004924e9923bf37\",\n                        \"VolumeSize\": 2,\n                        \"VolumeType\": \"gp3\",\n                        \"Encrypted\": false\n                    },\n                    \"DeviceName\": \"/dev/xvda\"\n                },\n                {\n                    \"Ebs\": {\n                        \"DeleteOnTermination\": true,\n                        \"SnapshotId\": \"snap-055f88c572468c65a\",\n                        \"VolumeSize\": 20,\n                        \"VolumeType\": \"gp3\",\n                        \"Encrypted\": false\n                    },\n                    \"DeviceName\": \"/dev/xvdb\"\n                }\n            ],\n            \"Description\": \"bottlerocket-aws-k8s-1.35-retest20261215-4929c13ad1b912ea51f66d4f5a3a6bf5c927683f5f952d1c5a864e6dd37b08c9\",\n            \"EnaSupport\": true,\n            \"Hypervisor\": \"xen\",\n            \"Name\": \"bottlerocket-aws-k8s-1.35-retest20261215-4929c13ad1b912ea51f66d4f5a3a6bf5c927683f5f952d1c5a864e6dd37b08c9\",\n            \"RootDeviceName\": \"/dev/xvda\",\n            \"RootDeviceType\": \"ebs\",\n            \"SriovNetSupport\": \"simple\",\n            \"VirtualizationType\": \"hvm\",\n            \"BootMode\": \"uefi-preferred\",\n            \"ImdsSupport\": \"v2.0\",\n            \"DeregistrationProtection\": \"disabled\",\n            \"FreeTierEligible\": true,\n            \"ImageId\": \"ami-0ffab138e89f35610\",\n            \"ImageLocation\": \"858688938258/bottlerocket-aws-k8s-1.35-retest20261215-4929c13ad1b912ea51f66d4f5a3a6bf5c927683f5f952d1c5a864e6dd37b08c9\",\n            \"State\": \"available\",\n            \"OwnerId\": \"858688938258\",\n            \"CreationDate\": \"2026-12-15T04:52:11.000Z\",\n            \"Public\": false,\n            \"Architecture\": \"x86_64\",\n            \"ImageType\": \"machine\"\n        }\n    ]\n}\n",
+  "stderr": ""
+}

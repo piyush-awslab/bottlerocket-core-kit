@@ -1,0 +1,3 @@
+verdict: Fail
+  ecs-exec: exit 255, expected 0
+verify: identical to the recorded judgement

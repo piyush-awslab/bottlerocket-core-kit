@@ -1,0 +1,60 @@
+format = 1
+name = "kmod"
+summary = "kmod loads, lists and describes the dummy kernel module."
+covers = ["kmod"]
+variants = ["aws-k8s-1.37"]
+host = "changes-host"
+baseline = false
+
+[[fixture]]
+id = "mod"
+kind = "module"
+name = "dummy"
+
+[[check]]
+id = "modprobe"
+kind = "functional"
+purpose = "modprobe loads the dummy module from the running kernel's module tree"
+context = "host"
+argv = ["modprobe", "${mod.name}"]
+expect = { exit = 0 }
+
+[[check]]
+id = "lsmod"
+kind = "functional"
+purpose = "lsmod lists the loaded dummy module"
+context = "host"
+argv = ["lsmod"]
+expect = { exit = 0, stdout-matches = '(?m)^dummy\s+[0-9]+\s+[0-9]+' }
+
+[[check]]
+id = "modinfo-name"
+kind = "functional"
+purpose = "modinfo reads the name field from the dummy module's .modinfo section"
+context = "host"
+argv = ["modinfo", "-F", "name", "${mod.name}"]
+expect = { exit = 0, stdout-trimmed-equals = "dummy" }
+
+[[check]]
+id = "modinfo-file"
+kind = "functional"
+purpose = "modinfo resolves dummy to its module file under /lib/modules"
+context = "host"
+argv = ["modinfo", "-F", "filename", "${mod.name}"]
+expect = { exit = 0, stdout-matches = '^/(usr/)?lib/modules/[^/\n]+/.*/dummy\.ko(\.(gz|xz|zst))?\n$' }
+
+[[check]]
+id = "version"
+kind = "version-proof"
+purpose = "kmod reports the version in the host inventory"
+context = "host"
+argv = ["kmod", "--version"]
+expect = { exit = 0, stdout-has-version-of = "kmod" }
+
+[[check]]
+id = "kmod-artifact-0"
+kind = "version-proof"
+purpose = "the running kmod file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/bin/kmod"]
+expect = { exit = 0, stdout-trimmed-equals = "49dd99eb70e25ccaa247b4e76118a5f67d77c06fd45506d3e2d3cbadb6faf1c3  /usr/bin/kmod" }

@@ -1,0 +1,21 @@
+{
+  "package": "ethtool",
+  "architecture": "x86_64",
+  "version": "7.2",
+  "requested": "7.2",
+  "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/ethtool/bottlerocket-ethtool-7.2-1.1797301292.83276c3b.br1.x86_64.rpm",
+  "rpm_identity": [
+    "bottlerocket-ethtool",
+    "7.2",
+    "1.1797301292.83276c3b.br1",
+    "x86_64"
+  ],
+  "rpm_sha256": "4ab94d27783154e0ea7fdb7677269c5e4a3347a4fc81b0084bf34cfc65cbc36a",
+  "files": [
+    {
+      "host_path": "/usr/sbin/ethtool",
+      "sha256": "bc5c54c5db98378465918f452463c9ebb61e1c3356f09f07c7083194966392ea",
+      "elf_machine": "Advanced Micro Devices X86-64"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "./tools/twoliter/twoliter",
+    "update"
+  ],
+  "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/variants/aws-dev",
+  "started": "2026-12-15T04:51:54.629876+00:00",
+  "exit_code": 0,
+  "finished": "2026-12-15T04:51:55.102434+00:00",
+  "log_sha256": "e7575c6007487b26f1568effb30816bba4c51d85111217b63007facbf4e3d498"
+}

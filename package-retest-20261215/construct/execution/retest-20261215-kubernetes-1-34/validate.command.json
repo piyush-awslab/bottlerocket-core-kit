@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/kubernetes-1-34",
+    "validate",
+    "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/kubernetes-1-34/runs/retest-20261215-kubernetes-1-34/evidence.json"
+  ],
+  "started_at": "2026-12-15T05:06:10Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T05:06:10Z",
+  "stdout_sha256": "dafa177212adb8a812754c259848724c1bc562ce3fcf5813e77327b99cd779ec",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

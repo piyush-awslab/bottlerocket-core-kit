@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/runs/package-retest-20261215/construct/tools/session-manager-plugin",
+    "--version"
+  ],
+  "started_at": "2026-12-15T05:09:06Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T05:09:06Z",
+  "stdout_sha256": "e98cb635485588ae557d76d853852f85a5bac383db71f713e5af55f558ac30fd",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

@@ -1,0 +1,79 @@
+format = 1
+name = "aws-otel-collector"
+summary = "The ADOT collector refuses a bad pipeline and starts its OTLP receiver on a good one."
+covers = ["aws-otel-collector"]
+variants = ["aws-dev"]
+host = "changes-host"
+baseline = false
+
+[[fixture]]
+id = "work"
+kind = "scratch"
+
+[fixture.files."otel.yaml"]
+text = '''
+receivers:
+  otlp:
+    protocols:
+      grpc:
+        endpoint: 127.0.0.1:14317
+exporters:
+  debug:
+    verbosity: basic
+service:
+  telemetry:
+    metrics:
+      level: none
+  pipelines:
+    traces:
+      receivers: [otlp]
+      exporters: [debug]
+'''
+
+[fixture.files."bad.yaml"]
+text = '''
+receivers:
+  otlp:
+    protocols:
+      grpc:
+        endpoint: 127.0.0.1:14317
+exporters:
+  brtestnone:
+service:
+  pipelines:
+    traces:
+      receivers: [otlp]
+      exporters: [brtestnone]
+'''
+
+[[check]]
+id = "version-latest"
+kind = "version-proof"
+purpose = "tripwire for a core-kit defect (see README): the collector is built without -X .../tools/version.Version, so it logs version latest instead of the inventory version; this check fails once the version is stamped"
+context = "host"
+argv = ["timeout", "10", "env", "RUN_IN_CONTAINER=True", "aws-otel-collector", "--config=${work.path}/otel.yaml"]
+expect = { exit = 124, stdout-matches = '(?m)ADOT Collector version: latest$' }
+
+[[check]]
+id = "rejects"
+kind = "negative"
+purpose = "the collector refuses to start a pipeline that names an exporter it does not have"
+context = "host"
+argv = ["timeout", "10", "env", "RUN_IN_CONTAINER=True", "aws-otel-collector", "--config=${work.path}/bad.yaml"]
+expect = { exit = 1, stdout-matches = 'unknown type: "brtestnone"' }
+
+[[check]]
+id = "run"
+kind = "functional"
+purpose = "the collector starts the pipeline and runs until timeout stops it after 10 s"
+context = "host"
+argv = ["timeout", "10", "env", "RUN_IN_CONTAINER=True", "aws-otel-collector", "--config=${work.path}/otel.yaml"]
+expect = { exit = 124, stdout-matches = 'Everything is ready' }
+
+[[check]]
+id = "aws-otel-collector-artifact-0"
+kind = "version-proof"
+purpose = "the running aws-otel-collector file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/bin/aws-otel-collector"]
+expect = { exit = 0, stdout-trimmed-equals = "594a3e6c7b41f324f882e5e10a17b2e45d30fd48f4b7062ecd0aa99f0da4f669  /usr/bin/aws-otel-collector" }

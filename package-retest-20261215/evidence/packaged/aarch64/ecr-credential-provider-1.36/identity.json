@@ -1,0 +1,21 @@
+{
+  "package": "ecr-credential-provider-1.36",
+  "architecture": "aarch64",
+  "version": "1.36.2",
+  "requested": "1.36.2",
+  "rpm": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit/build/rpms/ecr-credential-provider-1.36/bottlerocket-ecr-credential-provider-1.36-1.36.2-1.1797309018.ccace2a1.br1.aarch64.rpm",
+  "rpm_identity": [
+    "bottlerocket-ecr-credential-provider-1.36",
+    "1.36.2",
+    "1.1797309018.ccace2a1.br1",
+    "aarch64"
+  ],
+  "rpm_sha256": "5f8d5ed82c12e5b9eaa830394f7c6c73e7895fab0e56e9fdd71cc5f561f3530f",
+  "files": [
+    {
+      "host_path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+      "sha256": "b76b14a18ce3184c8bcd901402e49089ed9362115829ef96aa1e3f3ccfe0fc51",
+      "elf_machine": "AArch64"
+    }
+  ]
+}

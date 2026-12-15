@@ -1,0 +1,24 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libtss2",
+    "run",
+    "libtss2",
+    "--ami",
+    "ami-0b4664d988ff2fb06",
+    "--region",
+    "us-west-2",
+    "--run-id",
+    "retest-20261215-libtss2",
+    "--expect",
+    "libtss2=4.2.3",
+    "--instance-profile",
+    "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5"
+  ],
+  "started_at": "2026-12-15T04:57:26Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T05:07:05Z",
+  "stdout_sha256": "d86210ae7c66a27b5712911412f44acc6ea52e91b8d1001f25aa1b43f27ff2d6",
+  "stderr_sha256": "ee3a5f13c852af29a9d7ad7d40b507d6e1f893c56650861c1f84541e3b3adec0"
+}

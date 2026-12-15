@@ -1,0 +1,8 @@
+2026-12-15T04:57:26.905011Z  INFO run started run=retest-20261215-kubernetes-1-37 dir=~/Repositories/runs/package-retest-20261215/construct/lanes/kubernetes-1-37/runs/retest-20261215-kubernetes-1-37
+2026-12-15T04:57:30.416325Z  INFO kubectl kubectl="kubectl-1.37" cluster=construct-warm-1-37
+2026-12-15T04:57:31.859498Z  INFO launched instance=i-0439edb30b4d5ac90
+2026-12-15T04:57:31.859592Z  INFO waiting for SSM Online
+2026-12-15T05:07:21.454950Z  INFO deleting resource=KubeObject construct-warm-1-37/brtest-ecafb4e7/pod/brtest-ecafb4e7-probe
+2026-12-15T05:07:23.950814Z  INFO deleting resource=KubeObject construct-warm-1-37/-/namespace/brtest-ecafb4e7
+2026-12-15T05:07:32.715458Z  INFO deleting resource=Instance i-0439edb30b4d5ac90
+2026-12-15T05:07:59.473018Z  INFO deleting resource=SecurityGroup sg-06c0e45b0a1ef391d

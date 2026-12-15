@@ -1,0 +1,21 @@
+{
+  "package": "makedumpfile",
+  "architecture": "aarch64",
+  "version": "1.8.0",
+  "requested": "1.8.0",
+  "rpm": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit/build/rpms/makedumpfile/bottlerocket-makedumpfile-1.8.0-1.1797309018.ccace2a1.br1.aarch64.rpm",
+  "rpm_identity": [
+    "bottlerocket-makedumpfile",
+    "1.8.0",
+    "1.1797309018.ccace2a1.br1",
+    "aarch64"
+  ],
+  "rpm_sha256": "4c9c51efaeae4514438fbb0b9e3b87610418226654dccf209cf83711fe46dbbd",
+  "files": [
+    {
+      "host_path": "/usr/sbin/makedumpfile",
+      "sha256": "e16651fbed5cf667335304f9757cc8ff13dfbc7782e5252696f8658e34324971",
+      "elf_machine": "AArch64"
+    }
+  ]
+}

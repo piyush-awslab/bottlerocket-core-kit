@@ -1,0 +1,222 @@
+format = 1
+name = "kubernetes"
+summary = "A node of each Kubernetes minor joins its warm cluster, runs a pod from a private ECR image through ecr-credential-provider, and reports the kubelet version its kubernetes package ships."
+covers = [
+  { package = "kubernetes-1.31", inventory = "kubelet-1.31", variants = ["aws-k8s-1.31"] },
+  { package = "kubernetes-1.32", inventory = "kubelet-1.32", variants = ["aws-k8s-1.32"] },
+  { package = "kubernetes-1.33", inventory = "kubelet-1.33", variants = ["aws-k8s-1.33"] },
+  { package = "kubernetes-1.34", inventory = "kubelet-1.34", variants = ["aws-k8s-1.34"] },
+  { package = "kubernetes-1.35", inventory = "kubelet-1.35", variants = ["aws-k8s-1.35"] },
+  { package = "kubernetes-1.36", inventory = "kubelet-1.36", variants = ["aws-k8s-1.36"] },
+  { package = "kubernetes-1.37", inventory = "kubelet-1.37", variants = ["aws-k8s-1.37"] },
+  { package = "ecr-credential-provider-1.31", variants = ["aws-k8s-1.31"] },
+  { package = "ecr-credential-provider-1.32", variants = ["aws-k8s-1.32"] },
+  { package = "ecr-credential-provider-1.33", variants = ["aws-k8s-1.33"] },
+  { package = "ecr-credential-provider-1.34", variants = ["aws-k8s-1.34"] },
+  { package = "ecr-credential-provider-1.35", variants = ["aws-k8s-1.35"] },
+  { package = "ecr-credential-provider-1.36", variants = ["aws-k8s-1.36"] },
+  { package = "ecr-credential-provider-1.37", variants = ["aws-k8s-1.37"] },
+  "containerd-2.3",
+  "runc",
+  "aws-signing-helper",
+  { package = "pigz", arches = ["aarch64"] },
+]
+variants = ["aws-k8s-1.31", "aws-k8s-1.32", "aws-k8s-1.33", "aws-k8s-1.34", "aws-k8s-1.35", "aws-k8s-1.36", "aws-k8s-1.37"]
+host = "needs-user-data"
+needs = ["eks-cluster"]
+logic = "eks-join"
+baseline = false
+
+# containerd unpacks gzip layers with unpigz on aarch64 (containerd-2.3-pigz) and with
+# igzip on x86_64 (containerd-2.3-igzip). The gunzip check runs the one this arch ships.
+[[var]]
+name = "gunzip"
+when = { fact = "os.arch", equals = "aarch64" }
+value = "unpigz"
+
+[[var]]
+name = "gunzip"
+when = { fact = "os.arch", equals = "x86_64" }
+value = "igzip"
+
+[[fixture]]
+id = "work"
+kind = "scratch"
+files = { "data.gz" = { from = "data/brtest.txt.gz" } }
+
+[[workload]]
+id = "probe"
+kind = "pod"
+file = "probe-pod.json"
+
+[[check]]
+id = "cluster-access"
+kind = "provision"
+purpose = "the run's kubeconfig may list nodes on the target cluster"
+context = "kubectl"
+filled-by = "eks-join"
+poll = { every-s = 5, within-s = 120 }
+expect = { exit = 0, stdout-trimmed-equals = "yes" }
+
+[[check]]
+id = "node-ready"
+kind = "functional"
+purpose = "the node whose providerID names this instance reports Ready=True"
+context = "kubectl"
+filled-by = "eks-join"
+poll = { every-s = 10, within-s = 600 }
+expect = { json-path = '$.status.conditions[?(@.type=="Ready")].status', equals = "True" }
+
+[[check]]
+id = "kubelet-version-1-31"
+kind = "version-proof"
+applies-to-variants = ["aws-k8s-1.31"]
+purpose = "the Node's kubeletVersion is a 1.31 release and holds the kubelet-1.31 inventory version"
+context = "kubectl"
+argv = ["kubectl", "get", "node", "${node.name}", "-o", "jsonpath={.status.nodeInfo.kubeletVersion}"]
+expect = { exit = 0, stdout-matches = '^v1\.31\.[0-9]+', stdout-has-version-of = "kubernetes-1.31" }
+
+[[check]]
+id = "kubelet-version-1-32"
+kind = "version-proof"
+applies-to-variants = ["aws-k8s-1.32"]
+purpose = "the Node's kubeletVersion is a 1.32 release and holds the kubelet-1.32 inventory version"
+context = "kubectl"
+argv = ["kubectl", "get", "node", "${node.name}", "-o", "jsonpath={.status.nodeInfo.kubeletVersion}"]
+expect = { exit = 0, stdout-matches = '^v1\.32\.[0-9]+', stdout-has-version-of = "kubernetes-1.32" }
+
+[[check]]
+id = "kubelet-version-1-33"
+kind = "version-proof"
+applies-to-variants = ["aws-k8s-1.33"]
+purpose = "the Node's kubeletVersion is a 1.33 release and holds the kubelet-1.33 inventory version"
+context = "kubectl"
+argv = ["kubectl", "get", "node", "${node.name}", "-o", "jsonpath={.status.nodeInfo.kubeletVersion}"]
+expect = { exit = 0, stdout-matches = '^v1\.33\.[0-9]+', stdout-has-version-of = "kubernetes-1.33" }
+
+[[check]]
+id = "kubelet-version-1-34"
+kind = "version-proof"
+applies-to-variants = ["aws-k8s-1.34"]
+purpose = "the Node's kubeletVersion is a 1.34 release and holds the kubelet-1.34 inventory version"
+context = "kubectl"
+argv = ["kubectl", "get", "node", "${node.name}", "-o", "jsonpath={.status.nodeInfo.kubeletVersion}"]
+expect = { exit = 0, stdout-matches = '^v1\.34\.[0-9]+', stdout-has-version-of = "kubernetes-1.34" }
+
+[[check]]
+id = "kubelet-version-1-35"
+kind = "version-proof"
+applies-to-variants = ["aws-k8s-1.35"]
+purpose = "the Node's kubeletVersion is a 1.35 release and holds the kubelet-1.35 inventory version"
+context = "kubectl"
+argv = ["kubectl", "get", "node", "${node.name}", "-o", "jsonpath={.status.nodeInfo.kubeletVersion}"]
+expect = { exit = 0, stdout-matches = '^v1\.35\.[0-9]+', stdout-has-version-of = "kubernetes-1.35" }
+
+[[check]]
+id = "kubelet-version-1-36"
+kind = "version-proof"
+applies-to-variants = ["aws-k8s-1.36"]
+purpose = "the Node's kubeletVersion is a 1.36 release and holds the kubelet-1.36 inventory version"
+context = "kubectl"
+argv = ["kubectl", "get", "node", "${node.name}", "-o", "jsonpath={.status.nodeInfo.kubeletVersion}"]
+expect = { exit = 0, stdout-matches = '^v1\.36\.[0-9]+', stdout-has-version-of = "kubernetes-1.36" }
+
+[[check]]
+id = "kubelet-version-1-37"
+kind = "version-proof"
+applies-to-variants = ["aws-k8s-1.37"]
+purpose = "the Node's kubeletVersion is a 1.37 release and holds the kubelet-1.37 inventory version"
+context = "kubectl"
+argv = ["kubectl", "get", "node", "${node.name}", "-o", "jsonpath={.status.nodeInfo.kubeletVersion}"]
+expect = { exit = 0, stdout-matches = '^v1\.37\.[0-9]+', stdout-has-version-of = "kubernetes-1.37" }
+
+[[check]]
+id = "pod-runs"
+kind = "functional"
+purpose = "the probe Pod, pinned to this node, runs its container to completion: phase Succeeded"
+context = "kubectl"
+argv = ["kubectl", "get", "pod", "${workload.probe.name}", "-n", "${cluster.namespace}", "-o", "json"]
+poll = { every-s = 5, within-s = 300 }
+expect = { exit = 0, json-path = '$.status.phase', equals = "Succeeded" }
+
+[[check]]
+id = "pod-log"
+kind = "functional"
+purpose = "the probe container's own output, read back through the API server, is this run's marker"
+context = "kubectl"
+argv = ["kubectl", "logs", "${workload.probe.name}", "-n", "${cluster.namespace}"]
+poll = { every-s = 5, within-s = 60 }
+expect = { exit = 0, stdout-trimmed-equals = "brtest-ok-${run.short}" }
+
+[[check]]
+id = "ecr-pull"
+kind = "functional"
+purpose = "kubelet pulled the private ECR probe image by its pinned digest, with credentials from ecr-credential-provider"
+context = "kubectl"
+argv = ["kubectl", "get", "pod", "${workload.probe.name}", "-n", "${cluster.namespace}", "-o", "json"]
+poll = { every-s = 5, within-s = 180 }
+expect = { exit = 0, json-path = '$.status.containerStatuses[0].imageID', matches = '@${probe.digest}$' }
+
+[[check]]
+id = "containerd-version"
+kind = "version-proof"
+purpose = "the containerd binary reports the containerd-2.3 inventory version"
+context = "host"
+argv = ["containerd", "--version"]
+expect = { exit = 0, stdout-has-version-of = "containerd-2.3" }
+
+[[check]]
+id = "runc-version"
+kind = "version-proof"
+purpose = "the runc binary reports the runc inventory version"
+context = "host"
+argv = ["runc", "--version"]
+expect = { exit = 0, stdout-has-version-of = "runc" }
+
+[[check]]
+id = "signing-helper-version"
+kind = "version-proof"
+purpose = "aws_signing_helper, which ecr-credential-provider requires, reports the aws-signing-helper inventory version"
+context = "host"
+argv = ["aws_signing_helper", "version"]
+expect = { exit = 0, stdout-has-version-of = "aws-signing-helper" }
+
+[[check]]
+id = "gunzip"
+kind = "functional"
+purpose = "the gzip decompressor containerd uses on this arch (unpigz on aarch64, igzip on x86_64) inflates a gzip file exactly"
+context = "host"
+argv = ["${var.gunzip}", "-d", "-c", "${work.path}/data.gz"]
+expect = { exit = 0, stdout-trimmed-equals = "brtest gunzip round trip" }
+
+[[check]]
+id = "kubernetes-1-32-artifact-0"
+kind = "version-proof"
+purpose = "the running kubernetes-1.32 file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/bin/kubelet"]
+expect = { exit = 0, stdout-trimmed-equals = "bf6ebee436d275ab9f8a71b6e9c3ac2e2a59fdca6a3b1b982272668f1e4aba96  /usr/bin/kubelet" }
+
+[[check]]
+id = "ecr-credential-provider-1-32-artifact-0"
+kind = "version-proof"
+purpose = "the running ecr-credential-provider-1.32 file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider"]
+expect = { exit = 0, stdout-trimmed-equals = "3d225f9380bfd5046800cff459bc36579470a70dbc88e9fedf6096af02a8eae3  /usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider" }
+
+[[check]]
+id = "aws-iam-authenticator-artifact-0"
+kind = "version-proof"
+purpose = "the running aws-iam-authenticator file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/bin/aws-iam-authenticator"]
+expect = { exit = 0, stdout-trimmed-equals = "9af4176bf5ff7b2e88cb7fac0aeabd64b0152f06aad89831e8d720b352166d7b  /usr/bin/aws-iam-authenticator" }
+
+[[check]]
+id = "aws-signing-helper-artifact-0"
+kind = "version-proof"
+purpose = "the running aws-signing-helper file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/bin/aws_signing_helper"]
+expect = { exit = 0, stdout-trimmed-equals = "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641  /usr/bin/aws_signing_helper" }

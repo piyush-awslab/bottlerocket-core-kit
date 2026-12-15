@@ -1,0 +1,783 @@
+{
+  "jobs": [
+    {
+      "name": "retest-20261215-ethtool",
+      "repo": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/ethtool",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/ethtool",
+        "run",
+        "ethtool",
+        "--ami",
+        "ami-01b82234c9b4b21e3",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "retest-20261215-ethtool",
+        "--expect",
+        "ethtool=7.2",
+        "--instance-profile",
+        "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5"
+      ],
+      "test": "ethtool",
+      "label": "ethtool",
+      "variant": "aws-k8s-1.37",
+      "packages": [
+        "ethtool"
+      ],
+      "expected_hash_checks": [
+        "ethtool-artifact-0"
+      ],
+      "test_definition_sha256": "55ed66a4214a4dfa704f079aab127fc0bd98e45e41e8006f61d3a3c8754edf42"
+    },
+    {
+      "name": "retest-20261215-iproute",
+      "repo": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/iproute",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/iproute",
+        "run",
+        "iproute",
+        "--ami",
+        "ami-01b82234c9b4b21e3",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "retest-20261215-iproute",
+        "--expect",
+        "iproute=7.3.0",
+        "--instance-profile",
+        "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5"
+      ],
+      "test": "iproute",
+      "label": "iproute",
+      "variant": "aws-k8s-1.37",
+      "packages": [
+        "iproute"
+      ],
+      "expected_hash_checks": [
+        "iproute-artifact-0",
+        "iproute-artifact-1",
+        "iproute-artifact-2",
+        "iproute-artifact-3"
+      ],
+      "test_definition_sha256": "38a3fb174787a8a10f9aba8110327988e7f9999dfbaa0b6aacc46844cafdcdae"
+    },
+    {
+      "name": "retest-20261215-kmod",
+      "repo": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/kmod",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/kmod",
+        "run",
+        "kmod",
+        "--ami",
+        "ami-01b82234c9b4b21e3",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "retest-20261215-kmod",
+        "--expect",
+        "kmod=34.4",
+        "--instance-profile",
+        "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5"
+      ],
+      "test": "kmod",
+      "label": "kmod",
+      "variant": "aws-k8s-1.37",
+      "packages": [
+        "kmod"
+      ],
+      "expected_hash_checks": [
+        "kmod-artifact-0"
+      ],
+      "test_definition_sha256": "f0220235b0932e1575f8f39ab2921f969922d5d5298db329bc9f83f70354c579"
+    },
+    {
+      "name": "retest-20261215-kdump",
+      "repo": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/kdump",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/kdump",
+        "run",
+        "kdump",
+        "--ami",
+        "ami-01048391cf9bda61f",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "retest-20261215-kdump",
+        "--expect",
+        "makedumpfile=1.8.0",
+        "--instance-profile",
+        "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5"
+      ],
+      "test": "kdump",
+      "label": "kdump",
+      "variant": "aws-dev",
+      "packages": [
+        "makedumpfile"
+      ],
+      "expected_hash_checks": [
+        "makedumpfile-artifact-0"
+      ],
+      "test_definition_sha256": "ce0aed2e683022a6a5cde0aff21c1df88c456dd68fb4598eafdfcf0b48e0683a"
+    },
+    {
+      "name": "retest-20261215-nvme-cli",
+      "repo": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/nvme-cli",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/nvme-cli",
+        "run",
+        "nvme-cli",
+        "--ami",
+        "ami-01b82234c9b4b21e3",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "retest-20261215-nvme-cli",
+        "--expect",
+        "nvme-cli=3.3",
+        "--instance-profile",
+        "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5"
+      ],
+      "test": "nvme-cli",
+      "label": "nvme-cli",
+      "variant": "aws-k8s-1.37",
+      "packages": [
+        "nvme-cli"
+      ],
+      "expected_hash_checks": [
+        "nvme-cli-artifact-0",
+        "nvme-cli-artifact-1"
+      ],
+      "test_definition_sha256": "57f3653d30a24532a1a687a71f9597d427da033c8ee0ab0b8b31bdc87b4ebd55"
+    },
+    {
+      "name": "retest-20261215-strace",
+      "repo": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/strace",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/strace",
+        "run",
+        "strace",
+        "--ami",
+        "ami-01048391cf9bda61f",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "retest-20261215-strace",
+        "--expect",
+        "strace=7.3",
+        "--instance-profile",
+        "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5"
+      ],
+      "test": "strace",
+      "label": "strace",
+      "variant": "aws-dev",
+      "packages": [
+        "strace"
+      ],
+      "expected_hash_checks": [
+        "strace-artifact-0"
+      ],
+      "test_definition_sha256": "eb8cb45e35b4e7a29ca423e268d6b9e4a287a4ed0c2c841bffe835ba2f46adda"
+    },
+    {
+      "name": "retest-20261215-xfsprogs",
+      "repo": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/xfsprogs",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/xfsprogs",
+        "run",
+        "xfsprogs",
+        "--ami",
+        "ami-01b82234c9b4b21e3",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "retest-20261215-xfsprogs",
+        "--expect",
+        "xfsprogs=7.3.0",
+        "--instance-profile",
+        "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5"
+      ],
+      "test": "xfsprogs",
+      "label": "xfsprogs",
+      "variant": "aws-k8s-1.37",
+      "packages": [
+        "xfsprogs"
+      ],
+      "expected_hash_checks": [
+        "xfsprogs-artifact-0",
+        "xfsprogs-artifact-1",
+        "xfsprogs-artifact-2",
+        "xfsprogs-artifact-3",
+        "xfsprogs-artifact-4"
+      ],
+      "test_definition_sha256": "05fdf86746dc1ea49acca6781af31157dfaf2034485662c34ecaa4b656a1b915"
+    },
+    {
+      "name": "retest-20261215-libtss2",
+      "repo": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libtss2",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libtss2",
+        "run",
+        "libtss2",
+        "--ami",
+        "ami-0b4664d988ff2fb06",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "retest-20261215-libtss2",
+        "--expect",
+        "libtss2=4.2.3",
+        "--instance-profile",
+        "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5"
+      ],
+      "test": "libtss2",
+      "label": "libtss2",
+      "variant": "aws-mantle-1",
+      "packages": [
+        "libtss2"
+      ],
+      "expected_hash_checks": [
+        "libtss2-artifact-0",
+        "libtss2-artifact-1",
+        "libtss2-artifact-2",
+        "libtss2-artifact-3",
+        "libtss2-artifact-4",
+        "libtss2-artifact-5"
+      ],
+      "test_definition_sha256": "f37022c67fc6149cdecaa98ecd59eeeff2b5f99fd75802941488199c675c36f3"
+    },
+    {
+      "name": "retest-20261215-readline",
+      "repo": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/readline",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/readline",
+        "run",
+        "readline",
+        "--ami",
+        "ami-01b82234c9b4b21e3",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "retest-20261215-readline",
+        "--expect",
+        "readline=8.3",
+        "--instance-profile",
+        "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5"
+      ],
+      "test": "readline",
+      "label": "readline",
+      "variant": "aws-k8s-1.37",
+      "packages": [
+        "readline"
+      ],
+      "expected_hash_checks": [
+        "readline-artifact-0"
+      ],
+      "test_definition_sha256": "a01bcc3fd66e1b9e2c459e5eca953496a3f083b49c218d9493807042330fb929"
+    },
+    {
+      "name": "retest-20261215-libffi",
+      "repo": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libffi",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libffi",
+        "run",
+        "libffi",
+        "--ami",
+        "ami-01048391cf9bda61f",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "retest-20261215-libffi",
+        "--expect",
+        "libffi=3.8.3",
+        "--instance-profile",
+        "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5"
+      ],
+      "test": "libffi",
+      "label": "libffi",
+      "variant": "aws-dev",
+      "packages": [
+        "libffi"
+      ],
+      "expected_hash_checks": [
+        "libffi-artifact-0"
+      ],
+      "test_definition_sha256": "6b139bb5004be632f57bcfeedb8aa0bb09415c6c416def50aa781efe43c0be86"
+    },
+    {
+      "name": "retest-20261215-libinih",
+      "repo": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libinih",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libinih",
+        "run",
+        "libinih",
+        "--ami",
+        "ami-01b82234c9b4b21e3",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "retest-20261215-libinih",
+        "--expect",
+        "libinih=63",
+        "--instance-profile",
+        "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5"
+      ],
+      "test": "libinih",
+      "label": "libinih",
+      "variant": "aws-k8s-1.37",
+      "packages": [
+        "libinih"
+      ],
+      "expected_hash_checks": [
+        "libinih-artifact-0"
+      ],
+      "test_definition_sha256": "be9ccbda4a1adea002dd2905c1bef3c7877b853aacfe81a876d04c93ce850c21"
+    },
+    {
+      "name": "retest-20261215-rdma-core",
+      "repo": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/rdma-core",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/rdma-core",
+        "run",
+        "rdma-core",
+        "--ami",
+        "ami-01b82234c9b4b21e3",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "retest-20261215-rdma-core",
+        "--expect",
+        "rdma-core=66.0",
+        "--instance-profile",
+        "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5"
+      ],
+      "test": "rdma-core",
+      "label": "rdma-core",
+      "variant": "aws-k8s-1.37",
+      "packages": [
+        "rdma-core"
+      ],
+      "expected_hash_checks": [
+        "rdma-core-artifact-0",
+        "rdma-core-artifact-1",
+        "rdma-core-artifact-2"
+      ],
+      "test_definition_sha256": "831ababb74b371476d29459eb6ba673bfbf48d7b92688fa912af401c8bf9ded1"
+    },
+    {
+      "name": "retest-20261215-ecs",
+      "repo": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/ecs",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/ecs",
+        "run",
+        "ecs",
+        "--ami",
+        "ami-03a26adce426a093b",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "retest-20261215-ecs",
+        "--expect",
+        "ecs-agent=1.108.3",
+        "--cluster",
+        "construct-ecs-warm",
+        "--instance-profile",
+        "construct-ecs-node"
+      ],
+      "test": "ecs",
+      "label": "ecs",
+      "variant": "aws-ecs-4",
+      "packages": [
+        "ecs-agent"
+      ],
+      "expected_hash_checks": [
+        "ecs-agent-artifact-0"
+      ],
+      "test_definition_sha256": "fd2422f8d4495f884026abe5473db43099e6df31670812d17f2e6f2b1b153b43"
+    },
+    {
+      "name": "retest-20261215-aws-otel-collector",
+      "repo": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/aws-otel-collector",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/aws-otel-collector",
+        "run",
+        "aws-otel-collector",
+        "--ami",
+        "ami-01048391cf9bda61f",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "retest-20261215-aws-otel-collector",
+        "--expect",
+        "aws-otel-collector=0.51.0",
+        "--instance-profile",
+        "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5"
+      ],
+      "test": "aws-otel-collector",
+      "label": "aws-otel-collector",
+      "variant": "aws-dev",
+      "packages": [
+        "aws-otel-collector"
+      ],
+      "expected_hash_checks": [
+        "aws-otel-collector-artifact-0"
+      ],
+      "test_definition_sha256": "3797b89f7f23851d284a7a3543bdd8e3d84a38628d344c038b12790648bd37d1"
+    },
+    {
+      "name": "retest-20261215-ephemeral-storage",
+      "repo": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/ephemeral-storage",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/ephemeral-storage",
+        "run",
+        "ephemeral-storage",
+        "--ami",
+        "ami-01b82234c9b4b21e3",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "retest-20261215-ephemeral-storage",
+        "--expect",
+        "xfsprogs=7.3.0",
+        "--instance-profile",
+        "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5"
+      ],
+      "test": "ephemeral-storage",
+      "label": "ephemeral-storage",
+      "variant": "aws-k8s-1.37",
+      "packages": [
+        "xfsprogs"
+      ],
+      "expected_hash_checks": [
+        "xfsprogs-artifact-0",
+        "xfsprogs-artifact-1",
+        "xfsprogs-artifact-2",
+        "xfsprogs-artifact-3",
+        "xfsprogs-artifact-4"
+      ],
+      "test_definition_sha256": "839c9154f74e0aae5cf23de1d48e153292c08e65b6b18dafdf21d82f37491287"
+    },
+    {
+      "name": "retest-20261215-signing-helper",
+      "repo": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/signing-helper",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/signing-helper",
+        "run",
+        "aws-signing-helper",
+        "--ami",
+        "ami-01b82234c9b4b21e3",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "retest-20261215-signing-helper",
+        "--expect",
+        "aws-signing-helper=1.8.7",
+        "--instance-profile",
+        "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5"
+      ],
+      "test": "aws-signing-helper",
+      "label": "signing-helper",
+      "variant": "aws-k8s-1.37",
+      "packages": [
+        "aws-signing-helper"
+      ],
+      "expected_hash_checks": [
+        "aws-signing-helper-artifact-0"
+      ],
+      "test_definition_sha256": "b9753f0507a8a1b3121f6632901c6871695b8b6f45b52bf2d979fdd75517256f"
+    },
+    {
+      "name": "retest-20261215-kubernetes-1-32",
+      "repo": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/kubernetes-1-32",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/kubernetes-1-32",
+        "run",
+        "kubernetes",
+        "--ami",
+        "ami-050cee99ba4dd096b",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "retest-20261215-kubernetes-1-32",
+        "--expect",
+        "kubernetes-1.32=1.32.13",
+        "--expect",
+        "ecr-credential-provider-1.32=1.32.9",
+        "--expect",
+        "aws-iam-authenticator=0.7.25",
+        "--expect",
+        "aws-signing-helper=1.8.7",
+        "--cluster",
+        "construct-warm-1-32"
+      ],
+      "test": "kubernetes",
+      "label": "kubernetes-1-32",
+      "variant": "aws-k8s-1.32",
+      "packages": [
+        "kubernetes-1.32",
+        "ecr-credential-provider-1.32",
+        "aws-iam-authenticator",
+        "aws-signing-helper"
+      ],
+      "expected_hash_checks": [
+        "kubernetes-1-32-artifact-0",
+        "ecr-credential-provider-1-32-artifact-0",
+        "aws-iam-authenticator-artifact-0",
+        "aws-signing-helper-artifact-0"
+      ],
+      "test_definition_sha256": "86fdbdb78b9fe3a9ab4693c133ae15e6fbd2432c662c1d2d860dd203dfdcccf6"
+    },
+    {
+      "name": "retest-20261215-kubernetes-1-33",
+      "repo": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/kubernetes-1-33",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/kubernetes-1-33",
+        "run",
+        "kubernetes",
+        "--ami",
+        "ami-02d3692d086772a2d",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "retest-20261215-kubernetes-1-33",
+        "--expect",
+        "kubernetes-1.33=1.33.13",
+        "--expect",
+        "ecr-credential-provider-1.33=1.33.5",
+        "--expect",
+        "aws-iam-authenticator=0.7.25",
+        "--expect",
+        "aws-signing-helper=1.8.7",
+        "--cluster",
+        "construct-warm-1-33"
+      ],
+      "test": "kubernetes",
+      "label": "kubernetes-1-33",
+      "variant": "aws-k8s-1.33",
+      "packages": [
+        "kubernetes-1.33",
+        "ecr-credential-provider-1.33",
+        "aws-iam-authenticator",
+        "aws-signing-helper"
+      ],
+      "expected_hash_checks": [
+        "kubernetes-1-33-artifact-0",
+        "ecr-credential-provider-1-33-artifact-0",
+        "aws-iam-authenticator-artifact-0",
+        "aws-signing-helper-artifact-0"
+      ],
+      "test_definition_sha256": "91cacbd77978cb16495be060f792b3e5232e8fad9fed88f55f81647817ae6c8e"
+    },
+    {
+      "name": "retest-20261215-kubernetes-1-34",
+      "repo": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/kubernetes-1-34",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/kubernetes-1-34",
+        "run",
+        "kubernetes",
+        "--ami",
+        "ami-03b91c2008688d3d5",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "retest-20261215-kubernetes-1-34",
+        "--expect",
+        "kubernetes-1.34=1.34.12",
+        "--expect",
+        "ecr-credential-provider-1.34=1.34.4",
+        "--expect",
+        "aws-iam-authenticator=0.7.25",
+        "--expect",
+        "aws-signing-helper=1.8.7",
+        "--cluster",
+        "construct-warm-1-34"
+      ],
+      "test": "kubernetes",
+      "label": "kubernetes-1-34",
+      "variant": "aws-k8s-1.34",
+      "packages": [
+        "kubernetes-1.34",
+        "ecr-credential-provider-1.34",
+        "aws-iam-authenticator",
+        "aws-signing-helper"
+      ],
+      "expected_hash_checks": [
+        "kubernetes-1-34-artifact-0",
+        "ecr-credential-provider-1-34-artifact-0",
+        "aws-iam-authenticator-artifact-0",
+        "aws-signing-helper-artifact-0"
+      ],
+      "test_definition_sha256": "136912a6dd4bc6cf51ba66dc0e5ffda2b41d82bd547002efddde34ddb8ce15e7"
+    },
+    {
+      "name": "retest-20261215-kubernetes-1-35",
+      "repo": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/kubernetes-1-35",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/kubernetes-1-35",
+        "run",
+        "kubernetes",
+        "--ami",
+        "ami-0ffab138e89f35610",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "retest-20261215-kubernetes-1-35",
+        "--expect",
+        "kubernetes-1.35=1.35.9",
+        "--expect",
+        "ecr-credential-provider-1.35=1.35.3",
+        "--expect",
+        "aws-iam-authenticator=0.7.25",
+        "--expect",
+        "aws-signing-helper=1.8.7",
+        "--cluster",
+        "construct-warm-1-35"
+      ],
+      "test": "kubernetes",
+      "label": "kubernetes-1-35",
+      "variant": "aws-k8s-1.35",
+      "packages": [
+        "kubernetes-1.35",
+        "ecr-credential-provider-1.35",
+        "aws-iam-authenticator",
+        "aws-signing-helper"
+      ],
+      "expected_hash_checks": [
+        "kubernetes-1-35-artifact-0",
+        "ecr-credential-provider-1-35-artifact-0",
+        "aws-iam-authenticator-artifact-0",
+        "aws-signing-helper-artifact-0"
+      ],
+      "test_definition_sha256": "5b3b7ceafd3f8d45a5935ada8295aec720326893b20e9bba3c4a1372d1e20bed"
+    },
+    {
+      "name": "retest-20261215-kubernetes-1-36",
+      "repo": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/kubernetes-1-36",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/kubernetes-1-36",
+        "run",
+        "kubernetes",
+        "--ami",
+        "ami-0b949f1ca3e920fce",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "retest-20261215-kubernetes-1-36",
+        "--expect",
+        "kubernetes-1.36=1.36.5",
+        "--expect",
+        "ecr-credential-provider-1.36=1.36.2",
+        "--expect",
+        "aws-iam-authenticator=0.7.25",
+        "--expect",
+        "aws-signing-helper=1.8.7",
+        "--cluster",
+        "construct-warm-1-36"
+      ],
+      "test": "kubernetes",
+      "label": "kubernetes-1-36",
+      "variant": "aws-k8s-1.36",
+      "packages": [
+        "kubernetes-1.36",
+        "ecr-credential-provider-1.36",
+        "aws-iam-authenticator",
+        "aws-signing-helper"
+      ],
+      "expected_hash_checks": [
+        "kubernetes-1-36-artifact-0",
+        "ecr-credential-provider-1-36-artifact-0",
+        "aws-iam-authenticator-artifact-0",
+        "aws-signing-helper-artifact-0"
+      ],
+      "test_definition_sha256": "64b5fa57e27fbbe593332e4172d9db9c252a597a8d8d8071f82d1d95a9a763d0"
+    },
+    {
+      "name": "retest-20261215-kubernetes-1-37",
+      "repo": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/kubernetes-1-37",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/kubernetes-1-37",
+        "run",
+        "kubernetes",
+        "--ami",
+        "ami-01b82234c9b4b21e3",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "retest-20261215-kubernetes-1-37",
+        "--expect",
+        "kubernetes-1.37=1.37.1",
+        "--expect",
+        "ecr-credential-provider-1.37=1.37.1",
+        "--expect",
+        "aws-iam-authenticator=0.7.25",
+        "--expect",
+        "aws-signing-helper=1.8.7",
+        "--cluster",
+        "construct-warm-1-37"
+      ],
+      "test": "kubernetes",
+      "label": "kubernetes-1-37",
+      "variant": "aws-k8s-1.37",
+      "packages": [
+        "kubernetes-1.37",
+        "ecr-credential-provider-1.37",
+        "aws-iam-authenticator",
+        "aws-signing-helper"
+      ],
+      "expected_hash_checks": [
+        "kubernetes-1-37-artifact-0",
+        "ecr-credential-provider-1-37-artifact-0",
+        "aws-iam-authenticator-artifact-0",
+        "aws-signing-helper-artifact-0"
+      ],
+      "test_definition_sha256": "680fd5cd94ccf29bc38973b67408d864055f8dbb26da57a9294d4aecd4eba7c9"
+    }
+  ],
+  "construct_source_head": "4ed89947671803413b24ba98b0d4093cd5a6d849",
+  "construct_binary_sha256": "dd551e196de075265c5962d48723e8357228fa72f90c712c1397719282f2670b",
+  "artifacts_sha256": "77c05271a69f28b2ad3dd3d153bb8d2aabcff3821779667e5fe1e95704a6f488",
+  "conformance_skipped_at_user_request": true
+}

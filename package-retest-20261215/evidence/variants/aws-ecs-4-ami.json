@@ -1,0 +1,28 @@
+{
+  "argv": [
+    "cargo",
+    "make",
+    "-e",
+    "BUILDSYS_VARIANT=aws-ecs-4",
+    "-e",
+    "BUILDSYS_ARCH=x86_64",
+    "-e",
+    "BUILDSYS_VERSION_BUILD=retest20261215",
+    "-e",
+    "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+    "-e",
+    "PUBLISH_REGIONS=us-west-2",
+    "-e",
+    "NO_PROGRESS=true",
+    "-e",
+    "BUILDSYS_JOBS=4",
+    "-e",
+    "PUBLISH_AMI_NAME=bottlerocket-aws-ecs-4-retest20261215-9a34f617a0acdd2fe075fe04ed1123a7ccfb6c0d7cf6deeb0139a5e79bf182af",
+    "ami"
+  ],
+  "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/variants/aws-ecs-4",
+  "started": "2026-12-15T04:56:59.210721+00:00",
+  "exit_code": 0,
+  "finished": "2026-12-15T04:57:15.672844+00:00",
+  "log_sha256": "35e59abeee8b35073f212cbb371bce44ea2b0cd680c7dc255de5e08167794668"
+}

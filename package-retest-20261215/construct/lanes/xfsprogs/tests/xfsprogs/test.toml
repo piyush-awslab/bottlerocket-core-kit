@@ -1,0 +1,130 @@
+format = 1
+name = "xfsprogs"
+summary = "xfsprogs makes, mounts, writes, inspects and checks an XFS filesystem on a loop device."
+covers = ["xfsprogs"]
+variants = ["aws-k8s-1.37"]
+host = "changes-host"
+baseline = false
+
+[[fixture]]
+id = "work"
+kind = "scratch"
+dirs = ["mnt"]
+
+[[fixture]]
+id = "disk"
+kind = "loop"
+count = 1
+size-mib = 512
+
+[[check]]
+id = "mkfs"
+kind = "functional"
+purpose = "mkfs.xfs makes a labelled XFS filesystem on the 512 MiB device"
+context = "host"
+argv = ["mkfs.xfs", "-f", "-L", "brtest", "${disk.dev0}"]
+expect = { exit = 0, stdout-matches = '(?m)^data\s+=\s+bsize=4096\s+blocks=131072, imaxpct=25$' }
+
+[[check]]
+id = "version"
+kind = "version-proof"
+purpose = "mkfs.xfs reports the xfsprogs version in the host inventory"
+context = "host"
+argv = ["mkfs.xfs", "-V"]
+expect = { exit = 0, stdout-has-version-of = "xfsprogs" }
+
+[[check]]
+id = "db-superblock"
+kind = "functional"
+purpose = "xfs_db reads the label and the data block count from the superblock"
+context = "host"
+argv = ["xfs_db", "-r", "-c", "sb 0", "-c", "p dblocks", "-c", "p fname", "${disk.dev0}"]
+expect = { exit = 0, stdout-matches = '^dblocks = 131072\nfname = "brtest(\\000)*"\n$' }
+
+[[check]]
+id = "mount"
+kind = "functional"
+purpose = "the kernel mounts the new XFS filesystem in scratch"
+context = "host"
+argv = ["mount", "-t", "xfs", "${disk.dev0}", "${work.path}/mnt"]
+expect = { exit = 0 }
+
+[[check]]
+id = "io-write"
+kind = "functional"
+purpose = "xfs_io writes 1 MiB to a new file and fsyncs it"
+context = "host"
+argv = ["xfs_io", "-f", "-c", "pwrite -S 0x62 0 1m", "-c", "fsync", "${work.path}/mnt/brtest"]
+expect = { exit = 0, stdout-matches = '(?m)^wrote 1048576/1048576 bytes at offset 0$' }
+
+[[check]]
+id = "io-stat"
+kind = "functional"
+purpose = "xfs_io stat reads the file's size and extent count through XFS ioctls"
+context = "host"
+argv = ["xfs_io", "-r", "-c", "stat", "${work.path}/mnt/brtest"]
+expect = { exit = 0, stdout-matches = '(?m)^stat\.size = 1048576$' }
+
+[[check]]
+id = "spaceman-info"
+kind = "functional"
+purpose = "xfs_spaceman info reads the mounted filesystem's geometry"
+context = "host"
+argv = ["xfs_spaceman", "-c", "info", "${work.path}/mnt"]
+expect = { exit = 0, stdout-matches = '(?m)^data\s+=\s+bsize=4096\s+blocks=131072, imaxpct=25$' }
+
+[[check]]
+id = "umount"
+kind = "functional"
+purpose = "the filesystem unmounts cleanly"
+context = "host"
+argv = ["umount", "${work.path}/mnt"]
+expect = { exit = 0 }
+
+[[check]]
+id = "repair-check"
+kind = "functional"
+purpose = "xfs_repair -n checks the used filesystem without changing it and finds no damage"
+context = "host"
+argv = ["xfs_repair", "-n", "${disk.dev0}"]
+expect = { exit = 0, stdout-matches = '(?m)^No modify flag set, skipping phase 5$' }
+
+[[check]]
+id = "xfsprogs-artifact-0"
+kind = "version-proof"
+purpose = "the running xfsprogs file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/sbin/mkfs.xfs"]
+expect = { exit = 0, stdout-trimmed-equals = "50124c3f11e6a9cf59cf402b73b56feffab1026c1b6ce941ad6da4f6deaf468c  /usr/sbin/mkfs.xfs" }
+
+[[check]]
+id = "xfsprogs-artifact-1"
+kind = "version-proof"
+purpose = "the running xfsprogs file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/sbin/xfs_db"]
+expect = { exit = 0, stdout-trimmed-equals = "22e03cd67563c638382caed8fbea2b6ccb31c912bb4643d3a5b95a559cec961f  /usr/sbin/xfs_db" }
+
+[[check]]
+id = "xfsprogs-artifact-2"
+kind = "version-proof"
+purpose = "the running xfsprogs file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/sbin/xfs_io"]
+expect = { exit = 0, stdout-trimmed-equals = "29407ccefff9a7abb1dfc48e99c38a76d96ff1b34c1505a8522cd78e0d4729c7  /usr/sbin/xfs_io" }
+
+[[check]]
+id = "xfsprogs-artifact-3"
+kind = "version-proof"
+purpose = "the running xfsprogs file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/sbin/xfs_repair"]
+expect = { exit = 0, stdout-trimmed-equals = "cf1cb60507735b1d7b0f5dcb82b685c6bff05f9b35dbc603d154ccb934b8530e  /usr/sbin/xfs_repair" }
+
+[[check]]
+id = "xfsprogs-artifact-4"
+kind = "version-proof"
+purpose = "the running xfsprogs file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/sbin/xfs_spaceman"]
+expect = { exit = 0, stdout-trimmed-equals = "318f799bb77d1bee83ad3d34990c63e859e8e917967416d968cb510a95b50d03  /usr/sbin/xfs_spaceman" }

@@ -1,0 +1,38 @@
+[cargo-make] INFO - cargo make 0.37.24
+[cargo-make] INFO - 
+[cargo-make] INFO - Build File: Makefile.toml
+[cargo-make] INFO - Task: ami
+[cargo-make] INFO - Profile: development
+[cargo-make] INFO - Running Task: install-twoliter
+Found Twoliter v0.28.0 installed.
+Skipping installation.
+[cargo-make] INFO - Execute Command: "/home/fedora/Repositories/runs/package-retest-20261215/variants/aws-k8s-1.36/tools/twoliter/twoliter" "--log-level=info" "make" "ami" "--project-path=/home/fedora/Repositories/runs/package-retest-20261215/variants/aws-k8s-1.36/Twoliter.toml" "--cargo-home=/home/fedora/Repositories/runs/package-retest-20261215/variants/aws-k8s-1.36/.cargo" "--"
+[2026-12-15T04:51:55Z WARN  twoliter::project] A Release.toml file was found. Release.toml is deprecated. Please remove it from your project.
+[2026-12-15T04:51:55Z INFO  twoliter::project] Detected override file, loading override information
+[2026-12-15T04:51:55Z INFO  twoliter::project::lock] Resolving SDK project reference to check against lock file
+[2026-12-15T04:51:55Z INFO  twoliter::project::lock::image] Resolving dependency image dependency 'bottlerocket-sdk-0.84.0@public.ecr.aws/bottlerocket/bottlerocket-sdk:v0.84.0'.
+[cargo-make][1] INFO - 
+[cargo-make][1] INFO - Build File: /home/fedora/Repositories/runs/package-retest-20261215/variants/aws-k8s-1.36/build/tools/Makefile.toml
+[cargo-make][1] INFO - Task: ami
+[cargo-make][1] INFO - Profile: development
+[cargo-make][1] INFO - Running Task: setup
+[cargo-make][1] INFO - Running Task: setup-build
+[cargo-make][1] INFO - Running Task: ami
+Decompressed : 4 MiB  Decompressed : 208 MiB  Decompressed : 436 MiB  Decompressed : 788 MiB  Decompressed : 1148 MiB  Decompressed : 1508 MiB  Decompressed : 1864 MiB                                                                                 /home/fedora/Repositories/runs : decoded 2147483648 bytes 
+Decompressed : 4 MiB  Decompressed : 288 MiB  Decompressed : 616 MiB  Decompressed : 932 MiB                                                                                 /home/fedora/Repositories/runs : decoded 1073741824 bytes 
+04:51:58 [INFO] Merging user-defined amispec template for AMI properties
+04:51:58 [INFO] Registering 'bottlerocket-aws-k8s-1.36-retest20261215-40289d6d054b982de541c5d2f55ab37465296063163b3faa0dec509170de4e18' in us-west-2
+04:51:58 [INFO] Registering 'root' snapshot in region 'us-west-2'
+04:51:58 [INFO] Registering 'data' snapshot in region 'us-west-2'
+04:52:00 [INFO] Upload complete: <250ms=2048 250-500ms=0 500ms-1s=0 1-2s=0 2-5s=0 >5s=0 errors=0
+04:52:02 [INFO] Upload complete: <250ms=4093 250-500ms=3 500ms-1s=0 1-2s=0 2-5s=0 >5s=0 errors=0
+cargo:warning=Image feature GRUB_SET_PRIVATE_VAR is deprecated and will be removed in a future release!
+cargo:warning=Image feature SYSTEMD_NETWORKD is deprecated and will be removed in a future release!
+cargo:warning=Image feature GRUB_SET_PRIVATE_VAR is deprecated and will be removed in a future release!
+cargo:warning=Image feature SYSTEMD_NETWORKD is deprecated and will be removed in a future release!
+04:52:11 [INFO] Merging user-defined amispec template for AMI properties
+04:52:11 [INFO] Making register image call in us-west-2
+04:52:11 [INFO] Registered AMI 'bottlerocket-aws-k8s-1.36-retest20261215-40289d6d054b982de541c5d2f55ab37465296063163b3faa0dec509170de4e18' in us-west-2: ami-0b949f1ca3e920fce
+04:52:11 [INFO] Wrote AMI data to /home/fedora/Repositories/runs/package-retest-20261215/variants/aws-k8s-1.36/build/images/x86_64-aws-k8s-1.36/1.71.0-retest20261215/bottlerocket-aws-k8s-1.36-x86_64-1.71.0-retest20261215-amis.json
+[cargo-make][1] INFO - Build Done in 15.66 seconds.
+[cargo-make] INFO - Build Done in 16.18 seconds.

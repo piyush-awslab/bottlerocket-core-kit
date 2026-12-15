@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/package-retest-20261215/construct/test-repo",
+    "list",
+    "--format",
+    "json"
+  ],
+  "exit_code": 0
+}

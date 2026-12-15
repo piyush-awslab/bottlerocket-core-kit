@@ -1,0 +1,5 @@
+2026-12-15T04:57:26.894363Z  INFO run started run=retest-20261215-xfsprogs dir=~/Repositories/runs/package-retest-20261215/construct/lanes/xfsprogs/runs/retest-20261215-xfsprogs
+2026-12-15T04:57:28.445450Z  INFO launched instance=i-0dc558e03f2375b4b
+2026-12-15T04:57:28.445483Z  INFO waiting for SSM Online
+2026-12-15T05:08:04.149668Z  INFO deleting resource=Instance i-0dc558e03f2375b4b
+2026-12-15T05:08:30.196271Z  INFO deleting resource=SecurityGroup sg-002f002efe51f1a76

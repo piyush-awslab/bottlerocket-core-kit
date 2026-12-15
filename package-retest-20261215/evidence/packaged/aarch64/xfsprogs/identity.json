@@ -1,0 +1,41 @@
+{
+  "package": "xfsprogs",
+  "architecture": "aarch64",
+  "version": "7.3.0",
+  "requested": "7.3.0",
+  "rpm": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit/build/rpms/xfsprogs/bottlerocket-xfsprogs-7.3.0-1.1797309018.ccace2a1.br1.aarch64.rpm",
+  "rpm_identity": [
+    "bottlerocket-xfsprogs",
+    "7.3.0",
+    "1.1797309018.ccace2a1.br1",
+    "aarch64"
+  ],
+  "rpm_sha256": "f30d552597a02f95c718032c9d381a55cd25aa93222f9bc93beb38ffd52baa67",
+  "files": [
+    {
+      "host_path": "/usr/sbin/mkfs.xfs",
+      "sha256": "e22aa3341e72d9bf5165eddbc59ca57e304d3d845b053fdd1a3edf5fb3cd25f5",
+      "elf_machine": "AArch64"
+    },
+    {
+      "host_path": "/usr/sbin/xfs_db",
+      "sha256": "42066ad737a0864267ddfd3bd04ec8592f8014f3d61eade43232f4dae4e2428c",
+      "elf_machine": "AArch64"
+    },
+    {
+      "host_path": "/usr/sbin/xfs_io",
+      "sha256": "0af25d6d6304e894385a5b58f406a495ea2ad58424c2fd56bc1f0448f5e36113",
+      "elf_machine": "AArch64"
+    },
+    {
+      "host_path": "/usr/sbin/xfs_repair",
+      "sha256": "7158051ccdb23f859c9f11f4d37a6affe5a93db18dbb73e5a508dad30647fa0f",
+      "elf_machine": "AArch64"
+    },
+    {
+      "host_path": "/usr/sbin/xfs_spaceman",
+      "sha256": "0d2b9d8365e645e66cc2bb83a5751fb3db526847b9e75d3b7004fb9f675c1fb3",
+      "elf_machine": "AArch64"
+    }
+  ]
+}

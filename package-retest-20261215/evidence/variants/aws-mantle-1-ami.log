@@ -1,0 +1,42 @@
+[cargo-make] INFO - cargo make 0.37.24
+[cargo-make] INFO - 
+[cargo-make] INFO - Build File: Makefile.toml
+[cargo-make] INFO - Task: ami
+[cargo-make] INFO - Profile: development
+[cargo-make] INFO - Running Task: install-twoliter
+Found Twoliter v0.28.0 installed.
+Skipping installation.
+[cargo-make] INFO - Execute Command: "/home/fedora/Repositories/runs/package-retest-20261215/variants/aws-mantle-1/tools/twoliter/twoliter" "--log-level=info" "make" "ami" "--project-path=/home/fedora/Repositories/runs/package-retest-20261215/variants/aws-mantle-1/Twoliter.toml" "--cargo-home=/home/fedora/Repositories/runs/package-retest-20261215/variants/aws-mantle-1/.cargo" "--"
+[2026-12-15T04:56:55Z WARN  twoliter::project] A Release.toml file was found. Release.toml is deprecated. Please remove it from your project.
+[2026-12-15T04:56:55Z INFO  twoliter::project] Detected override file, loading override information
+[2026-12-15T04:56:55Z INFO  twoliter::project::lock] Resolving SDK project reference to check against lock file
+[2026-12-15T04:56:55Z INFO  twoliter::project::lock::image] Resolving dependency image dependency 'bottlerocket-sdk-0.84.0@public.ecr.aws/bottlerocket/bottlerocket-sdk:v0.84.0'.
+[cargo-make][1] INFO - 
+[cargo-make][1] INFO - Build File: /home/fedora/Repositories/runs/package-retest-20261215/variants/aws-mantle-1/build/tools/Makefile.toml
+[cargo-make][1] INFO - Task: ami
+[cargo-make][1] INFO - Profile: development
+[cargo-make][1] INFO - Running Task: setup
+[cargo-make][1] INFO - Running Task: setup-build
+[cargo-make][1] INFO - Running Task: ami
+Decompressed : 4 MiB  Decompressed : 336 MiB  Decompressed : 652 MiB  Decompressed : 944 MiB  Decompressed : 1244 MiB  Decompressed : 1548 MiB  Decompressed : 1856 MiB                                                                                 /home/fedora/Repositories/runs : decoded 2147483648 bytes 
+Decompressed : 4 MiB  Decompressed : 368 MiB  Decompressed : 736 MiB                                                                                 /home/fedora/Repositories/runs : decoded 1073741824 bytes 
+04:56:58 [INFO] Merging user-defined amispec template for AMI properties
+04:56:58 [INFO] Registering 'bottlerocket-aws-mantle-1-retest20261215-e13998bb77b0350382cfc8e6c8c304c4ea961bc0940368b82b4a7fb3049df52b' in us-west-2
+04:56:58 [INFO] Registering 'root' snapshot in region 'us-west-2'
+04:56:58 [INFO] Registering 'data' snapshot in region 'us-west-2'
+04:57:01 [INFO] Upload complete: <250ms=2048 250-500ms=0 500ms-1s=0 1-2s=0 2-5s=0 >5s=0 errors=0
+04:57:03 [INFO] Upload complete: <250ms=4094 250-500ms=2 500ms-1s=0 1-2s=0 2-5s=0 >5s=0 errors=0
+cargo:warning=Image feature ENCRYPTED_STORAGE is experimental; use at your own risk!
+cargo:warning=Image feature EPHEMERAL_ENCRYPTION_KEYS is experimental; use at your own risk!
+cargo:warning=Image feature GRUB_SET_PRIVATE_VAR is deprecated and will be removed in a future release!
+cargo:warning=Image feature SYSTEMD_NETWORKD is deprecated and will be removed in a future release!
+cargo:warning=Image feature ENCRYPTED_STORAGE is experimental; use at your own risk!
+cargo:warning=Image feature EPHEMERAL_ENCRYPTION_KEYS is experimental; use at your own risk!
+cargo:warning=Image feature GRUB_SET_PRIVATE_VAR is deprecated and will be removed in a future release!
+cargo:warning=Image feature SYSTEMD_NETWORKD is deprecated and will be removed in a future release!
+04:57:13 [INFO] Merging user-defined amispec template for AMI properties
+04:57:13 [INFO] Making register image call in us-west-2
+04:57:14 [INFO] Registered AMI 'bottlerocket-aws-mantle-1-retest20261215-e13998bb77b0350382cfc8e6c8c304c4ea961bc0940368b82b4a7fb3049df52b' in us-west-2: ami-0b4664d988ff2fb06
+04:57:14 [INFO] Wrote AMI data to /home/fedora/Repositories/runs/package-retest-20261215/variants/aws-mantle-1/build/images/x86_64-aws-mantle-1/1.71.0-retest20261215/bottlerocket-aws-mantle-1-x86_64-1.71.0-retest20261215-amis.json
+[cargo-make][1] INFO - Build Done in 18.14 seconds.
+[cargo-make] INFO - Build Done in 18.77 seconds.

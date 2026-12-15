@@ -1,0 +1,41 @@
+{
+  "run_id": "retest-20261215-kmod",
+  "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/kmod/runs/retest-20261215-kmod",
+  "run_exit": 0,
+  "artifacts_sha256": "77c05271a69f28b2ad3dd3d153bb8d2aabcff3821779667e5fe1e95704a6f488",
+  "verdict": "PASS",
+  "evidence_sha256": "ba47e732b4fc4af2721e7d3fc355f4d0b319c2b894337008d68d104bca9338a6",
+  "audits": {},
+  "reasons": [
+    "version: kmod expected 34.4 observed 34.4"
+  ],
+  "target": {
+    "ami_id": "ami-01b82234c9b4b21e3",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "sg-0e8a414b67113a143",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-0e2700299c5b5505d",
+        "kind": "Instance"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "i-0e2700299c5b5505d",
+        "kind": "Instance"
+      },
+      {
+        "id": "sg-0e8a414b67113a143",
+        "kind": "SecurityGroup"
+      }
+    ]
+  }
+}

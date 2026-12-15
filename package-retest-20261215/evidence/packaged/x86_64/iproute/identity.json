@@ -1,0 +1,36 @@
+{
+  "package": "iproute",
+  "architecture": "x86_64",
+  "version": "7.3.0",
+  "requested": "7.3.0",
+  "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/iproute/bottlerocket-iproute-7.3.0-1.1797301292.83276c3b.br1.x86_64.rpm",
+  "rpm_identity": [
+    "bottlerocket-iproute",
+    "7.3.0",
+    "1.1797301292.83276c3b.br1",
+    "x86_64"
+  ],
+  "rpm_sha256": "f5d72e0d75885628b6ab32b078417368e472826300488574adaac5cd00d1d74d",
+  "files": [
+    {
+      "host_path": "/usr/sbin/ip",
+      "sha256": "3c2308cd4364ba67b886ff3194140c3256d3030053801d5234a448e5a11b00b0",
+      "elf_machine": "Advanced Micro Devices X86-64"
+    },
+    {
+      "host_path": "/usr/sbin/rdma",
+      "sha256": "1c065b0f7c21b2e389f98634271baa32ebb476ee6681b2d8c75e0b7910b2d5ea",
+      "elf_machine": "Advanced Micro Devices X86-64"
+    },
+    {
+      "host_path": "/usr/sbin/ss",
+      "sha256": "a8ea996fbabb80774f43616ba9759e07e1e6c78b0a7ba8ed0428588cda080da6",
+      "elf_machine": "Advanced Micro Devices X86-64"
+    },
+    {
+      "host_path": "/usr/sbin/tc",
+      "sha256": "66de010aa446a2353eed6d847c72fdec9a7cce4f884eea5aaa134da4c40aef6c",
+      "elf_machine": "Advanced Micro Devices X86-64"
+    }
+  ]
+}

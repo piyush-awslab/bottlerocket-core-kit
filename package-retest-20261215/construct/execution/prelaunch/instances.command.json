@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "aws",
+    "ec2",
+    "describe-instances",
+    "--filters",
+    "Name=instance-state-name,Values=pending,running,stopping,shutting-down",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json"
+  ],
+  "started_at": "2026-12-15T04:57:21Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T04:57:22Z",
+  "stdout_sha256": "41d6ed80eaca90f89e1925d063637dde23e7f0251c0084b555ef423ae07d59bd",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

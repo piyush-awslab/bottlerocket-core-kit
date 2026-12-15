@@ -1,0 +1,24 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/xfsprogs",
+    "run",
+    "xfsprogs",
+    "--ami",
+    "ami-01b82234c9b4b21e3",
+    "--region",
+    "us-west-2",
+    "--run-id",
+    "retest-20261215-xfsprogs",
+    "--expect",
+    "xfsprogs=7.3.0",
+    "--instance-profile",
+    "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5"
+  ],
+  "started_at": "2026-12-15T04:57:26Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T05:08:48Z",
+  "stdout_sha256": "1eac4223135d98060d25b309fe3066d7438357e6fb693d6046bc98ea6bd1aa09",
+  "stderr_sha256": "c91f9d208835a5bff6c3ad0b9827c5303f360b5e39b3580b4328a862d07f18eb"
+}

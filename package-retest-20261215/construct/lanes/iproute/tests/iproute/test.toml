@@ -1,0 +1,144 @@
+format = 1
+name = "iproute"
+summary = "ip, ss and tc create and inspect a dummy link, an address and a network namespace."
+covers = ["iproute"]
+variants = ["aws-k8s-1.37"]
+host = "changes-host"
+baseline = false
+
+[[fixture]]
+id = "net"
+kind = "net"
+
+[[fixture]]
+id = "mod"
+kind = "module"
+name = "dummy"
+
+[[check]]
+id = "link-add"
+kind = "functional"
+purpose = "ip link add creates a dummy link with the run's name"
+context = "host"
+argv = ["ip", "link", "add", "${net.link}", "type", "${mod.name}"]
+expect = { exit = 0 }
+
+[[check]]
+id = "addr-add"
+kind = "functional"
+purpose = "ip addr add puts a TEST-NET-2 address on the dummy link"
+context = "host"
+argv = ["ip", "addr", "add", "198.51.100.9/32", "dev", "${net.link}"]
+expect = { exit = 0 }
+
+[[check]]
+id = "link-up"
+kind = "functional"
+purpose = "ip link set up brings the dummy link up"
+context = "host"
+argv = ["ip", "link", "set", "${net.link}", "up"]
+expect = { exit = 0 }
+
+[[check]]
+id = "addr-json"
+kind = "functional"
+purpose = "ip -j addr show reports the IPv4 address on the link as JSON"
+context = "host"
+argv = ["ip", "-j", "addr", "show", "dev", "${net.link}"]
+expect = { exit = 0, json-path = '$[0].addr_info[?(@.family=="inet")].local', equals = "198.51.100.9" }
+
+[[check]]
+id = "qdisc"
+kind = "functional"
+purpose = "tc qdisc show reads the dummy link's root qdisc"
+context = "host"
+argv = ["tc", "qdisc", "show", "dev", "${net.link}"]
+expect = { exit = 0, stdout-matches = '^qdisc noqueue 0: root ' }
+
+[[check]]
+id = "netns-add"
+kind = "functional"
+purpose = "ip netns add creates a named network namespace"
+context = "host"
+argv = ["ip", "netns", "add", "${net.netns}"]
+expect = { exit = 0 }
+
+[[check]]
+id = "netns-link"
+kind = "functional"
+purpose = "ip -n runs inside the new namespace, which holds only a down loopback"
+context = "host"
+argv = ["ip", "-n", "${net.netns}", "-j", "link", "show"]
+expect = { exit = 0, json-path = '$[*].ifname', equals = "lo" }
+
+[[check]]
+id = "sockets"
+kind = "functional"
+purpose = "ss lists chronyd's command socket on 127.0.0.1:323"
+context = "host"
+argv = ["ss", "-u", "-l", "-n"]
+expect = { exit = 0, stdout-matches = '(?m)^UNCONN\s+[0-9]+\s+[0-9]+\s+127\.0\.0\.1:323\s' }
+
+[[check]]
+id = "netns-del"
+kind = "functional"
+purpose = "ip netns del removes the namespace"
+context = "host"
+argv = ["ip", "netns", "del", "${net.netns}"]
+expect = { exit = 0 }
+
+[[check]]
+id = "link-del"
+kind = "functional"
+purpose = "ip link del removes the dummy link"
+context = "host"
+argv = ["ip", "link", "del", "${net.link}"]
+expect = { exit = 0 }
+
+[[check]]
+id = "link-gone"
+kind = "negative"
+purpose = "ip link show no longer finds the deleted link"
+context = "host"
+argv = ["ip", "link", "show", "${net.link}"]
+expect = { exit = 1, stdout-matches = 'does not exist' }
+
+[[check]]
+id = "version"
+kind = "version-proof"
+purpose = "ip reports the iproute version in the host inventory"
+context = "host"
+argv = ["ip", "-V"]
+expect = { exit = 0, stdout-has-version-of = "iproute" }
+
+[[check]]
+id = "iproute-artifact-0"
+kind = "version-proof"
+purpose = "the running iproute file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/sbin/ip"]
+expect = { exit = 0, stdout-trimmed-equals = "3c2308cd4364ba67b886ff3194140c3256d3030053801d5234a448e5a11b00b0  /usr/sbin/ip" }
+
+[[check]]
+id = "iproute-artifact-1"
+kind = "version-proof"
+purpose = "the running iproute file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/sbin/rdma"]
+expect = { exit = 0, stdout-trimmed-equals = "1c065b0f7c21b2e389f98634271baa32ebb476ee6681b2d8c75e0b7910b2d5ea  /usr/sbin/rdma" }
+
+[[check]]
+id = "iproute-artifact-2"
+kind = "version-proof"
+purpose = "the running iproute file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/sbin/ss"]
+expect = { exit = 0, stdout-trimmed-equals = "a8ea996fbabb80774f43616ba9759e07e1e6c78b0a7ba8ed0428588cda080da6  /usr/sbin/ss" }
+
+[[check]]
+id = "iproute-artifact-3"
+kind = "version-proof"
+purpose = "the running iproute file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/sbin/tc"]
+expect = { exit = 0, stdout-trimmed-equals = "66de010aa446a2353eed6d847c72fdec9a7cce4f884eea5aaa134da4c40aef6c  /usr/sbin/tc" }

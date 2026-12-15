@@ -1,0 +1,36 @@
+format = 1
+name = "libffi"
+summary = "vmware-toolbox-cmd starts with libgobject's ffi symbols bound to the host's libffi."
+covers = ["libffi"]
+variants = ["aws-dev"]
+host = "changes-host"
+baseline = false
+
+[[fixture]]
+id = "work"
+kind = "scratch"
+dirs = ["ld"]
+
+[[check]]
+id = "bind"
+kind = "functional"
+purpose = "vmware-toolbox-cmd starts with every symbol bound, then refuses to run off VMware"
+context = "host"
+argv = ["env", "LD_BIND_NOW=1", "LD_DEBUG=bindings", "LD_DEBUG_OUTPUT=${work.path}/ld/b", "vmware-toolbox-cmd", "-v"]
+expect = { exit = 1, stdout-matches = 'must be run inside a virtual machine' }
+
+[[check]]
+id = "binds-libffi"
+kind = "functional"
+purpose = "libgobject binds ffi_ symbols to libffi from /usr/lib"
+context = "host"
+argv = ["grep", "-r", "-l", "-E", 'to (/(x86_64|aarch64)-bottlerocket-linux-gnu/sys-root)?/usr/lib/libffi\.so\.[0-9]+ \[0\]: normal symbol .ffi_', "${work.path}/ld"]
+expect = { exit = 0 }
+
+[[check]]
+id = "libffi-artifact-0"
+kind = "version-proof"
+purpose = "the running libffi file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/lib/libffi.so.8.5.3"]
+expect = { exit = 0, stdout-trimmed-equals = "54efdfd18b56fca01fb5324ca24010c35474f0d4b3fb16f295ed94d6fe91203e  /usr/lib/libffi.so.8.5.3" }

@@ -1,0 +1,30 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/kubernetes-1-37",
+    "run",
+    "kubernetes",
+    "--ami",
+    "ami-01b82234c9b4b21e3",
+    "--region",
+    "us-west-2",
+    "--run-id",
+    "retest-20261215-kubernetes-1-37",
+    "--expect",
+    "kubernetes-1.37=1.37.1",
+    "--expect",
+    "ecr-credential-provider-1.37=1.37.1",
+    "--expect",
+    "aws-iam-authenticator=0.7.25",
+    "--expect",
+    "aws-signing-helper=1.8.7",
+    "--cluster",
+    "construct-warm-1-37"
+  ],
+  "started_at": "2026-12-15T04:57:26Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T05:08:17Z",
+  "stdout_sha256": "e8b5040af5ed690e41cda89363e76b7aa64d31b5826fbe2fa6a9550000a06b6c",
+  "stderr_sha256": "d612b44f504a99c3f678a733392e9570fee565130ad43702eacb6b8195d349e2"
+}

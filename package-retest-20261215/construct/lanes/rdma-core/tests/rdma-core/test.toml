@@ -1,0 +1,57 @@
+format = 1
+name = "rdma-core"
+summary = "libibverbs and the EFA provider enumerate and query the EFA device on an EFA instance."
+covers = ["rdma-core"]
+variants = ["aws-k8s-1.37"]
+host = "read-only"
+baseline = false
+instance = { x86_64 = "c5n.9xlarge", aarch64 = "c6gn.16xlarge", network = "efa" }
+not-provable = [{ id = "rdma-traffic", reason = "no shipped program moves RDMA data: rdma-core.spec %exclude's the pingpong, rping and rdma_client/server tools" }]
+
+[[check]]
+id = "devices"
+kind = "functional"
+purpose = "ibv_devices lists an RDMA device through libibverbs and the EFA provider"
+context = "host"
+argv = ["ibv_devices"]
+expect = { exit = 0, stdout-matches = '(?m)^\s+(efa_[0-9]+|rdmap\S+)\s+[0-9a-f]{16}$' }
+
+[[check]]
+id = "devinfo"
+kind = "functional"
+purpose = "ibv_devinfo -v opens the EFA device and reads an active port"
+context = "host"
+argv = ["ibv_devinfo", "-v"]
+expect = { exit = 0, stdout-matches = '(?s)vendor_id:\s+0x1d0f\n.*state:\s+PORT_ACTIVE \(4\)' }
+
+[[check]]
+id = "rdma-link"
+kind = "functional"
+purpose = "rdma link reads the RDMA link state over the RDMA netlink interface"
+context = "host"
+argv = ["rdma", "link", "show"]
+expect = { exit = 0, stdout-matches = '(?m)^link \S+/1 state ACTIVE ' }
+
+[[check]]
+id = "rdma-core-artifact-0"
+kind = "version-proof"
+purpose = "the running rdma-core file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/bin/ibv_devices"]
+expect = { exit = 0, stdout-trimmed-equals = "6cf763d9a0fd322f3d310f0f2a26227103f11d3e571fd8e7a02109aba1bab6f7  /usr/bin/ibv_devices" }
+
+[[check]]
+id = "rdma-core-artifact-1"
+kind = "version-proof"
+purpose = "the running rdma-core file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/bin/ibv_devinfo"]
+expect = { exit = 0, stdout-trimmed-equals = "9f2b557384a9232f8a8eb8f2356b99f3bae6e3492d866dcc2b61f626a2bc82d2  /usr/bin/ibv_devinfo" }
+
+[[check]]
+id = "rdma-core-artifact-2"
+kind = "version-proof"
+purpose = "the running rdma-core file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/lib/libibverbs.so.1.19.66.0"]
+expect = { exit = 0, stdout-trimmed-equals = "7d71248ad5372cca22a6cae7662a0f6d14adfaabdc68d78b4dd077798b4c3a1a  /usr/lib/libibverbs.so.1.19.66.0" }

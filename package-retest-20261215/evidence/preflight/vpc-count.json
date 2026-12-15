@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "aws",
+    "--region",
+    "us-west-2",
+    "ec2",
+    "describe-vpcs",
+    "--query",
+    "length(Vpcs)",
+    "--output",
+    "json"
+  ],
+  "exit_code": 0,
+  "response": 15
+}

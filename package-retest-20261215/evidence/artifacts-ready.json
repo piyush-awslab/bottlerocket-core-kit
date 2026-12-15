@@ -1,0 +1,6 @@
+{
+  "ready": true,
+  "artifacts_path": "/home/fedora/Repositories/runs/package-retest-20261215/artifacts.json",
+  "artifacts_sha256": "77c05271a69f28b2ad3dd3d153bb8d2aabcff3821779667e5fe1e95704a6f488",
+  "source_commit": "ccace2a1bd45b6a58355b4db60b540ad0385b82d"
+}

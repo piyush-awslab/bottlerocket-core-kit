@@ -1,0 +1,30 @@
+{
+  "run_id": "retest-20261215-kubernetes-1-34",
+  "audit_id": "retest-20261215-1-34-cleanup-audit",
+  "cluster": "construct-warm-1-34",
+  "started_at": "2026-12-15T05:09:26Z",
+  "deleted_nodes": [],
+  "access_entry_removed": true,
+  "original_evidence_sha256": "85b580f2af61110460a2f15e35846e056f12ed0bebbf09118be2e59852de1f13",
+  "original_tool_audit_exits": {
+    "validate": 0,
+    "judge-verify": 0,
+    "residue-before": 7,
+    "cleanup": 7,
+    "residue-after": 7
+  },
+  "instance_id": "i-00b3b99641b0e8768",
+  "ami_id": "ami-03b91c2008688d3d5",
+  "reused_baseline_access": false,
+  "access_entry_arn": "arn:aws:eks:us-west-2:858688938258:access-entry/construct-warm-1-34/role/858688938258/piyush-br-admin/2cd13c0d-88d8-48a7-e61e-c75e14f7b0b3",
+  "nodes_before": [],
+  "owned_node_absent": true,
+  "nodes_after": [],
+  "owned_namespaces_absent": true,
+  "supplemental_residue_exit": 0,
+  "supplemental_residue_stdout": "info: KubeObject checked on construct-warm-1-34\nno residue\n",
+  "baseline_entries_preserved": true,
+  "caller_entry_absent": true,
+  "finished_at": "2026-12-15T05:09:58Z",
+  "success": true
+}

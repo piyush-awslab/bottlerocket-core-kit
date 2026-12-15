@@ -1,0 +1,627 @@
+Found Twoliter v0.28.0 installed.
+Skipping installation.
+[2026-12-15T04:41:55Z INFO  twoliter::project::lock] Resolving project references to check against lock file
+[2026-12-15T04:41:55Z INFO  twoliter::project::lock::image] Resolving dependency image dependency 'bottlerocket-sdk-0.84.0@public.ecr.aws/bottlerocket/bottlerocket-sdk:v0.84.0'.
+[2026-12-15T04:41:55Z INFO  twoliter::project::lock] Extracting kit dependencies. dependencies=[]
+[2026-12-15T04:41:55Z INFO  twoliter::project::lock] Finished fetching kit dependencies.
+[2026-12-15T04:41:55Z INFO  twoliter::project::lock] Resolving project references to check against lock file
+[2026-12-15T04:41:55Z INFO  twoliter::project::lock::image] Resolving dependency image dependency 'bottlerocket-sdk-0.84.0@public.ecr.aws/bottlerocket/bottlerocket-sdk:v0.84.0'.
+[2026-12-15T04:41:55Z INFO  twoliter::project::lock] Extracting kit dependencies. dependencies=[]
+[2026-12-15T04:41:55Z INFO  twoliter::project::lock] Finished fetching kit dependencies.
+[cargo-make] INFO - cargo make 0.37.24
+[cargo-make] INFO - 
+[cargo-make] INFO - Build File: /home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/tools/Makefile.toml
+[cargo-make] INFO - Task: build-kit
+[cargo-make] INFO - Profile: development
+[cargo-make] INFO - Running Task: check-cargo-version
+[cargo-make] INFO - Running Task: setup
+[cargo-make] INFO - Running Task: setup-build
+[cargo-make] INFO - Running Task: fetch-sdk
+[cargo-make] INFO - Running Task: fetch-sources
+[cargo-make] INFO - Running Task: fetch-vendored
+[cargo-make] INFO - Running Task: publish-setup
+04:42:09 [INFO] Found infra config at path: /home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/Infra.toml
+04:42:09 [INFO] No repo config in '/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/Infra.toml' - using local roles/keys
+[cargo-make] INFO - Running Task: cargo-metadata
+[cargo-make] INFO - Running Task: validate-kits
+[cargo-make] INFO - Running Task: build-kit
+   Compiling bottlerocket-core-kit v0.1.0 (/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/kits/bottlerocket-core-kit)
+warning: unused dependency `amazon-ecs-cni-plugins`
+  --> kits/bottlerocket-core-kit/Cargo.toml:15:1
+   |
+15 | amazon-ecs-cni-plugins = { path = "../../packages/amazon-ecs-cni-plugins" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `amazon-ecs-cni-plugins`
+warning: unused dependency `amazon-ssm-agent`
+  --> kits/bottlerocket-core-kit/Cargo.toml:16:1
+   |
+16 | amazon-ssm-agent = { path = "../../packages/amazon-ssm-agent" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `amazon-ssm-agent`
+warning: unused dependency `amazon-vpc-cni-plugins`
+  --> kits/bottlerocket-core-kit/Cargo.toml:17:1
+   |
+17 | amazon-vpc-cni-plugins = { path = "../../packages/amazon-vpc-cni-plugins" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `amazon-vpc-cni-plugins`
+warning: unused dependency `aws-iam-authenticator`
+  --> kits/bottlerocket-core-kit/Cargo.toml:18:1
+   |
+18 | aws-iam-authenticator = { path = "../../packages/aws-iam-authenticator" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `aws-iam-authenticator`
+warning: unused dependency `aws-otel-collector`
+  --> kits/bottlerocket-core-kit/Cargo.toml:19:1
+   |
+19 | aws-otel-collector = { path = "../../packages/aws-otel-collector" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `aws-otel-collector`
+warning: unused dependency `aws-signer-notation-plugin`
+  --> kits/bottlerocket-core-kit/Cargo.toml:20:1
+   |
+20 | aws-signer-notation-plugin = { path = "../../packages/aws-signer-notation-plugin" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `aws-signer-notation-plugin`
+warning: unused dependency `aws-signing-helper`
+  --> kits/bottlerocket-core-kit/Cargo.toml:21:1
+   |
+21 | aws-signing-helper = { path = "../../packages/aws-signing-helper" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `aws-signing-helper`
+warning: unused dependency `bash`
+  --> kits/bottlerocket-core-kit/Cargo.toml:22:1
+   |
+22 | bash = { path = "../../packages/bash" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `bash`
+warning: unused dependency `binutils`
+  --> kits/bottlerocket-core-kit/Cargo.toml:23:1
+   |
+23 | binutils = { path = "../../packages/binutils" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `binutils`
+warning: unused dependency `chrony`
+  --> kits/bottlerocket-core-kit/Cargo.toml:24:1
+   |
+24 | chrony = { path = "../../packages/chrony" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `chrony`
+warning: unused dependency `cni`
+  --> kits/bottlerocket-core-kit/Cargo.toml:25:1
+   |
+25 | cni = { path = "../../packages/cni" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `cni`
+warning: unused dependency `cni-plugins`
+  --> kits/bottlerocket-core-kit/Cargo.toml:26:1
+   |
+26 | cni-plugins = { path = "../../packages/cni-plugins" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `cni-plugins`
+warning: unused dependency `conntrack-tools`
+  --> kits/bottlerocket-core-kit/Cargo.toml:27:1
+   |
+27 | conntrack-tools = { path = "../../packages/conntrack-tools" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `conntrack-tools`
+warning: unused dependency `containerd-1_7`
+  --> kits/bottlerocket-core-kit/Cargo.toml:28:1
+   |
+28 | containerd-1_7 = { path = "../../packages/containerd-1.7" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `containerd-1_7`
+warning: unused dependency `containerd-2_2`
+  --> kits/bottlerocket-core-kit/Cargo.toml:29:1
+   |
+29 | containerd-2_2 = { path = "../../packages/containerd-2.2" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `containerd-2_2`
+warning: unused dependency `containerd-2_3`
+  --> kits/bottlerocket-core-kit/Cargo.toml:30:1
+   |
+30 | containerd-2_3 = { path = "../../packages/containerd-2.3" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `containerd-2_3`
+warning: unused dependency `coreutils`
+  --> kits/bottlerocket-core-kit/Cargo.toml:31:1
+   |
+31 | coreutils = { path = "../../packages/coreutils" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `coreutils`
+warning: unused dependency `cri-tools`
+  --> kits/bottlerocket-core-kit/Cargo.toml:32:1
+   |
+32 | cri-tools = { path = "../../packages/cri-tools" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `cri-tools`
+warning: unused dependency `dbus-broker`
+  --> kits/bottlerocket-core-kit/Cargo.toml:33:1
+   |
+33 | dbus-broker = { path = "../../packages/dbus-broker" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `dbus-broker`
+warning: unused dependency `docker-cli-25`
+  --> kits/bottlerocket-core-kit/Cargo.toml:34:1
+   |
+34 | docker-cli-25 = { path = "../../packages/docker-cli-25" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `docker-cli-25`
+warning: unused dependency `docker-cli-29`
+  --> kits/bottlerocket-core-kit/Cargo.toml:35:1
+   |
+35 | docker-cli-29 = { path = "../../packages/docker-cli-29" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `docker-cli-29`
+warning: unused dependency `docker-engine-25`
+  --> kits/bottlerocket-core-kit/Cargo.toml:36:1
+   |
+36 | docker-engine-25 = { path = "../../packages/docker-engine-25" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `docker-engine-25`
+warning: unused dependency `docker-engine-29`
+  --> kits/bottlerocket-core-kit/Cargo.toml:37:1
+   |
+37 | docker-engine-29 = { path = "../../packages/docker-engine-29" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `docker-engine-29`
+warning: unused dependency `docker-init`
+  --> kits/bottlerocket-core-kit/Cargo.toml:38:1
+   |
+38 | docker-init = { path = "../../packages/docker-init" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `docker-init`
+warning: unused dependency `dranet`
+  --> kits/bottlerocket-core-kit/Cargo.toml:39:1
+   |
+39 | dranet = { path = "../../packages/dranet" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `dranet`
+warning: unused dependency `e2fsprogs`
+  --> kits/bottlerocket-core-kit/Cargo.toml:40:1
+   |
+40 | e2fsprogs = { path = "../../packages/e2fsprogs" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `e2fsprogs`
+warning: unused dependency `early-boot-config`
+  --> kits/bottlerocket-core-kit/Cargo.toml:41:1
+   |
+41 | early-boot-config = { path = "../../packages/early-boot-config" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `early-boot-config`
+warning: unused dependency `ecr-credential-helper`
+  --> kits/bottlerocket-core-kit/Cargo.toml:42:1
+   |
+42 | ecr-credential-helper = { path = "../../packages/ecr-credential-helper" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `ecr-credential-helper`
+warning: unused dependency `ecr-credential-provider-1_32`
+  --> kits/bottlerocket-core-kit/Cargo.toml:43:1
+   |
+43 | ecr-credential-provider-1_32 = { path = "../../packages/ecr-credential-provider-1.32" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `ecr-credential-provider-1_32`
+warning: unused dependency `ecr-credential-provider-1_33`
+  --> kits/bottlerocket-core-kit/Cargo.toml:44:1
+   |
+44 | ecr-credential-provider-1_33 = { path = "../../packages/ecr-credential-provider-1.33" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `ecr-credential-provider-1_33`
+warning: unused dependency `ecr-credential-provider-1_34`
+  --> kits/bottlerocket-core-kit/Cargo.toml:45:1
+   |
+45 | ecr-credential-provider-1_34 = { path = "../../packages/ecr-credential-provider-1.34" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `ecr-credential-provider-1_34`
+warning: unused dependency `ecr-credential-provider-1_35`
+  --> kits/bottlerocket-core-kit/Cargo.toml:46:1
+   |
+46 | ecr-credential-provider-1_35 = { path = "../../packages/ecr-credential-provider-1.35" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `ecr-credential-provider-1_35`
+warning: unused dependency `ecr-credential-provider-1_36`
+  --> kits/bottlerocket-core-kit/Cargo.toml:47:1
+   |
+47 | ecr-credential-provider-1_36 = { path = "../../packages/ecr-credential-provider-1.36" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `ecr-credential-provider-1_36`
+warning: unused dependency `ecr-credential-provider-1_37`
+  --> kits/bottlerocket-core-kit/Cargo.toml:48:1
+   |
+48 | ecr-credential-provider-1_37 = { path = "../../packages/ecr-credential-provider-1.37" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `ecr-credential-provider-1_37`
+warning: unused dependency `ecs-agent`
+  --> kits/bottlerocket-core-kit/Cargo.toml:49:1
+   |
+49 | ecs-agent = { path = "../../packages/ecs-agent" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `ecs-agent`
+warning: unused dependency `ecs-gpu-init`
+  --> kits/bottlerocket-core-kit/Cargo.toml:50:1
+   |
+50 | ecs-gpu-init = { path = "../../packages/ecs-gpu-init" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `ecs-gpu-init`
+warning: unused dependency `erofs-utils`
+  --> kits/bottlerocket-core-kit/Cargo.toml:51:1
+   |
+51 | erofs-utils = { path = "../../packages/erofs-utils" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `erofs-utils`
+warning: unused dependency `ethtool`
+  --> kits/bottlerocket-core-kit/Cargo.toml:52:1
+   |
+52 | ethtool = { path = "../../packages/ethtool" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `ethtool`
+warning: unused dependency `filesystem`
+  --> kits/bottlerocket-core-kit/Cargo.toml:53:1
+   |
+53 | filesystem = { path = "../../packages/filesystem" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `filesystem`
+warning: unused dependency `findutils`
+  --> kits/bottlerocket-core-kit/Cargo.toml:54:1
+   |
+54 | findutils = { path = "../../packages/findutils" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `findutils`
+warning: unused dependency `grep`
+  --> kits/bottlerocket-core-kit/Cargo.toml:56:1
+   |
+56 | grep = { path = "../../packages/grep" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `grep`
+warning: unused dependency `host-ctr`
+  --> kits/bottlerocket-core-kit/Cargo.toml:57:1
+   |
+57 | host-ctr = { path = "../../packages/host-ctr" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `host-ctr`
+warning: unused dependency `hwloc`
+  --> kits/bottlerocket-core-kit/Cargo.toml:58:1
+   |
+58 | hwloc = { path = "../../packages/hwloc" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `hwloc`
+warning: unused dependency `iproute`
+  --> kits/bottlerocket-core-kit/Cargo.toml:59:1
+   |
+59 | iproute = { path = "../../packages/iproute" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `iproute`
+warning: unused dependency `iputils`
+  --> kits/bottlerocket-core-kit/Cargo.toml:61:1
+   |
+61 | iputils = { path = "../../packages/iputils" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `iputils`
+warning: unused dependency `kexec-tools`
+  --> kits/bottlerocket-core-kit/Cargo.toml:62:1
+   |
+62 | kexec-tools = { path = "../../packages/kexec-tools" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `kexec-tools`
+warning: unused dependency `keyutils`
+  --> kits/bottlerocket-core-kit/Cargo.toml:63:1
+   |
+63 | keyutils = { path = "../../packages/keyutils" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `keyutils`
+warning: unused dependency `kubernetes-1_32`
+  --> kits/bottlerocket-core-kit/Cargo.toml:65:1
+   |
+65 | kubernetes-1_32 = { path = "../../packages/kubernetes-1.32" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `kubernetes-1_32`
+warning: unused dependency `kubernetes-1_33`
+  --> kits/bottlerocket-core-kit/Cargo.toml:66:1
+   |
+66 | kubernetes-1_33 = { path = "../../packages/kubernetes-1.33" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `kubernetes-1_33`
+warning: unused dependency `kubernetes-1_34`
+  --> kits/bottlerocket-core-kit/Cargo.toml:67:1
+   |
+67 | kubernetes-1_34 = { path = "../../packages/kubernetes-1.34" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `kubernetes-1_34`
+warning: unused dependency `kubernetes-1_35`
+  --> kits/bottlerocket-core-kit/Cargo.toml:68:1
+   |
+68 | kubernetes-1_35 = { path = "../../packages/kubernetes-1.35" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `kubernetes-1_35`
+warning: unused dependency `kubernetes-1_36`
+  --> kits/bottlerocket-core-kit/Cargo.toml:69:1
+   |
+69 | kubernetes-1_36 = { path = "../../packages/kubernetes-1.36" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `kubernetes-1_36`
+warning: unused dependency `kubernetes-1_37`
+  --> kits/bottlerocket-core-kit/Cargo.toml:70:1
+   |
+70 | kubernetes-1_37 = { path = "../../packages/kubernetes-1.37" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `kubernetes-1_37`
+warning: unused dependency `libbpf`
+  --> kits/bottlerocket-core-kit/Cargo.toml:75:1
+   |
+75 | libbpf = { path = "../../packages/libbpf" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `libbpf`
+warning: unused dependency `libgcc`
+  --> kits/bottlerocket-core-kit/Cargo.toml:83:1
+   |
+83 | libgcc = { path = "../../packages/libgcc" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `libgcc`
+warning: unused dependency `libisal`
+  --> kits/bottlerocket-core-kit/Cargo.toml:86:1
+   |
+86 | libisal = { path = "../../packages/libisal" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `libisal`
+warning: unused dependency `libstd-rust`
+   --> kits/bottlerocket-core-kit/Cargo.toml:104:1
+    |
+104 | libstd-rust = { path = "../../packages/libstd-rust" }
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: consider removing the dependency on `libstd-rust`
+warning: unused dependency `login`
+   --> kits/bottlerocket-core-kit/Cargo.toml:111:1
+    |
+111 | login = { path = "../../packages/login" }
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: consider removing the dependency on `login`
+warning: unused dependency `makedumpfile`
+   --> kits/bottlerocket-core-kit/Cargo.toml:112:1
+    |
+112 | makedumpfile = { path = "../../packages/makedumpfile" }
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: consider removing the dependency on `makedumpfile`
+warning: unused dependency `mdadm`
+   --> kits/bottlerocket-core-kit/Cargo.toml:113:1
+    |
+113 | mdadm = { path = "../../packages/mdadm" }
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: consider removing the dependency on `mdadm`
+warning: unused dependency `netdog`
+   --> kits/bottlerocket-core-kit/Cargo.toml:114:1
+    |
+114 | netdog = {path = "../../packages/netdog" }
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: consider removing the dependency on `netdog`
+warning: unused dependency `nftables`
+   --> kits/bottlerocket-core-kit/Cargo.toml:115:1
+    |
+115 | nftables = {path = "../../packages/nftables" }
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: consider removing the dependency on `nftables`
+warning: unused dependency `notation`
+   --> kits/bottlerocket-core-kit/Cargo.toml:116:1
+    |
+116 | notation = { path = "../../packages/notation" }
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: consider removing the dependency on `notation`
+warning: unused dependency `nvidia-container-toolkit`
+   --> kits/bottlerocket-core-kit/Cargo.toml:117:1
+    |
+117 | nvidia-container-toolkit = { path = "../../packages/nvidia-container-toolkit" }
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: consider removing the dependency on `nvidia-container-toolkit`
+warning: unused dependency `nvidia-dra-driver-gpu`
+   --> kits/bottlerocket-core-kit/Cargo.toml:118:1
+    |
+118 | nvidia-dra-driver-gpu = { path = "../../packages/nvidia-dra-driver-gpu" }
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: consider removing the dependency on `nvidia-dra-driver-gpu`
+warning: unused dependency `nvidia-k8s-device-plugin`
+   --> kits/bottlerocket-core-kit/Cargo.toml:119:1
+    |
+119 | nvidia-k8s-device-plugin = { path = "../../packages/nvidia-k8s-device-plugin" }
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: consider removing the dependency on `nvidia-k8s-device-plugin`
+warning: unused dependency `nvme-cli`
+   --> kits/bottlerocket-core-kit/Cargo.toml:120:1
+    |
+120 | nvme-cli = { path = "../../packages/nvme-cli" }
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: consider removing the dependency on `nvme-cli`
+warning: unused dependency `open-vm-tools`
+   --> kits/bottlerocket-core-kit/Cargo.toml:121:1
+    |
+121 | open-vm-tools = { path = "../../packages/open-vm-tools" }
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: consider removing the dependency on `open-vm-tools`
+warning: unused dependency `os`
+   --> kits/bottlerocket-core-kit/Cargo.toml:122:1
+    |
+122 | os = { path = "../../packages/os" }
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: consider removing the dependency on `os`
+warning: unused dependency `pciutils`
+   --> kits/bottlerocket-core-kit/Cargo.toml:123:1
+    |
+123 | pciutils = { path = "../../packages/pciutils" }
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: consider removing the dependency on `pciutils`
+warning: unused dependency `perf`
+   --> kits/bottlerocket-core-kit/Cargo.toml:124:1
+    |
+124 | perf = { path = "../../packages/perf" }
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: consider removing the dependency on `perf`
+warning: unused dependency `pigz`
+   --> kits/bottlerocket-core-kit/Cargo.toml:125:1
+    |
+125 | pigz = { path = "../../packages/pigz" }
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: consider removing the dependency on `pigz`
+warning: unused dependency `policycoreutils`
+   --> kits/bottlerocket-core-kit/Cargo.toml:126:1
+    |
+126 | policycoreutils = { path = "../../packages/policycoreutils" }
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: consider removing the dependency on `policycoreutils`
+warning: unused dependency `procps`
+   --> kits/bottlerocket-core-kit/Cargo.toml:127:1
+    |
+127 | procps = { path = "../../packages/procps" }
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: consider removing the dependency on `procps`
+warning: unused dependency `rdma-core`
+   --> kits/bottlerocket-core-kit/Cargo.toml:128:1
+    |
+128 | rdma-core = { path = "../../packages/rdma-core" }
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: consider removing the dependency on `rdma-core`
+warning: unused dependency `release`
+   --> kits/bottlerocket-core-kit/Cargo.toml:130:1
+    |
+130 | release = { path = "../../packages/release" }
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: consider removing the dependency on `release`
+warning: unused dependency `rottweiler`
+   --> kits/bottlerocket-core-kit/Cargo.toml:131:1
+    |
+131 | rottweiler = { path = "../../packages/rottweiler" }
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: consider removing the dependency on `rottweiler`
+warning: unused dependency `runc`
+   --> kits/bottlerocket-core-kit/Cargo.toml:132:1
+    |
+132 | runc = { path = "../../packages/runc" }
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: consider removing the dependency on `runc`
+warning: unused dependency `selinux-policy`
+   --> kits/bottlerocket-core-kit/Cargo.toml:133:1
+    |
+133 | selinux-policy = { path = "../../packages/selinux-policy" }
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: consider removing the dependency on `selinux-policy`
+warning: unused dependency `soci-snapshotter`
+   --> kits/bottlerocket-core-kit/Cargo.toml:134:1
+    |
+134 | soci-snapshotter = { path = "../../packages/soci-snapshotter" }
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: consider removing the dependency on `soci-snapshotter`
+warning: unused dependency `static-pods`
+   --> kits/bottlerocket-core-kit/Cargo.toml:135:1
+    |
+135 | static-pods = { path = "../../packages/static-pods" }
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: consider removing the dependency on `static-pods`
+warning: unused dependency `strace`
+   --> kits/bottlerocket-core-kit/Cargo.toml:136:1
+    |
+136 | strace = { path = "../../packages/strace" }
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: consider removing the dependency on `strace`
+warning: unused dependency `systemd-257`
+   --> kits/bottlerocket-core-kit/Cargo.toml:139:1
+    |
+139 | systemd-257 = { path = "../../packages/systemd-257" }
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: consider removing the dependency on `systemd-257`
+warning: unused dependency `tpm2-tools`
+   --> kits/bottlerocket-core-kit/Cargo.toml:138:1
+    |
+138 | tpm2-tools = { path = "../../packages/tpm2-tools" }
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: consider removing the dependency on `tpm2-tools`
+warning: unused dependency `xfsprogs`
+   --> kits/bottlerocket-core-kit/Cargo.toml:141:1
+    |
+141 | xfsprogs = { path = "../../packages/xfsprogs" }
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: consider removing the dependency on `xfsprogs`
+warning: `bottlerocket-core-kit` (manifest) generated 85 warnings
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 39.89s
+[cargo-make] INFO - Build Done in 53.37 seconds.

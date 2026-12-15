@@ -1,0 +1,5 @@
+runc version 1.4.4+bottlerocket
+commit: 6d1032fdfb7d3432125806826b50b37ac42b6b23
+spec: 1.3.0
+go: go1.26.12
+libseccomp: 2.6.1

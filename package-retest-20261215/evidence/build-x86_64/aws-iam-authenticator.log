@@ -1,0 +1,34 @@
+Found Twoliter v0.28.0 installed.
+Skipping installation.
+[2026-12-15T04:39:21Z INFO  twoliter::project::lock] Resolving project references to check against lock file
+[2026-12-15T04:39:21Z INFO  twoliter::project::lock::image] Resolving dependency image dependency 'bottlerocket-sdk-0.84.0@public.ecr.aws/bottlerocket/bottlerocket-sdk:v0.84.0'.
+[2026-12-15T04:39:21Z INFO  twoliter::project::lock] Extracting kit dependencies. dependencies=[]
+[2026-12-15T04:39:21Z INFO  twoliter::project::lock] Finished fetching kit dependencies.
+[cargo-make] INFO - cargo make 0.37.24
+[cargo-make] INFO - 
+[cargo-make] INFO - Build File: /home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/tools/Makefile.toml
+[cargo-make] INFO - Task: build-package
+[cargo-make] INFO - Profile: development
+[cargo-make] INFO - Running Task: check-cargo-version
+[cargo-make] INFO - Running Task: setup
+[cargo-make] INFO - Running Task: setup-build
+[cargo-make] INFO - Running Task: fetch-sdk
+[cargo-make] INFO - Running Task: fetch-sources
+[cargo-make] INFO - Running Task: fetch-vendored
+[cargo-make] INFO - Running Task: publish-setup
+04:39:31 [INFO] Found infra config at path: /home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/Infra.toml
+04:39:31 [INFO] No repo config in '/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/Infra.toml' - using local roles/keys
+[cargo-make] INFO - Running Task: cargo-metadata
+[cargo-make] INFO - Running Task: validate-kits
+[cargo-make] INFO - Running Task: build-package
+warning: unused dependency `glibc`
+  --> packages/aws-iam-authenticator/Cargo.toml:20:1
+   |
+20 | glibc = { path = "../glibc" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `glibc`
+warning: `aws-iam-authenticator` (manifest) generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.03s
+[cargo-make] INFO - Build Done in 9.44 seconds.

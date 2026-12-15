@@ -1,0 +1,26 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/ecs",
+    "run",
+    "ecs",
+    "--ami",
+    "ami-03a26adce426a093b",
+    "--region",
+    "us-west-2",
+    "--run-id",
+    "retest-20261215-ecs",
+    "--expect",
+    "ecs-agent=1.108.3",
+    "--cluster",
+    "construct-ecs-warm",
+    "--instance-profile",
+    "construct-ecs-node"
+  ],
+  "started_at": "2026-12-15T04:57:26Z",
+  "exit_code": 1,
+  "finished_at": "2026-12-15T05:08:02Z",
+  "stdout_sha256": "e02a2a99758c77b5a44f36483c36070a5bba87d08f0fc3c1dcf19f05b90c6547",
+  "stderr_sha256": "dc973a785f360cedc5092f3d7c77f171088d1860a22d3a147d0545f3d180763d"
+}

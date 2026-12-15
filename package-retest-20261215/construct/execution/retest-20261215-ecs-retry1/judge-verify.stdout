@@ -1,0 +1,7 @@
+verdict: Pass
+  docker-engine-version-25: not applicable on aws-ecs-4
+  docker-cli-version-25: not applicable on aws-ecs-4
+  version: docker-cli-25 not checked on aws-ecs-4 (scoped to aws-ecs-2*)
+  version: docker-engine-25 not checked on aws-ecs-4 (scoped to aws-ecs-2*)
+  version: ecs-agent expected 1.108.3 observed 1.108.3
+verify: identical to the recorded judgement

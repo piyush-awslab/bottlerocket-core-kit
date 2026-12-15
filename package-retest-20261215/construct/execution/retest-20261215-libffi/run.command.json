@@ -1,0 +1,24 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libffi",
+    "run",
+    "libffi",
+    "--ami",
+    "ami-01048391cf9bda61f",
+    "--region",
+    "us-west-2",
+    "--run-id",
+    "retest-20261215-libffi",
+    "--expect",
+    "libffi=3.8.3",
+    "--instance-profile",
+    "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5"
+  ],
+  "started_at": "2026-12-15T04:57:26Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T05:06:14Z",
+  "stdout_sha256": "981f52b20b46b8e6a5024c17066f2243a5db3709804910708834b8da805277ce",
+  "stderr_sha256": "7f40ac42b97807dfb953616c40e3a24a9be2b64fe626fb240947fbbbc11aab79"
+}

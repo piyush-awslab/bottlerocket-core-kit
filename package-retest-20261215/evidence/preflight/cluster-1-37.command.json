@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "aws",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json",
+    "eks",
+    "describe-cluster",
+    "--name",
+    "construct-warm-1-37"
+  ],
+  "exit_code": 0
+}

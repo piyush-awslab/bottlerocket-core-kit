@@ -1,0 +1,12 @@
+2026-12-15T04:57:26.884741Z  INFO run started run=retest-20261215-ecs dir=~/Repositories/runs/package-retest-20261215/construct/lanes/ecs/runs/retest-20261215-ecs
+2026-12-15T04:57:29.903311Z  INFO launched instance=i-01ce26bd6b03a03dd
+2026-12-15T04:57:29.903346Z  INFO waiting for SSM Online
+2026-12-15T05:07:12.261910Z  INFO deleting resource=EcsTask arn:aws:ecs:us-west-2:858688938258:task/construct-ecs-warm/574297d184bb40a08503283c75e10585
+2026-12-15T05:07:12.477452Z  INFO deleting resource=EcsTask arn:aws:ecs:us-west-2:858688938258:task/construct-ecs-warm/67eab15002d5438f916ddf490d4e0c94
+2026-12-15T05:07:12.728489Z  INFO deleting resource=EcsTask arn:aws:ecs:us-west-2:858688938258:task/construct-ecs-warm/8535569ab87c4d43a55400a3bed0c76a
+2026-12-15T05:07:12.932565Z  INFO deleting resource=EcsContainerInstance arn:aws:ecs:us-west-2:858688938258:container-instance/construct-ecs-warm/f27b4daeba464a5a9808089d490652b8
+2026-12-15T05:07:13.117367Z  INFO deleting resource=Instance i-01ce26bd6b03a03dd
+2026-12-15T05:07:44.172860Z  INFO deleting resource=SecurityGroup sg-039369f5d68c00a34
+2026-12-15T05:07:44.519759Z  INFO deleting resource=EcsTaskDefinition arn:aws:ecs:us-west-2:858688938258:task-definition/brtest-b77e6d4f-awsvpc:1
+2026-12-15T05:07:44.654657Z  INFO deleting resource=EcsTaskDefinition arn:aws:ecs:us-west-2:858688938258:task-definition/brtest-b77e6d4f-bridge:1
+2026-12-15T05:07:44.779885Z  INFO deleting resource=EcsTaskDefinition arn:aws:ecs:us-west-2:858688938258:task-definition/brtest-b77e6d4f-exec:1

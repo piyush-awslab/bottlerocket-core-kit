@@ -1,0 +1,21 @@
+{
+  "package": "makedumpfile",
+  "architecture": "x86_64",
+  "version": "1.8.0",
+  "requested": "1.8.0",
+  "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/makedumpfile/bottlerocket-makedumpfile-1.8.0-1.1797301292.83276c3b.br1.x86_64.rpm",
+  "rpm_identity": [
+    "bottlerocket-makedumpfile",
+    "1.8.0",
+    "1.1797301292.83276c3b.br1",
+    "x86_64"
+  ],
+  "rpm_sha256": "14a0cf7f1cd737b23713e914d0fcd3eb249f50abed6261871b0db38a920fc32a",
+  "files": [
+    {
+      "host_path": "/usr/sbin/makedumpfile",
+      "sha256": "2304dc37a84b0c81f0c86f8c11822d85f8b674c0b1e4fe096abccb4ccf544357",
+      "elf_machine": "Advanced Micro Devices X86-64"
+    }
+  ]
+}

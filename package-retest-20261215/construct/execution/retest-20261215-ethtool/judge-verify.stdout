@@ -1,0 +1,3 @@
+verdict: Pass
+  version: ethtool expected 7.2 observed 7.2
+verify: identical to the recorded judgement

@@ -1,0 +1,11 @@
+schema-version = 2
+release-version = "9.8.2"
+project-vendor = "Bottlerocket"
+
+[vendor.bottlerocket]
+registry = "public.ecr.aws/bottlerocket"
+
+[sdk]
+name = "bottlerocket-sdk"
+version = "0.84.0"
+vendor = "bottlerocket"

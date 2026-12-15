@@ -1,0 +1,30 @@
+{
+  "run_id": "retest-20261215-kubernetes-1-36",
+  "audit_id": "retest-20261215-1-36-cleanup-audit",
+  "cluster": "construct-warm-1-36",
+  "started_at": "2026-12-15T05:09:26Z",
+  "deleted_nodes": [],
+  "access_entry_removed": false,
+  "original_evidence_sha256": "a204a8d43fb7bc7838ff40ff6c3e8ecf6b4a0af088bb8293bccf5c2adc003523",
+  "original_tool_audit_exits": {
+    "validate": 0,
+    "judge-verify": 0,
+    "residue-before": 0,
+    "cleanup": 0,
+    "residue-after": 0
+  },
+  "instance_id": "i-0d51c4b857f634f51",
+  "ami_id": "ami-0b949f1ca3e920fce",
+  "reused_baseline_access": true,
+  "nodes_before": [],
+  "owned_node_absent": true,
+  "nodes_after": [],
+  "owned_namespaces_absent": true,
+  "supplemental_residue_exit": 0,
+  "supplemental_residue_stdout": "info: KubeObject checked on construct-warm-1-36\nno residue\n",
+  "baseline_entry_unchanged": true,
+  "baseline_entries_preserved": true,
+  "caller_entry_absent": false,
+  "finished_at": "2026-12-15T05:09:53Z",
+  "success": true
+}

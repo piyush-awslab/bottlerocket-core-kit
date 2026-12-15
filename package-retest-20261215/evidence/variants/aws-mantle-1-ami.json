@@ -1,0 +1,28 @@
+{
+  "argv": [
+    "cargo",
+    "make",
+    "-e",
+    "BUILDSYS_VARIANT=aws-mantle-1",
+    "-e",
+    "BUILDSYS_ARCH=x86_64",
+    "-e",
+    "BUILDSYS_VERSION_BUILD=retest20261215",
+    "-e",
+    "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+    "-e",
+    "PUBLISH_REGIONS=us-west-2",
+    "-e",
+    "NO_PROGRESS=true",
+    "-e",
+    "BUILDSYS_JOBS=4",
+    "-e",
+    "PUBLISH_AMI_NAME=bottlerocket-aws-mantle-1-retest20261215-e13998bb77b0350382cfc8e6c8c304c4ea961bc0940368b82b4a7fb3049df52b",
+    "ami"
+  ],
+  "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/variants/aws-mantle-1",
+  "started": "2026-12-15T04:56:55.618623+00:00",
+  "exit_code": 0,
+  "finished": "2026-12-15T04:57:14.405457+00:00",
+  "log_sha256": "7ca9c6dc9c45cd05f704be1891e1b24c1f46220eabf20266225eafdfb9c1d2f5"
+}

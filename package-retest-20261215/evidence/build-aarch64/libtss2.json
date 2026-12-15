@@ -1,0 +1,22 @@
+{
+  "package": "libtss2",
+  "arch": "aarch64",
+  "command": [
+    "make",
+    "twoliter",
+    "build-package",
+    "-e",
+    "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+    "-e",
+    "BUILDSYS_JOBS=4"
+  ],
+  "environment": {
+    "ARCH": "aarch64",
+    "PACKAGE": "libtss2"
+  },
+  "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit",
+  "started": "2026-12-15T05:07:44.475584+00:00",
+  "finished": "2026-12-15T05:09:12.806445+00:00",
+  "exit_code": 0,
+  "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-aarch64/libtss2.log"
+}

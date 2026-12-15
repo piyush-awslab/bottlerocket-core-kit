@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "aws",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json",
+    "sts",
+    "get-caller-identity"
+  ],
+  "exit_code": 0
+}

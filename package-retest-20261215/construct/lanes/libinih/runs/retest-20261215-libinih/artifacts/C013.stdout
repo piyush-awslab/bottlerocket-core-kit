@@ -1,0 +1,3 @@
+/local/brtest/retest-20261215-libinih/work/bad.conf: invalid config file option: [data]: brtest_bogus=1
+/local/brtest/retest-20261215-libinih/work/bad.conf: Unrecognised input on line 2. Aborting.
+Parameters parsed from config file /usr/share/xfsprogs/mkfs/default.conf successfully

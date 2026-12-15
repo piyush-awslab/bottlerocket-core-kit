@@ -1,0 +1,13 @@
+{
+    "accessEntry": {
+        "clusterName": "construct-warm-1-37",
+        "principalArn": "arn:aws:iam::858688938258:role/piyush-br-admin",
+        "kubernetesGroups": [],
+        "accessEntryArn": "arn:aws:eks:us-west-2:858688938258:access-entry/construct-warm-1-37/role/858688938258/piyush-br-admin/86d0f330-2865-9dba-5dca-a0255a1dcd54",
+        "createdAt": "2026-11-16T22:00:34.365000+00:00",
+        "modifiedAt": "2026-11-16T22:00:34.365000+00:00",
+        "tags": {},
+        "username": "arn:aws:sts::858688938258:assumed-role/piyush-br-admin/{{SessionName}}",
+        "type": "STANDARD"
+    }
+}

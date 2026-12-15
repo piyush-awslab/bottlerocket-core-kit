@@ -1,0 +1,28 @@
+{
+  "argv": [
+    "cargo",
+    "make",
+    "-e",
+    "BUILDSYS_VARIANT=aws-dev",
+    "-e",
+    "BUILDSYS_ARCH=x86_64",
+    "-e",
+    "BUILDSYS_VERSION_BUILD=retest20261215",
+    "-e",
+    "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+    "-e",
+    "PUBLISH_REGIONS=us-west-2",
+    "-e",
+    "NO_PROGRESS=true",
+    "-e",
+    "BUILDSYS_JOBS=4",
+    "-e",
+    "PUBLISH_AMI_NAME=bottlerocket-aws-dev-retest20261215-9f21ec75fad6e5d855c4d7a8baddc0bc7fa4a5b86bf613042f83e8c3bf321f64",
+    "ami"
+  ],
+  "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/variants/aws-dev",
+  "started": "2026-12-15T04:56:56.090004+00:00",
+  "exit_code": 0,
+  "finished": "2026-12-15T04:57:12.650246+00:00",
+  "log_sha256": "8c96b680a8cf38b65b71b55ae9ac66647b4592d8292b90e18c458b2e11d2c493"
+}

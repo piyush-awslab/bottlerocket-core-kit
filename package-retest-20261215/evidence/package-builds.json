@@ -1,0 +1,1234 @@
+[
+  {
+    "package": "kubernetes-1.32",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "kubernetes-1_32"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T04:35:38.336555+00:00",
+    "finished": "2026-12-15T04:35:54.478851+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-x86_64/kubernetes-1.32.log"
+  },
+  {
+    "package": "kubernetes-1.33",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "kubernetes-1_33"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T04:35:54.479171+00:00",
+    "finished": "2026-12-15T04:36:08.388535+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-x86_64/kubernetes-1.33.log"
+  },
+  {
+    "package": "kubernetes-1.34",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "kubernetes-1_34"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T04:36:08.388885+00:00",
+    "finished": "2026-12-15T04:37:54.986032+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-x86_64/kubernetes-1.34.log"
+  },
+  {
+    "package": "kubernetes-1.35",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "kubernetes-1_35"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T04:37:54.986362+00:00",
+    "finished": "2026-12-15T04:38:04.903647+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-x86_64/kubernetes-1.35.log"
+  },
+  {
+    "package": "kubernetes-1.36",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "kubernetes-1_36"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T04:38:04.903989+00:00",
+    "finished": "2026-12-15T04:38:12.874470+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-x86_64/kubernetes-1.36.log"
+  },
+  {
+    "package": "kubernetes-1.37",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "kubernetes-1_37"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T04:38:12.874806+00:00",
+    "finished": "2026-12-15T04:38:23.441520+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-x86_64/kubernetes-1.37.log"
+  },
+  {
+    "package": "ecr-credential-provider-1.32",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "ecr-credential-provider-1_32"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T04:38:23.441869+00:00",
+    "finished": "2026-12-15T04:38:30.903152+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-x86_64/ecr-credential-provider-1.32.log"
+  },
+  {
+    "package": "ecr-credential-provider-1.33",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "ecr-credential-provider-1_33"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T04:38:30.903454+00:00",
+    "finished": "2026-12-15T04:38:41.717271+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-x86_64/ecr-credential-provider-1.33.log"
+  },
+  {
+    "package": "ecr-credential-provider-1.34",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "ecr-credential-provider-1_34"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T04:38:41.717576+00:00",
+    "finished": "2026-12-15T04:38:51.588005+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-x86_64/ecr-credential-provider-1.34.log"
+  },
+  {
+    "package": "ecr-credential-provider-1.35",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "ecr-credential-provider-1_35"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T04:38:51.588305+00:00",
+    "finished": "2026-12-15T04:38:59.237200+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-x86_64/ecr-credential-provider-1.35.log"
+  },
+  {
+    "package": "ecr-credential-provider-1.36",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "ecr-credential-provider-1_36"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T04:38:59.237510+00:00",
+    "finished": "2026-12-15T04:39:06.611978+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-x86_64/ecr-credential-provider-1.36.log"
+  },
+  {
+    "package": "ecr-credential-provider-1.37",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "ecr-credential-provider-1_37"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T04:39:06.612294+00:00",
+    "finished": "2026-12-15T04:39:13.914484+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-x86_64/ecr-credential-provider-1.37.log"
+  },
+  {
+    "package": "aws-signing-helper",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "aws-signing-helper"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T04:39:13.914814+00:00",
+    "finished": "2026-12-15T04:39:21.295250+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-x86_64/aws-signing-helper.log"
+  },
+  {
+    "package": "aws-iam-authenticator",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "aws-iam-authenticator"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T04:39:21.295551+00:00",
+    "finished": "2026-12-15T04:39:31.234747+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-x86_64/aws-iam-authenticator.log"
+  },
+  {
+    "package": "libffi",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "libffi"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T04:39:31.235085+00:00",
+    "finished": "2026-12-15T04:39:39.502320+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-x86_64/libffi.log"
+  },
+  {
+    "package": "libinih",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "libinih"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T04:39:39.502633+00:00",
+    "finished": "2026-12-15T04:39:47.226849+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-x86_64/libinih.log"
+  },
+  {
+    "package": "libtss2",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "libtss2"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T04:39:47.227170+00:00",
+    "finished": "2026-12-15T04:39:57.211268+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-x86_64/libtss2.log"
+  },
+  {
+    "package": "readline",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "readline"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T04:39:57.211582+00:00",
+    "finished": "2026-12-15T04:40:08.750166+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-x86_64/readline.log"
+  },
+  {
+    "package": "ethtool",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "ethtool"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T04:40:08.750709+00:00",
+    "finished": "2026-12-15T04:40:23.650809+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-x86_64/ethtool.log"
+  },
+  {
+    "package": "iproute",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "iproute"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T04:40:23.651112+00:00",
+    "finished": "2026-12-15T04:40:32.218240+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-x86_64/iproute.log"
+  },
+  {
+    "package": "kmod",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "kmod"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T04:40:32.218594+00:00",
+    "finished": "2026-12-15T04:40:42.650893+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-x86_64/kmod.log"
+  },
+  {
+    "package": "makedumpfile",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "makedumpfile"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T04:40:42.651216+00:00",
+    "finished": "2026-12-15T04:40:52.268196+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-x86_64/makedumpfile.log"
+  },
+  {
+    "package": "nvme-cli",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "nvme-cli"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T04:40:52.268510+00:00",
+    "finished": "2026-12-15T04:41:03.471474+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-x86_64/nvme-cli.log"
+  },
+  {
+    "package": "strace",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "strace"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T04:41:03.471799+00:00",
+    "finished": "2026-12-15T04:41:12.016404+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-x86_64/strace.log"
+  },
+  {
+    "package": "xfsprogs",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "xfsprogs"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T04:41:12.016732+00:00",
+    "finished": "2026-12-15T04:41:26.685428+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-x86_64/xfsprogs.log"
+  },
+  {
+    "package": "rdma-core",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "rdma-core"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T04:41:26.685774+00:00",
+    "finished": "2026-12-15T04:41:35.097415+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-x86_64/rdma-core.log"
+  },
+  {
+    "package": "ecs-agent",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "ecs-agent"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T04:41:35.097742+00:00",
+    "finished": "2026-12-15T04:41:42.901748+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-x86_64/ecs-agent.log"
+  },
+  {
+    "package": "aws-otel-collector",
+    "arch": "x86_64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "x86_64",
+      "PACKAGE": "aws-otel-collector"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+    "started": "2026-12-15T04:41:42.902049+00:00",
+    "finished": "2026-12-15T04:41:52.591549+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-x86_64/aws-otel-collector.log"
+  },
+  {
+    "package": "kubernetes-1.32",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "kubernetes-1_32"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit",
+    "started": "2026-12-15T04:35:38.337128+00:00",
+    "finished": "2026-12-15T04:41:18.540549+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-aarch64/kubernetes-1.32.log"
+  },
+  {
+    "package": "kubernetes-1.33",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "kubernetes-1_33"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit",
+    "started": "2026-12-15T04:41:18.540884+00:00",
+    "finished": "2026-12-15T04:45:15.978576+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-aarch64/kubernetes-1.33.log"
+  },
+  {
+    "package": "kubernetes-1.34",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "kubernetes-1_34"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit",
+    "started": "2026-12-15T04:45:15.978898+00:00",
+    "finished": "2026-12-15T04:49:27.428770+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-aarch64/kubernetes-1.34.log"
+  },
+  {
+    "package": "kubernetes-1.35",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "kubernetes-1_35"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit",
+    "started": "2026-12-15T04:49:27.429097+00:00",
+    "finished": "2026-12-15T04:53:18.819803+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-aarch64/kubernetes-1.35.log"
+  },
+  {
+    "package": "kubernetes-1.36",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "kubernetes-1_36"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit",
+    "started": "2026-12-15T04:53:18.820181+00:00",
+    "finished": "2026-12-15T04:56:54.609471+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-aarch64/kubernetes-1.36.log"
+  },
+  {
+    "package": "kubernetes-1.37",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "kubernetes-1_37"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit",
+    "started": "2026-12-15T04:56:54.609805+00:00",
+    "finished": "2026-12-15T04:59:04.988434+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-aarch64/kubernetes-1.37.log"
+  },
+  {
+    "package": "ecr-credential-provider-1.32",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "ecr-credential-provider-1_32"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit",
+    "started": "2026-12-15T04:59:04.988766+00:00",
+    "finished": "2026-12-15T05:00:01.199585+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-aarch64/ecr-credential-provider-1.32.log"
+  },
+  {
+    "package": "ecr-credential-provider-1.33",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "ecr-credential-provider-1_33"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit",
+    "started": "2026-12-15T05:00:01.199923+00:00",
+    "finished": "2026-12-15T05:00:57.965737+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-aarch64/ecr-credential-provider-1.33.log"
+  },
+  {
+    "package": "ecr-credential-provider-1.34",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "ecr-credential-provider-1_34"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit",
+    "started": "2026-12-15T05:00:57.966039+00:00",
+    "finished": "2026-12-15T05:01:56.719414+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-aarch64/ecr-credential-provider-1.34.log"
+  },
+  {
+    "package": "ecr-credential-provider-1.35",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "ecr-credential-provider-1_35"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit",
+    "started": "2026-12-15T05:01:56.719737+00:00",
+    "finished": "2026-12-15T05:02:52.049916+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-aarch64/ecr-credential-provider-1.35.log"
+  },
+  {
+    "package": "ecr-credential-provider-1.36",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "ecr-credential-provider-1_36"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit",
+    "started": "2026-12-15T05:02:52.050213+00:00",
+    "finished": "2026-12-15T05:03:49.011225+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-aarch64/ecr-credential-provider-1.36.log"
+  },
+  {
+    "package": "ecr-credential-provider-1.37",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "ecr-credential-provider-1_37"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit",
+    "started": "2026-12-15T05:03:49.011529+00:00",
+    "finished": "2026-12-15T05:04:45.604349+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-aarch64/ecr-credential-provider-1.37.log"
+  },
+  {
+    "package": "aws-signing-helper",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "aws-signing-helper"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit",
+    "started": "2026-12-15T05:04:45.604659+00:00",
+    "finished": "2026-12-15T05:05:27.913447+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-aarch64/aws-signing-helper.log"
+  },
+  {
+    "package": "aws-iam-authenticator",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "aws-iam-authenticator"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit",
+    "started": "2026-12-15T05:05:27.913787+00:00",
+    "finished": "2026-12-15T05:06:38.935458+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-aarch64/aws-iam-authenticator.log"
+  },
+  {
+    "package": "libffi",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "libffi"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit",
+    "started": "2026-12-15T05:06:38.935785+00:00",
+    "finished": "2026-12-15T05:07:15.448143+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-aarch64/libffi.log"
+  },
+  {
+    "package": "libinih",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "libinih"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit",
+    "started": "2026-12-15T05:07:15.448438+00:00",
+    "finished": "2026-12-15T05:07:44.475280+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-aarch64/libinih.log"
+  },
+  {
+    "package": "libtss2",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "libtss2"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit",
+    "started": "2026-12-15T05:07:44.475584+00:00",
+    "finished": "2026-12-15T05:09:12.806445+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-aarch64/libtss2.log"
+  },
+  {
+    "package": "readline",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "readline"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit",
+    "started": "2026-12-15T05:09:12.806756+00:00",
+    "finished": "2026-12-15T05:10:44.140307+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-aarch64/readline.log"
+  },
+  {
+    "package": "ethtool",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "ethtool"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit",
+    "started": "2026-12-15T05:10:44.140621+00:00",
+    "finished": "2026-12-15T05:11:38.454424+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-aarch64/ethtool.log"
+  },
+  {
+    "package": "iproute",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "iproute"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit",
+    "started": "2026-12-15T05:11:38.454743+00:00",
+    "finished": "2026-12-15T05:13:42.873162+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-aarch64/iproute.log"
+  },
+  {
+    "package": "kmod",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "kmod"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit",
+    "started": "2026-12-15T05:13:42.873474+00:00",
+    "finished": "2026-12-15T05:14:51.805216+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-aarch64/kmod.log"
+  },
+  {
+    "package": "makedumpfile",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "makedumpfile"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit",
+    "started": "2026-12-15T05:14:51.805506+00:00",
+    "finished": "2026-12-15T05:16:14.109907+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-aarch64/makedumpfile.log"
+  },
+  {
+    "package": "nvme-cli",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "nvme-cli"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit",
+    "started": "2026-12-15T05:16:14.110204+00:00",
+    "finished": "2026-12-15T05:17:17.119189+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-aarch64/nvme-cli.log"
+  },
+  {
+    "package": "strace",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "strace"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit",
+    "started": "2026-12-15T05:17:17.119494+00:00",
+    "finished": "2026-12-15T05:18:07.429590+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-aarch64/strace.log"
+  },
+  {
+    "package": "xfsprogs",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "xfsprogs"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit",
+    "started": "2026-12-15T05:18:07.429916+00:00",
+    "finished": "2026-12-15T05:20:54.855978+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-aarch64/xfsprogs.log"
+  },
+  {
+    "package": "rdma-core",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "rdma-core"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit",
+    "started": "2026-12-15T05:20:54.856295+00:00",
+    "finished": "2026-12-15T05:22:15.855339+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-aarch64/rdma-core.log"
+  },
+  {
+    "package": "ecs-agent",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "ecs-agent"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit",
+    "started": "2026-12-15T05:22:15.855635+00:00",
+    "finished": "2026-12-15T05:23:27.476205+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-aarch64/ecs-agent.log"
+  },
+  {
+    "package": "aws-otel-collector",
+    "arch": "aarch64",
+    "command": [
+      "make",
+      "twoliter",
+      "build-package",
+      "-e",
+      "BUILDSYS_UPSTREAM_SOURCE_FALLBACK=true",
+      "-e",
+      "BUILDSYS_JOBS=4"
+    ],
+    "environment": {
+      "ARCH": "aarch64",
+      "PACKAGE": "aws-otel-collector"
+    },
+    "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit",
+    "started": "2026-12-15T05:23:27.476506+00:00",
+    "finished": "2026-12-15T05:25:20.610102+00:00",
+    "exit_code": 0,
+    "log": "/home/fedora/Repositories/runs/package-retest-20261215/evidence/build-aarch64/aws-otel-collector.log"
+  }
+]

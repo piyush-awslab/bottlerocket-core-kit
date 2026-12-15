@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "./tools/twoliter/twoliter",
+    "update"
+  ],
+  "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/variants/aws-mantle-1",
+  "started": "2026-12-15T04:51:55.548722+00:00",
+  "exit_code": 0,
+  "finished": "2026-12-15T04:51:56.029981+00:00",
+  "log_sha256": "1a1d6d2d8c39307c7df60f485d36fd5b6aa04aa9fe40bb20475d560b961329f2"
+}

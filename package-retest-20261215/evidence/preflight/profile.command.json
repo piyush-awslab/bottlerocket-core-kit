@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "aws",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json",
+    "iam",
+    "get-instance-profile",
+    "--instance-profile-name",
+    "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5"
+  ],
+  "exit_code": 0
+}

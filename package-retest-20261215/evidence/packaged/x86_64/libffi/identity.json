@@ -1,0 +1,21 @@
+{
+  "package": "libffi",
+  "architecture": "x86_64",
+  "version": "3.8.3",
+  "requested": "3.8.3",
+  "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/libffi/bottlerocket-libffi-3.8.3-1.1797301292.83276c3b.br1.x86_64.rpm",
+  "rpm_identity": [
+    "bottlerocket-libffi",
+    "3.8.3",
+    "1.1797301292.83276c3b.br1",
+    "x86_64"
+  ],
+  "rpm_sha256": "a4f1fec9700a44d30adbc9ae93deb4ab0428bf73f6aa7f8ffd6a5f973034e1fb",
+  "files": [
+    {
+      "host_path": "/usr/lib/libffi.so.8.5.3",
+      "sha256": "54efdfd18b56fca01fb5324ca24010c35474f0d4b3fb16f295ed94d6fe91203e",
+      "elf_machine": "Advanced Micro Devices X86-64"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "cargo",
+    "make",
+    "install-twoliter"
+  ],
+  "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/variants/aws-ecs-4",
+  "started": "2026-12-15T04:52:14.176918+00:00",
+  "exit_code": 0,
+  "finished": "2026-12-15T04:52:14.497659+00:00",
+  "log_sha256": "fe0cae7657809c35a41311d6a3f020be892600daba9e2df6f614783cb70e80f2"
+}

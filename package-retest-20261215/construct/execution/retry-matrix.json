@@ -1,0 +1,39 @@
+{
+  "jobs": [
+    {
+      "name": "retest-20261215-ecs-retry1",
+      "repo": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/ecs-retry1",
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/ecs-retry1",
+        "run",
+        "ecs",
+        "--ami",
+        "ami-03a26adce426a093b",
+        "--region",
+        "us-west-2",
+        "--run-id",
+        "retest-20261215-ecs-retry1",
+        "--expect",
+        "ecs-agent=1.108.3",
+        "--cluster",
+        "construct-ecs-warm",
+        "--instance-profile",
+        "construct-ecs-node"
+      ],
+      "test": "ecs",
+      "label": "ecs-retry1",
+      "variant": "aws-ecs-4",
+      "packages": [
+        "ecs-agent"
+      ],
+      "expected_hash_checks": [
+        "ecs-agent-artifact-0"
+      ],
+      "test_definition_sha256": "fd2422f8d4495f884026abe5473db43099e6df31670812d17f2e6f2b1b153b43",
+      "supersedes": "retest-20261215-ecs"
+    }
+  ],
+  "reason": "Restore the missing build-host Session Manager plugin; repeat the unchanged ECS test on the same AMI."
+}

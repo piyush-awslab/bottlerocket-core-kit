@@ -1,0 +1,67 @@
+{
+  "variant": "aws-k8s-1.34",
+  "ami_output_file": "/home/fedora/Repositories/runs/package-retest-20261215/variants/aws-k8s-1.34/build/images/x86_64-aws-k8s-1.34/1.71.0-retest20261215/bottlerocket-aws-k8s-1.34-x86_64-1.71.0-retest20261215-amis.json",
+  "images": {
+    "us-west-2": {
+      "id": "ami-03b91c2008688d3d5",
+      "name": "bottlerocket-aws-k8s-1.34-retest20261215-e11288e5f2d5882c799ef9b255fb0906f16d28533dec737ac706fbebb72fd039",
+      "public": false,
+      "launch_permissions": []
+    }
+  },
+  "disk_identity": {
+    "variant": "aws-k8s-1.34",
+    "disks": {
+      "bottlerocket-aws-k8s-1.34-x86_64-1.71.0-retest20261215.img.lz4": "9d640557ef8aa844a9c4735889cbe29b72d9e3ebda4e152f02a0b85abe4a820f",
+      "bottlerocket-aws-k8s-1.34-x86_64-1.71.0-retest20261215-data.img.lz4": "657d2eda6d438b1c115e486b167c5c8df8a0f39e85d38404d801d976b4a89652"
+    },
+    "combined_sha256": "e11288e5f2d5882c799ef9b255fb0906f16d28533dec737ac706fbebb72fd039",
+    "ami_name": "bottlerocket-aws-k8s-1.34-retest20261215-e11288e5f2d5882c799ef9b255fb0906f16d28533dec737ac706fbebb72fd039"
+  },
+  "aws_image": {
+    "PlatformDetails": "Linux/UNIX",
+    "UsageOperation": "RunInstances",
+    "BlockDeviceMappings": [
+      {
+        "Ebs": {
+          "DeleteOnTermination": true,
+          "SnapshotId": "snap-034cb946bb8fa2be7",
+          "VolumeSize": 2,
+          "VolumeType": "gp3",
+          "Encrypted": false
+        },
+        "DeviceName": "/dev/xvda"
+      },
+      {
+        "Ebs": {
+          "DeleteOnTermination": true,
+          "SnapshotId": "snap-095199028e694f70a",
+          "VolumeSize": 20,
+          "VolumeType": "gp3",
+          "Encrypted": false
+        },
+        "DeviceName": "/dev/xvdb"
+      }
+    ],
+    "Description": "bottlerocket-aws-k8s-1.34-retest20261215-e11288e5f2d5882c799ef9b255fb0906f16d28533dec737ac706fbebb72fd039",
+    "EnaSupport": true,
+    "Hypervisor": "xen",
+    "Name": "bottlerocket-aws-k8s-1.34-retest20261215-e11288e5f2d5882c799ef9b255fb0906f16d28533dec737ac706fbebb72fd039",
+    "RootDeviceName": "/dev/xvda",
+    "RootDeviceType": "ebs",
+    "SriovNetSupport": "simple",
+    "VirtualizationType": "hvm",
+    "BootMode": "uefi-preferred",
+    "ImdsSupport": "v2.0",
+    "DeregistrationProtection": "disabled",
+    "FreeTierEligible": true,
+    "ImageId": "ami-03b91c2008688d3d5",
+    "ImageLocation": "858688938258/bottlerocket-aws-k8s-1.34-retest20261215-e11288e5f2d5882c799ef9b255fb0906f16d28533dec737ac706fbebb72fd039",
+    "State": "available",
+    "OwnerId": "858688938258",
+    "CreationDate": "2026-12-15T04:52:12.000Z",
+    "Public": false,
+    "Architecture": "x86_64",
+    "ImageType": "machine"
+  }
+}

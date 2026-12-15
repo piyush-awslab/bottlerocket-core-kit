@@ -1,0 +1,200 @@
+{
+  "run_id": "retest-20261215-ecs-retry1",
+  "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/ecs-retry1/runs/retest-20261215-ecs-retry1",
+  "run_exit": 0,
+  "artifacts_sha256": "77c05271a69f28b2ad3dd3d153bb8d2aabcff3821779667e5fe1e95704a6f488",
+  "verdict": "PASS",
+  "evidence_sha256": "3f115a15a7e02fcc069706c79af47f7d438004f9049b61cc9cbb97992a411272",
+  "audits": {
+    "validate": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/ecs-retry1",
+        "validate",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/ecs-retry1/runs/retest-20261215-ecs-retry1/evidence.json"
+      ],
+      "started_at": "2026-12-15T05:13:13Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T05:13:13Z",
+      "stdout_sha256": "91eba5ace6dd79fe83262e415bfe2e4506b6f7006153b97b65f4df8650701e0a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "judge-verify": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/ecs-retry1",
+        "judge",
+        "--verify",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/ecs-retry1/runs/retest-20261215-ecs-retry1/evidence.json"
+      ],
+      "started_at": "2026-12-15T05:13:13Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T05:13:13Z",
+      "stdout_sha256": "488213e3218cf7aa76eaf71924980d85c02280f63ad563119fb8f34acb05b7f3",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "residue-before": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/ecs-retry1",
+        "residue",
+        "--run-id",
+        "retest-20261215-ecs-retry1",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-15T05:13:13Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T05:13:31Z",
+      "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "cleanup": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/ecs-retry1",
+        "cleanup",
+        "--run-id",
+        "retest-20261215-ecs-retry1",
+        "--region",
+        "us-west-2",
+        "--runs-dir",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/ecs-retry1/runs"
+      ],
+      "started_at": "2026-12-15T05:13:31Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T05:13:49Z",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "residue-after": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/ecs-retry1",
+        "residue",
+        "--run-id",
+        "retest-20261215-ecs-retry1",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-15T05:13:49Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T05:14:06Z",
+      "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "reasons": [
+    "docker-engine-version-25: not applicable on aws-ecs-4",
+    "docker-cli-version-25: not applicable on aws-ecs-4",
+    "version: docker-cli-25 not checked on aws-ecs-4 (scoped to aws-ecs-2*)",
+    "version: docker-engine-25 not checked on aws-ecs-4 (scoped to aws-ecs-2*)",
+    "version: ecs-agent expected 1.108.3 observed 1.108.3"
+  ],
+  "target": {
+    "ami_id": "ami-03a26adce426a093b",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [
+    "vpc-branch-eni: not tested: needs the account-wide awsvpcTrunking setting, which brtest leaves off (A3)",
+    "ecs-eni: not tested: only the ECS agent's netlib platforms call it, and the EC2 agent never uses them (ecs-agent netlib/platform/common_linux.go:819, A4)",
+    "vpc-tunnel: not tested: only the ECS agent's netlib platforms call it, and the EC2 agent never uses them (ecs-agent netlib/platform/common_linux.go:893-897, A4)",
+    "vpc-bridge: not tested: the EC2 ECS agent never calls it: no agent Go file names it, and awsvpc tasks use vpc-eni or vpc-branch-eni (ecs-agent task_linux.go:322-335, A4)",
+    "version of amazon-ecs-cni-plugins (2026.05.0): observed, not asserted",
+    "version of amazon-ssm-agent-plugin (amazon-ssm-agent) (3.3.5828.0): observed, not asserted",
+    "version of amazon-vpc-cni-plugins (1.3): observed, not asserted",
+    "version of docker-cli-29 (29.9.3): observed, not asserted",
+    "version of docker-engine-29 (29.9.3): observed, not asserted",
+    "version of docker-init (19.03.15): observed, not asserted"
+  ],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "sg-0fb3c5ce0319787d5",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-072784d889fd89800",
+        "kind": "Instance"
+      },
+      {
+        "id": "arn:aws:ecs:us-west-2:858688938258:container-instance/construct-ecs-warm/842c59a5828c4fa4a0a5d89707ebb17b",
+        "kind": "EcsContainerInstance"
+      },
+      {
+        "id": "arn:aws:ecs:us-west-2:858688938258:task-definition/brtest-3c4a74d0-bridge:1",
+        "kind": "EcsTaskDefinition"
+      },
+      {
+        "id": "arn:aws:ecs:us-west-2:858688938258:task/construct-ecs-warm/07ba79166c2b45589fc327717d3ed1e2",
+        "kind": "EcsTask"
+      },
+      {
+        "id": "arn:aws:ecs:us-west-2:858688938258:task-definition/brtest-3c4a74d0-exec:1",
+        "kind": "EcsTaskDefinition"
+      },
+      {
+        "id": "arn:aws:ecs:us-west-2:858688938258:task/construct-ecs-warm/f11a2bdaf58d4a97a30a39ce837d9775",
+        "kind": "EcsTask"
+      },
+      {
+        "id": "arn:aws:ecs:us-west-2:858688938258:task-definition/brtest-3c4a74d0-awsvpc:1",
+        "kind": "EcsTaskDefinition"
+      },
+      {
+        "id": "arn:aws:ecs:us-west-2:858688938258:task/construct-ecs-warm/fa664caa03d2474da885a144a8e148a1",
+        "kind": "EcsTask"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "arn:aws:ecs:us-west-2:858688938258:task/construct-ecs-warm/07ba79166c2b45589fc327717d3ed1e2",
+        "kind": "EcsTask"
+      },
+      {
+        "id": "arn:aws:ecs:us-west-2:858688938258:task/construct-ecs-warm/f11a2bdaf58d4a97a30a39ce837d9775",
+        "kind": "EcsTask"
+      },
+      {
+        "id": "arn:aws:ecs:us-west-2:858688938258:task/construct-ecs-warm/fa664caa03d2474da885a144a8e148a1",
+        "kind": "EcsTask"
+      },
+      {
+        "id": "arn:aws:ecs:us-west-2:858688938258:container-instance/construct-ecs-warm/842c59a5828c4fa4a0a5d89707ebb17b",
+        "kind": "EcsContainerInstance"
+      },
+      {
+        "id": "i-072784d889fd89800",
+        "kind": "Instance"
+      },
+      {
+        "id": "eni-0e849039ec8eefd99",
+        "kind": "NetworkInterface"
+      },
+      {
+        "id": "sg-0fb3c5ce0319787d5",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "arn:aws:ecs:us-west-2:858688938258:task-definition/brtest-3c4a74d0-awsvpc:1",
+        "kind": "EcsTaskDefinition"
+      },
+      {
+        "id": "arn:aws:ecs:us-west-2:858688938258:task-definition/brtest-3c4a74d0-bridge:1",
+        "kind": "EcsTaskDefinition"
+      },
+      {
+        "id": "arn:aws:ecs:us-west-2:858688938258:task-definition/brtest-3c4a74d0-exec:1",
+        "kind": "EcsTaskDefinition"
+      }
+    ]
+  },
+  "finished_at": "2026-12-15T05:14:06Z"
+}

@@ -1,0 +1,28 @@
+{
+  "state": "complete",
+  "pid": 1784517,
+  "started_at": "2026-12-15T04:57:26Z",
+  "run_id": "retest-20261215-libtss2",
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libtss2",
+    "run",
+    "libtss2",
+    "--ami",
+    "ami-0b4664d988ff2fb06",
+    "--region",
+    "us-west-2",
+    "--run-id",
+    "retest-20261215-libtss2",
+    "--expect",
+    "libtss2=4.2.3",
+    "--instance-profile",
+    "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5"
+  ],
+  "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libtss2/runs/retest-20261215-libtss2",
+  "run_exit": 0,
+  "run_finished_at": "2026-12-15T05:07:05Z",
+  "verdict": "PASS",
+  "finished_at": "2026-12-15T05:07:59Z"
+}

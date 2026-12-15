@@ -1,0 +1,41 @@
+{
+  "run_id": "retest-20261215-xfsprogs",
+  "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/xfsprogs/runs/retest-20261215-xfsprogs",
+  "run_exit": 0,
+  "artifacts_sha256": "77c05271a69f28b2ad3dd3d153bb8d2aabcff3821779667e5fe1e95704a6f488",
+  "verdict": "PASS",
+  "evidence_sha256": "f1f038e26a91d428204fc0774c161fd73b618e176f6d86bc474954d420ca29d5",
+  "audits": {},
+  "reasons": [
+    "version: xfsprogs expected 7.3.0 observed 7.3.0"
+  ],
+  "target": {
+    "ami_id": "ami-01b82234c9b4b21e3",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "sg-002f002efe51f1a76",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-0dc558e03f2375b4b",
+        "kind": "Instance"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "i-0dc558e03f2375b4b",
+        "kind": "Instance"
+      },
+      {
+        "id": "sg-002f002efe51f1a76",
+        "kind": "SecurityGroup"
+      }
+    ]
+  }
+}

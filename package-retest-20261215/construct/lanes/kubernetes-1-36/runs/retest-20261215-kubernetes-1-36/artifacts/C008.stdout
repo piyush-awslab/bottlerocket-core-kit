@@ -1,0 +1,195 @@
+{
+    "apiVersion": "v1",
+    "kind": "Node",
+    "metadata": {
+        "annotations": {
+            "alpha.kubernetes.io/provided-node-ip": "10.1.0.229",
+            "node.alpha.kubernetes.io/ttl": "0",
+            "volumes.kubernetes.io/controller-managed-attach-detach": "true"
+        },
+        "creationTimestamp": "2026-12-15T04:57:48Z",
+        "labels": {
+            "beta.kubernetes.io/arch": "amd64",
+            "beta.kubernetes.io/instance-type": "m5.large",
+            "beta.kubernetes.io/os": "linux",
+            "failure-domain.beta.kubernetes.io/region": "us-west-2",
+            "failure-domain.beta.kubernetes.io/zone": "us-west-2a",
+            "k8s.io/cloud-provider-aws": "57e04a81af5502eca3e2d01c5f179af6",
+            "kubernetes.io/arch": "amd64",
+            "kubernetes.io/hostname": "ip-10-1-0-229.us-west-2.compute.internal",
+            "kubernetes.io/os": "linux",
+            "node.kubernetes.io/instance-type": "m5.large",
+            "topology.k8s.aws/zone-id": "usw2-az2",
+            "topology.kubernetes.io/region": "us-west-2",
+            "topology.kubernetes.io/zone": "us-west-2a"
+        },
+        "name": "ip-10-1-0-229.us-west-2.compute.internal",
+        "resourceVersion": "14469594",
+        "uid": "9a9f993d-2d0f-49b7-abdf-f9204bd47eeb"
+    },
+    "spec": {
+        "providerID": "aws:///us-west-2a/i-0d51c4b857f634f51",
+        "taints": [
+            {
+                "effect": "NoSchedule",
+                "key": "brtest.play/test",
+                "value": "true"
+            }
+        ]
+    },
+    "status": {
+        "addresses": [
+            {
+                "address": "10.1.0.229",
+                "type": "InternalIP"
+            },
+            {
+                "address": "44.244.36.35",
+                "type": "ExternalIP"
+            },
+            {
+                "address": "ip-10-1-0-229.us-west-2.compute.internal",
+                "type": "InternalDNS"
+            },
+            {
+                "address": "ip-10-1-0-229.us-west-2.compute.internal",
+                "type": "Hostname"
+            },
+            {
+                "address": "ec2-44-244-36-35.us-west-2.compute.amazonaws.com",
+                "type": "ExternalDNS"
+            }
+        ],
+        "allocatable": {
+            "cpu": "1930m",
+            "ephemeral-storage": "18191325562",
+            "hugepages-1Gi": "0",
+            "hugepages-2Mi": "0",
+            "memory": "7314960Ki",
+            "pods": "29"
+        },
+        "capacity": {
+            "cpu": "2",
+            "ephemeral-storage": "20414Mi",
+            "hugepages-1Gi": "0",
+            "hugepages-2Mi": "0",
+            "memory": "8005136Ki",
+            "pods": "29"
+        },
+        "conditions": [
+            {
+                "lastHeartbeatTime": "2026-12-15T05:01:11Z",
+                "lastTransitionTime": "2026-12-15T04:57:47Z",
+                "message": "kubelet has sufficient memory available",
+                "reason": "KubeletHasSufficientMemory",
+                "status": "False",
+                "type": "MemoryPressure"
+            },
+            {
+                "lastHeartbeatTime": "2026-12-15T05:01:11Z",
+                "lastTransitionTime": "2026-12-15T04:57:47Z",
+                "message": "kubelet has no disk pressure",
+                "reason": "KubeletHasNoDiskPressure",
+                "status": "False",
+                "type": "DiskPressure"
+            },
+            {
+                "lastHeartbeatTime": "2026-12-15T05:01:11Z",
+                "lastTransitionTime": "2026-12-15T04:57:47Z",
+                "message": "kubelet has sufficient PID available",
+                "reason": "KubeletHasSufficientPID",
+                "status": "False",
+                "type": "PIDPressure"
+            },
+            {
+                "lastHeartbeatTime": "2026-12-15T05:01:11Z",
+                "lastTransitionTime": "2026-12-15T04:58:03Z",
+                "message": "kubelet is posting ready status",
+                "reason": "KubeletReady",
+                "status": "True",
+                "type": "Ready"
+            }
+        ],
+        "daemonEndpoints": {
+            "kubeletEndpoint": {
+                "Port": 10250
+            }
+        },
+        "declaredFeatures": [
+            "ExtendWebSocketsToKubelet",
+            "InPlacePodLevelResourcesVerticalScaling",
+            "InPlacePodVerticalScalingInitContainers",
+            "RestartAllContainersOnContainerExits"
+        ],
+        "features": {
+            "supplementalGroupsPolicy": true
+        },
+        "images": [
+            {
+                "names": [
+                    "602401143452.dkr.ecr.us-west-2.amazonaws.com/amazon-k8s-cni-init@sha256:57866ee72791f6564a316a8e9ad5df0737200f64cbfcbf6ad4153b5bc80f4fb6",
+                    "602401143452.dkr.ecr.us-west-2.amazonaws.com/amazon-k8s-cni-init:v1.22.4-eksbuild.3"
+                ],
+                "sizeBytes": 69724381
+            },
+            {
+                "names": [
+                    "602401143452.dkr.ecr.us-west-2.amazonaws.com/amazon-k8s-cni@sha256:7ba0bb50de053432467d1cc629dfc846de4e534f00b73828a1ff33fcee70c8e7",
+                    "602401143452.dkr.ecr.us-west-2.amazonaws.com/amazon-k8s-cni:v1.22.4-eksbuild.3"
+                ],
+                "sizeBytes": 57915596
+            },
+            {
+                "names": [
+                    "602401143452.dkr.ecr.us-west-2.amazonaws.com/eks/kube-proxy@sha256:b5f884e507e05c8d05159cb9d28e57435cf7e90ef4af4110c6d6157d7bbbef92",
+                    "602401143452.dkr.ecr.us-west-2.amazonaws.com/eks/kube-proxy:v1.36.0-eksbuild.25"
+                ],
+                "sizeBytes": 35059164
+            },
+            {
+                "names": [
+                    "602401143452.dkr.ecr.us-west-2.amazonaws.com/amazon/aws-network-policy-agent@sha256:c8555b6f2aed6d795a1637e0fe7f1f47cca2465354438157bdc8d8a6beb61045",
+                    "602401143452.dkr.ecr.us-west-2.amazonaws.com/amazon/aws-network-policy-agent:v1.4.0-eksbuild.1"
+                ],
+                "sizeBytes": 33957519
+            },
+            {
+                "names": [
+                    "localhost/kubernetes/pause:0.1.0"
+                ],
+                "sizeBytes": 92951
+            }
+        ],
+        "nodeInfo": {
+            "architecture": "amd64",
+            "bootID": "739aa138-91f5-43e4-b564-ad604631b47e",
+            "containerRuntimeVersion": "containerd://2.3.8+bottlerocket",
+            "kernelVersion": "6.18.62",
+            "kubeProxyVersion": "",
+            "kubeletVersion": "v1.36.5-eks-fad04b7",
+            "machineID": "ec23dd3ffb9a0cc6286e42f883cf4767",
+            "operatingSystem": "linux",
+            "osImage": "Bottlerocket OS 1.71.0 (aws-k8s-1.36)",
+            "swap": {
+                "capacity": 1073737728
+            },
+            "systemUUID": "ec23dd3f-fb9a-0cc6-286e-42f883cf4767"
+        },
+        "runtimeHandlers": [
+            {
+                "features": {
+                    "recursiveReadOnlyMounts": true,
+                    "userNamespaces": true
+                },
+                "name": ""
+            },
+            {
+                "features": {
+                    "recursiveReadOnlyMounts": true,
+                    "userNamespaces": true
+                },
+                "name": "runc"
+            }
+        ]
+    }
+}

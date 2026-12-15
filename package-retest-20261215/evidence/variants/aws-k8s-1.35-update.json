@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "./tools/twoliter/twoliter",
+    "update"
+  ],
+  "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/variants/aws-k8s-1.35",
+  "started": "2026-12-15T04:43:06.669936+00:00",
+  "exit_code": 0,
+  "finished": "2026-12-15T04:43:07.189992+00:00",
+  "log_sha256": "b9b0730f68e920e5095848b4c88aae0bbe06a1ee00fee48427126a817c9f1b0f"
+}

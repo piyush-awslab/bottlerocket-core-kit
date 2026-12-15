@@ -1,0 +1,9 @@
+{
+  "variant": "aws-mantle-1",
+  "disks": {
+    "bottlerocket-aws-mantle-1-x86_64-1.71.0-retest20261215.img.lz4": "fc472887bbd957eb58649cebb0247ed90e063c3b7f77cc628f518c041715038b",
+    "bottlerocket-aws-mantle-1-x86_64-1.71.0-retest20261215-data.img.lz4": "365250a4632cbf135fdfb300f53345277d83d2d4cc9308c99fa8c5e75580367e"
+  },
+  "combined_sha256": "e13998bb77b0350382cfc8e6c8c304c4ea961bc0940368b82b4a7fb3049df52b",
+  "ami_name": "bottlerocket-aws-mantle-1-retest20261215-e13998bb77b0350382cfc8e6c8c304c4ea961bc0940368b82b4a7fb3049df52b"
+}

@@ -1,0 +1,43 @@
+{
+  "run_id": "retest-20261215-rdma-core",
+  "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/rdma-core/runs/retest-20261215-rdma-core",
+  "run_exit": 3,
+  "artifacts_sha256": "77c05271a69f28b2ad3dd3d153bb8d2aabcff3821779667e5fe1e95704a6f488",
+  "verdict": "PARTIAL",
+  "evidence_sha256": "c935bc863d71b209d5afbfb008feb47e4dbca2ece50798efc307b9ded8eded0f",
+  "audits": {},
+  "reasons": [
+    "rdma-traffic: not provable: no shipped program moves RDMA data: rdma-core.spec %exclude's the pingpong, rping and rdma_client/server tools"
+  ],
+  "target": {
+    "ami_id": "ami-01b82234c9b4b21e3",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [
+    "rdma-traffic: not provable: no shipped program moves RDMA data: rdma-core.spec %exclude's the pingpong, rping and rdma_client/server tools"
+  ],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "sg-044cacbbbe74e6ea5",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-08db8081dcdf684e1",
+        "kind": "Instance"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "i-08db8081dcdf684e1",
+        "kind": "Instance"
+      },
+      {
+        "id": "sg-044cacbbbe74e6ea5",
+        "kind": "SecurityGroup"
+      }
+    ]
+  }
+}

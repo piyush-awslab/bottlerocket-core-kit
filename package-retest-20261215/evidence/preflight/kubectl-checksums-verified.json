@@ -1,0 +1,41 @@
+{
+  "checks": [
+    {
+      "binary": "/home/fedora/Repositories/runs/package-retest-20261215/construct/tools/kubectl-1.32",
+      "expected_sha256": "db2ae479a63f3665d7f704ab18c0d4d4050144237980763221835b7305703c4c",
+      "actual_sha256": "db2ae479a63f3665d7f704ab18c0d4d4050144237980763221835b7305703c4c",
+      "matched": true
+    },
+    {
+      "binary": "/home/fedora/Repositories/runs/package-retest-20261215/construct/tools/kubectl-1.33",
+      "expected_sha256": "316d712726d857c20744c57cb36aa47cfc79bc0af7e82cebf3780244b654c073",
+      "actual_sha256": "316d712726d857c20744c57cb36aa47cfc79bc0af7e82cebf3780244b654c073",
+      "matched": true
+    },
+    {
+      "binary": "/home/fedora/Repositories/runs/package-retest-20261215/construct/tools/kubectl-1.34",
+      "expected_sha256": "90b7b9058ffeb5c10710bb1c73f541eaf426fb1b4e87df435db669de9a2564a2",
+      "actual_sha256": "90b7b9058ffeb5c10710bb1c73f541eaf426fb1b4e87df435db669de9a2564a2",
+      "matched": true
+    },
+    {
+      "binary": "/home/fedora/Repositories/runs/package-retest-20261215/construct/tools/kubectl-1.35",
+      "expected_sha256": "3cfeaf80be482b435b0aa214aff6e0b2c312ee23c0ff20810c75517b6004c6eb",
+      "actual_sha256": "3cfeaf80be482b435b0aa214aff6e0b2c312ee23c0ff20810c75517b6004c6eb",
+      "matched": true
+    },
+    {
+      "binary": "/home/fedora/Repositories/runs/package-retest-20261215/construct/tools/kubectl-1.36",
+      "expected_sha256": "33bc88a24c3b09cf55bfd59e6ca977881b61fc3f25ab65bc80c65b430248648e",
+      "actual_sha256": "33bc88a24c3b09cf55bfd59e6ca977881b61fc3f25ab65bc80c65b430248648e",
+      "matched": true
+    },
+    {
+      "binary": "/home/fedora/Repositories/runs/package-retest-20261215/construct/tools/kubectl-1.37",
+      "expected_sha256": "65691ff77eb6fa44c908b77a1082c9f092c3b9733b5cefabec0d1104890e21a8",
+      "actual_sha256": "65691ff77eb6fa44c908b77a1082c9f092c3b9733b5cefabec0d1104890e21a8",
+      "matched": true
+    }
+  ],
+  "note": "Upstream sidecars contain only a raw digest. The preceding sha256sum --check command expected a two-column manifest; direct SHA-256 comparison correctly validates the supplied format."
+}

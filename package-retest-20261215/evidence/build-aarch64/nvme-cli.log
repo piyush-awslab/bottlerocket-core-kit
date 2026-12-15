@@ -1,0 +1,35 @@
+Found Twoliter v0.28.0 installed.
+Skipping installation.
+[2026-12-15T05:16:14Z INFO  twoliter::project::lock] Resolving project references to check against lock file
+[2026-12-15T05:16:14Z INFO  twoliter::project::lock::image] Resolving dependency image dependency 'bottlerocket-sdk-0.84.0@public.ecr.aws/bottlerocket/bottlerocket-sdk:v0.84.0'.
+[2026-12-15T05:16:14Z INFO  twoliter::project::lock] Extracting kit dependencies. dependencies=[]
+[2026-12-15T05:16:14Z INFO  twoliter::project::lock] Finished fetching kit dependencies.
+[cargo-make] INFO - cargo make 0.37.24
+[cargo-make] INFO - 
+[cargo-make] INFO - Build File: /home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit/build/tools/Makefile.toml
+[cargo-make] INFO - Task: build-package
+[cargo-make] INFO - Profile: development
+[cargo-make] INFO - Running Task: check-cargo-version
+[cargo-make] INFO - Running Task: setup
+[cargo-make] INFO - Running Task: setup-build
+[cargo-make] INFO - Running Task: fetch-sdk
+[cargo-make] INFO - Running Task: fetch-sources
+[cargo-make] INFO - Running Task: fetch-vendored
+[cargo-make] INFO - Running Task: publish-setup
+05:16:26 [INFO] No infra config at '/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit/Infra.toml' - using local roles/keys
+[cargo-make] INFO - Running Task: cargo-metadata
+[cargo-make] INFO - Running Task: validate-kits
+[cargo-make] INFO - Running Task: build-package
+   Compiling libjson-c v0.1.0 (/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit/packages/libjson-c)
+   Compiling nvme-cli v0.1.0 (/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit/packages/nvme-cli)
+warning: unused dependency `libjson-c`
+  --> packages/nvme-cli/Cargo.toml:20:1
+   |
+20 | libjson-c = { path = "../libjson-c" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `libjson-c`
+warning: `nvme-cli` (manifest) generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 50.99s
+[cargo-make] INFO - Build Done in 62.51 seconds.

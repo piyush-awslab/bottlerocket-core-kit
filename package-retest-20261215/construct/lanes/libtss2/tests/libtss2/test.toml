@@ -1,0 +1,116 @@
+format = 1
+name = "libtss2"
+summary = "tpm2-tools talks to the NitroTPM through the libtss2 libraries."
+covers = ["libtss2"]
+variants = ["aws-mantle-1"]
+host = "changes-host"
+baseline = false
+
+[[fixture]]
+id = "work"
+kind = "scratch"
+dirs = ["ld"]
+
+[[check]]
+id = "getcap"
+kind = "functional"
+purpose = "tpm2_getcap reads the TPM's fixed properties, with every symbol bound at startup"
+context = "host"
+argv = ["env", "LD_BIND_NOW=1", "LD_DEBUG=bindings", "LD_DEBUG_OUTPUT=${work.path}/ld/b", "tpm2_getcap", "-T", "device:/dev/tpmrm0", "properties-fixed"]
+expect = { exit = 0, stdout-matches = '(?m)^TPM2_PT_MANUFACTURER:' }
+
+[[check]]
+id = "binds-esys"
+kind = "functional"
+purpose = "tpm2_getcap binds Esys_ symbols to libtss2-esys from /usr/lib"
+context = "host"
+argv = ["grep", "-r", "-l", "-E", 'to (/(x86_64|aarch64)-bottlerocket-linux-gnu/sys-root)?/usr/lib/libtss2-esys\.so\.[0-9]+ \[0\]: normal symbol .Esys_', "${work.path}/ld"]
+expect = { exit = 0 }
+
+[[check]]
+id = "binds-sys"
+kind = "functional"
+purpose = "the ESAPI library binds Tss2_Sys_ symbols to libtss2-sys from /usr/lib"
+context = "host"
+argv = ["grep", "-r", "-l", "-E", 'to (/(x86_64|aarch64)-bottlerocket-linux-gnu/sys-root)?/usr/lib/libtss2-sys\.so\.[0-9]+ \[0\]: normal symbol .Tss2_Sys_', "${work.path}/ld"]
+expect = { exit = 0 }
+
+[[check]]
+id = "binds-mu"
+kind = "functional"
+purpose = "Tss2_MU_ marshalling symbols bind to libtss2-mu from /usr/lib"
+context = "host"
+argv = ["grep", "-r", "-l", "-E", 'to (/(x86_64|aarch64)-bottlerocket-linux-gnu/sys-root)?/usr/lib/libtss2-mu\.so\.[0-9]+ \[0\]: normal symbol .Tss2_MU_', "${work.path}/ld"]
+expect = { exit = 0 }
+
+[[check]]
+id = "binds-rc"
+kind = "functional"
+purpose = "Tss2_RC_ symbols bind to libtss2-rc from /usr/lib"
+context = "host"
+argv = ["grep", "-r", "-l", "-E", 'to (/(x86_64|aarch64)-bottlerocket-linux-gnu/sys-root)?/usr/lib/libtss2-rc\.so\.[0-9]+ \[0\]: normal symbol .Tss2_RC_', "${work.path}/ld"]
+expect = { exit = 0 }
+
+[[check]]
+id = "binds-tctildr"
+kind = "functional"
+purpose = "Tss2_TctiLdr_ symbols bind to libtss2-tctildr from /usr/lib"
+context = "host"
+argv = ["grep", "-r", "-l", "-E", 'to (/(x86_64|aarch64)-bottlerocket-linux-gnu/sys-root)?/usr/lib/libtss2-tctildr\.so\.[0-9]+ \[0\]: normal symbol .Tss2_TctiLdr_', "${work.path}/ld"]
+expect = { exit = 0 }
+
+[[check]]
+id = "loads-tcti-device"
+kind = "functional"
+purpose = "the TCTI loader opens libtss2-tcti-device from /usr/lib and binds its symbols"
+context = "host"
+argv = ["grep", "-r", "-l", "-E", 'binding file (/(x86_64|aarch64)-bottlerocket-linux-gnu/sys-root)?/usr/lib/libtss2-tcti-device\.so\.[0-9]+ \[0\] to ', "${work.path}/ld"]
+expect = { exit = 0 }
+
+[[check]]
+id = "libtss2-artifact-0"
+kind = "version-proof"
+purpose = "the running libtss2 file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/lib/libtss2-esys.so.0.0.1"]
+expect = { exit = 0, stdout-trimmed-equals = "b2f49b13da4f97f4bf702e693b97d51d73c2281144892a71a2b1955ee0017a08  /usr/lib/libtss2-esys.so.0.0.1" }
+
+[[check]]
+id = "libtss2-artifact-1"
+kind = "version-proof"
+purpose = "the running libtss2 file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/lib/libtss2-mu.so.0.0.1"]
+expect = { exit = 0, stdout-trimmed-equals = "99d3ede770b90be3403e8216b6c77b9cad2ed122cf56b0861512b568d56beb46  /usr/lib/libtss2-mu.so.0.0.1" }
+
+[[check]]
+id = "libtss2-artifact-2"
+kind = "version-proof"
+purpose = "the running libtss2 file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/lib/libtss2-rc.so.0.0.0"]
+expect = { exit = 0, stdout-trimmed-equals = "082f90afae18e3a3557926343e9a1e9f1257743768faeb9d5efe777603a8b5a3  /usr/lib/libtss2-rc.so.0.0.0" }
+
+[[check]]
+id = "libtss2-artifact-3"
+kind = "version-proof"
+purpose = "the running libtss2 file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/lib/libtss2-sys.so.1.0.1"]
+expect = { exit = 0, stdout-trimmed-equals = "9dfd13d6c1856087b53fc070807c9f93f88d0a32641634370aee33ade47bbfe0  /usr/lib/libtss2-sys.so.1.0.1" }
+
+[[check]]
+id = "libtss2-artifact-4"
+kind = "version-proof"
+purpose = "the running libtss2 file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/lib/libtss2-tcti-device.so.0.0.0"]
+expect = { exit = 0, stdout-trimmed-equals = "b33abd726aa1f59d371c77385be18e1e18d6c07800e00ea917639d66aeb343ab  /usr/lib/libtss2-tcti-device.so.0.0.0" }
+
+[[check]]
+id = "libtss2-artifact-5"
+kind = "version-proof"
+purpose = "the running libtss2 file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/lib/libtss2-tctildr.so.0.0.0"]
+expect = { exit = 0, stdout-trimmed-equals = "1fe0836ced1c0f1b1f0e18658dd99a676adda3e0313ff687905e3bfc12f38c25  /usr/lib/libtss2-tctildr.so.0.0.0" }

@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "aws",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json",
+    "ecs",
+    "describe-clusters",
+    "--clusters",
+    "construct-ecs-warm"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n    \"clusters\": [\n        {\n            \"clusterArn\": \"arn:aws:ecs:us-west-2:858688938258:cluster/construct-ecs-warm\",\n            \"clusterName\": \"construct-ecs-warm\",\n            \"status\": \"ACTIVE\",\n            \"registeredContainerInstancesCount\": 0,\n            \"runningTasksCount\": 0,\n            \"pendingTasksCount\": 0,\n            \"activeServicesCount\": 0,\n            \"statistics\": [],\n            \"tags\": [],\n            \"settings\": [],\n            \"capacityProviders\": [],\n            \"defaultCapacityProviderStrategy\": []\n        }\n    ],\n    \"failures\": []\n}\n",
+  "stderr": ""
+}

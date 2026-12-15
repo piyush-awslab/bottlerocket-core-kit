@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/signing-helper",
+    "judge",
+    "--verify",
+    "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/signing-helper/runs/retest-20261215-signing-helper/evidence.json"
+  ],
+  "started_at": "2026-12-15T05:06:39Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T05:06:39Z",
+  "stdout_sha256": "18786f592524e767a11c762ed315fdcc5049cd61af6b0416bf0538b151cee8d2",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

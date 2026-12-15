@@ -1,0 +1,66 @@
+{
+    "tasks": [
+        {
+            "attachments": [],
+            "attributes": [
+                {
+                    "name": "ecs.cpu-architecture",
+                    "value": "x86_64"
+                }
+            ],
+            "availabilityZone": "us-west-2a",
+            "clusterArn": "arn:aws:ecs:us-west-2:858688938258:cluster/construct-ecs-warm",
+            "connectivity": "CONNECTED",
+            "connectivityAt": "2026-12-15T05:00:25.640000+00:00",
+            "containerInstanceArn": "arn:aws:ecs:us-west-2:858688938258:container-instance/construct-ecs-warm/f27b4daeba464a5a9808089d490652b8",
+            "containers": [
+                {
+                    "containerArn": "arn:aws:ecs:us-west-2:858688938258:container/construct-ecs-warm/574297d184bb40a08503283c75e10585/ab8dd660-3abb-42f2-9832-0fdfb8245000",
+                    "taskArn": "arn:aws:ecs:us-west-2:858688938258:task/construct-ecs-warm/574297d184bb40a08503283c75e10585",
+                    "name": "probe",
+                    "image": "858688938258.dkr.ecr.us-west-2.amazonaws.com/brtest/probe:al2023-minimal-c64f3b683d01",
+                    "imageDigest": "sha256:c64f3b683d01c1c874831adc6a7b5a2fd6f0f9affd58bc638939a9f46cc03543",
+                    "runtimeId": "f449a737b641c0db90518e8ced45884c7352628ad9c894dcc9a3a5c7fde5c1ab",
+                    "lastStatus": "STOPPED",
+                    "exitCode": 0,
+                    "networkBindings": [],
+                    "networkInterfaces": [],
+                    "healthStatus": "UNKNOWN",
+                    "cpu": "0",
+                    "memory": "64"
+                }
+            ],
+            "cpu": "0",
+            "createdAt": "2026-12-15T05:00:25.640000+00:00",
+            "desiredStatus": "STOPPED",
+            "enableExecuteCommand": false,
+            "executionStoppedAt": "2026-12-15T05:00:30.657000+00:00",
+            "group": "family:brtest-b77e6d4f-bridge",
+            "healthStatus": "UNKNOWN",
+            "lastStatus": "STOPPED",
+            "launchType": "EC2",
+            "memory": "64",
+            "overrides": {
+                "containerOverrides": [
+                    {
+                        "name": "probe"
+                    }
+                ],
+                "inferenceAcceleratorOverrides": []
+            },
+            "pullStartedAt": "2026-12-15T05:00:27.839000+00:00",
+            "pullStoppedAt": "2026-12-15T05:00:30.348000+00:00",
+            "startedAt": "2026-12-15T05:00:30.471000+00:00",
+            "startedBy": "brtest-b77e6d4f",
+            "stopCode": "EssentialContainerExited",
+            "stoppedAt": "2026-12-15T05:00:30.666000+00:00",
+            "stoppedReason": "Essential container in task exited",
+            "stoppingAt": "2026-12-15T05:00:30.666000+00:00",
+            "tags": [],
+            "taskArn": "arn:aws:ecs:us-west-2:858688938258:task/construct-ecs-warm/574297d184bb40a08503283c75e10585",
+            "taskDefinitionArn": "arn:aws:ecs:us-west-2:858688938258:task-definition/brtest-b77e6d4f-bridge:1",
+            "version": 4
+        }
+    ],
+    "failures": []
+}

@@ -1,0 +1,36 @@
+format = 1
+name = "aws-signing-helper"
+summary = "The packaged helper loads a disposable RSA key/certificate and emits the SHA256 signature independently calculated and verified by OpenSSL."
+covers = ["aws-signing-helper"]
+variants = ["aws-k8s-1.32", "aws-k8s-1.33", "aws-k8s-1.34", "aws-k8s-1.35", "aws-k8s-1.36", "aws-k8s-1.37"]
+host = "changes-host"
+baseline = false
+
+[[fixture]]
+id = "work"
+kind = "scratch"
+files = { "test-key.pem" = { from = "data/test-key.pem" }, "test-cert.pem" = { from = "data/test-cert.pem" } }
+
+[[check]]
+id = "signing-helper-version"
+kind = "version-proof"
+purpose = "the helper reports the package inventory version"
+context = "host"
+argv = ["aws_signing_helper", "version"]
+expect = { exit = 0, stdout-has-version-of = "aws-signing-helper" }
+
+[[check]]
+id = "rsa-sha256-signature"
+kind = "functional"
+purpose = "RSA PKCS1 v1.5 signing over the helper's fixed message matches the independent OpenSSL signature"
+context = "host"
+argv = ["aws_signing_helper", "sign-string", "--private-key", "${work.path}/test-key.pem", "--certificate", "${work.path}/test-cert.pem", "--digest", "SHA256", "--format", "text"]
+expect = { exit = 0, stdout-trimmed-equals = "5866aba907e8258cbc244aa4110123d41670b326ff4ec365fc2010d0783904972c920f6592b04be3e3b00cea1fb0c86ad672f714737bde05c7559c48632bd6263aeec6de0b9e0f7f37a6471649ef63ff4757eacef6e6ddc59228311f2ddab00f2fa1e5d82a078ac4aef403c143d33da72c77a78a29ff6aee4cc9dc854a4ae62a5e109d236199b28b5ffcad659de6a1771e8165da64759ec1be8f6c64c87b72a2b9712cb7352e845fe6e56a61fab4db0ad7fe65e0f96bcff6a85159656c916521b37ea0cfd04a2a647c4f63b5ddf401d91a4e5ad038a7b39b654f79f0ff39c37e56f996fcaf038340b7fba39a9ea074644b46a17521a243ce7516c489e08e58b6" }
+
+[[check]]
+id = "aws-signing-helper-artifact-0"
+kind = "version-proof"
+purpose = "the running aws-signing-helper file matches the exact built RPM bytes"
+context = "host"
+argv = ["sha256sum", "/usr/bin/aws_signing_helper"]
+expect = { exit = 0, stdout-trimmed-equals = "6a3ce7a70cb1dfb24abdf5c6619db17e0f43b6aa6f8b64c3825d24d201dba641  /usr/bin/aws_signing_helper" }

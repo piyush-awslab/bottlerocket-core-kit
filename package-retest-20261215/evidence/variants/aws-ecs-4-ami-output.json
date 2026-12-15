@@ -1,0 +1,68 @@
+{
+  "variant": "aws-ecs-4",
+  "ami_output_file": "/home/fedora/Repositories/runs/package-retest-20261215/variants/aws-ecs-4/build/images/x86_64-aws-ecs-4/1.71.0-retest20261215/bottlerocket-aws-ecs-4-x86_64-1.71.0-retest20261215-amis.json",
+  "images": {
+    "us-west-2": {
+      "id": "ami-03a26adce426a093b",
+      "name": "bottlerocket-aws-ecs-4-retest20261215-9a34f617a0acdd2fe075fe04ed1123a7ccfb6c0d7cf6deeb0139a5e79bf182af",
+      "public": false,
+      "launch_permissions": []
+    }
+  },
+  "disk_identity": {
+    "variant": "aws-ecs-4",
+    "disks": {
+      "bottlerocket-aws-ecs-4-x86_64-1.71.0-retest20261215.img.lz4": "509017ecebb069e5567268795feba1d3a126b4d18cefb5b00ca1473c13d66eae",
+      "bottlerocket-aws-ecs-4-x86_64-1.71.0-retest20261215-data.img.lz4": "b432b8fef3dbe7a83ba656754b3f5da6cd6d4f6f851ba541a5be691f22e5e2d6"
+    },
+    "combined_sha256": "9a34f617a0acdd2fe075fe04ed1123a7ccfb6c0d7cf6deeb0139a5e79bf182af",
+    "ami_name": "bottlerocket-aws-ecs-4-retest20261215-9a34f617a0acdd2fe075fe04ed1123a7ccfb6c0d7cf6deeb0139a5e79bf182af"
+  },
+  "aws_image": {
+    "PlatformDetails": "Linux/UNIX",
+    "UsageOperation": "RunInstances",
+    "BlockDeviceMappings": [
+      {
+        "Ebs": {
+          "DeleteOnTermination": true,
+          "SnapshotId": "snap-07483f4b6f82a1b75",
+          "VolumeSize": 2,
+          "VolumeType": "gp3",
+          "Encrypted": false
+        },
+        "DeviceName": "/dev/xvda"
+      },
+      {
+        "Ebs": {
+          "DeleteOnTermination": true,
+          "SnapshotId": "snap-0c55925969e612f0e",
+          "VolumeSize": 20,
+          "VolumeType": "gp3",
+          "Encrypted": false
+        },
+        "DeviceName": "/dev/xvdb"
+      }
+    ],
+    "Description": "This variant is in preview. It contains the newly released Docker v29.0.0 along with features related to image verification and encrypted storage.",
+    "EnaSupport": true,
+    "Hypervisor": "xen",
+    "Name": "bottlerocket-aws-ecs-4-retest20261215-9a34f617a0acdd2fe075fe04ed1123a7ccfb6c0d7cf6deeb0139a5e79bf182af",
+    "RootDeviceName": "/dev/xvda",
+    "RootDeviceType": "ebs",
+    "SriovNetSupport": "simple",
+    "VirtualizationType": "hvm",
+    "BootMode": "uefi",
+    "TpmSupport": "v2.0",
+    "ImdsSupport": "v2.0",
+    "DeregistrationProtection": "disabled",
+    "FreeTierEligible": true,
+    "ImageId": "ami-03a26adce426a093b",
+    "ImageLocation": "858688938258/bottlerocket-aws-ecs-4-retest20261215-9a34f617a0acdd2fe075fe04ed1123a7ccfb6c0d7cf6deeb0139a5e79bf182af",
+    "State": "available",
+    "OwnerId": "858688938258",
+    "CreationDate": "2026-12-15T04:57:15.000Z",
+    "Public": false,
+    "Architecture": "x86_64",
+    "ImageType": "machine"
+  }
+}

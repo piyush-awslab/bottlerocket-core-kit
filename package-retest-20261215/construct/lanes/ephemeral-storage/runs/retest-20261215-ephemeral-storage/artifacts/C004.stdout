@@ -1,0 +1,11 @@
+MD_LEVEL=raid0
+MD_DEVICES=2
+MD_METADATA=1.2
+MD_UUID=821bf1e1:19eb14b1:9b490705:07d8df65
+MD_DEVNAME=ephemeral
+MD_RESHAPE_ACTIVE=False
+MD_NAME=any:ephemeral
+MD_DEVICE_dev_nvme2n1_ROLE=0
+MD_DEVICE_dev_nvme2n1_DEV=/dev/nvme2n1
+MD_DEVICE_dev_nvme3n1_ROLE=1
+MD_DEVICE_dev_nvme3n1_DEV=/dev/nvme3n1

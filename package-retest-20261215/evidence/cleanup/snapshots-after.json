@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "aws",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json",
+    "ec2",
+    "describe-snapshots",
+    "--owner-ids",
+    "858688938258",
+    "--filters",
+    "Name=snapshot-id,Values=snap-012d8da9947c6cba0,snap-01416ccc66c6c3882,snap-02317745637f7865a,snap-034cb946bb8fa2be7,snap-03db295307c2325bc,snap-04e79bce922212268,snap-055f88c572468c65a,snap-06b098718a34ac4fa,snap-07483f4b6f82a1b75,snap-08bf68217266b4d87,snap-095199028e694f70a,snap-09e687d66ffe28bc6,snap-09eff48bd90aef082,snap-0b6958f1658328dd5,snap-0c55925969e612f0e,snap-0d6d1359cd6893a0a,snap-0f004924e9923bf37,snap-0fc689269b505f421"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n    \"Snapshots\": []\n}\n",
+  "stderr": ""
+}

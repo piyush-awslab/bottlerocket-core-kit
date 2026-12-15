@@ -1,0 +1,21 @@
+{
+  "package": "kmod",
+  "architecture": "x86_64",
+  "version": "34.4",
+  "requested": "34.4",
+  "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/kmod/bottlerocket-kmod-34.4-1.1797301292.83276c3b.br1.x86_64.rpm",
+  "rpm_identity": [
+    "bottlerocket-kmod",
+    "34.4",
+    "1.1797301292.83276c3b.br1",
+    "x86_64"
+  ],
+  "rpm_sha256": "9c3e08e93b0dad60a0064f9526eec1e581deecc7349aceb3c138c3892ac441aa",
+  "files": [
+    {
+      "host_path": "/usr/bin/kmod",
+      "sha256": "49dd99eb70e25ccaa247b4e76118a5f67d77c06fd45506d3e2d3cbadb6faf1c3",
+      "elf_machine": "Advanced Micro Devices X86-64"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "./tools/twoliter/twoliter",
+    "update"
+  ],
+  "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/variants/aws-ecs-4",
+  "started": "2026-12-15T04:52:14.498107+00:00",
+  "exit_code": 0,
+  "finished": "2026-12-15T04:52:14.988832+00:00",
+  "log_sha256": "0a0ba1c1acea499ae8ff72659561df34476fc0bc63676ba44f720f3ec09d8d55"
+}

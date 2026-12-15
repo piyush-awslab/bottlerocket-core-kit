@@ -1,0 +1,28 @@
+{
+  "state": "complete",
+  "pid": 1784517,
+  "started_at": "2026-12-15T04:57:26Z",
+  "run_id": "retest-20261215-aws-otel-collector",
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/aws-otel-collector",
+    "run",
+    "aws-otel-collector",
+    "--ami",
+    "ami-01048391cf9bda61f",
+    "--region",
+    "us-west-2",
+    "--run-id",
+    "retest-20261215-aws-otel-collector",
+    "--expect",
+    "aws-otel-collector=0.51.0",
+    "--instance-profile",
+    "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5"
+  ],
+  "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/aws-otel-collector/runs/retest-20261215-aws-otel-collector",
+  "run_exit": 0,
+  "run_finished_at": "2026-12-15T05:06:50Z",
+  "verdict": "PASS",
+  "finished_at": "2026-12-15T05:07:45Z"
+}

@@ -1,0 +1,5 @@
+2026-12-15T04:57:26.890469Z  INFO run started run=retest-20261215-libffi dir=~/Repositories/runs/package-retest-20261215/construct/lanes/libffi/runs/retest-20261215-libffi
+2026-12-15T04:57:28.531771Z  INFO launched instance=i-0e7868838a0cb6e32
+2026-12-15T04:57:28.531805Z  INFO waiting for SSM Online
+2026-12-15T05:05:23.320751Z  INFO deleting resource=Instance i-0e7868838a0cb6e32
+2026-12-15T05:05:54.552969Z  INFO deleting resource=SecurityGroup sg-07bcb2a75aac3e5ab

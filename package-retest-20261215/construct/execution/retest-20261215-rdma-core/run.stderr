@@ -1,0 +1,5 @@
+2026-12-15T04:57:26.902708Z  INFO run started run=retest-20261215-rdma-core dir=~/Repositories/runs/package-retest-20261215/construct/lanes/rdma-core/runs/retest-20261215-rdma-core
+2026-12-15T04:57:28.368637Z  INFO launched instance=i-08db8081dcdf684e1
+2026-12-15T04:57:28.368789Z  INFO waiting for SSM Online
+2026-12-15T05:03:34.655605Z  INFO deleting resource=Instance i-08db8081dcdf684e1
+2026-12-15T05:04:00.605310Z  INFO deleting resource=SecurityGroup sg-044cacbbbe74e6ea5

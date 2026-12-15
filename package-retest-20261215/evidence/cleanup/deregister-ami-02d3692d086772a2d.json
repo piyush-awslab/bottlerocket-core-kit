@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "aws",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json",
+    "ec2",
+    "deregister-image",
+    "--image-id",
+    "ami-02d3692d086772a2d"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n    \"Return\": true,\n    \"DeleteSnapshotResults\": []\n}\n",
+  "stderr": ""
+}

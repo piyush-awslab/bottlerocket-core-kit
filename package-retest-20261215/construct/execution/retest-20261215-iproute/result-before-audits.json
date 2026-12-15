@@ -1,0 +1,41 @@
+{
+  "run_id": "retest-20261215-iproute",
+  "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/iproute/runs/retest-20261215-iproute",
+  "run_exit": 0,
+  "artifacts_sha256": "77c05271a69f28b2ad3dd3d153bb8d2aabcff3821779667e5fe1e95704a6f488",
+  "verdict": "PASS",
+  "evidence_sha256": "7911d0092e0924589014e9f589ce6e956c3ff1795cda51f7ab5d12679064a4ed",
+  "audits": {},
+  "reasons": [
+    "version: iproute expected 7.3.0 observed 7.3.0"
+  ],
+  "target": {
+    "ami_id": "ami-01b82234c9b4b21e3",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "sg-0a558c154769e9792",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-08d51562d7d08a7ba",
+        "kind": "Instance"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "i-08d51562d7d08a7ba",
+        "kind": "Instance"
+      },
+      {
+        "id": "sg-0a558c154769e9792",
+        "kind": "SecurityGroup"
+      }
+    ]
+  }
+}

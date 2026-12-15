@@ -1,0 +1,41 @@
+{
+  "run_id": "retest-20261215-signing-helper",
+  "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/signing-helper/runs/retest-20261215-signing-helper",
+  "run_exit": 0,
+  "artifacts_sha256": "77c05271a69f28b2ad3dd3d153bb8d2aabcff3821779667e5fe1e95704a6f488",
+  "verdict": "PASS",
+  "evidence_sha256": "330e69d1aaa87cf3205420db65edaa1de0317fc5e3cf9a4bc544a629088f3a8c",
+  "audits": {},
+  "reasons": [
+    "version: aws-signing-helper expected 1.8.7 observed 1.8.7"
+  ],
+  "target": {
+    "ami_id": "ami-01b82234c9b4b21e3",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "sg-0703227f0c922b886",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-082b8cb5c04ee5b45",
+        "kind": "Instance"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "i-082b8cb5c04ee5b45",
+        "kind": "Instance"
+      },
+      {
+        "id": "sg-0703227f0c922b886",
+        "kind": "SecurityGroup"
+      }
+    ]
+  }
+}

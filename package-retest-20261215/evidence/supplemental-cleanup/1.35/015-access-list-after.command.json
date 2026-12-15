@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "aws",
+    "eks",
+    "list-access-entries",
+    "--cluster-name",
+    "construct-warm-1-35",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json"
+  ],
+  "started_at": "2026-12-15T05:09:57Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T05:09:58Z",
+  "stdout_sha256": "655677fd44dbcb3d05feb0e1f502d002e91f8f5a62a18c78c59693aeb2d6442d",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

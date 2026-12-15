@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "cargo",
+    "make",
+    "install-twoliter"
+  ],
+  "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/variants/aws-mantle-1",
+  "started": "2026-12-15T04:51:55.350138+00:00",
+  "exit_code": 0,
+  "finished": "2026-12-15T04:51:55.548291+00:00",
+  "log_sha256": "482c09fec262fbab54e4c4246c80487d652ae09027f4cb8fdc2128d7ccf2d47d"
+}

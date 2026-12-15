@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "aws",
+    "sts",
+    "get-caller-identity",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json"
+  ],
+  "started_at": "2026-12-15T04:57:21Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T04:57:21Z",
+  "stdout_sha256": "16ebd2792f98b327a198a9f2c8b3e2605df1e788db5226ef85bf3570eae02704",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

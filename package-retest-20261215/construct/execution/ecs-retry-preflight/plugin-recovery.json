@@ -1,0 +1,21 @@
+{
+  "source": "/home/fedora/Repositories/runs/host-package-updates-20261215/construct/tools/session-manager-plugin",
+  "destination": "/home/fedora/Repositories/runs/package-retest-20261215/construct/tools/session-manager-plugin",
+  "sha256": "223b3143b61c16eeb288c7c8068a5064a47bdd97f0a7ad051193792f9652de68",
+  "original_path_lookup": null,
+  "restored_path_lookup": "/home/fedora/Repositories/runs/package-retest-20261215/construct/tools/session-manager-plugin",
+  "version_receipt": {
+    "argv": [
+      "/home/fedora/Repositories/runs/package-retest-20261215/construct/tools/session-manager-plugin",
+      "--version"
+    ],
+    "started_at": "2026-12-15T05:09:06Z",
+    "exit_code": 0,
+    "finished_at": "2026-12-15T05:09:06Z",
+    "stdout_sha256": "e98cb635485588ae557d76d853852f85a5bac383db71f713e5af55f558ac30fd",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "original_failure": "\naws: [ERROR]: SessionManagerPlugin is not found. Please refer to SessionManager Documentation here: http://docs.aws.amazon.com/console/systems-manager/session-manager-plugin-not-found\n",
+  "original_evidence_sha256": "27aed7980f990d03e83aa341b9ad94ff371714259256bfdd554d0833efc37fd7",
+  "product_and_test_definition_unchanged": true
+}

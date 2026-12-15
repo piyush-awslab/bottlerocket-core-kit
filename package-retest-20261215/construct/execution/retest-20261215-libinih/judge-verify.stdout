@@ -1,0 +1,3 @@
+verdict: Pass
+  version: libinih expected 63 observed 63
+verify: identical to the recorded judgement

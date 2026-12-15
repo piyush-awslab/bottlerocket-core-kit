@@ -1,0 +1,118 @@
+{
+    "cluster": {
+        "name": "construct-warm-1-34",
+        "arn": "arn:aws:eks:us-west-2:858688938258:cluster/construct-warm-1-34",
+        "createdAt": "2026-10-15T09:34:58.648000+00:00",
+        "version": "1.34",
+        "endpoint": "https://73F1B667BEE6D405994F96744F715D4F.gr7.us-west-2.eks.amazonaws.com",
+        "roleArn": "arn:aws:iam::858688938258:role/construct-eks-1-34-ClusterRole-7X68xrxib5UO",
+        "resourcesVpcConfig": {
+            "subnetIds": [
+                "subnet-008bb44aa3ecb32aa",
+                "subnet-04d24cba73c24d55f"
+            ],
+            "securityGroupIds": [],
+            "clusterSecurityGroupId": "sg-096209b612946fa5c",
+            "vpcId": "vpc-0b8026a9e61475daa",
+            "endpointPublicAccess": true,
+            "endpointPrivateAccess": true,
+            "publicAccessCidrs": [
+                "0.0.0.0/0"
+            ],
+            "controlPlaneEgressMode": "AWS_MANAGED"
+        },
+        "kubernetesNetworkConfig": {
+            "serviceIpv4Cidr": "172.20.0.0/16",
+            "ipFamily": "ipv4",
+            "elasticLoadBalancing": {
+                "enabled": false
+            }
+        },
+        "logging": {
+            "clusterLogging": [
+                {
+                    "types": [
+                        "api",
+                        "audit",
+                        "authenticator"
+                    ],
+                    "enabled": true
+                },
+                {
+                    "types": [
+                        "controllerManager",
+                        "scheduler"
+                    ],
+                    "enabled": false
+                }
+            ]
+        },
+        "identity": {
+            "oidc": {
+                "issuer": "https://oidc.eks.us-west-2.amazonaws.com/id/73F1B667BEE6D405994F96744F715D4F"
+            }
+        },
+        "status": "ACTIVE",
+        "certificateAuthority": {
+            "data": "LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSURNVENDQWhtZ0F3SUJBZ0lRQjhtb3lvSXY3MXpmUVhPNk9GRE1wVEFOQmdrcWhraUc5dzBCQVFzRkFEQW4KTVJBd0RnWURWUVFLRXdkQlYxTWdSVXRUTVJNd0VRWURWUVFERXdwcmRXSmxjbTVsZEdWek1CNFhEVEkyTVRBeApOVEE1TXpVeE1sb1hEVE14TVRBeE5EQTVNelV4TWxvd0p6RVFNQTRHQTFVRUNoTUhRVmRUSUVWTFV6RVRNQkVHCkExVUVBeE1LYTNWaVpYSnVaWFJsY3pDQ0FTSXdEUVlKS29aSWh2Y05BUUVCQlFBRGdnRVBBRENDQVFvQ2dnRUIKQUwza1RYUXJYbWI3eFB6Ui9aTHUzazMrVzgwRzBBMlpnTVYxd2dMa2JjMnpiNG0rTWdHSUxKT1ZaTmJCS0lkeQpYWDVpVXZsVzBFbXF4dnVzMHc4dmREVVpoZjl6OWtSQzk1UXZ1bk5wRlB4Sm1lTnhEL1pBSHp1ZUJlRjdKUmk1Ck1VSXBzZFhsT0tQM0NRajZWY0NhWE1qVVVtTTMzUE0rNGFnNndpQWMrRlZGa2xVaVg2eW5aREorUUR0USs2N1IKcC9xUFV3TzdrN1c1LytTTWtieTFQbzlnOU4rdkphbFY0TUVmWVc2UC8rRXNmMHFpVEJxQ0thYzFYVWQ2SkNVegpSVDByRngxeXg2TTd4cnFBMXF0YjJKaU52RWlHM2tIMmRMK2hFanVRWCtZbkI4NlpkSTA5eHhNcXdQeTVtZ1BvClRUTVJkUlllbzNheHJVbVhDandVQVFrQ0F3RUFBYU5aTUZjd0RnWURWUjBQQVFIL0JBUURBZ0trTUE4R0ExVWQKRXdFQi93UUZNQU1CQWY4d0hRWURWUjBPQkJZRUZFUkJ4VnBNQmdKYXRkYWFnWWF0QXE2TUFMNm1NQlVHQTFVZApFUVFPTUF5Q0NtdDFZbVZ5Ym1WMFpYTXdEUVlKS29aSWh2Y05BUUVMQlFBRGdnRUJBSk8xTVF3MGU1bVJTNTh1CldaRHRDd01GaVpPLzJLSndnT0M4YUFVWS9ucFEyYXN5eHh2R002Y1JSWFdFZFpFak96TXBqVGtZTUF1S2lkZWUKY0RIeTJsam1oLzZqU1BNV3IvL3NPWUFVR2Q3RkpiS1Axa0RCWnJxSzM1OEYza3BHYTJWdG9sL1BNbnByU0RPNAp2TUxqLzZPVG5od282YUJGSTFLeVRKV3BDMzFSSnphZytrUVhKa3Y3bTl5ZGxRaStpeWtEbWY5WGE4M1J1TDNQCjZsZllqNGhLUUFXWERjdnV0RHp4RVJ3dUQzd0VnbzNGck9wOW51cVR6SktaclRXKzZRcityNlJpOGY3Rk1lL3MKaE5GRkpCa21SNEd3bzZEdGRvRm8vcDdIRGRVb1FZS3krdW15TnNCenRoeTZySzlNMVU1K1IyajlaUXdhOHdJUwpWOWdMSTRZPQotLS0tLUVORCBDRVJUSUZJQ0FURS0tLS0tCg==",
+            "active": {
+                "id": "1281d313-606b-354f-b986-32617362c53e",
+                "activatedBy": "EKS"
+            }
+        },
+        "platformVersion": "eks.39",
+        "tags": {
+            "aws:cloudformation:stack-name": "construct-eks-1-34",
+            "aws:cloudformation:stack-id": "arn:aws:cloudformation:us-west-2:858688938258:stack/construct-eks-1-34/a13a4840-c87b-11f1-aee9-0affd534b0ab",
+            "symphony:managed": "true",
+            "construct:k8s-version": "1.34",
+            "aws:cloudformation:logical-id": "Cluster",
+            "construct:lifecycle": "persistent",
+            "construct:role": "eks-warm-cluster",
+            "construct:owner": "construct",
+            "symphony:shared": "test-env"
+        },
+        "accessConfig": {
+            "authenticationMode": "API"
+        },
+        "upgradePolicy": {
+            "supportType": "EXTENDED"
+        },
+        "deletionProtection": false,
+        "controlPlaneScalingConfig": {
+            "tier": "standard"
+        },
+        "kubeApiServerConfig": {
+            "eventTtl": "60m",
+            "serviceNodePortRange": {
+                "minPort": 30000,
+                "maxPort": 32767
+            }
+        },
+        "kubeSchedulerConfig": {
+            "nodeResourcesFit": {
+                "scoringStrategy": {
+                    "type": "LeastAllocated",
+                    "resources": [
+                        {
+                            "name": "cpu",
+                            "weight": 1
+                        },
+                        {
+                            "name": "memory",
+                            "weight": 1
+                        }
+                    ]
+                }
+            }
+        },
+        "kubeControllerManagerConfig": {
+            "podGcControllerConfig": {
+                "terminatedPodGcThreshold": 12500
+            },
+            "horizontalPodAutoscalerControllerConfig": {
+                "horizontalPodAutoscalerSyncPeriod": "15s"
+            }
+        }
+    }
+}

@@ -1,0 +1,26 @@
+{
+  "argv": [
+    "aws",
+    "ec2",
+    "describe-images",
+    "--image-ids",
+    "ami-01b82234c9b4b21e3",
+    "ami-0ffab138e89f35610",
+    "ami-0b949f1ca3e920fce",
+    "ami-03b91c2008688d3d5",
+    "ami-01048391cf9bda61f",
+    "ami-0b4664d988ff2fb06",
+    "ami-03a26adce426a093b",
+    "ami-02d3692d086772a2d",
+    "ami-050cee99ba4dd096b",
+    "--region",
+    "us-west-2",
+    "--output",
+    "json"
+  ],
+  "started_at": "2026-12-15T04:57:21Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T04:57:22Z",
+  "stdout_sha256": "c0a8963648fd2837801f2242dab9153175e1ba518a628e3079203cfe8e0c91d7",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

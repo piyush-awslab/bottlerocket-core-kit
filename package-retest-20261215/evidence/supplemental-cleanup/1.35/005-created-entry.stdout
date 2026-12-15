@@ -1,0 +1,18 @@
+{
+    "accessEntry": {
+        "clusterName": "construct-warm-1-35",
+        "principalArn": "arn:aws:iam::858688938258:role/piyush-br-admin",
+        "kubernetesGroups": [],
+        "accessEntryArn": "arn:aws:eks:us-west-2:858688938258:access-entry/construct-warm-1-35/role/858688938258/piyush-br-admin/2cd13c0d-88f7-b2f6-9371-344cfcd69416",
+        "createdAt": "2026-12-15T05:09:29.849000+00:00",
+        "modifiedAt": "2026-12-15T05:09:29.849000+00:00",
+        "tags": {
+            "play-run": "retest-20261215-1-35-cleanup-audit",
+            "brtest": "1",
+            "play-expires-at": "2026-12-15T06:09:29Z",
+            "Name": "retest-20261215-1-35-cleanup-audit"
+        },
+        "username": "arn:aws:sts::858688938258:assumed-role/piyush-br-admin/{{SessionName}}",
+        "type": "STANDARD"
+    }
+}

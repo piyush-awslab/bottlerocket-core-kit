@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "cargo",
+    "make",
+    "install-twoliter"
+  ],
+  "cwd": "/home/fedora/Repositories/runs/package-retest-20261215/variants/aws-k8s-1.32",
+  "started": "2026-12-15T04:43:06.458985+00:00",
+  "exit_code": 0,
+  "finished": "2026-12-15T04:43:06.669215+00:00",
+  "log_sha256": "7849bad432f86fc369de157282a3ad698e87037f6fcec301f1e1d7ba4de8ec8a"
+}

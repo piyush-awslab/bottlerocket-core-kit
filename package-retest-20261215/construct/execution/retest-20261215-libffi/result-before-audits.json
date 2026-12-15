@@ -1,0 +1,41 @@
+{
+  "run_id": "retest-20261215-libffi",
+  "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libffi/runs/retest-20261215-libffi",
+  "run_exit": 0,
+  "artifacts_sha256": "77c05271a69f28b2ad3dd3d153bb8d2aabcff3821779667e5fe1e95704a6f488",
+  "verdict": "PASS",
+  "evidence_sha256": "6eb6e87793af9be35d1ad6f90f43918957450dd2ac18053d1e62ef4af7803395",
+  "audits": {},
+  "reasons": [
+    "version: libffi expected 3.8.3 observed 3.8.3"
+  ],
+  "target": {
+    "ami_id": "ami-01048391cf9bda61f",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "sg-07bcb2a75aac3e5ab",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-0e7868838a0cb6e32",
+        "kind": "Instance"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "i-0e7868838a0cb6e32",
+        "kind": "Instance"
+      },
+      {
+        "id": "sg-07bcb2a75aac3e5ab",
+        "kind": "SecurityGroup"
+      }
+    ]
+  }
+}

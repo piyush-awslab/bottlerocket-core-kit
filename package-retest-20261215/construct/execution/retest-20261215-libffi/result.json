@@ -1,0 +1,125 @@
+{
+  "run_id": "retest-20261215-libffi",
+  "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libffi/runs/retest-20261215-libffi",
+  "run_exit": 0,
+  "artifacts_sha256": "77c05271a69f28b2ad3dd3d153bb8d2aabcff3821779667e5fe1e95704a6f488",
+  "verdict": "PASS",
+  "evidence_sha256": "6eb6e87793af9be35d1ad6f90f43918957450dd2ac18053d1e62ef4af7803395",
+  "audits": {
+    "validate": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libffi",
+        "validate",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libffi/runs/retest-20261215-libffi/evidence.json"
+      ],
+      "started_at": "2026-12-15T05:06:14Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T05:06:14Z",
+      "stdout_sha256": "b5d5e2da3d932f3095db82ebb5f89b9de43f5d326642971a2ded2229578891c1",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "judge-verify": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libffi",
+        "judge",
+        "--verify",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libffi/runs/retest-20261215-libffi/evidence.json"
+      ],
+      "started_at": "2026-12-15T05:06:14Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T05:06:14Z",
+      "stdout_sha256": "608f3623364977de2c26a2742bf13920405d64e09a22ec8bf538afff3227537d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "residue-before": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libffi",
+        "residue",
+        "--run-id",
+        "retest-20261215-libffi",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-15T05:06:14Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T05:06:32Z",
+      "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "cleanup": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libffi",
+        "cleanup",
+        "--run-id",
+        "retest-20261215-libffi",
+        "--region",
+        "us-west-2",
+        "--runs-dir",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libffi/runs"
+      ],
+      "started_at": "2026-12-15T05:06:32Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T05:06:50Z",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "residue-after": {
+      "argv": [
+        "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+        "--repo",
+        "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libffi",
+        "residue",
+        "--run-id",
+        "retest-20261215-libffi",
+        "--region",
+        "us-west-2"
+      ],
+      "started_at": "2026-12-15T05:06:50Z",
+      "exit_code": 0,
+      "finished_at": "2026-12-15T05:07:08Z",
+      "stdout_sha256": "c66ef8c43fe65462e76378988839a9c0569c6d3985ab14d0e352451abeb0622f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "reasons": [
+    "version: libffi expected 3.8.3 observed 3.8.3"
+  ],
+  "target": {
+    "ami_id": "ami-01048391cf9bda61f",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "sg-07bcb2a75aac3e5ab",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-0e7868838a0cb6e32",
+        "kind": "Instance"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "i-0e7868838a0cb6e32",
+        "kind": "Instance"
+      },
+      {
+        "id": "sg-07bcb2a75aac3e5ab",
+        "kind": "SecurityGroup"
+      }
+    ]
+  },
+  "finished_at": "2026-12-15T05:07:08Z"
+}

@@ -1,0 +1,13 @@
+{
+  "passed": 21,
+  "partial": 1,
+  "partial_reason": "RDMA traffic is outside the packaged test tools",
+  "failed": 0,
+  "cleanup_verified": true,
+  "source_commit": "ccace2a1bd45b6a58355b4db60b540ad0385b82d",
+  "total_attempts": 23,
+  "preserved_failed_attempts": 1,
+  "conformance_skipped_at_user_request": true,
+  "artifacts_sha256": "77c05271a69f28b2ad3dd3d153bb8d2aabcff3821779667e5fe1e95704a6f488",
+  "finished_at": "2026-12-15T05:25:25.230214+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "package": "ecr-credential-provider-1.35",
+  "architecture": "x86_64",
+  "version": "1.35.3",
+  "requested": "1.35.3",
+  "rpm": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit/build/rpms/ecr-credential-provider-1.35/bottlerocket-ecr-credential-provider-1.35-1.35.3-1.1797277255.a86c2dc9.br1.x86_64.rpm",
+  "rpm_identity": [
+    "bottlerocket-ecr-credential-provider-1.35",
+    "1.35.3",
+    "1.1797277255.a86c2dc9.br1",
+    "x86_64"
+  ],
+  "rpm_sha256": "e96704c180edb669599fc7015577e1898abbfef44c44383fc05540f74064e1cb",
+  "files": [
+    {
+      "host_path": "/usr/libexec/kubernetes/kubelet/plugins/ecr-credential-provider",
+      "sha256": "b84507368481241af7cfab0ec679e9e19fdb0441f32b9cc91f6f1b3fda556eac",
+      "elf_machine": "Advanced Micro Devices X86-64"
+    }
+  ]
+}

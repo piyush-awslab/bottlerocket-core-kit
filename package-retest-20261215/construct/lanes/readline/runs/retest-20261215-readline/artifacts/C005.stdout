@@ -1,0 +1,7 @@
+netns=absent
+table ip filter
+table ip mangle
+table ip6 mangle
+table ip nat
+table ip6 nat
+table ip6 filter

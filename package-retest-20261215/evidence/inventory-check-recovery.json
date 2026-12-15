@@ -1,0 +1,12 @@
+{
+  "variants": [
+    "aws-k8s-1.32",
+    "aws-k8s-1.33"
+  ],
+  "initial_image_builds_passed": true,
+  "cause": "The preparation driver incorrectly required Readline in older variants whose selected tests do not use it.",
+  "fix": "Require the four Kubernetes/AWS packages plus nvme-cli for each minor; require host-test packages on 1.37 where those tests run.",
+  "runtime_assertions_changed": false,
+  "product_changes": false,
+  "original_receipts": "evidence/variants/initial-inventory-check"
+}

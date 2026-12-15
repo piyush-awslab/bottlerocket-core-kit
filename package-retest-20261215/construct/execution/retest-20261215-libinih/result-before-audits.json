@@ -1,0 +1,41 @@
+{
+  "run_id": "retest-20261215-libinih",
+  "run_directory": "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/libinih/runs/retest-20261215-libinih",
+  "run_exit": 0,
+  "artifacts_sha256": "77c05271a69f28b2ad3dd3d153bb8d2aabcff3821779667e5fe1e95704a6f488",
+  "verdict": "PASS",
+  "evidence_sha256": "f40e5aca39d6555e8b6afb8b2cdfff468150673df3ac55118077629b8ccdd4e8",
+  "audits": {},
+  "reasons": [
+    "version: libinih expected 63 observed 63"
+  ],
+  "target": {
+    "ami_id": "ami-01b82234c9b4b21e3",
+    "kind": "ami",
+    "region": "us-west-2"
+  },
+  "not_proven": [],
+  "env_failures": [],
+  "resource_changes": {
+    "created": [
+      {
+        "id": "sg-01b8cdcb802135bf7",
+        "kind": "SecurityGroup"
+      },
+      {
+        "id": "i-0b192a7be1cca4191",
+        "kind": "Instance"
+      }
+    ],
+    "deleted": [
+      {
+        "id": "i-0b192a7be1cca4191",
+        "kind": "Instance"
+      },
+      {
+        "id": "sg-01b8cdcb802135bf7",
+        "kind": "SecurityGroup"
+      }
+    ]
+  }
+}

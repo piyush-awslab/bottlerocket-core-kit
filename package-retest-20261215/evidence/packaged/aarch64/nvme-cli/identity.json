@@ -1,0 +1,33 @@
+{
+  "package": "nvme-cli",
+  "architecture": "aarch64",
+  "version": "3.3",
+  "requested": "3.3",
+  "rpm": "/home/fedora/Repositories/runs/package-retest-20261215/arm-core-kit/build/rpms/nvme-cli/bottlerocket-nvme-cli-3.3-1.1797309018.ccace2a1.br1.aarch64.rpm",
+  "rpm_identity": [
+    "bottlerocket-nvme-cli",
+    "3.3",
+    "1.1797309018.ccace2a1.br1",
+    "aarch64"
+  ],
+  "rpm_sha256": "007d262d750c48b0e5a58fa416aa33aa3ae6d7ca642fb2372a051a6b5f348a7d",
+  "files": [
+    {
+      "host_path": "/usr/lib/libnvme3.so.1.0.0",
+      "sha256": "833c73eb0a65ca1894b71c547a8d33b299009b0c2f44f10eecadb5ca6a5c3dc0",
+      "elf_machine": "AArch64"
+    },
+    {
+      "host_path": "/usr/sbin/nvme",
+      "sha256": "de4a08d9321eb49750357aa5bcdee8e1167f5dce125404d8bc0f6939b3539a0e",
+      "elf_machine": "AArch64"
+    }
+  ],
+  "dynamic_dependencies": [
+    "0x0000000000000001 (NEEDED)             Shared library: [libnvme3.so.1]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libjson-c.so.5]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+    "0x0000000000000001 (NEEDED)             Shared library: [ld-linux-aarch64.so.1]"
+  ]
+}

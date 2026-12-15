@@ -1,0 +1,24 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/ephemeral-storage",
+    "run",
+    "ephemeral-storage",
+    "--ami",
+    "ami-01b82234c9b4b21e3",
+    "--region",
+    "us-west-2",
+    "--run-id",
+    "retest-20261215-ephemeral-storage",
+    "--expect",
+    "xfsprogs=7.3.0",
+    "--instance-profile",
+    "eks-78d09f7a-43bf-9bf6-99d1-f0a27ffeffc5"
+  ],
+  "started_at": "2026-12-15T04:57:26Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T05:06:33Z",
+  "stdout_sha256": "fc26ffb885bd9c013d363000b5921f98a0cceb7e2e6eddebdbc1ce0c25be4aaa",
+  "stderr_sha256": "70217df21c0df6ef238736640c99d99351f5557fe05f5ecae78b4562f88e70bf"
+}

@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "/home/fedora/Repositories/bottlerocket-construct/target/release/brtest",
+    "--repo",
+    "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/readline",
+    "validate",
+    "/home/fedora/Repositories/runs/package-retest-20261215/construct/lanes/readline/runs/retest-20261215-readline/evidence.json"
+  ],
+  "started_at": "2026-12-15T05:07:51Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T05:07:51Z",
+  "stdout_sha256": "70c0d16992eda046ab38534361601ee7970ecc90e5fe1b9e43b9cd18268fa464",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
