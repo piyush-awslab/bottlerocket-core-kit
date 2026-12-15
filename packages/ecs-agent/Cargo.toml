@@ -14,8 +14,8 @@ releases-url = "https://github.com/aws/amazon-ecs-agent/releases"
 
 [[package.metadata.build-package.external-files]]
 # Verify the Git submodule commit of amazon-vpc-cni-plugins matches what is shipped in ../amazon-vpc-cni-plugins
-url = "https://github.com/aws/amazon-ecs-agent/archive/v1.108.0/amazon-ecs-agent-1.108.0.tar.gz"
-sha512 = "182d579899ab2d3508237142b9b2913c4c47ddd05b31c7b5ccb195f084018625833526ffc6c0777958c852c7e354b11549cded78cdcdded627bba331f7c2ab55"
+url = "https://github.com/aws/amazon-ecs-agent/archive/v1.108.3/amazon-ecs-agent-1.108.3.tar.gz"
+sha512 = "8e047ddcbfb6e6565989b6f8f36d3e83708f0a63fae214bb82d8f415a81e1771454a13cfda5792515021c5a258798ea783a8cca079e42f176c2c8e5a32756e10"
 
 [build-dependencies]
 glibc = { path = "../glibc" }
