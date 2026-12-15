@@ -1,0 +1,13 @@
+{
+  "command": [
+    "make",
+    "build",
+    "ARCH=x86_64",
+    "UPSTREAM_SOURCE_FALLBACK=true"
+  ],
+  "cwd": "/home/fedora/Repositories/runs/package-updates-20261214/repos/bottlerocket-core-kit",
+  "started": "2026-12-15T04:29:14.843236+00:00",
+  "exit_code": 0,
+  "finished": "2026-12-15T04:29:55.519088+00:00",
+  "log_sha256": "15ba65ea15b50134d87dbc866574db8d2a1241e8a15e52170d1f977567aa66ab"
+}

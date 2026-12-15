@@ -1,0 +1,8 @@
+PASS: locked offline Cargo dependency graph excludes standalone libnvme
+PASS: rebuilt kit contains 432 RPMs and no standalone libnvme RPM
+PASS: no rebuilt-kit RPM requires standalone libnvme or its old shared libraries
+PASS: nvme-cli RPM still ships nvme and libnvme3.so.1.0.0
+PASS: nvme-cli RPM SHA-256 matches the previously Construct-tested RPM
+396afce0d43c49193049cfa01cebfeb64a6ce61d8f1c89ef68a26895b5b40e4f
+PASS: all four previously tested image inventories already omit standalone libnvme
+PASS: packaged OCI kit contains exactly the audited RPMs, with matching SHA-256 hashes

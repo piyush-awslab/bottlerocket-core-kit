@@ -1,0 +1,78 @@
+[
+  {
+    "inventory": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/variants/aws-dev-application-inventory.json",
+    "nvme_packages": [
+      {
+        "Name": "nvme-cli",
+        "Publisher": "bottlerocket-core-kit",
+        "Version": "3.3",
+        "Release": "1.1797301292.83276c3b.br1",
+        "Epoch": "1",
+        "InstalledTime": "2026-12-14T19:33:51Z",
+        "ApplicationType": "Unspecified",
+        "Architecture": "x86_64",
+        "Url": "https://github.com/linux-nvme/nvme-cli",
+        "Summary": "CLI to interact with NVMe devices",
+        "PackageId": "bottlerocket-nvme-cli-3.3-1.1797301292.83276c3b.br1.x86_64.rpm@sha256:396afce0d43c49193049cfa01cebfeb64a6ce61d8f1c89ef68a26895b5b40e4f"
+      }
+    ],
+    "standalone_libnvme_absent": true
+  },
+  {
+    "inventory": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/variants/aws-ecs-4-application-inventory.json",
+    "nvme_packages": [
+      {
+        "Name": "nvme-cli",
+        "Publisher": "bottlerocket-core-kit",
+        "Version": "3.3",
+        "Release": "1.1797301292.83276c3b.br1",
+        "Epoch": "1",
+        "InstalledTime": "2026-12-14T19:33:51Z",
+        "ApplicationType": "Unspecified",
+        "Architecture": "x86_64",
+        "Url": "https://github.com/linux-nvme/nvme-cli",
+        "Summary": "CLI to interact with NVMe devices",
+        "PackageId": "bottlerocket-nvme-cli-3.3-1.1797301292.83276c3b.br1.x86_64.rpm@sha256:396afce0d43c49193049cfa01cebfeb64a6ce61d8f1c89ef68a26895b5b40e4f"
+      }
+    ],
+    "standalone_libnvme_absent": true
+  },
+  {
+    "inventory": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/variants/aws-k8s-1.37-application-inventory.json",
+    "nvme_packages": [
+      {
+        "Name": "nvme-cli",
+        "Publisher": "bottlerocket-core-kit",
+        "Version": "3.3",
+        "Release": "1.1797301292.83276c3b.br1",
+        "Epoch": "1",
+        "InstalledTime": "2026-12-14T19:33:51Z",
+        "ApplicationType": "Unspecified",
+        "Architecture": "x86_64",
+        "Url": "https://github.com/linux-nvme/nvme-cli",
+        "Summary": "CLI to interact with NVMe devices",
+        "PackageId": "bottlerocket-nvme-cli-3.3-1.1797301292.83276c3b.br1.x86_64.rpm@sha256:396afce0d43c49193049cfa01cebfeb64a6ce61d8f1c89ef68a26895b5b40e4f"
+      }
+    ],
+    "standalone_libnvme_absent": true
+  },
+  {
+    "inventory": "/home/fedora/Repositories/runs/host-package-updates-20261215/evidence/variants/aws-mantle-1-application-inventory.json",
+    "nvme_packages": [
+      {
+        "Name": "nvme-cli",
+        "Publisher": "bottlerocket-core-kit",
+        "Version": "3.3",
+        "Release": "1.1797301292.83276c3b.br1",
+        "Epoch": "1",
+        "InstalledTime": "2026-12-14T19:33:51Z",
+        "ApplicationType": "Unspecified",
+        "Architecture": "x86_64",
+        "Url": "https://github.com/linux-nvme/nvme-cli",
+        "Summary": "CLI to interact with NVMe devices",
+        "PackageId": "bottlerocket-nvme-cli-3.3-1.1797301292.83276c3b.br1.x86_64.rpm@sha256:396afce0d43c49193049cfa01cebfeb64a6ce61d8f1c89ef68a26895b5b40e4f"
+      }
+    ],
+    "standalone_libnvme_absent": true
+  }
+]

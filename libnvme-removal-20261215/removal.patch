@@ -1,0 +1,135 @@
+diff --git a/Cargo.lock b/Cargo.lock
+index 1bb5c4a39..43881c716 100644
+--- a/Cargo.lock
++++ b/Cargo.lock
+@@ -155,7 +155,6 @@ dependencies = [
+  "libnftnl",
+  "libnl",
+  "libnvidia-container",
+- "libnvme",
+  "libpcre",
+  "libpopt",
+  "libseccomp",
+@@ -783,13 +782,6 @@ dependencies = [
+  "libtirpc",
+ ]
+ 
+-[[package]]
+-name = "libnvme"
+-version = "0.1.0"
+-dependencies = [
+- "glibc",
+-]
+-
+ [[package]]
+ name = "libpcre"
+ version = "0.1.0"
+diff --git a/Cargo.toml b/Cargo.toml
+index 2eb895864..271aa587d 100644
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -84,7 +84,6 @@ members = [
+   "packages/libnftnl",
+   "packages/libnl",
+   "packages/libnvidia-container",
+-  "packages/libnvme",
+   "packages/libpcre",
+   "packages/libpopt",
+   "packages/libseccomp",
+diff --git a/kits/bottlerocket-core-kit/Cargo.toml b/kits/bottlerocket-core-kit/Cargo.toml
+index c284f147a..0dbd1e8a4 100644
+--- a/kits/bottlerocket-core-kit/Cargo.toml
++++ b/kits/bottlerocket-core-kit/Cargo.toml
+@@ -95,7 +95,6 @@ libnfnetlink = { path = "../../packages/libnfnetlink" }
+ libnftnl = { path = "../../packages/libnftnl" }
+ libnl = { path = "../../packages/libnl" }
+ libnvidia-container = { path = "../../packages/libnvidia-container" }
+-libnvme = { path = "../../packages/libnvme" }
+ libpcre = { path = "../../packages/libpcre" }
+ libpopt = { path = "../../packages/libpopt" }
+ libseccomp = { path = "../../packages/libseccomp" }
+diff --git a/packages/libnvme/Cargo.toml b/packages/libnvme/Cargo.toml
+deleted file mode 100644
+index 062b9568a..000000000
+--- a/packages/libnvme/Cargo.toml
++++ /dev/null
+@@ -1,19 +0,0 @@
+-[package]
+-name = "libnvme"
+-version = "0.1.0"
+-edition = "2021"
+-publish = false
+-build = "../build.rs"
+-
+-[lib]
+-path = "../packages.rs"
+-
+-[package.metadata.build-package]
+-releases-url = "https://github.com/linux-nvme/libnvme/releases"
+-
+-[[package.metadata.build-package.external-files]]
+-url = "https://github.com/linux-nvme/libnvme/archive/v1.16/libnvme-1.16.tar.gz"
+-sha512 = "a8af7579f0d2f3e0fe9df9197bdcad4625f674af8ba0e41ffad2cbe7495b5f6cad89039dd9c03d35b99991b85aeec2134bbb67eb712df3a77be979ef660b1470"
+-
+-[build-dependencies]
+-glibc = { path = "../glibc" }
+diff --git a/packages/libnvme/libnvme.spec b/packages/libnvme/libnvme.spec
+deleted file mode 100644
+index 7f9a0188b..000000000
+--- a/packages/libnvme/libnvme.spec
++++ /dev/null
+@@ -1,54 +0,0 @@
+-Name: %{_cross_os}libnvme
+-Version: 1.16
+-Release: 1%{?dist}
+-Epoch: 1
+-Summary: Library for NVM Express
+-License: LGPL-2.1-only AND CC0-1.0 AND MIT
+-URL: https://github.com/linux-nvme/libnvme
+-Source0: https://github.com/linux-nvme/libnvme/archive/v%{version}/libnvme-%{version}.tar.gz
+-
+-BuildRequires: meson
+-BuildRequires: %{_cross_os}glibc-devel
+-
+-%package devel
+-Summary: Files for development using the library for NVM Express
+-Requires: %{_cross_os}libnvme
+-
+-%description devel
+-%{summary}.
+-
+-%description
+-%{summary}.
+-
+-%prep
+-%autosetup -n libnvme-%{version} -p1
+-
+-%build
+-CONFIGURE_OPTS=(
+- -Dpython=disabled
+- -Dopenssl=disabled
+- -Djson-c=disabled
+- -Dkeyutils=disabled
+- -Dliburing=disabled
+-
+- -Ddocs-build=false
+-)
+-
+-%cross_meson "${CONFIGURE_OPTS[@]}"
+-%cross_meson_build
+-
+-%install
+-%cross_meson_install
+-
+-%files
+-%license COPYING ccan/licenses/BSD-MIT ccan/licenses/CC0
+-%{_cross_libdir}/*.so.*
+-%{_cross_attribution_file}
+-
+-%files devel
+-%{_cross_includedir}/*.h
+-%{_cross_includedir}/nvme/*.h
+-%{_cross_libdir}/*.so
+-%{_cross_libdir}/pkgconfig/*.pc
+-
+-%changelog
