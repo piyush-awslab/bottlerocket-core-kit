@@ -12,8 +12,8 @@ path = "../packages.rs"
 releases-url = "https://github.com/makedumpfile/makedumpfile/releases"
 
 [[package.metadata.build-package.external-files]]
-url = "https://github.com/makedumpfile/makedumpfile/archive/1.7.9/makedumpfile-1.7.9.tar.gz"
-sha512 = "ecd058510993b559a8c6e201583944bf93f8f8096842022d55b8654f5783f1462f33418dc0398bf1ddfb25ee8a617a24594f5d67175663a01475a5f6eca5721c"
+url = "https://github.com/makedumpfile/makedumpfile/archive/1.8.0/makedumpfile-1.8.0.tar.gz"
+sha512 = "ee1806c570ed15834a9975233786b8a03106c1ac3f73083078a2387adf433c74fc811465994288542a10bbc57140708d2cc0bb7825f09ffe38a665f8eacfe6d0"
 
 [build-dependencies]
 glibc = { path = "../glibc" }
