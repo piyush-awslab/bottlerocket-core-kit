@@ -1,0 +1,49 @@
+From 43f7b3cf77cc33daddfa5c6cda09f36c52ff1ca8 Mon Sep 17 00:00:00 2001
+From: Piyush Jena <jepiyush@amazon.com>
+Date: Fri, 4 Dec 2026 12:03:50 +0000
+Subject: [PATCH] Transform libcuda directory metadata with container paths
+
+NVIDIA_CTK_LIBCUDA_DIR contains container library directories. Transform
+its path list with the mount destinations so cross-sysroot discovery
+leaves valid paths in the container. Keep other environment variables
+and host paths unchanged.
+
+Signed-off-by: Piyush Jena <jepiyush@amazon.com>
+---
+ .../pkg/nvcdi/transform/root/container-root.go      | 13 +++++++++++++
+ 1 file changed, 13 insertions(+)
+
+diff --git a/vendor/github.com/NVIDIA/nvidia-container-toolkit/pkg/nvcdi/transform/root/container-root.go b/vendor/github.com/NVIDIA/nvidia-container-toolkit/pkg/nvcdi/transform/root/container-root.go
+index b8d76f9..77be1af 100644
+--- a/vendor/github.com/NVIDIA/nvidia-container-toolkit/pkg/nvcdi/transform/root/container-root.go
++++ b/vendor/github.com/NVIDIA/nvidia-container-toolkit/pkg/nvcdi/transform/root/container-root.go
+@@ -18,6 +18,7 @@ package root
+ 
+ import (
+ 	"fmt"
++	"path/filepath"
+ 	"strings"
+ 
+ 	"tags.cncf.io/container-device-interface/specs-go"
+@@ -51,6 +52,18 @@ func (t containerRootTransformer) Transform(spec *specs.Spec) error {
+ }
+ 
+ func (t containerRootTransformer) applyToEdits(edits *specs.ContainerEdits) error {
++	for i, env := range edits.Env {
++		value, ok := strings.CutPrefix(env, "NVIDIA_CTK_LIBCUDA_DIR=")
++		if !ok {
++			continue
++		}
++		dirs := filepath.SplitList(value)
++		for j, dir := range dirs {
++			dirs[j] = t.transformPath(dir)
++		}
++		edits.Env[i] = "NVIDIA_CTK_LIBCUDA_DIR=" + strings.Join(dirs, string(filepath.ListSeparator))
++	}
++
+ 	for i, dn := range edits.DeviceNodes {
+ 		edits.DeviceNodes[i] = t.transformDeviceNode(dn)
+ 	}
+-- 
+2.56.1
+

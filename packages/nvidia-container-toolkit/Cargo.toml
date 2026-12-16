@@ -11,10 +11,9 @@ path = "../packages.rs"
 [package.metadata.build-package]
 releases-url = "https://github.com/NVIDIA/nvidia-container-toolkit/releases"
 
-# Should match the version of the libnvidia-container package
 [[package.metadata.build-package.external-files]]
-url = "https://github.com/NVIDIA/nvidia-container-toolkit/archive/v1.19.1/nvidia-container-toolkit-1.19.1.tar.gz"
-sha512 = "4524ab3813d7819b2249aec9b7af6f4053f2f7119ebf23dfa58c9566eafd29d1890183a3126030062cbd35944c388b4469a3493fb774ee96b43af15d0608b40e"
+url = "https://github.com/NVIDIA/nvidia-container-toolkit/archive/v1.20.2/nvidia-container-toolkit-1.20.2.tar.gz"
+sha512 = "5c59dd06a48ef80f68b11e5c04c3534cd9f08e0c596ac262bf637e913f5e9e4f41dc3a4eb29180bdd55e21c28278036e4f1fffa862272bf1a4555dc76c1779ce"
 
 [build-dependencies]
 glibc = { path = "../glibc" }

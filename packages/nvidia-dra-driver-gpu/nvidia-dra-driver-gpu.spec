@@ -21,6 +21,8 @@ Source1: nvidia-dra-driver-gpu.service
 Source2: nvidia-dra-driver-gpu-exec-start-conf
 Source3: nvidia-dra-driver-gpu-enabled-marker
 
+Patch1001: 1001-discover-selected-driver-libraries.patch
+
 BuildRequires: %{_cross_os}glibc-devel
 # The rendered unit invokes /usr/bin/nvidia-cdi-hook, shipped by the toolkit.
 Requires: %{_cross_os}nvidia-container-toolkit

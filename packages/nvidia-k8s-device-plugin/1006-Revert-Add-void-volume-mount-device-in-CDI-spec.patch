@@ -1,0 +1,80 @@
+From 96cc89459aae3c10b417bf15b9bf5f70f9e85a1c Mon Sep 17 00:00:00 2001
+From: Christopher Desiniotis <cdesiniotis@nvidia.com>
+Date: Sun, 22 Nov 2026 13:27:28 -0800
+Subject: [PATCH] Revert "Add 'void' volume-mount device in CDI spec"
+
+This reverts commit 78f297067e4403ee5ba209c0931e723531f9b08b.
+
+Signed-off-by: Christopher Desiniotis <cdesiniotis@nvidia.com>
+
+Backport the runtime changes to the device plugin's vendored toolkit.
+The release vendor tree excludes upstream test files.
+
+Source: https://github.com/NVIDIA/nvidia-container-toolkit/pull/2236
+
+(cherry picked from commit 03730e36ee210a957db69f9aba8f3f79cbc82852)
+---
+ .../internal/config/image/cuda_image.go               |  5 -----
+ .../nvidia-container-toolkit/pkg/nvcdi/wrapper.go     | 11 -----------
+ 2 files changed, 16 deletions(-)
+
+diff --git a/vendor/github.com/NVIDIA/nvidia-container-toolkit/internal/config/image/cuda_image.go b/vendor/github.com/NVIDIA/nvidia-container-toolkit/internal/config/image/cuda_image.go
+index 5272eac..a08968f 100644
+--- a/vendor/github.com/NVIDIA/nvidia-container-toolkit/internal/config/image/cuda_image.go
++++ b/vendor/github.com/NVIDIA/nvidia-container-toolkit/internal/config/image/cuda_image.go
+@@ -35,8 +35,6 @@ const (
+ 
+ 	volumeMountDevicePrefixCDI  = "cdi/"
+ 	volumeMountDevicePrefixImex = "imex/"
+-
+-	volumeMountDeviceVoid = "void"
+ )
+ 
+ // CUDA represents a CUDA image that can be used for GPU computing. This wraps
+@@ -333,13 +331,10 @@ func (i CUDA) visibleDevicesFromEnvVar() []string {
+ }
+ 
+ // visibleDevicesFromMounts returns the set of visible devices requested as mounts.
+-// If the void device is requested, no devices are returned.
+ func (i CUDA) visibleDevicesFromMounts() []string {
+ 	var devices []string
+ 	for _, device := range i.requestsFromMounts() {
+ 		switch {
+-		case device == volumeMountDeviceVoid:
+-			return nil
+ 		case strings.HasPrefix(device, volumeMountDevicePrefixImex):
+ 			continue
+ 		case strings.HasPrefix(device, volumeMountDevicePrefixCDI):
+diff --git a/vendor/github.com/NVIDIA/nvidia-container-toolkit/pkg/nvcdi/wrapper.go b/vendor/github.com/NVIDIA/nvidia-container-toolkit/pkg/nvcdi/wrapper.go
+index 0698cc7..9d45207 100644
+--- a/vendor/github.com/NVIDIA/nvidia-container-toolkit/pkg/nvcdi/wrapper.go
++++ b/vendor/github.com/NVIDIA/nvidia-container-toolkit/pkg/nvcdi/wrapper.go
+@@ -18,7 +18,6 @@ package nvcdi
+ 
+ import (
+ 	"fmt"
+-	"path/filepath"
+ 
+ 	"tags.cncf.io/container-device-interface/pkg/cdi"
+ 	"tags.cncf.io/container-device-interface/specs-go"
+@@ -97,17 +96,7 @@ func (m *wrapper) GetCommonEdits() (*cdi.ContainerEdits, error) {
+ 	if err != nil {
+ 		return nil, err
+ 	}
+-	// Configure NVIDIA_VISIBLE_DEVICES=void to prevent duplicate device
+-	// injection from NVIDIA Container Runtime.
+ 	edits.Env = append(edits.Env, image.EnvVarNvidiaVisibleDevices+"=void")
+-	// Configure a void volume mount device to prevent duplicate device
+-	// injection from NVIDIA Container Runtime when the 'volume-mounts'
+-	// device strategy is enabled.
+-	edits.Mounts = append(edits.Mounts, &specs.Mount{
+-		HostPath:      "/dev/null",
+-		ContainerPath: filepath.Join(image.DeviceListAsVolumeMountsRoot, "void"),
+-		Options:       []string{"ro", "nosuid", "nodev", "bind"},
+-	})
+ 
+ 	return edits, nil
+ }
+-- 
+2.56.1
+
